@@ -3,7 +3,7 @@ id: "42427274124567"
 titulo: "Como verificar faltas através do App Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427274124567-Como-verificar-faltas-atrav%C3%A9s-do-App-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:51:56Z"
+atualizado_em: "2026-11-11T16:13:07Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e1fc080723ec789ee7", "sync_hash_a6b077b1d1b4"]
 ---
 
@@ -38,5 +38,3 @@ Acompanhar as faltas dos colaboradores pelo app Pontotel Gestão é simples e fa
 ---
 
 O app Pontotel Gestão oferece praticidade e transparência para a rotina dos gestores. Com o acompanhamento das faltas em tempo real, você mantém o controle da jornada e pode agir rapidamente sempre que necessário.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

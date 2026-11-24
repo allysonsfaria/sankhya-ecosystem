@@ -3,7 +3,7 @@ id: "28337059458455"
 titulo: "Como configurar a obra como tomador de serviço e informar o CNO no eSocial e no FGTS Digital"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/28337059458455-Como-configurar-a-obra-como-tomador-de-servi%C3%A7o-e-informar-o-CNO-no-eSocial-e-no-FGTS-Digital"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Estrutura da Empresa"
-atualizado_em: "2026-10-22T11:15:29Z"
+atualizado_em: "2026-10-30T12:26:27Z"
 rotulos: ["Configuração", "Parceiro", "Obras", "eSocial", "Central do eSocial", "enviar a Obra como Tomador", "demonstrar no FGTS digital o CNO do tomador", "FGTS Digital"]
 ---
 
@@ -96,11 +96,13 @@ O Registro Fiscal reúne informações fiscais e previdenciárias utilizadas no 
 1. Acesse **Registro Fiscal** (Pessoal+ > Cadastros).
 2. Clique em **+ Cadastrar Registro Fiscal**.
 3. Preencha os campos com as informações da obra e confira se todos os dados estão corretos.
-   - ISS Autônomo-Responsável pela retenção;
-   - Tipo CNPJ/CEI;
-   - CNPJ/CEI;
-   - Cód. FPAS;
-   - INSS Terceiros.
+
+- ISS Autônomo-Responsável pela retenção;
+- Tipo CNPJ/CEI;
+- CNPJ/CEI;
+- Cód. FPAS;
+- INSS Terceiros.
+
 4. Confira os dados e salve o cadastro.
 
 O Registro Fiscal ficará disponível para ser vinculado ao departamento da obra.
@@ -166,7 +168,7 @@ Se mais de um departamento estiver vinculado ao mesmo parceiro, o sistema utiliz
 
 Configure as preferências para que o sistema utilize o Registro Fiscal e o tomador de serviço vinculados ao departamento do colaborador.
 
-Acesse **Preferências** **(Configurações > Avançado)**e confira os parâmetros abaixo.
+Acesse **Preferências** **(Configurações > Avançado)** e confira os parâmetros abaixo.
 
 | Parâmetro | Configuração | Por que configurar assim |
 | --- | --- | --- |

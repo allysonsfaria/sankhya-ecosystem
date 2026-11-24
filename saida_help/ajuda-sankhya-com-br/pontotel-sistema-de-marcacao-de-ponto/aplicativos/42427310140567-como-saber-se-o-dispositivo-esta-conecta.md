@@ -3,7 +3,7 @@ id: "42427310140567"
 titulo: "Como saber se o dispositivo está conectado à internet"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427310140567-Como-saber-se-o-dispositivo-est%C3%A1-conectado-%C3%A0-internet"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:44Z"
+atualizado_em: "2026-11-11T16:12:36Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329dea7da025a8173137b", "sync_hash_efddead10b9c"]
 ---
 
@@ -61,4 +61,4 @@ A verificação da conexão pode ser feita observando o ícone de Wi-Fi ou, se e
 
 Com a conexão ativa, os registros de ponto são enviados ao sistema em tempo real, o login é processado corretamente e eventuais atualizações do aplicativo são aplicadas sem impedimentos.
 
-Se o dispositivo estiver conectado, mas ainda assim você não conseguir acessar a plataforma ou registrar o ponto, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!
+Se o dispositivo estiver conectado, mas ainda assim você não conseguir acessar a plataforma ou registrar o ponto.

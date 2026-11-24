@@ -3,7 +3,7 @@ id: "44010838974615"
 titulo: "Quais variáveis impactam nas ligações VoIP e como garantir uma boa infra"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010838974615-Quais-vari%C3%A1veis-impactam-nas-liga%C3%A7%C3%B5es-VoIP-e-como-garantir-uma-boa-infra"
 trilha: "Meetime > Ligações"
-atualizado_em: "2026-10-05T18:48:31Z"
+atualizado_em: "2026-11-11T16:05:41Z"
 rotulos: ["sync_hc", "meetime", "meetime_446", "sync_hash_f10114c3cda2"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "meetime", "meetime_446", "sync_hash_f10114c3cda2"]
 As chamadas efetuadas na Meetime funcionam com base na tecnologia VoIP.
 
 Como são, então, diferentes de ligações convencionais (aquelas que realizamos utilizando uma linha fixa ou móvel), fique atento às variáveis que impactam na sua qualidade para poder garantir uma boa infra de base e consequentemente um contato tranquilo com seus leads!
-
-O vídeo [nesse link](https://vimeo.com/540805449?fl=pl&fe=sh), feito pelo time de Suporte, mostra esses pontos : ]
 
 Ao realizar a ligação você também verá informações sobre a sua infraestrutura. Nessa tela é possível identificar como está a qualidade do áudio e rede de internet:
 

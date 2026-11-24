@@ -3,7 +3,7 @@ id: "42427309968407"
 titulo: "Como consultar dados de colaboradores e locais de trabalho pelo Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427309968407-Como-consultar-dados-de-colaboradores-e-locais-de-trabalho-pelo-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:45Z"
+atualizado_em: "2026-11-11T16:12:37Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329dd0313bacf869447f3", "sync_hash_04ca46207332"]
 ---
 
@@ -82,4 +82,4 @@ O aplicativo Pontotel Gestão permite consultar facilmente os dados cadastrais d
 
 Consultar os dados cadastrais de locais de trabalho e colaboradores pelo app Pontotel Gestão é rápido, prático e garante que você tenha sempre em mãos as informações essenciais para o dia a dia da gestão.
 
-Se precisar de orientação ou encontrar qualquer dificuldade para acessar os dados, fale com nosso suporte pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Nossa equipe está pronta para ajudar!
+Nossa equipe está pronta para ajudar!

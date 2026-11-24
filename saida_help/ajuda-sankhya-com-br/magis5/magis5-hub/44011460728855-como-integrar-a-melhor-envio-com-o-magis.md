@@ -3,7 +3,7 @@ id: "44011460728855"
 titulo: "Como integrar a Melhor Envio com o Magis5 HUB"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011460728855-Como-integrar-a-Melhor-Envio-com-o-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:05:16Z"
+atualizado_em: "2026-11-11T16:04:22Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_4e29c9bb0f5c", "magis5_204055239682"]
 ---
 
@@ -15,9 +15,9 @@ rotulos: ["sync_hc", "magis5", "sync_hash_4e29c9bb0f5c", "magis5_204055239682"]
 
 A **Melhor Envio** é uma plataforma que conecta lojistas e e-commerces a diversas transportadoras, oferecendo soluções de frete com preços competitivos. Por meio dela, é possível comparar opções de envio, calcular custos e contratar transportadoras como **Correios, Jadlog, Azul Cargo, Loggi, J&T**, entre outras, de forma prática e centralizada.
 
-⚠️ Para realizar a integração da Melhor Envio ao seu canal de venda, recomendamos que o procedimento seja feito com o auxílio do nosso **time de Suporte**, pois algumas informações necessárias, como códigos e IDs, deverão ser consultadas via API.
+⚠️ Para realizar a integração da Melhor Envio ao seu canal de venda, pois algumas informações necessárias, como códigos e IDs, deverão ser consultadas via API.
 
-Para receber esse auxílio, abra um chamado com o nosso time de [Suporte](https://ajuda.sankhya.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
+Para receber esse auxílio.
 
 ### Integração Melhor Envio x Magis5 HUB
 
@@ -160,10 +160,8 @@ Em seguida, clique na aba de**"Envio"**e clique em "**Novo Método de envio"**e 
 
 - **Nome da transportadora:**Insira exatamente o nome da transportadora que cadastrou na etapa 2.
 - **ID do método de envio:**Insira o ID do método de envio que está vindo na API da Melhor Envio.
-  - Nessa etapa orientamos entrar em contato com o nosso time de Suporte conforme mencionado nos requisitos.
 
 - **Nome do método de envio no marketplace:**Insira o nome do método de envio que está vindo na API do canal de venda.
-  - Nessa etapa orientamos entrar em contato com o nosso time de [Suporte](https://ajuda.sankhya.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)conforme mencionado nos requisitos.
 
 Feito o preenchimento de todos os campos indicados, finalize clicando no botão**'Salvar'**.
 

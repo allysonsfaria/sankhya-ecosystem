@@ -3,7 +3,7 @@ id: "44011001248535"
 titulo: "&nbsp;Novo sistema de cobrança de boletos na Magis5 HUB"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011001248535--nbsp-Novo-sistema-de-cobran%C3%A7a-de-boletos-na-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:51:53Z"
+atualizado_em: "2026-11-11T16:05:14Z"
 rotulos: ["sync_hc", "magis5", "magis5_218224215637", "sync_hash_59d40bdf1cdc"]
 ---
 
@@ -34,7 +34,7 @@ Antes de confirmar o pagamento no aplicativo do seu banco ou internet banking, v
 
 ⚠️ **Atenção:** Se as informações acima coincidirem, seu pagamento está seguro e será processado corretamente.
 
-Se você encontrar qualquer divergência nos dados durante a revisão do pagamento, **não conclua a transação**. Entre em contato imediatamente com o nosso time financeiro antes de prosseguir, através dos canais abaixo:
+Se você encontrar qualquer divergência nos dados durante a revisão do pagamento, **não conclua a transação**.
 
 - **E-mail:** [financeiro@magis5.com.br](https://www.google.com/url?q=mailto%3Afinanceiro%40magis5.com.br)
 - **WhatsApp:** [(11) 91369-4390](https://www.google.com/url?q=https%3A%2F%2Fwa.me%2F5511913694390)

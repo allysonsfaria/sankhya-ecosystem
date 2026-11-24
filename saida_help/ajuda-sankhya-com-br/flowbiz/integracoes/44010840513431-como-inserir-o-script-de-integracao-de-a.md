@@ -3,7 +3,7 @@ id: "44010840513431"
 titulo: "Como inserir o script de integração de assinantes para plataforma Tray."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010840513431-Como-inserir-o-script-de-integra%C3%A7%C3%A3o-de-assinantes-para-plataforma-Tray"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:47:32Z"
+atualizado_em: "2026-11-11T16:05:46Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_134", "sync_hash_c29cb3ab331b"]
 ---
 
@@ -33,5 +33,3 @@ Código do elemento: **gtmScript**
 Nome do atributo: **data-hash**
 
 ![Imagem 2: Nome do atributo: data-hash](https://ajuda.sankhya.com.br/hc/article_attachments/44010806439063)
-
-Prontinho, a integração já foi finalizada, basta publicar as alterações e chamar nosso suporte para validar!

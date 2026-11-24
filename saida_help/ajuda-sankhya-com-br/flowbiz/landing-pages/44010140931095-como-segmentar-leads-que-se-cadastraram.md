@@ -3,7 +3,7 @@ id: "44010140931095"
 titulo: "Como Segmentar Leads que se Cadastraram pela Landing Page"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010140931095-Como-Segmentar-Leads-que-se-Cadastraram-pela-Landing-Page"
 trilha: "Flowbiz > Landing Pages"
-atualizado_em: "2026-10-05T18:31:08Z"
+atualizado_em: "2026-11-11T16:07:31Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_40", "sync_hash_6f56d5e50698"]
 ---
 
@@ -39,4 +39,4 @@ Isso garante que o valor preenchido automaticamente pelo campo oculto será salv
 
 Por exemplo, você pode usar "Campanha de Janeiro" ou "Promoção Especial". Isso permite que você saiba de onde os usuários vieram, ajudando a segmentar sua lista. Por exemplo, se o "Valor do Campo" for "Promoção Especial", você pode enviar campanhas específicas apenas para os usuários que se inscreveram nessa promoção. Essa abordagem facilita a comunicação personalizada e eficiente com seus usuários.
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para ajudar você pelo Chat. Entre em contato!
+Entre em contato!

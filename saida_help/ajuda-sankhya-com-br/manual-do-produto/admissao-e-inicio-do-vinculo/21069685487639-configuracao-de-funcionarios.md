@@ -3,16 +3,18 @@ id: "21069685487639"
 titulo: "Configuração de Funcionários"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios"
 trilha: "Manual do Produto > Pessoas+ > Colaboradores > Admissão e Início do Vínculo"
-atualizado_em: "2026-09-27T14:27:43Z"
+atualizado_em: "2026-11-09T13:34:07Z"
 rotulos: ["Configuração", "Funcionários", "ID: br.com.sankhya.cadastro.funcionarios", "eSocial", "Folha de Pagamento", "FPCODFUNCPOREMP", "FPEDITABAAFAST", "FPRELPADFUNC", "FPRELATFUNC", "Padrão de Cadastro Funcionários", "FPEXIBCAMDIVERS", "Cadastro", "FPCPFREPETE", "FPHISTLOTACAO", "Pessoal+", "FPUSAFUNCFILTRO", "FPATURECIBO2200", "FPCODEVESIND"]
 ---
 
 # Configuração de Funcionários
 
-```
- Módulo: Pessoal+ > Cadastros
- Versão disponível: A partir da 4.25 / Pessoal+ 5.9.2
-```
+**Módulo:** Pessoal+
+**Versão Mínima:** 4.25 (Pessoal+ 5.9.2)
+**Caminho de Acesso:** Pessoal+ > Cadastros > Configuração Funcionários
+**ID da Tela:** br.com.sankhya.cadastro.funcionarios
+
+---
 
 A tela permite o cadastro de todos os funcionários da empresa, incluindo diretores e autônomos para SEFIP. Ela exibe informações cadastrais necessárias para cálculo de folhas e emissão de relatórios, centralizando dados exigidos pelo eSocial.
 
@@ -42,7 +44,7 @@ Para facilitar sua navegação nas funcionalidades desta tela, acesse os links a
 | [Aba Configurações de Ponto](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#AbaCargaHor%C3%A1ria) | [Aba Histórico Trabalhista e-social](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#AbaHist%C3%B3ricoTrabalhistae-social) |
 | [Botão Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#botooutrasopes...) | [Cadastros Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#CadastrosEspec%C3%ADficos) |
 | [Alterações cadastrais e contratuais](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#Altera%C3%A7%C3%B5escadastraisecontratuais) | [Exclusão de funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/32077290472087) |
-| [Parâmetros que influenciam esta rotina](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#parmetrosqueinfluenciamnestarotina) |  |
+| [Parâmetros que influenciam esta rotina](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#parmetrosqueinfluenciamnestarotina) | [Campos obrigatórios conforme a Categoria eSocial](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#camposcategoriaesocial) |
 
 ---
 
@@ -56,9 +58,9 @@ No campo **"Empresa"**, selecione a empresa do funcionário, sendo este campo ob
 
 O campo **"Nome contendo"** ajuda a localizar funcionários com parte do nome.
 
-Busque funcionários por **"Função"** ou **"Cargo"**, apresentando os cadastrados nas telas [Função](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045118393) e [Cargo](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044611994).
+Busque funcionários por **"Função"** ou **"Cargo"**, apresentando os cadastrados nas telas [Cadastro de Funções](https://ajuda.sankhya.com.br/hc/pt-br/articles/41401796198679) e [Cadastro de Cargos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119).
 
-Semelhante aos campos anteriores, use o campo **"Departamento"** para selecionar funcionários. O cadastro é feito na tela [Departamentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044610254-Departamentos).
+Semelhante aos campos anteriores, use o campo **"Departamento"** para selecionar funcionários. O cadastro é feito na tela [Cadastro de Departamentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/38506849096599).
 
 Utilize o campo **"Situação"** para encontrar o funcionário conforme sua situação na empresa, entre as opções a seguir:
 
@@ -100,7 +102,7 @@ Para configurar o filtro do exemplo acima, realize os seguintes passos:
 
 ## Iniciando um cadastro
 
-Ao clicar no botão ![Imagem 3: Ao clicar no botão "Cadastrar Funcionário" , abrirá o pop-up "Padrão do Novo Cadastro" . Nele, você poderá escolher o…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Funcionário"**, abrirá o pop-up **"Padrão do Novo Cadastro"**. Nele, você poderá escolher o padrão de cadastro previamente definido na tela [Padrão de Cadastro Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/18017844516375). Isso permitirá a importação automática dos dados, tornando o processo mais rápido e reduzindo erros.
+Ao clicar no botão ![Imagem 3: Ao clicar no botão "Cadastrar Funcionário" , abrirá o pop-up "Padrão do Novo Cadastro" . Nele, você poderá escolher o…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Funcionário"**, abrirá o pop-up **"Padrão do Novo Cadastro"**. Nele, você poderá escolher o padrão de cadastro previamente definido na tela [Padrão de Cadastro Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/41316403366551). Isso permitirá a importação automática dos dados, tornando o processo mais rápido e reduzindo erros.
 
 [GIF animado: Imagem 4: Ao clicar no botão "Cadastrar Funcionário" , abrirá o pop-up "Padrão do Novo Cadastro" . Nele, você poderá escolher o…](https://ajuda.sankhya.com.br/hc/article_attachments/21155549835799)
 
@@ -114,14 +116,15 @@ A **Matrícula** é um número único para identificar os colaboradores. Sua ger
 
 O campo **Código** identifica o cadastro em questão, podendo ser preenchido automaticamente ou manualmente, conforme a configuração no botão ![Imagem 7: O campo Código identifica o cadastro em questão, podendo ser preenchido automaticamente ou manualmente, conforme a…](https://ajuda.sankhya.com.br/hc/article_attachments/21069702664215) **Configuração da Tela**, opção **Numeração**.
 
-**Nota:** ao ativar o parâmetro **Utiliza Sequência do Cód.Funcionário por Empresa ? - FPCODFUNCPOREMP**, o sistema gera uma sequência única de códigos por empresa; com o parâmetro desligado, a sequência será única para todas.
+| ℹ️ **Nota**  Ao ativar o parâmetro **Utiliza Sequência do Cód.Funcionário por Empresa ? - FPCODFUNCPOREMP**, o sistema gera uma sequência única de códigos por empresa; com o parâmetro desligado, a sequência será única para todas. |
+| --- |
 
 | **⚠️** **Atenção**  É importante esclarecer que a definição da **Matrícula** e do **Código** do colaborador ocorre a partir da interação entre duas parametrizações do sistema:   - O campo **Gera Matrícula do Funcionário automaticamente** (localizado na tela Empresa da Folha); - A configuração de **Numeração** (localizada na tela Configuração Funcionários).   O comportamento do sistema varia de acordo com as seguintes combinações:   1. **Geração automática com o código**: se a opção **Gerar Matrícula do Funcionário automaticamente com seu código** estiver ativa na empresa e a **Numeração** for **Automática**, o sistema buscará a próxima sequência na tabela TGFNUM para preencher o **Código**, e a **Matrícula** será idêntica a ele. 2. **Geração automática (Matriz/Filial)**: se a opção **Gerar Matrícula do Funcionário automaticamente (Matriz/Filial)** estiver ativa e a **Numeração** for **Automática**, o **Código** seguirá a sequência da TGFNUM. Já a **Matrícula** será gerada validando os registros da Matriz, a fim de evitar duplicidades entre matriz e filiais. 3. Geração manual: se a opção Gerar Matrícula **Manualmente** estiver selecionada e a numeração for **Automática**, o **Código** seguirá normalmente a sequência da TGFNUM, mas o campo de **Matrícula** ficará livre para o preenchimento.   Em resumo: sempre que a **Numeração** estiver como **Automática**, o campo **Código** no cadastro do colaborador seguirá a regra por empresa, baseando-se na próxima sequência disponível na TGFNUM.  **Recomendação:** para empresas que possuem matriz e filiais, recomenda-se utilizar a opção **Geração automática de Matrícula do Funcionário (Matriz/Filial)** no [cadastro da empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/37988711948311). Essa configuração faz com que o sistema verifique as matrículas já utilizadas pelas empresas do mesmo grupo e evite a geração de matrículas duplicadas.  Essa validação também é aplicada às admissões realizadas por meio de **Requisição de Admissão**. |
 | --- |
 
 Depois, informe o **"Nome"**, **"CPF"** e a **"Empresa"** do funcionário.
 
-Na frente do campo CPF, encontra-se o botão ![Imagem 8: Na frente do campo CPF , encontra-se o botão "Importação de dados do Registro Preliminar" , que abre um pop-up para…](https://ajuda.sankhya.com.br/hc/article_attachments/21134408062359) **"Importação de dados do Registro Preliminar"**, que abre um pop-up para auxiliar na importação do pré-cadastro na tela [Registro Preliminar](https://ajuda.sankhya.com.br/hc/pt-br/articles/5318659501207). Essa opção também está no botão [Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Config-Funcion%C3%A1rios#botooutrasopes...).
+Na frente do campo CPF, encontra-se o botão ![Imagem 8: Na frente do campo CPF, encontra-se o botão "Importação de dados do Registro Preliminar" , que abre um pop-up para…](https://ajuda.sankhya.com.br/hc/article_attachments/21134408062359) **"Importação de dados do Registro Preliminar"**, que abre um pop-up para auxiliar na importação do pré-cadastro na tela [Registro Preliminar](https://ajuda.sankhya.com.br/hc/pt-br/articles/5318659501207). Essa opção também está no botão [Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Config-Funcion%C3%A1rios#botooutrasopes...).
 
 O campo Situação será preenchido automaticamente com Atividade normal ao salvar um novo cadastro; em outros casos, será conforme a alteração realizada. As opções são:
 
@@ -136,7 +139,68 @@ O campo Situação será preenchido automaticamente com Atividade normal ao salv
 - Transferido;
 - Outros.
 
+Selecione o **"Código de Categoria para o eSocial"** de acordo com a tabela de categorias do trabalhador do eSocial. O campo é obrigatório e fica logo abaixo de **Situação**. A categoria selecionada define quais campos das abas são obrigatórios e quais ficam desabilitados. Consulte [Campos obrigatórios conforme a Categoria eSocial](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#camposcategoriaesocial).
+
+Em um novo cadastro, as categorias encerradas no eSocial não aparecem para seleção: **107**, **108** e **308**. Os cadastros que já usam uma delas continuam com a categoria.
+
+| ℹ️ **Nota**  Ao selecionar o código **"103 - Empregado Aprendiz"**, apenas as opções de prazo determinado aparecerão no campo Vínculo. |
+| --- |
+
+![Imagem 9: A alteração do Código de Categoria para o eSocial do funcionário só é permitida se a data de admissão for no mesmo mês…](https://ajuda.sankhya.com.br/hc/article_attachments/21069702821015) A alteração do **Código de Categoria para o eSocial** do funcionário só é permitida se a data de admissão for no mesmo mês da referência e não houver folhas calculadas.
+
+Se a data de admissão for diferente do mês da referência, a alteração seguirá a tabela abaixo:
+
+| **Código de Categoria Original** | **Novo Código de Categoria** |
+| --- | --- |
+| 102, 103, 105, 106, 107, 108, 111 | 101 |
+| 101, 103 | 111 |
+
+Essa alteração será registrada na tabela histórica do funcionário (TFPHFU), pois pode ser necessário reabrir a folha na categoria anterior.
+
+Observações sobre as alterações:
+
+- Ao mudar de **103 - Empregado Aprendiz** para **101 - Empregado Geral** ou **111 - Contrato de trabalho intermitente,** o sistema verificará se o funcionário tem menos de 16 anos. Nesse caso, o campo **Indicativo de Admissão** mostrará **Decorrente Decisão Judicial** e exigirá o **Nº do Processo de Admissão por Decisão Judicial**.
+- A mudança de **111 - Contrato de trabalho intermitente** para **101 - Empregado Geral** só será permitida se a data da alteração não coincidir com uma convocação de trabalho intermitente em aberto para o funcionário. Além disso, certifique-se de calcular as férias do período de direito adquirido como intermitente **antes de salvar o cadastro**.
+
+  O sistema **não realiza esse cálculo automaticamente** após a alteração da categoria.
+
+📚 Para saber mais, acesse [Férias do Trabalhor Intermitente](https://ajuda.sankhya.com.br/hc/pt-br/articles/39012829384599).
+
+Lembrando que, ao alterar a categoria de um colaborador, não haverá geração de alteração ou exclusão dos seguintes eventos não periódicos enviados anteriormente:
+
+- 2210 - Comunicação de Acidente de Trabalho;
+- 2220 - Monitoramento da Saúde do Trabalhador;
+- 2240 - Condições Ambientais do Trabalho;
+- 2230 - Afastamento Temporário.
+
 Salve a foto do funcionário no computador e insira no campo **"Imagem"** para facilitar a identificação.
+
+#### Campos obrigatórios conforme a Categoria eSocial
+
+Ao selecionar ou alterar o **Código de Categoria para o eSocial**, o sistema recalcula os campos obrigatórios do cadastro. Os campos exigidos recebem o asterisco (\*), e o contador ao lado do nome de cada aba mostra quantos deles ainda estão vazios. Ao trocar a categoria, os campos que deixam de ser exigidos perdem o asterisco e saem da contagem.
+
+Enquanto houver campo obrigatório vazio, o sistema não salva o cadastro e indica os campos pendentes.
+
+Os campos desabilitados mantêm o valor já gravado, mas não podem ser editados enquanto a categoria for a mesma.
+
+A tabela abaixo resume as regras por categoria. Os campos obrigatórios em qualquer categoria, como Nome, CPF, Empresa, endereço e Salário Base, seguem obrigatórios, exceto quando a tabela indica o contrário.
+
+| Categoria | Campos obrigatórios | Campos desabilitados |
+| --- | --- | --- |
+| 101 a 108, 111, 301, 302, 303, 306, 307, 309, 310, 312 e 314 | **Regime Trabalhista**, **Regime de Jornada** e **Regime Previdenciário** (aba Admissão) | — |
+| 101 a 108 | **Qtd Horas Semanais** (aba Contrato) | — |
+| 104 | — | **Cidade de Trabalho** (aba Lotação) |
+| 106 | **Tipo de Inclusão Contratual** (aba Trabalho Temporário) | — |
+| 111 | — | **Qtd Horas Semanais** (aba Contrato) e **Carga Horária** (aba Configurações de Ponto) |
+| 201, 202, 401, 731, 734 e 738 | **Natureza da Atividade** (aba Admissão) | — |
+| 305 e 410 | Campos da aba Cessão; o campo **Informações sobre o Ônus** só é obrigatório na 410 | — |
+| 308 | — | **CEP**, **Endereço**, **Número**, **Bairro** e **Cidade** (aba Endereço) |
+| 721, 722 e 771 | **Bolsa estágio/Pró-Labore** (aba Contrato) | **Salário Base** (aba Contrato) e **Natureza da Atividade** (aba Admissão) |
+| 901 | **Bolsa estágio/Pró-Labore** (aba Contrato), **Nível do Estágio**, **Natureza do Estágio** e **Data Prevista de Término** (aba Estágio) | **Salário Base** (aba Contrato) e **Natureza da Atividade** (aba Admissão) |
+| 906 | **Natureza do Estágio**, **Data Prevista de Término** e **Valor da Bolsa** (aba Estágio) | **Salário Base** (aba Contrato) |
+
+| **⚠️** **Importante**  Se a tela não conseguir carregar as regras por categoria, ela exibe um aviso e mantém apenas as validações básicas. Nesse caso, recarregue a página. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -144,9 +208,9 @@ Salve a foto do funcionário no computador e insira no campo **"Imagem"** para f
 
 A aba Geral serve para cadastrar informações gerais da contratação do funcionário.
 
-![Imagem 9: A aba Geral serve para cadastrar informações gerais da contratação do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21134518873239)
+![Imagem 10: A aba Geral serve para cadastrar informações gerais da contratação do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21134518873239)
 
-O campo **"Nível"** refere-se ao nível do cargo do funcionário, como júnior, pleno ou sênior. 
+O campo **"Nível"** refere-se ao nível do cargo do funcionário, como júnior, pleno ou sênior.
 
 Indique o **"Nº do Processo de Admissão por Decisão Judicial"** se a admissão for resultado de um processo judicial.
 
@@ -159,9 +223,10 @@ Selecione o **"Indicativo de Desconto do INSS em Outra Empresa"** entre as opç�
 
 #### Dados Sindicais
 
-Informe o **"Sindicato"** do funcionário e a **"Situação Sindical"**: **"Pago"** ou **"Não Pago"**. 
+Informe o **"Sindicato"** do funcionário e a **"Situação Sindical"**: **"Pago"** ou **"Não Pago"**.
 
-**Nota:** o campo **Situação Sindical** será preenchido automaticamente como **Pago** quando o código do evento correspondente à contribuição sindical estiver inserido no campo **Texto** do parâmetro **Cód. Evento para Contribuição Sindical - FPCODEVESIND**.
+| ℹ️ **Nota**  O campo **Situação Sindical** será preenchido automaticamente como **Pago** quando o código do evento correspondente à contribuição sindical estiver inserido no campo **Texto** do parâmetro **Cód. Evento para Contribuição Sindical - FPCODEVESIND**. |
+| --- |
 
 Verifique se o funcionário é **"Filiado ao Sindicato de Classe"**. Fórmulas de cálculo para Mensalidade Sindical podem ser criadas apenas para funcionários com essa marcação habilitada.
 
@@ -183,13 +248,15 @@ Ative a marcação **"NIS Enviado"** após enviar o arquivo correspondente ao eS
 
 Esta aba contém informações sobre o domicílio e contatos do funcionário.
 
-![Imagem 10: Esta aba contém informações sobre o domicílio e contatos do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21134808096407)
+![Imagem 11: Esta aba contém informações sobre o domicílio e contatos do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21134808096407)
 
 #### Informações Gerais
 
 Selecione o [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602274), [Bairro](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044599814) e [Cidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110913), que devem estar cadastrados previamente.
 
-Preencha o **"Número"** e o **"Complemento"**. Se não tiver o **"CEP"**, você pode pesquisar pelo ícone **"Pesquisar CEP no site dos Correios"**.
+Preencha o **"Número"** e o **"Complemento"**. Se não tiver o **"CEP"**, você pode pesquisar pelo ícone ![Imagem 12: Preencha o "Número" e o "Complemento" . Se não tiver o "CEP" , você pode pesquisar pelo ícone "Pesquisar CEP no site…](https://ajuda.sankhya.com.br/hc/article_attachments/21077681731351) **"Pesquisar CEP no site dos Correios"**.
+
+Na categoria 308, os campos **CEP**, **Endereço**, **Número**, **Bairro** e **Cidade** ficam desabilitados.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -197,7 +264,7 @@ Preencha o **"Número"** e o **"Complemento"**. Se não tiver o **"CEP"**, você
 
 Nesta aba solicita-se a inserção de dados exclusivos do funcionário.
 
-![Imagem 11: Nesta aba solicita-se a inserção de dados exclusivos do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/34863319933591)
+![Imagem 13: Nesta aba solicita-se a inserção de dados exclusivos do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/34863319933591)
 
 #### Informações Gerais
 
@@ -262,9 +329,10 @@ Informe o **Telefone**, **Celular**, **Email** e a **Cx. Postal** se houver.
 
 O campo **Email Corporativo** deve ser utilizado quando houver necessidade de registrar o endereço de e-mail institucional vinculado ao colaborador.
 
-📚Para saber mais sobre o e-mail corporativo, acesse o artigo: [**Uso do E-mail Corporativo no Sankhya Pass e Workspace RH**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40497635266583).
+📚Para saber mais sobre o e-mail corporativo, acesse o artigo: [**Uso do E-mail Corporativo no Sankhya Pass**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40497635266583).
 
-**Importante:** ao alterar os dados de contato do colaborador, aparecerá o pop-up **Registro S-2205 eSocial**. Informe a **Data Alteração** para registrar a mudança e enviar o S-2205 corretamente.
+| **⚠️** **Importante**  Ao alterar os dados de contato do colaborador, aparecerá o pop-up **Registro S-2205 eSocial**. Informe a **Data Alteração** para registrar a mudança e enviar o S-2205 corretamente. |
+| --- |
 
 #### PCD - Pessoa Com Deficiência
 
@@ -272,13 +340,15 @@ Ative a opção **"PCD - Pessoa Com Deficiência"** e escolha o **"Tipo de Defic
 
 Se houver alguma limitação específica que a empresa deva saber, descreva no campo **"Observações da Deficiência"**.
 
+Para o passo a passo do cadastro e as regras da cota de PcD no eSocial, consulte [Como cadastrar uma pessoa com deficiência (PcD)](https://ajuda.sankhya.com.br/hc/pt-br/articles/38479790391447).
+
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
 ## Aba Documentos
 
 Nesta aba, são registradas as informações sobre a documentação obrigatória do funcionário, como RG, CTPS, CNH e título eleitoral.
 
-![Imagem 12: Nesta aba, são registradas as informações sobre a documentação obrigatória do funcionário, como RG, CTPS, CNH e título…](https://ajuda.sankhya.com.br/hc/article_attachments/21135368221719)
+![Imagem 14: Nesta aba, são registradas as informações sobre a documentação obrigatória do funcionário, como RG, CTPS, CNH e título…](https://ajuda.sankhya.com.br/hc/article_attachments/21135368221719)
 
 #### Carteira de Identidade
 
@@ -306,11 +376,9 @@ Nesta seção: **"Número de Reservista"**.
 
 Esta aba é destinada a inclusão de documentos opcionais ao cadastro do funcionário.
 
-![Imagem 13: Esta aba é destinada a inclusão de documentos opcionais ao cadastro do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21156373366167)
+![Imagem 15: Esta aba é destinada a inclusão de documentos opcionais ao cadastro do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21156373366167)
 
 De forma semelhante a aba anterior, preencha os dados dos documentos apresentados.
-
-####
 
 Nesta seção: **"Número do Passaporte"**, **"Data de Emissão do Passaporte"**, **"Data de Validade do Passaporte"**, **"UF do Passaporte"** e **"Órgão Emissor do Passaporte"**.
 
@@ -321,8 +389,6 @@ Nesta seção: se o funcionário tiver o documento, **"Número do RIC"**, **"Dat
 #### Registro Orgão de Classe
 
 Nesta seção: **"Número do Registro de Órgão da Classe"**, **"Data de Validade do Registro de Órgão da Classe"**, **"Órgão Emissor do Registro de Órgão da Classe"** e **"Data de Expedição do Registro de Órgão da Classe"**.
-
-####
 
 Nesta seção:**"Cartório"**, **"Data de Emissao da Certidão Civil"**, **"Cidade do Certificado Civil"**, **"Número da Folha de Registro."** e **"Número do Livro de Registro"**.
 
@@ -346,11 +412,11 @@ O **"Número do NIF"** é obrigatório apenas se a Identificação Fiscal for **
 
 Na aba Admissão, insira os dados do vínculo do funcionário com a empresa e a Situação eSocial, essencial para a transmissão ao governo.
 
-![Imagem 14: Na aba Admissão , insira os dados do vínculo do funcionário com a empresa e a Situação eSocial , essencial para a…](https://ajuda.sankhya.com.br/hc/article_attachments/21136003827607)
+![Imagem 16: Na aba Admissão, insira os dados do vínculo do funcionário com a empresa e a Situação eSocial, essencial para a…](https://ajuda.sankhya.com.br/hc/article_attachments/21136003827607)
 
-| [Período de Experiência](https://ajuda.sankhya.com.br/hc/pt-br/articles/35863745260055) | [Regime Trabalhista](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#h_01HNNP0XBD0W5ZDV2Z3MBFZEGM) |
+| [Período de Experiência](https://ajuda.sankhya.com.br/hc/pt-br/articles/35863745260055) | [Regime Trabalhista](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#regime-trabalhista) |
 | --- | --- |
-| [Dados para FGTS](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#h_01HA4XHVW7BA7SVZFF76T5T8E6) |  |
+| [Dados para FGTS](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#dados-para-fgts) |  |
 
 Preencha a **"Data de Admissão"**, que pode ser alterada se atender aos seguintes critérios:
 
@@ -361,7 +427,7 @@ Preencha a **"Data de Admissão"**, que pode ser alterada se atender aos seguint
 - Sem [CAT - Comunicação de Acidente de Trabalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/7067272406807) cadastrada;
 - Sem [Ambiente de Trabalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/7080430203287) vinculado com data anterior à nova Data de Admissão;
 - Para trabalhadores intermitentes, sem convocação anterior à nova Data de Admissão;
-- Para trabalhadores autônomos, sem [Lançamento de Movimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/13968004985495) em datas anteriores à nova Data de Admissão.
+- Para trabalhadores autônomos, sem [Lançamento de Movimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/25948428448535) em datas anteriores à nova Data de Admissão.
 
 Lembrando que, ao alterar a Data de Admissão no cadastro desse funcionário, se ele tiver sido importado do Registro Preliminar, a **"Data de Admissão"** da tela citada será modificada automaticamente.
 
@@ -376,11 +442,13 @@ Selecione o **"Tipo de Admissão"** de acordo com as seguintes opções:
 - Outros encerramentos;
 - Reintegração.
 
-**Importante:** se um funcionário foi transferido de uma empresa inativa para uma ativa antes da implantação do sistema, deve-se cadastrá-lo preenchendo o Tipo de Admissão como **"Transf. de empresa considerada inapta por inexistência de fato"** e os campos da seção **"Dados empregador anterior"** na aba [Transferência](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#AbaTransfer%C3%AAncia).
+| **⚠️** **Importante**  Se um funcionário foi transferido de uma empresa inativa para uma ativa antes da implantação do sistema, deve-se cadastrá-lo preenchendo o Tipo de Admissão como **"Transf. de empresa considerada inapta por inexistência de fato"** e os campos da seção **"Dados empregador anterior"** na aba [Transferência](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#AbaTransfer%C3%AAncia). |
+| --- |
 
 Se a transferência ocorreu no **Sankhya Om**, os dados serão preenchidos automaticamente ao efetivar a transferência na tela [Requisições](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es#Transfer%C3%AAncia).
 
-**Nota:** a opção Reintegração será marcada automaticamente ao registrar uma reintegração na tela [Reintegração de Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/18312632133271).
+| ℹ️ **Nota**  A opção Reintegração será marcada automaticamente ao registrar uma reintegração na tela [Reintegração de Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/44557539598231). |
+| --- |
 
 Escolha o **"Indicativo de Admissão"**: **"Normal"**, **"Decorrente Ação Fiscal"** ou **"Decorrente Decisão Judicial"**.
 
@@ -389,6 +457,9 @@ Se escolher Decorrente Decisão Judicial, preencha a **"Data admissão (Decisão
 Indique se o funcionário é **"Tempo Parcial"**.
 
 Informe se ele **"Preenche Cota de PCD's"** ou é um **"Trabalhador Aposentado"**.
+
+| ℹ️ **Nota**  O campo **"Preenche Cota de PCD's"** fica desabilitado quando a maior data entre admissão, transferência e alteração do CPF é 26/10/2026 ou posterior (NT S-1.3 nº 07/2026). Antes dessa data, ele só pode ser ativado se houver deficiência ou reabilitação informada. Consulte [Como cadastrar uma pessoa com deficiência (PcD)](https://ajuda.sankhya.com.br/hc/pt-br/articles/38479790391447). |
+| --- |
 
 Ative **"Possui Requerimento de Seguro Desemprego"** se o funcionário solicitou.
 
@@ -402,36 +473,8 @@ Descreva em **"Objeto determ. contratação por prazo determinado (obra, serv., 
 
 #### Regime Trabalhista
 
-Selecione o **"Código de Categoria para o eSocial"** de acordo com a tabela de categorias do trabalhador do eSocial.
-
-**Nota:** ao selecionar o código **"103 - Empregado Aprendiz"**, apenas as opções de prazo determinado aparecerão no campo Vínculo.
-
-![Imagem 15: A alteração do Código de Categoria para o eSocial do funcionário só é permitida se a data de admissão for no mesmo mês…](https://ajuda.sankhya.com.br/hc/article_attachments/21069702821015) A alteração do **Código de Categoria para o eSocial** do funcionário só é permitida se a data de admissão for no mesmo mês da referência e não houver folhas calculadas.
-
-Se a data de admissão for diferente do mês da referência, a alteração seguirá a tabela abaixo:
-
-| **Código de Categoria Original** | **Novo Código de Categoria** |
-| --- | --- |
-| 102, 103, 105, 106, 107, 108, 111 | 101 |
-| 101, 103 | 111 |
-
-Essa alteração será registrada na tabela histórica do funcionário (TFPHFU), pois pode ser necessário reabrir a folha na categoria anterior.
-
-Observações sobre as alterações:
-
-- Ao mudar de **103 - Empregado Aprendiz** para **101 - Empregado Geral** ou **111 - Contrato de trabalho intermitente,** o sistema verificará se o funcionário tem menos de 16 anos. Nesse caso, o campo **Indicativo de Admissão** mostrará **Decorrente Decisão Judicial** e exigirá o **Nº do Processo de Admissão por Decisão Judicial**.
-- A mudança de **111 - Contrato de trabalho intermitente** para **101 - Empregado Geral** só será permitida se a data da alteração não coincidir com uma convocação de trabalho intermitente em aberto para o funcionário. Além disso, certifique-se de calcular as férias do período de direito adquirido como intermitente **antes de salvar o cadastro**.
-
-  O sistema **não realiza esse cálculo automaticamente** após a alteração da categoria.
-
-  **📚**Para saber mais, acesse [Férias do Trabalhor Intermitente](https://ajuda.sankhya.com.br/hc/pt-br/articles/39012829384599).
-
-Lembrando que, ao alterar a categoria de um colaborador, não haverá geração de alteração ou exclusão dos seguintes eventos não periódicos enviados anteriormente:
-
-- 2210 - Comunicação de Acidente de Trabalho;
-- 2220 - Monitoramento da Saúde do Trabalhador;
-- 2240 - Condições Ambientais do Trabalho;
-- 2230 - Afastamento Temporário.
+| ℹ️ **Nota**  O **Código de Categoria para o eSocial** fica no Painel Principal, logo abaixo de **Situação**. Consulte [Iniciando um cadastro](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#iniciandoumcadastro). |
+| --- |
 
 Indique a **"Situação eSocial"** do funcionário junto ao eSocial, conforme as opções abaixo:
 
@@ -462,7 +505,7 @@ O campo **"Vínculo"** é crucial, pois reflete a situação jurídica do contra
 - 65 - Prazo determinado urbano (física);
 - 70 - Prazo determinado rural (jurídica).
 
-Selecione a **"Natureza da Atividade"** dentre as opções **"Urbano"** e **"Rural"**.
+Selecione a **"Natureza da Atividade"** dentre as opções **"Urbano"** e **"Rural"**. O campo é obrigatório nas categorias 201, 202, 401, 731, 734 e 738 e fica desabilitado nas categorias 721, 722, 771 e 901.
 
 Determine o **"Regime Trabalhista"** dentre as opções abaixo:
 
@@ -484,13 +527,15 @@ Selecione o **"Regime Previdenciário"** conforme o tipo de contratação do fun
 - RPPS em extinção;
 - RGPS - Regime Geral Previdência Social.
 
+Os campos **Regime Trabalhista**, **Regime de Jornada** e **Regime Previdenciário** são obrigatórios nas categorias enviadas ao eSocial pelo S-2200: 101 a 108, 111, 301, 302, 303, 306, 307, 309, 310, 312 e 314.
+
 A marcação **"Equivalente a MEI"** deve ser ativada quando a opção 90-Autônomo estiver selecionada no campo Vínculo.
 
-####
+#### Dados para FGTS
 
-Nesta seção, são fornecidos os dados do FGTS do funcionário. O  campo **"** **Data de Opção de FGTS"** será preenchido automaticamente com a data de admissão.
+Nesta seção, são fornecidos os dados do FGTS do funcionário. O campo **"Data de Opção de FGTS"** será preenchido automaticamente com a data de admissão.
 
-Informe se o funcionário é **"Optante de FGTS"** e selecione a **"** **Tabela de Categoria [FGTS]"** conforme as opções abaixo:
+Informe se o funcionário é **"Optante de FGTS"** e selecione a **"Tabela de Categoria [FGTS]"** conforme as opções abaixo:
 
 - 25 Contrib individ transportador cooperado que presta serviços à entidade beneficente isenta cota;
 - 21 Servidor público titular de cargo efetivo, magistrado, membro do minist. publico e do tribunal;
@@ -534,7 +579,7 @@ Escolha ainda a **"Tabela de Ocorrência [FGTS]"** conforme as seguintes opçõe
 
 Esta aba reúne informações sobre o Contrato do funcionário, incluindo as condições de trabalho, proventos e tabelas para cálculos da folha.
 
-![Imagem 16: Esta aba reúne informações sobre o Contrato do funcionário, incluindo as condições de trabalho, proventos e tabelas…](https://ajuda.sankhya.com.br/hc/article_attachments/21136720074903)
+![Imagem 17: Esta aba reúne informações sobre o Contrato do funcionário, incluindo as condições de trabalho, proventos e tabelas…](https://ajuda.sankhya.com.br/hc/article_attachments/21136720074903)
 
 Preencha a **"Matrícula Anotação Judicial"** se o Indicativo de Admissão for Decorrente de Decisão Judicial.
 
@@ -544,14 +589,15 @@ Ative a marcação **"Contratação indireta para Aprendiz?"** se a contrataçã
 
 Informe o valor do **Salário Base** ou da **"Bolsa estágio/Pró-Labore"**, além da **"Remuneração Mínima Assegurada"**.
 
-| **⚠️** **Atenção**  O preenchimento do **Salário Base** é obrigatório e serve de referência para o cálculo da folha de pagamento, das férias, do 13º salário e dos encargos trabalhistas e previdenciários do colaborador. Um valor em branco ou incorreto pode gerar inconsistências no cadastro, impedir ou invalidar o envio de eventos obrigatórios ao eSocial, e exigir correções e reprocessamento da folha depois. |
+| **⚠️** **Atenção**  O preenchimento do **Salário Base** é obrigatório, exceto nas categorias 721, 722, 771, 901 e 906, em que o campo fica desabilitado. Nas categorias 721, 722, 771 e 901, informe a remuneração em **Bolsa estágio/Pró-Labore**; na 906, no campo **Valor da Bolsa**, da aba Estágio.  O **Salário Base** serve de referência para o cálculo da folha de pagamento, das férias, do 13º salário e dos encargos trabalhistas e previdenciários do colaborador. Um valor em branco ou incorreto pode gerar inconsistências no cadastro, impedir ou invalidar o envio de eventos obrigatórios ao eSocial, e exigir correções e reprocessamento da folha depois. |
 | --- |
 
-Indique a **Qtd Horas Semanais** correspondente à jornada de trabalho do colaborador.
+Indique a **Qtd Horas Semanais** correspondente à jornada de trabalho do colaborador. O campo é obrigatório nas categorias 101 a 108 e fica desabilitado na categoria 111.
 
-**Importante:** o valor informado neste campo deve ser **igual à carga horária configurada para o colaborador**, considerando os dias e a quantidade de horas trabalhadas em cada dia.
+| **⚠️** **Importante**  O valor informado neste campo deve ser **igual à carga horária configurada para o colaborador**, considerando os dias e a quantidade de horas trabalhadas em cada dia. |
+| --- |
 
-**Exemplo:** se o colaborador trabalha **7 horas por dia, de segunda a sábado**, a carga horária semanal é de **42 horas** (7 × 6 dias). Portanto, informe **42 horas** no campo **Qtd Horas Semanais** e mantenha essa mesma carga horária configurada para o colaborador.
+**Exemplo:** se o colaborador trabalha **7 horas por dia, de segunda a sábado**, a carga horária semanal é de **42 horas** (7 × 6 dias). Portanto, informe **42 horas** no campo **Qtd** **Horas Semanais** e mantenha essa mesma carga horária configurada para o colaborador.
 
 Defina o pagamento no campo **Tipo de Salário**, conforme as opções abaixo:
 
@@ -593,7 +639,7 @@ Habilite **"Contrato de Trabalho Suspenso"** se aplicável e informe a **"Data d
 
 #### Aprendiz
 
-Esta seção será habilitada quando o campo Código de Categoria para o eSocial na aba [Admissão](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#admisso) tiver a opção 103 - Empregado Aprendiz selecionada.
+Esta seção será habilitada quando o campo Código de Categoria para o eSocial, no [Painel Principal](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#iniciandoumcadastro), tiver a opção 103 - Empregado Aprendiz selecionada.
 
 Com a opção Contratação indireta para Aprendiz? marcada, os campos **"Tipo de Inscrição"** e **"Número de Inscrição"** serão habilitados para informar o **"CNPJ"** ou **"CPF"** da instituição. Se não ativada, apenas o campo **"CNPJ Entidade Qualificadora"** estará disponível.
 
@@ -617,7 +663,7 @@ Preencha os campos: **"Data de Início da Redução"**, **"Data Final da Reduç�
 
 #### Final
 
-No campo **"Observação"** descreva qualquer informação que seja relevante ao cadastro do funcionário. 
+No campo **"Observação"** descreva qualquer informação que seja relevante ao cadastro do funcionário.
 
 Este campo não tem relação com o campo **Observação** da **Requisição de admissão**.
 
@@ -627,7 +673,7 @@ Este campo não tem relação com o campo **Observação** da **Requisição de 
 
 Nesta aba são inseridos os dados pertinentes à instituição financeira na qual o funcionário possui [Conta Bancária](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045115113) e receberá seus rendimentos.
 
-![Imagem 17: Nesta aba são inseridos os dados pertinentes à instituição financeira na qual o funcionário possui Conta Bancária e…](https://ajuda.sankhya.com.br/hc/article_attachments/21136823056919)
+![Imagem 18: Nesta aba são inseridos os dados pertinentes à instituição financeira na qual o funcionário possui Conta Bancária e…](https://ajuda.sankhya.com.br/hc/article_attachments/21136823056919)
 
 Selecione o **"Banco"** e a **"Agência Bancária"**. Depois, preencha a **"Conta do FGTS"** e a **"Conta Bancária"**.
 
@@ -643,13 +689,13 @@ Preencha o campo **"Tipo de Conta"** com as letras que representam os tipos de c
 
 Na aba Lotação será realizada obrigatoriamente a inclusão de informações técnicas relacionadas a atividade que o funcionário irá exercer e sua área de atuação.
 
-![Imagem 18: Na aba Lotação será realizada obrigatoriamente a inclusão de informações técnicas relacionadas a atividade que o…](https://ajuda.sankhya.com.br/hc/article_attachments/21136960192535)
+![Imagem 19: Na aba Lotação será realizada obrigatoriamente a inclusão de informações técnicas relacionadas a atividade que o…](https://ajuda.sankhya.com.br/hc/article_attachments/21136960192535)
 
 Informe o **"Departamento"**, **"Cargo"**, **"Função"**, **"Categoria"** e **"Carreira"** do funcionário.
 
 Selecione o **"Local de Trabalho"** previamente cadastrado na tela [Locais Ponto Pessoal Mais](https://ajuda.sankhya.com.br/hc/pt-br/articles/14994349899671).
 
-O campo **"Cidade de Trabalho"** será preenchido automaticamente, mas pode ser alterado se necessário.
+O campo **"Cidade de Trabalho"** será preenchido automaticamente, mas pode ser alterado se necessário. Na categoria 104, o campo fica desabilitado.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -659,17 +705,18 @@ Esta aba é preenchida automaticamente com dados sobre o distanciamento do funci
 
 Para editar, ative o parâmetro **"Permite editar a aba Afastamento - FPEDITABAAFAST"**.
 
-![Imagem 19: Para editar, ative o parâmetro "Permite editar a aba Afastamento - FPEDITABAAFAST" .](https://ajuda.sankhya.com.br/hc/article_attachments/21137018091543)
+![Imagem 20: Para editar, ative o parâmetro "Permite editar a aba Afastamento - FPEDITABAAFAST" .](https://ajuda.sankhya.com.br/hc/article_attachments/21137018091543)
 
-Os campos **"Motivo de desligamento E-Social"**, **"Nº Processo Trabalhista (desligamento)"** e **"Data demissão (Decisão Judicial)"** serão preenchidos automaticamente após o desligamento, quando a Data demissão (Decisão Judicial) for informada nas [Informações do Contrato de Trabalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/11592868813719-Processo-Trabalhista#informa%C3%A7%C3%B5esdocontratodetrabalho) na tela [Processo Trabalhista](https://ajuda.sankhya.com.br/hc/pt-br/articles/11592868813719).
+Os campos **"Motivo de desligamento E-Social"**, **"Nº Processo Trabalhista (desligamento)"** e **"Data demissão (Decisão Judicial)"** serão preenchidos automaticamente após o desligamento, quando a Data demissão (Decisão Judicial) for informada nas [Informações do Contrato de Trabalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/42634479723671) na tela [Processo Trabalhista](https://ajuda.sankhya.com.br/hc/pt-br/articles/42892126435095).
 
-**Nota:** no desligamento por Processo Trabalhista, se o **"Tipo de Contrato"** for **"3 - Trabalhador com vínculo formalizado, com inclusão ou alteração de data de desligamento"** ou **"4 - Trabalhador com vínculo formalizado, com alteração nas datas de admissão e de desligamento"**, todos os campos dessa aba, pertinentes à rescisão serão preenchidos automaticamente conforme as decisões do Processo.
+| ℹ️ **Nota**  No desligamento por Processo Trabalhista, se o **"Tipo de Contrato"** for **"3 - Trabalhador com vínculo formalizado, com inclusão ou alteração de data de desligamento"** ou **"4 - Trabalhador com vínculo formalizado, com alteração nas datas de admissão e de desligamento"**, todos os campos dessa aba, pertinentes à rescisão serão preenchidos automaticamente conforme as decisões do Processo. |
+| --- |
 
 Selecione a **"Causa do Afastamento"**, o **"Motivo do Afastamento para FGTS"** e o **"Motivo do Afastamento para RAIS"** cadastrados na tela [Código de Afastamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/13729923854487) e a **"Data do Afastamento"**.
 
 #### Informações Gerais
 
-A marcação **"Programa de Demissão Voluntária"** será efetuada automaticamente, se o desligamento do funcionário ocorrer através da adesão ao Programa de Demissão Voluntária para dispensa individual ou coletiva, que pode ser previsto em CCT ou ACT, conforme [Art. 477-B](https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del5452.htm#art477b) da CLT. 
+A marcação **"Programa de Demissão Voluntária"** será efetuada automaticamente, se o desligamento do funcionário ocorrer através da adesão ao Programa de Demissão Voluntária para dispensa individual ou coletiva, que pode ser previsto em CCT ou ACT, conforme [Art. 477-B](https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del5452.htm#art477b) da CLT.
 
 #### Rescisão de Contrato
 
@@ -705,11 +752,11 @@ O campo **"Motivo do Desligamento"** será preenchido automaticamente quando o c
 - Outros;
 - Término de Mandato que não tenha sido reconduzido ao cargo.
 
-####
+#### Informações de remuneração após desligamento
 
-#### Quarentena
+Os campos **"Indicativo de situação da remuneração"** e **"Data Final da Remuneração"** serão preenchidos automaticamente quando o cálculo da rescisão do funcionário for confirmado, com as informações do Aviso Prévio ou da etapa Desligamento do cálculo. Eles também podem ser preenchidos manualmente, por exemplo, quando a rescisão foi calculada no cálculo coletivo sem essas informações no Aviso Prévio.
 
-Os campos **""** serão preenchidos automaticamente quando o cálculo da rescisão do funcionário for confirmado.
+Para funcionários com data de demissão a partir de 16/01/2023, o cadastro só é salvo com os dois campos preenchidos e com a Data Final da Remuneração igual ou posterior à data de demissão. 📚 Consulte [Como informar a remuneração após o desligamento (quarentena ou decisão judicial)](https://ajuda.sankhya.com.br/hc/pt-br/articles/42460627769879).
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -717,11 +764,11 @@ Os campos **""** serão preenchidos automaticamente quando o cálculo da rescis�
 
 Na aba Trabalho Temporário, são registradas as razões para a contratação ou substituição do funcionário, se a contratação for com Vínculo 50 - Contrato temporário.
 
-![Imagem 20: Na aba Trabalho Temporário , são registradas as razões para a contratação ou substituição do funcionário, se a…](https://ajuda.sankhya.com.br/hc/article_attachments/21137115806871)
+![Imagem 21: Na aba Trabalho Temporário, são registradas as razões para a contratação ou substituição do funcionário, se a…](https://ajuda.sankhya.com.br/hc/article_attachments/21137115806871)
 
 #### Informações Gerais
 
-Informe o motivo da contratação por meio do campo **"Tipo de Inclusão Contratual"**. Este tem as seguintes opções:
+Informe o motivo da contratação por meio do campo **"Tipo de Inclusão Contratual"**, obrigatório na categoria 106. Este tem as seguintes opções:
 
 - Estudo de mercado;
 - Contratação superior a 3 meses;
@@ -757,7 +804,9 @@ Elabore uma **"Justificativa de Contratação"** para explicar a necessidade do 
 
 Esta aba contém informações sobre transferências entre filiais do mesmo grupo ou empresas externas.
 
-![Imagem 21: Esta aba contém informações sobre transferências entre filiais do mesmo grupo ou empresas externas.](https://ajuda.sankhya.com.br/hc/article_attachments/21137242030103)
+![Imagem 22: Esta aba contém informações sobre transferências entre filiais do mesmo grupo ou empresas externas.](https://ajuda.sankhya.com.br/hc/article_attachments/21137242030103)
+
+Nas categorias 305 e 410, os campos desta aba são obrigatórios. O campo **Informações sobre o Ônus** só é obrigatório na categoria 410.
 
 #### Informações Gerais
 
@@ -780,13 +829,13 @@ Indique o **"Tipo de Regime da Previdência do Trabalhador Cedido"** de acordo c
 
 ## Aba Estrangeiro
 
-Esta aba será ativada para preenchimento se a Nacionalidade (aba [Pessoal](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#pessoais)) for diferente de Brasileiro. 
+Esta aba será ativada para preenchimento se a Nacionalidade (aba [Pessoal](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#pessoais)) for diferente de Brasileiro.
 
-![Imagem 22: Esta aba será ativada para preenchimento se a Nacionalidade (aba Pessoal ) for diferente de Brasileiro .](https://ajuda.sankhya.com.br/hc/article_attachments/21137323240343)
+![Imagem 23: Esta aba será ativada para preenchimento se a Nacionalidade (aba Pessoal ) for diferente de Brasileiro.](https://ajuda.sankhya.com.br/hc/article_attachments/21137323240343)
 
 #### Informações Gerais
 
-Preencha a **"Data de Chegada ao País"**, o  **"Ano de Chegada ao País"** e **a"Data de Validade do Visto"**.
+Preencha a **"Data de Chegada ao País"**, o **"Ano de Chegada ao País"** e a **"Data de Validade do Visto"**.
 
 Indique se a **"Situação no País"** desse funcionário é **"Permanente"** ou **"Temporário"**.
 
@@ -810,7 +859,7 @@ Informe o **"Tempo de Residência do Trabalhador Imigrante"** dentre as opções
 - 1 - Prazo Indeterminado;
 - 2 - Prazo Determinado.
 
-Em caso de contratação de funcionário imigrante, determine a **"Condição de Ingresso do Trabalhador Imigrante"** de acordo com as opções: 
+Em caso de contratação de funcionário imigrante, determine a **"Condição de Ingresso do Trabalhador Imigrante"** de acordo com as opções:
 
 - 2 - Solicitante de refúgio;
 - 5- Dependente de agente diplomático e/ou consular com acordo de reciprocidade e atividade remunerada;
@@ -836,7 +885,7 @@ Preencha o número do **"Registro Nacional de Estrangeiro"**, o **"Órgão Exped
 
 Assim como a aba Cessão, esta deve ser preenchida para transferências entre filiais do mesmo grupo ou empresas externas.
 
-![Imagem 23: Assim como a aba Cessão , esta deve ser preenchida para transferências entre filiais do mesmo grupo ou empresas…](https://ajuda.sankhya.com.br/hc/article_attachments/21137494177943)
+![Imagem 24: Assim como a aba Cessão, esta deve ser preenchida para transferências entre filiais do mesmo grupo ou empresas externas.](https://ajuda.sankhya.com.br/hc/article_attachments/21137494177943)
 
 #### Informações Gerais
 
@@ -858,7 +907,8 @@ Selecione a **"Empresa de Origem"** e o **"Funcionário Origem"**. Informe tamb�
 
 Preencha o **"CNPJ da Empresa Anterior"**, a **"Data de Início do Vínculo"** e a **"Matricula na Empresa Anterior"**. Caso seja necessário, decreva alguma **"Observação da Empresa Anterior"**.
 
-**Nota:** os campos dessa seção estarão habilitados para edição mesmo que o parâmetro **Permite editar a aba Afastamento - FPEDITABAAFAST** esteja desligado.
+| ℹ️ **Nota**  Os campos dessa seção estarão habilitados para edição mesmo que o parâmetro **Permite editar a aba Afastamento - FPEDITABAAFAST** esteja desligado. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -866,7 +916,7 @@ Preencha o **"CNPJ da Empresa Anterior"**, a **"Data de Início do Vínculo"** e
 
 Esta aba deve ser preenchida com os dados do exame médico admissional realizado pelo funcionário.
 
-![Imagem 24: Esta aba deve ser preenchida com os dados do exame médico admissional realizado pelo funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21137612943127)
+![Imagem 25: Esta aba deve ser preenchida com os dados do exame médico admissional realizado pelo funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21137612943127)
 
 No campo **"Data do ASO"** preencha a data de realização do exame médico admissional.
 
@@ -878,7 +928,7 @@ Informe o nome do **"Médico do ASO"** que realizou o exame, o **"Telefone mé
 
 Nesta aba, estão as informações do último usuário que alterou o cadastro do funcionário: **"Cód. Usuário Alteração"** e **"Data de alteração"**.
 
-![Imagem 25: Nesta aba, estão as informações do último usuário que alterou o cadastro do funcionário: "Cód. Usuário Alteração" e…](https://ajuda.sankhya.com.br/hc/article_attachments/21137654940695)
+![Imagem 26: Nesta aba, estão as informações do último usuário que alterou o cadastro do funcionário: "Cód. Usuário Alteração" e…](https://ajuda.sankhya.com.br/hc/article_attachments/21137654940695)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -886,7 +936,7 @@ Nesta aba, estão as informações do último usuário que alterou o cadastro do
 
 A aba Estágio aparecerá somente para esse tipo de contratação, onde devem ser informados os dados do estágio e da instituição de ensino.
 
-![Imagem 26: A aba Estágio aparecerá somente para esse tipo de contratação, onde devem ser informados os dados do estágio e da…](https://ajuda.sankhya.com.br/hc/article_attachments/21152523587095)
+![Imagem 27: A aba Estágio aparecerá somente para esse tipo de contratação, onde devem ser informados os dados do estágio e da…](https://ajuda.sankhya.com.br/hc/article_attachments/21152523587095)
 
 #### Informações Gerais
 
@@ -894,21 +944,30 @@ Informe o **"Nível do Estágio"** ao qual ele pertence, como, por exemplo, fund
 
 Indique se a **"Natureza do Estágio"** é obrigatória ou não, e preencha a **"Data Prevista de Término"**, a **"Área de Atuação"**, o **"Número da Apólice"** e o **"Valor da Bolsa"**.
 
+Os campos obrigatórios variam conforme a categoria:
+
+- **901 - Estagiário:** Nível do Estágio, Natureza do Estágio e Data Prevista de Término. O valor da bolsa é informado no campo **Bolsa estágio/Pró-Labore**, da aba [Contrato](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#contrato);
+- **906 - Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário:** Natureza do Estágio, Data Prevista de Término e Valor da Bolsa.
+
 O campo **"Data de Alteração"** será preenchido automaticamente com a data e o horário da inclusão ou da alteração realizada.
 
 #### Instituição de Ensino
 
 Aqui, informe os principais dados da instituição; **"Razão Social da Instituição de Ensino"**, **"CNPJ da Instituição de Ensino"**, **"CEP"**, **"Endereço"**, **"Número"**, **"Bairro"** e **"Cidade"**.
 
+Na categoria 901, quando o CNPJ não for informado, a razão social e o endereço da instituição são obrigatórios.
+
 #### Agente de Integração
 
 Preencha esta seção, caso tenha um agente integrador. Assim, informe a **"Razão Social do Agente de Integração"**, o **"CNPJ do Agente de Integração"**, **"CEP"**, **"Endereço"**, **"Número"**, **"Bairro"** e **"Cidade"**.
 
-![Imagem 27: Caso não saiba o CEP do endereço, tem a possibilidade de pesquisá-lo por meio do ícone "Pesquisar CEP no site dos…](https://ajuda.sankhya.com.br/hc/article_attachments/21069702821015) Caso não saiba o CEP do endereço, tem a possibilidade de pesquisá-lo por meio do ícone **"Pesquisar CEP no site dos Correios"**.
+![Imagem 28: Caso não saiba o CEP do endereço, tem a possibilidade de pesquisá-lo por meio do ícone "Pesquisar CEP no site dos…](https://ajuda.sankhya.com.br/hc/article_attachments/21069702821015) Caso não saiba o CEP do endereço, tem a possibilidade de pesquisá-lo por meio do ícone ![Imagem 29: Caso não saiba o CEP do endereço, tem a possibilidade de pesquisá-lo por meio do ícone "Pesquisar CEP no site dos…](https://ajuda.sankhya.com.br/hc/article_attachments/21077681731351) **"Pesquisar CEP no site dos Correios"**.
+
+Na categoria 901, ao preencher algum campo desta seção, o **CNPJ do Agente de Integração** passa a ser obrigatório.
 
 #### Supervisor do Estágio
 
-Preencha aqui, o **"Nome"** e **"CPF"** do superviror de estágio do trabalhador contratado.
+Preencha aqui, o **"Nome"** e **"CPF"** do superviror de estágio do trabalhador contratado. Na categoria 901, ao informar o Nome, o CPF passa a ser obrigatório.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -916,13 +975,13 @@ Preencha aqui, o **"Nome"** e **"CPF"** do superviror de estágio do trabalha
 
 Esta aba é destinada ao cadastro de deficiências do funcionário.
 
-![Imagem 28: Esta aba é destinada ao cadastro de deficiências do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21152528448535)
+![Imagem 30: Esta aba é destinada ao cadastro de deficiências do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21152528448535)
 
 #### PCD - Pessoa Com Deficiência
 
-No campo **"Observações da Deficiência"**, informe as limitações para múltiplas deficiências ou detalhes relevantes sobre qualquer deficiência. 
+No campo **"Observações da Deficiência"**, informe as limitações para múltiplas deficiências ou detalhes relevantes sobre qualquer deficiência.
 
-Ao acionar o botão ![Imagem 29: Ao acionar o botão "Cadastrar Deficiências do funcionário" , pode-se cadastrar vários tipos de deficiências para o…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Deficiências do funcionário"**, pode-se cadastrar vários tipos de deficiências para o mesmo funcionário.
+Ao acionar o botão ![Imagem 31: Ao acionar o botão "Cadastrar Deficiências do funcionário" , pode-se cadastrar vários tipos de deficiências para o…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Deficiências do funcionário"**, pode-se cadastrar vários tipos de deficiências para o mesmo funcionário.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -930,19 +989,19 @@ Ao acionar o botão ![Imagem 29: Ao acionar o botão "Cadastrar Deficiências do
 
 Esta aba apresenta o histórico de mudanças na carga horária do funcionário e será preenchida automaticamente nas seguintes situações:
 
-- Quando houver [inclusão da Carga horária](https://ajuda.sankhya.com.br/hc/pt-br/articles/38911679393175) nas seguintes rotinas: requisição de [Admissão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es#admissao) e/ou [Alteração Temporária de Carga Horária](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es#Altera%C3%A7%C3%A3oTempor%C3%A1riadeCargaHor%C3%A1ria), tela [Padrão de Cadastro Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/18017844516375), [Importador Folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/9320434894871) e na aba [Configurações de Ponto](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#AbaCargaHor%C3%A1ria) dessa tela.
+- Quando houver [inclusão da Carga horária](https://ajuda.sankhya.com.br/hc/pt-br/articles/38911679393175) nas seguintes rotinas: requisição de [Admissão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es#admissao) e/ou [Alteração Temporária de Carga Horária](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es#Altera%C3%A7%C3%A3oTempor%C3%A1riadeCargaHor%C3%A1ria), tela [Padrão de Cadastro Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/41316403366551), [Importador Folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/9320434894871) e na aba [Configurações de Ponto](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#AbaCargaHor%C3%A1ria) dessa tela.
 - Em caso de alteração da Carga horária, por meio das requisições de Admissão e/ou Alteração Temporária de Carga Horária.
 
-Também é possível alterar a Carga horária do funcionário nesta aba. Para isso, acione o botão ![Imagem 30: Também é possível alterar a Carga horária do funcionário nesta aba. Para isso, acione o botão "Cadastrar Histórico de…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567)**"Cadastrar Histórico de Carga Horária"**, informe a **"Data"**, selecione a **"Carga Horária"** e preencha a **"Data de Início"** e a **"Data folga"** e salve o cadastro.
+Também é possível alterar a Carga horária do funcionário nesta aba. Para isso, acione o botão ![Imagem 32: Também é possível alterar a Carga horária do funcionário nesta aba. Para isso, acione o botão "Cadastrar Histórico de…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567)**"Cadastrar Histórico de Carga Horária"**, informe a **"Data"**, selecione a **"Carga Horária"** e preencha a **"Data de Início"** e a **"Data folga"** e salve o cadastro.
 
-![Imagem 31: Para o cadastro de carga horária histórica, aplicam-se as seguintes regras:](https://ajuda.sankhya.com.br/hc/article_attachments/21069702821015) Para o cadastro de carga horária histórica, aplicam-se as seguintes regras:
+![Imagem 33: Para o cadastro de carga horária histórica, aplicam-se as seguintes regras:](https://ajuda.sankhya.com.br/hc/article_attachments/21069702821015) Para o cadastro de carga horária histórica, aplicam-se as seguintes regras:
 
 - o sistema não aceita data anterior à admissão;
 - se a inclusão for posterior à admissão, a atualização ocorre no dia em que a carga horária for efetivada.
 
-![Imagem 32: se a inclusão for posterior à admissão, a atualização ocorre no dia em que a carga horária for efetivada.](https://ajuda.sankhya.com.br/hc/article_attachments/21152582389783)
+![Imagem 34: se a inclusão for posterior à admissão, a atualização ocorre no dia em que a carga horária for efetivada.](https://ajuda.sankhya.com.br/hc/article_attachments/21152582389783)
 
-Para excluir a última Carga Horária, selecione a linha e clique no botão ![Imagem 33: Para excluir a última Carga Horária , selecione a linha e clique no botão "Excluir" . O campo Carga Horária na aba…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726552343) **"Excluir"**. O campo Carga Horária na aba Configurações de Ponto será atualizado automaticamente com a carga anterior ou com **"0"**.
+Para excluir a última Carga Horária, selecione a linha e clique no botão ![Imagem 35: Para excluir a última Carga Horária, selecione a linha e clique no botão "Excluir" . O campo Carga Horária na aba…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726552343) **"Excluir"**. O campo Carga Horária na aba Configurações de Ponto será atualizado automaticamente com a carga anterior ou com **"0"**.
 
 A exclusão só é possível se não houver alteração contratual (S-2206) enviada ao eSocial com data posterior à carga horária a ser excluída. Se houver um S-2206 posterior, exclua-o antes de remover a Carga horária.
 
@@ -952,7 +1011,7 @@ A exclusão só é possível se não houver alteração contratual (S-2206) envi
 
 A aba Validações permite inserir regras para o funcionário, previamente cadastradas na [Central de Certificações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110053).
 
-![Imagem 34: A aba Validações permite inserir regras para o funcionário, previamente cadastradas na Central de Certificações .](https://ajuda.sankhya.com.br/hc/article_attachments/21152626096279)
+![Imagem 36: A aba Validações permite inserir regras para o funcionário, previamente cadastradas na Central de Certificações .](https://ajuda.sankhya.com.br/hc/article_attachments/21152626096279)
 
 Na sub-aba **"Geral"**, informe a **"Sequência"** das regras cadastradas, habilite as marcações **"Ativo"** e **"Permite executar recontagem"**.
 
@@ -962,9 +1021,9 @@ Na sub-aba **"Geral"**, informe a **"Sequência"** das regras cadastradas, habil
 
 Nesta aba é realizada a inclusão de todos os dependentes do funcionário.
 
-![Imagem 35: Nesta aba é realizada a inclusão de todos os dependentes do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21152784137751)
+![Imagem 37: Nesta aba é realizada a inclusão de todos os dependentes do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21152784137751)
 
-Para cadastrá-lo, acione o botão ![Imagem 36: Para cadastrá-lo, acione o botão "Cadastrar Dependentes" e informe os dados pertinentes a cada dependente.](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Dependentes"** e informe os dados pertinentes a cada dependente.
+Para cadastrá-lo, acione o botão ![Imagem 38: Para cadastrá-lo, acione o botão "Cadastrar Dependentes" e informe os dados pertinentes a cada dependente.](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Dependentes"** e informe os dados pertinentes a cada dependente.
 
 O campo **"Sequência"** será preenchido automaticamente, iniciando com o valor **"1"**, que significa que esse plano corresponderá aos dependentes do funcionário.
 
@@ -972,7 +1031,7 @@ O campo **"Sequência"** será preenchido automaticamente, iniciando com o valor
 
 ### Sub-aba Geral
 
-Preencha o **"Nome"**, o **"CPF"**, a **"Data de** **nascimento"** e o **"Nome da Mãe"** desse dependente. 
+Preencha o **"Nome"**, o **"CPF"**, a **"Data de** **nascimento"** e o **"Nome da Mãe"** desse dependente.
 
 Indique o **"Sexo"**, a **"Nacionalidade"**, a **"Naturalidade"**, a **"Raça/Etnia"** e o **"Grau de parentesco"** conforme as opções disponíveis em cada respectivo campo.
 
@@ -1046,7 +1105,7 @@ Se o trabalhador ainda não tiver o **S-2200** transmitido, o dependente será c
 
 #### Auxílio Creche
 
-Informe se o dependente **"Tem Auxílio Creche"**ou se **"Não Apresentou Atestado"**. Caso tenha, preencha a **"Data limite Auxílio Creche"**.
+Informe se o dependente **"Tem Auxílio Creche"** ou se **"Não Apresentou Atestado"**. Caso tenha, preencha a **"Data limite Auxílio Creche"**.
 
 #### Cartório de Registro
 
@@ -1055,6 +1114,8 @@ Aqui, insira as informações referentes a certidão de nascimento, como, nome d
 #### Relação de Dependência
 
 Preencha a **"Data Inicial da Dependência"** e o **"Motivo de Início da Dependência"**. Caso tenha findado a relação, preencha a **"Data Final da Dependência"** e o **"Motivo do Fim da Dependência"**.
+
+Para a dedução do IRRF, o cálculo da folha e o evento **S-1210** comparam a **Data Inicial da Dependência** com o mês da data de pagamento da folha, e não com a competência. Exemplo: uma folha da competência 08/2026 paga em 04/09/2026 considera o dependente com início em 01/09/2026. Consulte [Como conferir a dedução de IRRF por dependente no cálculo da folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/44737718930967).
 
 #### Salário Família
 
@@ -1068,7 +1129,7 @@ Indique se é **"Dependente de Salário Família"** ou **"Não Apresentou Atesta
 
 Os campos desta sub-aba devem ser preenchidos quando a marcação Pensionista da sub-aba Geral estiver habilitada.
 
-![Imagem 37: Os campos desta sub-aba devem ser preenchidos quando a marcação Pensionista da sub-aba Geral estiver habilitada.](https://ajuda.sankhya.com.br/hc/article_attachments/21152849585943)
+![Imagem 39: Os campos desta sub-aba devem ser preenchidos quando a marcação Pensionista da sub-aba Geral estiver habilitada.](https://ajuda.sankhya.com.br/hc/article_attachments/21152849585943)
 
 Neste caso, preencha o **"Percentual do FGTS"** aplicado à pensão.
 
@@ -1102,15 +1163,16 @@ Após inserir os Dados da Pensão, informe as incidências de impostos nas sub-a
 
 Realize o lançamento quando o percentual for sobre a base; se for sobre salário mínimo ou valor, lance diretamente no movimento fixo.
 
-Ao acessar cada aba, preencha os mesmos campos. Clique em ![Imagem 38: Ao acessar cada aba, preencha os mesmos campos. Clique em "Cadastrar Incidências..." e selecione os eventos no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Incidências..."** e selecione os eventos no campo **"Cód.Evento"** para adicionar múltiplos eventos.
+Ao acessar cada aba, preencha os mesmos campos. Clique em ![Imagem 40: Ao acessar cada aba, preencha os mesmos campos. Clique em "Cadastrar Incidências..." e selecione os eventos no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Incidências..."** e selecione os eventos no campo **"Cód.Evento"** para adicionar múltiplos eventos.
 
-[GIF animado: Imagem 39: Ao acessar cada aba, preencha os mesmos campos. Clique em "Cadastrar Incidências..." e selecione os eventos no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/21152849588759)
+[GIF animado: Imagem 41: Ao acessar cada aba, preencha os mesmos campos. Clique em "Cadastrar Incidências..." e selecione os eventos no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/21152849588759)
 
 O campo **"Data de alteração"** será preenchido automaticamente com a data e o horário da inclusão ou da alteração realizada.
 
-**Importante:**para considerar a base de cálculo configurada nos passos anteriores, foi disponibilizada a variável **FBASEPENS**, que deverá ser incluída nas fórmulas para calcular o valor final a ser descontado da pensão alimentícia.
+| **⚠️** **Importante**  Para considerar a base de cálculo configurada nos passos anteriores, foi disponibilizada a variável **FBASEPENS**, que deverá ser incluída nas fórmulas para calcular o valor final a ser descontado da pensão alimentícia. |
+| --- |
 
-Para excluir o evento, basta selecionar a linha correspondente e clicar no botão![Imagem 40: Para excluir o evento, basta selecionar a linha correspondente e clicar no botão "Excluir" .](https://ajuda.sankhya.com.br/hc/article_attachments/21069726552343)**"Excluir"**.
+Para excluir o evento, basta selecionar a linha correspondente e clicar no botão![Imagem 42: Para excluir o evento, basta selecionar a linha correspondente e clicar no botão "Excluir" .](https://ajuda.sankhya.com.br/hc/article_attachments/21069726552343)**"Excluir"**.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#AbaDependentes)
 
@@ -1122,11 +1184,11 @@ Aqui, você cadastra convênios médicos e/ou odontológicos para dependentes do
 
 Para incluir, a opção Dependente de Convênio Médico na aba Geral deve estar ativada.
 
-![Imagem 41: Para incluir, a opção Dependente de Convênio Médico na aba Geral deve estar ativada.](https://ajuda.sankhya.com.br/hc/article_attachments/21152872756631)
+![Imagem 43: Para incluir, a opção Dependente de Convênio Médico na aba Geral deve estar ativada.](https://ajuda.sankhya.com.br/hc/article_attachments/21152872756631)
 
 #### Dados Gerais
 
-Clique no botão ![Imagem 42: Clique no botão "Cadastrar Plano de Saúde" e escolha o "Código do Convênio" já cadastrado na tela Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Plano de Saúde"** e escolha o **"Código do Convênio"** já cadastrado na tela [Plano de Saúde](https://ajuda.sankhya.com.br/hc/pt-br/articles/14865357667223).
+Clique no botão ![Imagem 44: Clique no botão "Cadastrar Plano de Saúde" e escolha o "Código do Convênio" já cadastrado na tela Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Plano de Saúde"** e escolha o **"Código do Convênio"** já cadastrado na tela **Plano de Saúde**.
 
 Depois, preencha a **"Referência Inicial"** com a data de início do plano. A **"Referência Final"** é opcional.
 
@@ -1142,19 +1204,19 @@ Preencha a **"Referência"**, o **"Valor do Plano"** e selecione o **"Tipo Folha
 
 Na aba Plano de Saúde são cadastrados os convênios médico e/ou odontológico contratados pelo funcionário.
 
-![Imagem 43: Na aba Plano de Saúde são cadastrados os convênios médico e/ou odontológico contratados pelo funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21152914510231)
+![Imagem 45: Na aba Plano de Saúde são cadastrados os convênios médico e/ou odontológico contratados pelo funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21152914510231)
 
-![Imagem 44: Para esta inclusão, a marcação Possui Plano de Saúde da aba Contrato deve estar habilitada. Caso contrário, ao tentar…](https://ajuda.sankhya.com.br/hc/article_attachments/21069703104663) Para esta inclusão, a marcação Possui Plano de Saúde da aba [Contrato](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#contrato) deve estar habilitada. Caso contrário, ao tentar salvar um plano de saúde será exibida a seguinte mensagem:
+![Imagem 46: Para esta inclusão, a marcação Possui Plano de Saúde da aba Contrato deve estar habilitada. Caso contrário, ao tentar…](https://ajuda.sankhya.com.br/hc/article_attachments/21069703104663) Para esta inclusão, a marcação Possui Plano de Saúde da aba [Contrato](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#contrato) deve estar habilitada. Caso contrário, ao tentar salvar um plano de saúde será exibida a seguinte mensagem:
 
 **"Para adicionar as informações do Plano de Saúde retorne a aba Contrato, marque e salve o campo Convênio Médico."**
 
-Após efetuar a marcação acima, acione o botão **"Cadastrar Plano de Saúde"** e preencha os campos abaixo:
+Após efetuar a marcação acima, acione o botão ![Imagem 47: Após efetuar a marcação acima, acione o botão "Cadastrar Plano de Saúde" e preencha os campos abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar Plano de Saúde"** e preencha os campos abaixo:
 
 | **Campos** | **Funcionalidade** | **Observação** |
 | --- | --- | --- |
 | Sequência | Preenchido automaticamente com o valor **"0"**, que significa que esse plano é do funcionário/titular. |  |
 | **Dados Gerais** | | |
-| Código do Convênio | Identifica o plano de saúde que o colaborador será vinculado. | Cadastrado previamente na tela [Plano de Saúde](https://ajuda.sankhya.com.br/hc/pt-br/articles/14865357667223). |
+| Código do Convênio | Identifica o plano de saúde que o colaborador será vinculado. | Cadastrado previamente na tela **Plano de Saúde**. |
 | Referência Inicial | Marca o início de vigência do vínculo do funcionário com o plano de saúde e define a competência a partir da qual o plano de saúde será descontado na folha. |  |
 | Referência Final | Marca o fim de vigência do vínculo com o plano de saúde e define até quando o plano será descontado (ex: rescisão, mudança de plano).  Se vazia, considera vigência indeterminada (até cancelamento posterior). |  |
 | Tabela de Faixa | Referencia a tabela de faixas etárias/rendimento configurada para o plano e define os limites e valores de cada faixa de precificação. |  |
@@ -1172,7 +1234,7 @@ Após efetuar a marcação acima, acione o botão **"Cadastrar Plano de Saúde"*
 
 Esta aba mostrará o histórico do funcionário na empresa, preenchido automaticamente com mudanças de cargo, função, departamento e evolução salarial.
 
-![Imagem 45: Esta aba mostrará o histórico do funcionário na empresa, preenchido automaticamente com mudanças de cargo, função,…](https://ajuda.sankhya.com.br/hc/article_attachments/21152968871319)
+![Imagem 48: Esta aba mostrará o histórico do funcionário na empresa, preenchido automaticamente com mudanças de cargo, função,…](https://ajuda.sankhya.com.br/hc/article_attachments/21152968871319)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -1180,7 +1242,7 @@ Esta aba mostrará o histórico do funcionário na empresa, preenchido automatic
 
 Nesta aba são inseridas as informações pertinentes a possíveis processos administrativos ou judiciais movidos entre funcionário e empresa.
 
-![Imagem 46: Nesta aba são inseridas as informações pertinentes a possíveis processos administrativos ou judiciais movidos entre…](https://ajuda.sankhya.com.br/hc/article_attachments/21152991123607)
+![Imagem 49: Nesta aba são inseridas as informações pertinentes a possíveis processos administrativos ou judiciais movidos entre…](https://ajuda.sankhya.com.br/hc/article_attachments/21152991123607)
 
 No campo **"Código do Processo"** informe o número dos processos que tenham influência no cálculo das contribuições, dos impostos ou do FGTS.
 
@@ -1192,9 +1254,9 @@ Em casos específicos de afastamento de longo período do funcionário, em seu r
 
 Essa aba deverá ser preenchida ainda, em casos em que o empregador dispense um funcionário por justa causa e não justifique claramente o motivo ou se a dispensa por justa causa for desproporcional ao ato falho cometido pelo mesmo, o empregador estará sujeito a reintegrá-lo ao seu quadro de pessoal. Lembre-se que, as informações dessa aba também são exigidas para o envio ao eSocial.
 
-Além disso, ela será preenchida automaticamente quando for cadastrada a reintegração de um funcionário na tela [Reintegração de Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/18312632133271).
+Além disso, ela será preenchida automaticamente quando for cadastrada a reintegração de um funcionário na tela [Reintegração de Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/44557539598231).
 
-![Imagem 47: Além disso, ela será preenchida automaticamente quando for cadastrada a reintegração de um funcionário na tela…](https://ajuda.sankhya.com.br/hc/article_attachments/21152997454871)
+![Imagem 50: Além disso, ela será preenchida automaticamente quando for cadastrada a reintegração de um funcionário na tela…](https://ajuda.sankhya.com.br/hc/article_attachments/21152997454871)
 
 #### Informações Gerais
 
@@ -1206,7 +1268,7 @@ Preencha então, o **"Código da Reintegração"** do funcionário, bem como, a 
 
 Esta aba poderá ser preenchida com as informações básicas de proventos do funcionário originados de outras empresas, sejam estas no mesmo empregador ou não. Estes dados impactam no cálculo da contribuição previdenciária, que deve ser feito considerando a soma da remuneração recebida pelo funcionário em todas as fontes. Sem estas informações o INSS será calculado erroneamente, visto que a sua tabela possui um teto máximo, além de diferentes alíquotas, dependendo da remuneração total.
 
-![Imagem 48: Esta aba poderá ser preenchida com as informações básicas de proventos do funcionário originados de outras empresas,…](https://ajuda.sankhya.com.br/hc/article_attachments/21153036145687)
+![Imagem 51: Esta aba poderá ser preenchida com as informações básicas de proventos do funcionário originados de outras empresas,…](https://ajuda.sankhya.com.br/hc/article_attachments/21153036145687)
 
 #### Dados Outras Empresas
 
@@ -1222,23 +1284,23 @@ Indique ainda a **"Data do Desligamento"** do funcionário na empresa que está 
 
 Esta aba é destinada à inserção de documentos e/ou anexos do funcionário, que terão importância para a empresa, como, RG, CPF, comprovante de endereço, comprovante de escolaridade, entre outros.
 
-![Imagem 49: Esta aba é destinada à inserção de documentos e/ou anexos do funcionário, que terão importância para a empresa, como,…](https://ajuda.sankhya.com.br/hc/article_attachments/21153160525335)
+![Imagem 52: Esta aba é destinada à inserção de documentos e/ou anexos do funcionário, que terão importância para a empresa, como,…](https://ajuda.sankhya.com.br/hc/article_attachments/21153160525335)
 
 Os botões dessa aba tem as seguintes funcionalidades:
 
-![Imagem 50: "Cadastrar" os documentos salvos da sua máquina.](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar"** os documentos salvos da sua máquina.
+![Imagem 53: "Cadastrar" os documentos salvos da sua máquina.](https://ajuda.sankhya.com.br/hc/article_attachments/21069726268567) **"Cadastrar"** os documentos salvos da sua máquina.
 
-![Imagem 51: "Excluir" os documentos; para isso, basta selecionar a linha desejada e acioná-lo.](https://ajuda.sankhya.com.br/hc/article_attachments/21069726552343) **"Excluir"** os documentos; para isso, basta selecionar a linha desejada e acioná-lo.
+![Imagem 54: "Excluir" os documentos; para isso, basta selecionar a linha desejada e acioná-lo.](https://ajuda.sankhya.com.br/hc/article_attachments/21069726552343) **"Excluir"** os documentos; para isso, basta selecionar a linha desejada e acioná-lo.
 
-![Imagem 52: "Alterar" os documentos anexados.](https://ajuda.sankhya.com.br/hc/article_attachments/21182261086615) **"Alterar"** os documentos anexados.
+![Imagem 55: "Alterar" os documentos anexados.](https://ajuda.sankhya.com.br/hc/article_attachments/21182261086615) **"Alterar"** os documentos anexados.
 
-![Imagem 53: "Visualizar" os arquivos cadastrados.](https://ajuda.sankhya.com.br/hc/article_attachments/21182261090711) **"Visualizar"** os arquivos cadastrados.
+![Imagem 56: "Visualizar" os arquivos cadastrados.](https://ajuda.sankhya.com.br/hc/article_attachments/21182261090711) **"Visualizar"** os arquivos cadastrados.
 
 Também é possível adicionar anexos ao cadastro do funcionário através da opção **"Anexar Documento(s)"** do botão [Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#botooutrasopes...).
 
 **Observação:** os anexos da requisição de [Admissão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es#admissao) serão exibidos automaticamente nesta aba quando a marcação **"Disponibilizar os anexos dessa requisição no cadastro do funcionário"** for habilitada no pop-up de aprovação da referida requisição.
 
-![Imagem 54: Observação: os anexos da requisição de Admissão serão exibidos automaticamente nesta aba quando a marcação…](https://ajuda.sankhya.com.br/hc/article_attachments/25301923693079)
+![Imagem 57: Observação: os anexos da requisição de Admissão serão exibidos automaticamente nesta aba quando a marcação…](https://ajuda.sankhya.com.br/hc/article_attachments/25301923693079)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -1246,9 +1308,9 @@ Também é possível adicionar anexos ao cadastro do funcionário através da op
 
 Utilize esta aba para consultar as informações relacionadas às férias do funcionário.
 
-![Imagem 55: Utilize esta aba para consultar as informações relacionadas às férias do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21153160527895)
+![Imagem 58: Utilize esta aba para consultar as informações relacionadas às férias do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21153160527895)
 
-Se desejar obter mais detalhes ou efetuar ajustes nas férias do colaborador, clique no botão**"Cadastrar Férias"**, desse modo, o sistema irá direcioná-lo a tela [Consulta de Férias](https://ajuda.sankhya.com.br/hc/pt-br/articles/15368063417111-Consulta-de-F%C3%A9rias) posicionado diretamente no card do funcionário para que não seja necessário nenhum ajuste de filtro, mas para isso é necessário utilizar um usuário definido como **"Pertence ao DP"**, do contrário, ao clicar no referido botão, ele abrirá a tela Consulta de Férias obrigando o preenchimento dos filtros laterais.
+Se desejar obter mais detalhes ou efetuar ajustes nas férias do colaborador, clique no botão **"Cadastrar Férias"**, desse modo, o sistema irá direcioná-lo a tela [Consulta de Férias](https://ajuda.sankhya.com.br/hc/pt-br/articles/15368063417111-Consulta-de-F%C3%A9rias) posicionado diretamente no card do funcionário para que não seja necessário nenhum ajuste de filtro, mas para isso é necessário utilizar um usuário definido como **"Pertence ao DP"**, do contrário, ao clicar no referido botão, ele abrirá a tela Consulta de Férias obrigando o preenchimento dos filtros laterais.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
@@ -1256,7 +1318,7 @@ Se desejar obter mais detalhes ou efetuar ajustes nas férias do colaborador, cl
 
 Nesta aba consulte as informações relacionadas às ocorrências do funcionário.
 
-![Imagem 56: Nesta aba consulte as informações relacionadas às ocorrências do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21153222365079)
+![Imagem 59: Nesta aba consulte as informações relacionadas às ocorrências do funcionário.](https://ajuda.sankhya.com.br/hc/article_attachments/21153222365079)
 
 Para registrar ou consultar os detalhes de uma ocorrência, clique no botão **"Cadastrar Ocorrência"**, assim, o sistema o conduzirá a tela [Ocorrências](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044610494-Ocorr%C3%AAncias) posicionado diretamente no card do funcionário para que não seja necessário nenhum ajuste de filtro, mas para isso é necessário utilizar um usuário definido como Pertence ao DP, do contrário, ao clicar no referido botão, ele abrirá essa tela obrigando o preenchimento dos filtros laterais.
 
@@ -1266,7 +1328,7 @@ Para registrar ou consultar os detalhes de uma ocorrência, clique no botão **"
 
 Nesta aba é possível registrar um ambiente de trabalho para o funcionário após a sua contratação.
 
-![Imagem 57: Nesta aba é possível registrar um ambiente de trabalho para o funcionário após a sua contratação.](https://ajuda.sankhya.com.br/hc/article_attachments/21153256132631)
+![Imagem 60: Nesta aba é possível registrar um ambiente de trabalho para o funcionário após a sua contratação.](https://ajuda.sankhya.com.br/hc/article_attachments/21153256132631)
 
 No campo **"Ambiente de Trabalho"**, clique na lupa para buscar e selecionar o local de trabalho cadastrado na tela [Ambiente de Trabalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/7080430203287-Ambiente-de-Trabalho).
 
@@ -1280,9 +1342,9 @@ Para obter mais informações sobre o ambiente de trabalho do funcionário, cliq
 
 ## Aba Esocial
 
-Nesta aba é possível consultar os recibos de envio de eventos deste funcionário ao eSocial. 
+Nesta aba é possível consultar os recibos de envio de eventos deste funcionário ao eSocial.
 
-![Imagem 58: Nesta aba é possível consultar os recibos de envio de eventos deste funcionário ao eSocial.](https://ajuda.sankhya.com.br/hc/article_attachments/21153515811479)
+![Imagem 61: Nesta aba é possível consultar os recibos de envio de eventos deste funcionário ao eSocial.](https://ajuda.sankhya.com.br/hc/article_attachments/21153515811479)
 
 Os campos **"Data de Alteração S-2200"**, **"Data de Alteração S-2299"**, **"Data de Alteração S-2205"** e **"Data de Alteração S-2206/2306"** serão preenchidos automaticamente quando for realizada qualquer alteração no cadastro do funcionário.
 
@@ -1298,9 +1360,9 @@ Preencha o campo **"Matrícula Alternativa"** em caso de matrículas que foram o
 
 ## Aba Configurações
 
-Nesta aba devem ser registradas as informações gerais para contabilização da folha e jornada de trabalho. 
+Nesta aba devem ser registradas as informações gerais para contabilização da folha e jornada de trabalho.
 
-![Imagem 59: Nesta aba devem ser registradas as informações gerais para contabilização da folha e jornada de trabalho.](https://ajuda.sankhya.com.br/hc/article_attachments/21153599006871)
+![Imagem 62: Nesta aba devem ser registradas as informações gerais para contabilização da folha e jornada de trabalho.](https://ajuda.sankhya.com.br/hc/article_attachments/21153599006871)
 
 Ao habilitar a marcação **"Possui RRA"**, deve-se informar o **"Número de Processo/Recibo de RRA"**.
 
@@ -1316,7 +1378,7 @@ Indique no campo **"Tipo de Tabela de INSS/IRRF/SAL.FAM"** a tabela de faixa que
 
 Escolha o **"Parceiro"** para aquele funcionário cadastrado na tela [Parceiros](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494) e preencha a quantidade de **"Dias de Férias por Ano"** que o funcionário tem direito.
 
-A marcação **"Pertence DP/RH"** quando efetuada, libera para o funcionário o acesso a alguns recursos exclusivos dos setores no Pessoal+. 
+A marcação **"Pertence ao DP/RH"** quando efetuada, libera para o funcionário o acesso a alguns recursos exclusivos dos setores no Pessoal+.
 
 A marcação **"Possui acesso ao PortalRH"** ficará ativada quando o colaborador tiver permissão de acesso ao [Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433), concedida por meio da opção Liberar Acesso Portal RH do botão Outras Opções. Caso contrário, a marcação ficará desativada.
 
@@ -1325,21 +1387,17 @@ A marcação **"Possui Sankhya Pass"** é ativada automaticamente quando o acess
 - pela opção **Criar Sankhya Pass** no botão [**Outras Opções...**](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#botooutrasopes...); ou
 - ao liberar o acesso ao Portal RH, para empresas que utilizam o Sankhya Pass.
 
-A marcação **"Possui Workspace RH"** é ativada automaticamente quando o acesso ao [Workspace RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/36777482253463) é criado para o colaborador.
-
-A ativação ocorre exclusivamente por meio da criação do acesso por meio da opção **Criar acesso ao Workspace RH** via botão [**Outras Opções...**](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#botooutrasopes...) ou junto à liberação do acesso ao Portal RH, quando aplicável.
-
-#### Grupo Contabilização
+#### Contabilização
 
 Caso a empresa trabalhe com [Grupos de Contabilização](https://ajuda.sankhya.com.br/hc/pt-br/articles/13756876583575), escolha o **"Grupo de Contabilização"** ao qual o funcionário está inserido.
 
-Informe se o sistema poderá provisionar o cálculo de férias e 13º salário desse funcionário por meio das marcações **"Provisiona Férias"** e **"**.
+Informe se o sistema poderá provisionar o cálculo de férias e 13º salário desse funcionário por meio da marcação **"Provisiona Férias"** e da marcação correspondente ao 13º salário.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-de-Funcion%C3%A1rios#top)
 
 ## Aba Configurações de Ponto
 
-![Imagem 60: Aba Configurações de Ponto](https://ajuda.sankhya.com.br/hc/article_attachments/21153655250327)
+![Imagem 63: Aba Configurações de Ponto](https://ajuda.sankhya.com.br/hc/article_attachments/21153655250327)
 
 #### Configurações
 
@@ -1347,7 +1405,7 @@ A marcação **"Dispensado do Ponto"** deve ser ativada para funcionários que e
 
 Informe o a **"Senha do ponto"** quando o registro de ponto do funcionário for efetuado via sistema.
 
-Quando a marcação **"Bloqueia Batida de Ponto Online"** estiver ligada, o funcionário não terá autorização para realizar o registro de ponto online, mesmo que as marcações **"Permite batida de ponto online"** (tela [Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045118293-Empresas), aba [Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045118293-Empresas#abaportalrh)) e **"Utiliza Registro Eletrônico de Ponto Alternativo"** (tela [Sindicato](https://ajuda.sankhya.com.br/hc/pt-br/articles/360058937953-Sindicato), aba **"Geral"**) estejam ligadas. Caso esse registro seja feito manualmente, habilite a marcação **Utiliza Ponto Manual/Mecânico"**.
+Quando a marcação **"Bloqueia Batida de Ponto Online"** estiver ligada, o funcionário não terá autorização para realizar o registro de ponto online, mesmo que as marcações **"Permite batida de ponto online"** (tela [Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/37988711948311), aba [Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/38131393345687)) e **"Utiliza Registro Eletrônico de Ponto Alternativo"** (tela [Sindicato](https://ajuda.sankhya.com.br/hc/pt-br/articles/360058937953-Sindicato), aba **"Geral"**) estejam ligadas. Caso esse registro seja feito manualmente, habilite a marcação **Utiliza Ponto Manual/Mecânico"**.
 
 É necessário também indicar o **"Dia de Início da Apuração"** do Ponto.
 
@@ -1355,7 +1413,8 @@ Informe a **Carga Horária** exercida pelo colaborador. Esse valor deve correspo
 
 **Exemplo:** para uma jornada de **7 horas por dia, de segunda a sábado**, informe **42 horas semanais** no campo **Qtd Horas Semanais** e configure a carga horária correspondente no campo **Carga Horária**.
 
-**Importante:** se a marcação Dispensado do Ponto estiver ativada, o campo Carga Horária ficará bloqueado e não poderá ser editado. 
+| **⚠️** **Importante**  Se a marcação Dispensado do Ponto estiver ativada, o campo Carga Horária ficará bloqueado e não poderá ser editado. Na categoria 111, o campo também fica desabilitado. |
+| --- |
 
 | ⚠️ **Atenção**  **Para novas admissões**: informe a **carga horária** no momento do cadastro da admissão, na aba **Configurações de Ponto**, no campo **Carga Horária**.  Após a [inserção da carga horária no cadastro do funcionário](https://ajuda.sankhya.com.br/hc/pt-br/articles/38911679393175), o campo **Carga Horária** será **preenchido automaticamente com base nas informações registradas na aba Histórico de Carga Horária**, conforme indicado no tooltip do campo.  **Para** **admissões antigas**: o cadastro ou alteração da carga horária deve ser realizado pela aba **Histórico de Carga Horária**. Nesse caso é necessário incluir o horário do colaborador para que a alteração seja salva corretamente. |
 | --- |
@@ -1370,13 +1429,13 @@ Esta seção deve ser preenchida caso tenha **"Grupo de Horário"** cadastrado, 
 
 Esta aba apresenta o histórico das movimentações do trabalhador ao longo do contrato de trabalho e o status de envio ao eSocial dos eventos cadastrais e contratuais. Ela será exibida apenas para o cliente que faz a geração e o envio de dados para o eSocial através do San eSocial.
 
-![Imagem 61: Esta aba apresenta o histórico das movimentações do trabalhador ao longo do contrato de trabalho e o status de envio ao…](https://ajuda.sankhya.com.br/hc/article_attachments/31322711340567)
+![Imagem 64: Esta aba apresenta o histórico das movimentações do trabalhador ao longo do contrato de trabalho e o status de envio ao…](https://ajuda.sankhya.com.br/hc/article_attachments/31322711340567)
 
 As sub-abas dessa aba serão exibidas conforme o **"Código de Categoria para o eSocial"** informado no cadastro (seção Regime Trabalhista, aba [Admissão](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#admisso)). Além disso, serão preenchidas automaticamente ao salvar o cadastro do funcionário. Assim, as linhas do histórico serão criadas a cada alteração que impacte o cadastro do funcionário no eSocial.
 
 ### Dados Admissão (S-2200)
 
-Esta sub-aba será apresentada para os funcionários com **Código de Categoria para o eSocial** igual a **"1XX"**, **"301"**, **"302"**, **"303"**, **"306"**, **"307"**, **"309"**, **"310"**, **"312"** ou **"314"** e que a **"Situação eSocial"** seja **"Oficial, S-2200/S-2300"**. 
+Esta sub-aba será apresentada para os funcionários com **Código de Categoria para o eSocial** igual a **"1XX"**, **"301"**, **"302"**, **"303"**, **"306"**, **"307"**, **"309"**, **"310"**, **"312"** ou **"314"** e que a **"Situação eSocial"** seja **"Oficial, S-2200/S-2300"**.
 
 ### Dados TSVE (S-2300)
 
@@ -1400,7 +1459,7 @@ Nesta sub-aba estarão as alterações contratuais realizadas para o funcionári
 
 ## Botão Outras Opções...
 
-O botão ![Imagem 62: O botão Outras Opções... , localizado na barra de ferramentas, possui as seguintes funcionalidades:](https://ajuda.sankhya.com.br/hc/article_attachments/21069726703511) Outras Opções..., localizado na barra de ferramentas, possui as seguintes funcionalidades:
+O botão ![Imagem 65: O botão Outras Opções..., localizado na barra de ferramentas, possui as seguintes funcionalidades:](https://ajuda.sankhya.com.br/hc/article_attachments/21069726703511) Outras Opções..., localizado na barra de ferramentas, possui as seguintes funcionalidades:
 
 **(1)** **Incluir Parceiro:** ao ativar esta opção, serão criados e incluídos automaticamente os Parceiros no campo Parceiro da aba Configurações para todos os funcionários cadastrados.
 
@@ -1416,7 +1475,7 @@ No alto deste pop-up tem-se a marcação **"Dados em maiúsculo"** que ao ser 
 
 **(1)** **Anexar documento(s):** esta opção possibilita a inserção dos documentos pessoais do funcionário, que também podem ser anexados através da aba [Anexos/Documentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639-Configura%C3%A7%C3%A3o-Funcion%C3%A1rios#anexosdocumentos).
 
-**(1)** [**Relatórios Admissionais**](https://ajuda.sankhya.com.br/hc/pt-br/articles/41942403757719)**:** relatórios do colaborador, como, por exemplo, ficha de registro, aviso de férias, holerite, dentre outros. 
+**(1)**[**Relatórios Admissionais**](https://ajuda.sankhya.com.br/hc/pt-br/articles/41942403757719)**:** relatórios do colaborador, como, por exemplo, ficha de registro, aviso de férias, holerite, dentre outros.
 
 (1)** Liberar Acesso PortalRH:** por meio desta opção, é possível conceder a permissão de acesso ao [Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH) para os funcionários selecionados.
 
@@ -1440,19 +1499,9 @@ Caso ocorra alguma inconsistência (CPF inválido, e-mail inválido ou já utili
 
 Após a solicitação, o colaborador receberá um e-mail com as instruções para ativação da conta.
 
-O andamento do processo pode ser consultado pela opção **Consultar Integração com o Sankhya Pass**.
+**(1)** **Consultar integração com o Sankhya Pass:** mostra o andamento da criação do acesso ao Sankhya Pass solicitada pela opção **Criar Sankhya Pass**.
 
-**(1)** **Criar acesso ao Workspace RH**: ao acionar essa opção, o sistema:
-
-- verifica se o colaborador já possui acesso ao [Workspace RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/36777482253463);
-- valida se o colaborador possui **Sankhya Pass ativo**, requisito obrigatório para o funcionamento do Workspace RH;
-- inicia a criação do acesso em processamento assíncrono, permitindo que a tela seja fechada enquanto o processo continua em segundo plano.
-
-Caso o colaborador já possua acesso ou não atenda aos pré-requisitos (como ausência de Sankhya Pass), o sistema exibe uma mensagem informativa e não prossegue com a criação.
-
-O andamento da solicitação pode ser acompanhado a qualquer momento em **Consultar ativação de acesso Workspace RH**.
-
-(1)** Criar Usuário Om:** clique nessa opção para gerar um usuário no **Sankhya Om** para o funcionário registrado nesta tela, assim, será apresentado um pop-up com a seguinte informação:
+(1)** Criar usuário Om:** clique nessa opção para gerar um usuário no **Sankhya Om** para o funcionário registrado nesta tela, assim, será apresentado um pop-up com a seguinte informação:
 
 **"Você deseja criar um usuário Om para os funcionários selecionados?**
 
@@ -1460,13 +1509,13 @@ O andamento da solicitação pode ser acompanhado a qualquer momento em **Consul
 
 Clique em **"Sim"** para que o usuário seja criado.
 
-Para conferir se o colaborador já possui um usuário no sistema, acesse a aba Configurações e confira se a marcação Possui Usuário Om está ativada. 
+Para conferir se o colaborador já possui um usuário no sistema, acesse a aba Configurações e confira se a marcação Possui Usuário Om está ativada.
 
 (1)** Gestão de Liderança:** utilize esta opção para incluir, remover ou ajustar líderes — sejam eles funcionários ou pessoas jurídicas.
 
 Acesse o artigo [Gestão de Liderança](https://ajuda.sankhya.com.br/hc/pt-br/articles/32988307114903) para compreender os detalhes dessa rotina.
 
-![Imagem 63: Outra forma de atribuir os líderes a seus subordinados é por meio da tela Relacionamento entre usuários , onde também é…](https://ajuda.sankhya.com.br/hc/article_attachments/21122624560535) Outra forma de atribuir os líderes a seus subordinados é por meio da tela [Relacionamento entre usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598154), onde também é possível consultar facilmente a estrutura atual das equipes. Nessa tela serão disponibilizados todos os usuários cadastrados no sistema.
+![Imagem 66: Outra forma de atribuir os líderes a seus subordinados é por meio da tela Relacionamento entre usuários , onde também é…](https://ajuda.sankhya.com.br/hc/article_attachments/21122624560535) Outra forma de atribuir os líderes a seus subordinados é por meio da tela [Relacionamento entre usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598154), onde também é possível consultar facilmente a estrutura atual das equipes. Nessa tela serão disponibilizados todos os usuários cadastrados no sistema.
 
 (1)** Liberar Batida de Ponto Online**: clique nesta opção para habilitar a batida de ponto online para o colaborador. Assim, a funcionalidade de registrar o ponto online ficará disponível no [Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH) e no aplicativo [Sankhya Pessoas+](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045176453-Sankhya-Pessoas).
 
@@ -1478,7 +1527,7 @@ Acesse o artigo [Gestão de Liderança](https://ajuda.sankhya.com.br/hc/pt-br/ar
 
 ---
 
-#### Imagem 64: Diretores Diretores
+#### Imagem 67: Diretores Diretores
 
 O cadastro de diretor também deve ser realizado nessa tela, na qual será necessário atentar-se para o cadastro de alguns campos, como:
 
@@ -1491,14 +1540,14 @@ O cadastro de diretor também deve ser realizado nessa tela, na qual será neces
 
 ---
 
-#### Imagem 65: Autônomos Autônomos
+#### Imagem 68: Autônomos Autônomos
 
 Os trabalhadores autônomos são aqueles que exercem suas atividades sem possuir um vínculo empregatício, tendo assim liberdade na prestação de seus serviços de forma eventual em mais de uma organização.
 
 Um trabalhador autônomo pode ser:
 
-- **Prestador de serviço de profissão não regulamentada:**como vendedor, cozinheiro, diarista, prestador de serviços gerais, cabeleireiro;
-- **Prestador de serviço de profissão regulamentada sem vínculo empregatício:**popularmente conhecido como profissional liberal: advogado, médico, engenheiro, psicólogo e nutricionista.
+- **Prestador de serviço de profissão não regulamentada:** como vendedor, cozinheiro, diarista, prestador de serviços gerais, cabeleireiro;
+- **Prestador de serviço de profissão regulamentada sem vínculo empregatício:** popularmente conhecido como profissional liberal: advogado, médico, engenheiro, psicólogo e nutricionista.
 
 (1)**  Obrigações da empresa contratante**
 
@@ -1551,7 +1600,7 @@ Exemplo 2: O funcionário se casou e incluiu um novo sobrenome, sendo esta uma a
 
 Dessa forma, ao realizar uma alteração cadastral ou contratual por meio de Requisições ou no cadastro do Funcionário, será exibido um pop-up para ser informada a data da alteração que será enviada ao eSocial. Além disso, é preciso indicar se essa alteração é uma nova inclusão ou uma retificação de algo que já foi enviado.
 
-![Imagem 66: Dessa forma, ao realizar uma alteração cadastral ou contratual por meio de Requisições ou no cadastro do Funcionário ,…](https://ajuda.sankhya.com.br/hc/article_attachments/29071764061591)
+![Imagem 69: Dessa forma, ao realizar uma alteração cadastral ou contratual por meio de Requisições ou no cadastro do Funcionário,…](https://ajuda.sankhya.com.br/hc/article_attachments/29071764061591)
 
 Para determinar se é inclusão ou retificação, o sistema irá verificar se o funcionário em questão já possui um evento S-2205 ou S-2206 enviado com sucesso dentro da referência da alteração preenchida; se a data informada no pop-up for igual à de um evento finalizado com sucesso, o S-2206/2205 será gerado como **"Retificação"**, caso esta data seja diferente, o evento será gerado como **"Inclusão"**.
 
@@ -1569,11 +1618,12 @@ Exemplo 2: No decorrer do mês de dezembro, foi identificado que o cargo correto
 
 (2)**Desativa validação de eventos periódicos - DESVALEVEPFUNC:** com este parâmetro ligado, o sistema ignora a validação do CPF do funcionário, sendo possível realizar a exclusão do cadastro do mesmo.
 
-(2)**Qtd. máx. de reg. para export. de PDF, XLS e Cubo - QTDMAXREGEXPORT:** por meio da configuração deste parâmetro, tem-se a possibilidade de limitar a quantidade máxima de registros que serão exportados na utilização das funcionalidades Exportar como PDF, Exportar como planilha e Visualizar em cubo localizadas no botão ![Imagem 67: (2) Qtd. máx. de reg. para export. de PDF, XLS e Cubo - QTDMAXREGEXPORT: por meio da configuração deste parâmetro,…](https://ajuda.sankhya.com.br/hc/article_attachments/21069703320727) **"Exportar grade para PDF"**. Assim, informe no parâmetro um número inteiro, que representa o limite de registros que serão exportados, por exemplo, 50 registros, 100 registros; dependendo da necessidade da Empresa.
+(2)**Qtd. máx. de reg. para export. de PDF, XLS e Cubo - QTDMAXREGEXPORT:** por meio da configuração deste parâmetro, tem-se a possibilidade de limitar a quantidade máxima de registros que serão exportados na utilização das funcionalidades Exportar como PDF, Exportar como planilha e Visualizar em cubo localizadas no botão ![Imagem 70: (2) Qtd. máx. de reg. para export. de PDF, XLS e Cubo - QTDMAXREGEXPORT: por meio da configuração deste parâmetro,…](https://ajuda.sankhya.com.br/hc/article_attachments/21069703320727) **"Exportar grade para PDF"**. Assim, informe no parâmetro um número inteiro, que representa o limite de registros que serão exportados, por exemplo, 50 registros, 100 registros; dependendo da necessidade da Empresa.
 
 (2)**Ativa geração eSocial por gatilhos (2200/2300)? - FPUSAFUNCFILTRO:** esse parâmetro define se o sistema vai gerar automaticamente os eventos do eSocial quando ocorrerem alterações nos dados do funcionário.
 
 - **Quando ativado:** o sistema passa a trabalhar de forma automática. Os eventos do eSocial são gerados quando ocorre, por exemplo:
+
   - Alteração de dados do funcionário (como matrícula, CPF ou situação no eSocial)
   - Admissão do funcionário
   - Desligamento
@@ -1581,6 +1631,7 @@ Exemplo 2: No decorrer do mês de dezembro, foi identificado que o cargo correto
 
     Os eventos são criados já com status **pronto para transmissão** ao governo.
 - **Quando desativado:** o processo passa a ser manual:
+
   - Os gatilhos automáticos ficam desabilitados
   - O sistema não detecta mudanças automaticamente
   - Os eventos precisam ser gerados manualmente

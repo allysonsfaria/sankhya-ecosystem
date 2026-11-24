@@ -3,7 +3,7 @@ id: "44011808721175"
 titulo: "Como recuperar ou alterar a sua senha de acesso do Magis5 HUB"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011808721175-Como-recuperar-ou-alterar-a-sua-senha-de-acesso-do-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:12:23Z"
+atualizado_em: "2026-11-11T16:04:04Z"
 rotulos: ["sync_hc", "magis5", "magis5_222148380275", "sync_hash_7736bec9710a"]
 ---
 
@@ -14,8 +14,6 @@ rotulos: ["sync_hc", "magis5", "magis5_222148380275", "sync_hash_7736bec9710a"]
 ---
 
 💡 **Esqueceu sua senha do painel Magis5? Não se preocupe!**
-
-Você pode redefinir sua senha de forma **rápida, segura e simples**, diretamente pela tela de login, sem precisar abrir um chamado com o suporte.
 
 Na tela inicial de login do Magis5 HUB, clique em **“Esqueceu sua senha?”** para iniciar o processo de recuperação da sua senha. 
 

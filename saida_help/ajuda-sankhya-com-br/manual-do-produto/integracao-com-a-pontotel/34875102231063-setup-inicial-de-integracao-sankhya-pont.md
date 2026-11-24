@@ -3,7 +3,7 @@ id: "34875102231063"
 titulo: "Setup inicial de integração Sankhya <> Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34875102231063-Setup-inicial-de-integra%C3%A7%C3%A3o-Sankhya-Pontotel"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:03Z"
+atualizado_em: "2026-10-30T12:25:59Z"
 rotulos: ["Configuração", "Configurações Gateway", "Pontotel", "API integração Sankhya", "Setup inicial", "Módulo de integração", "Integração Sankhya <> Pontotel", "Sankhya", "Admin"]
 ---
 
@@ -35,9 +35,9 @@ rotulos: ["Configuração", "Configurações Gateway", "Pontotel", "API integra�
 
 ### 1. Descrição da Funcionalidade
 
-O Módulo de Integração permite ao cliente realizar o setup inicial dos fluxos de integração entre **Sankhya** e **Pontotel**, de forma autônoma e centralizada. 
+O Módulo de Integração permite ao cliente realizar o setup inicial dos fluxos de integração entre **Sankhya** e **Pontotel**, de forma autônoma e centralizada.
 
-O usuário insere credenciais e configurações básicas, valida as informações e acompanha o status das integrações em ondas evolutivas (setup, parametrizações, pré-visualizações e ativações). 
+O usuário insere credenciais e configurações básicas, valida as informações e acompanha o status das integrações em ondas evolutivas (setup, parametrizações, pré-visualizações e ativações).
 
 Atualmente, estão disponíveis fluxos de integração de cadastros que enviam e recebem dados entre Sankhya e Pontotel. Eles abrangem:
 
@@ -72,7 +72,6 @@ As integrações permitem que os dados entre Sankhya e Pontotel sejam refletidos
 ### 3. Jornada de Uso
 
 1. O usuário acessa Menu Principal > Admin > Integração > Módulo de Integração.
-
 2. Preenche o formulário com:
 
 - Usuário Sankhya (SK)
@@ -83,22 +82,19 @@ As integrações permitem que os dados entre Sankhya e Pontotel sejam refletidos
 - URL base Sankhya (opcional)
 
 3. Consulta os informativos ("i") ao lado dos campos para instruções.
-
-4. Envia o formulário. 
-
+4. Envia o formulário.
 5. O sistema valida as credenciais via Gateway.
 
 - Quando válido, cria um card no Trello e inicia a criação do tenant (LinkAPI).
 - Se inválido, o usuário recebe um feedback de erro e instruções para correção.
 
 6. O usuário acompanha as notificações e status via Trello.
-
 7. Nas ondas seguintes, realiza as parametrizações e valida as pré-visualizações antes de ativar cada fluxo.
 
 ### 4. Pontos de Atenção
 
 - O fluxo inicial é liberado primeiro para Implantação (SC), depois para clientes.
-- O usuário de integração é gerado com padrão (ex.: integcliente@pontotel.com.br).
+- O usuário de integração é gerado com padrão (ex.: [integcliente@pontotel.com.br](mailto:integcliente@pontotel.com.br)).
 - Validação falha: deve revisar usuário/senha/token e configuração do gateway.
 - A criação do tenant LinkAPI é feita manualmente pelo QA até a internalização.
 - A Implantação (SC) precisa de visibilidade das tentativas para apoiar clientes.
@@ -113,11 +109,11 @@ As integrações permitem que os dados entre Sankhya e Pontotel sejam refletidos
 
 ### 6. Casos de Uso
 
-✅ **Exemplo real:** 
+✅ **Exemplo real:**
 
 RH preenche credenciais corretas e CPF; sistema valida e cria o tenant; cliente recebe confirmação e parametriza regras.
 
-❌ **Erro comum:** 
+❌ **Erro comum:**
 
 TI informa token incorreto; validação falha e mensagem orienta correção do token.
 

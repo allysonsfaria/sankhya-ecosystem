@@ -3,7 +3,7 @@ id: "42950683664663"
 titulo: "Pedidos Salvos Desaparecem da Listagem do App"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950683664663-Pedidos-Salvos-Desaparecem-da-Listagem-do-App"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendas"
-atualizado_em: "2026-08-24T16:09:03Z"
+atualizado_em: "2026-11-11T16:08:53Z"
 rotulos: ["sync_hc", "vidya", "vidya_593602", "sync_hash_18dcda3f5867"]
 ---
 
@@ -31,8 +31,6 @@ O vendedor redige e salva um pedido (especialmente em cenários sem internet/off
 2. **Afrouxar Filtros de Data:** Na tela de listagem de pedidos do app, acesse os filtros de período e amplie a busca (ex: mudar para exibir os últimos 30 dias) para verificar se o card reaparece.
 3. **Forçar Varredura (Pull-to-Refresh):** Conecte o aparelho a uma rede estável e, na tela inicial do app, puxe a interface para baixo para forçar a sincronização e reindexar os arquivos locais.
 4. **Isolamento de Causa (Troca de Aparelho):** Se o erro persistir com um único funcionário, logue a conta dele em outro celular. Se os pedidos aparecerem, o erro está no smartphone original, exigindo a limpeza de cache ou reinstalação do app.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se os rascunhos salvos continuarem invisíveis mesmo após a atualização do aplicativo e abertura total dos filtros de data.
 - Quando pedidos que já haviam sido sincronizados com sucesso sumirem misteriosamente da listagem de vendas.

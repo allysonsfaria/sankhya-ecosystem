@@ -3,7 +3,7 @@ id: "44010563374743"
 titulo: "Como copiar o HTML de uma campanha salva como rascunho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010563374743-Como-copiar-o-HTML-de-uma-campanha-salva-como-rascunho"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:41:15Z"
+atualizado_em: "2026-11-11T16:06:26Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_20", "sync_hash_815e2170e4f8"]
 ---
 
@@ -58,5 +58,3 @@ Se você possui uma campanha salva como rascunho e deseja utilizá-la para criar
 **5.** O próximo passo criar a nova campanha que deseja, podendo abrir a edição de conteúdo do envio automático ou template que deseja criar com o Editor Clássico e clicar novamente no ícone “HTML”;
 
 **6.** E então, **substituir na caixa que abrir em sua tela o HTML desta campanha pelo código que você copiou anteriormente** e colou nos bloco de notas. Depois de colar o código clique em “Update”, fazendo isso todo o conteúdo será substituído pelo conteúdo da campanha salva em rascunhos.
-
-Em caso de dúvidas, não hesite em acionar nosso time de suporte no chat da ferramenta.

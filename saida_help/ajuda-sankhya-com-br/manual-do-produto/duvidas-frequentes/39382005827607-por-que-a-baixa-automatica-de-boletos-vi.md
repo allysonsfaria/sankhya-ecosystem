@@ -2,8 +2,8 @@
 id: "39382005827607"
 titulo: "Por que a baixa automática de boletos via API ocorre em data diferente do crédito em conta?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39382005827607-Por-que-a-baixa-autom%C3%A1tica-de-boletos-via-API-ocorre-em-data-diferente-do-cr%C3%A9dito-em-conta"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Dúvidas frequentes "
-atualizado_em: "2026-07-29T13:13:05Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Dúvidas frequentes "
+atualizado_em: "2026-10-29T17:33:59Z"
 rotulos: ["Configuração", "Contas", "Boletos", "Financeiro", "API", "Artigo criado KCS", "Financeiro - KCS"]
 ---
 
@@ -27,15 +27,15 @@ Cada instituição bancária possui particularidades no retorno de informações
 
 Para evitar divergências nas datas de baixa, configure corretamente a conta bancária na tela **"Contas"** (Financeiro Cadastros Contas):
 
-**(1)** Acesse a tela **"Contas"** e localize a conta bancária integrada via API.
+![Imagem 1: Acesse a tela "Contas" e localize a conta bancária integrada via API.](https://ajuda.sankhya.com.br/hc/article_attachments/39382005826839) Acesse a tela **"Contas"** e localize a conta bancária integrada via API.
 
-**(2)** No campo **"Baixa Automática"**, revise a melhor opção conforme a regra de negócio e convênio com o banco.
+![Imagem 2: No campo "Baixa Automática" , revise a melhor opção conforme a regra de negócio e convênio com o banco.](https://ajuda.sankhya.com.br/hc/article_attachments/39381997016855) No campo **"Baixa Automática"**, revise a melhor opção conforme a regra de negócio e convênio com o banco.
 
 - Não realizar;
 - Realizar na data de pagamento;
 - Realizar na data do crédito em conta.
 
-**(3)** Salve as alterações realizadas na conta bancária.
+![Imagem 3: Salve as alterações realizadas na conta bancária.](https://ajuda.sankhya.com.br/hc/article_attachments/39381997016983) Salve as alterações realizadas na conta bancária.
 
 ### Quando usar "Realizar na data de crédito em conta"
 

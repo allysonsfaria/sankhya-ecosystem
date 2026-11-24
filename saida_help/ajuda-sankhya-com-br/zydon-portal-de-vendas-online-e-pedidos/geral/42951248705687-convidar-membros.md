@@ -3,7 +3,7 @@ id: "42951248705687"
 titulo: "Convidar Membros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951248705687-Convidar-Membros"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:58:57Z"
+atualizado_em: "2026-11-11T16:08:34Z"
 rotulos: ["zydon", "sync_hc", "zydon_213268989992", "sync_hash_b98b1e1b0d1b"]
 ---
 
@@ -35,8 +35,6 @@ Para verificar ou gerenciar os membros ativos:
 2. Na tela de gerenciamento de membros, será possível **visualizar os membros ativos** e convidar novos.
 
 ![Imagem 6: Na tela de gerenciamento de membros, será possível visualizar os membros ativos e convidar novos.](https://ajuda.sankhya.com.br/hc/article_attachments/42951249520407)![Imagem 7: Na tela de gerenciamento de membros, será possível visualizar os membros ativos e convidar novos.](https://ajuda.sankhya.com.br/hc/article_attachments/42951276561175)
-
-Se precisar de ajuda ou tiver qualquer dúvida sobre como convidar membros, nossa equipe de suporte está pronta para ajudar.
 
 > Convites têm prazo de validade de 72h. Reenvie se necessário.
 

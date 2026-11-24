@@ -3,7 +3,7 @@ id: "42427488394647"
 titulo: "Como posso alterar minha senha do Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427488394647-Como-posso-alterar-minha-senha-do-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Acesso e autenticação"
-atualizado_em: "2026-08-10T18:03:54Z"
+atualizado_em: "2026-11-11T16:10:07Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452365", "sync_hash_96ab02426b5c"]
 ---
 
@@ -28,5 +28,3 @@ Para realizar a mudança da sua senha no Ploomes, siga as instruções abaixo:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "44011826901143"
 titulo: "Como pedir cancelamento de conta Magis5 HUB?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011826901143-Como-pedir-cancelamento-de-conta-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:12:18Z"
+atualizado_em: "2026-11-11T16:04:05Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051670443", "sync_hash_a613243c863f"]
 ---
 
@@ -12,10 +12,6 @@ rotulos: ["sync_hc", "magis5", "magis5_204051670443", "sync_hash_a613243c863f"]
 ## Confira abaixo o passo a passo para cancelar sua assinatura do Magis5 HUB
 
 ---
-
-Se você deseja cancelar sua conta no **Magis5 HUB**, é necessário entrar em contato com nosso time de **Gerente de Contas**, informando sua solicitação e o motivo do cancelamento.
-
-Você pode entrar em contato com um membro do nosso time pelo número abaixo:
 
 - Gerente de contas: **(11) 91485-3325**
 

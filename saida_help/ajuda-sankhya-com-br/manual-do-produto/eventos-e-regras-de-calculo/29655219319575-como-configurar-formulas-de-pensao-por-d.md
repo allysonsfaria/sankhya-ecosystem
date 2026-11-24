@@ -3,7 +3,7 @@ id: "29655219319575"
 titulo: "Como configurar fórmulas de pensão por dependente"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/29655219319575-Como-configurar-f%C3%B3rmulas-de-pens%C3%A3o-por-dependente"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Eventos e Regras de Cálculo"
-atualizado_em: "2026-10-07T15:39:36Z"
+atualizado_em: "2026-10-23T18:00:08Z"
 rotulos: ["Configuração", "Eventos", "Fórmulas", "Integração Financeira", "Desconto", "Folha", "Dependentes", "eSocial", "Configuração Funcionários", "Pensão Alimentícia", "Pensionista", "IRRF"]
 ---
 
@@ -11,7 +11,17 @@ rotulos: ["Configuração", "Eventos", "Fórmulas", "Integração Financeira", "
 
 ### Eventos
 
-Os eventos de pensão devem ter sequência de cálculo 4 (menor que do evento de IRRF da respectiva folha), ser do **Tipo Desconto** e ter a **Unidade** igual a **Quantidade**.
+Antes de cadastrar as fórmulas, confira a configuração dos eventos de pensão alimentícia na tela **Eventos** (Pessoal+ > Cadastros). Cada evento de pensão (folha normal e rescisão, férias e 13º salário) deve ter:
+
+- **Tipo:** Desconto.
+- **Unidade:** Quantidade.
+- **Sequência de cálculo:** 4, menor que a sequência do evento de IRRF da respectiva folha. Assim, a pensão é calculada antes do imposto e pode ser deduzida da base do IRRF.
+- **Bases de cálculo:** na aba **Bases de Cálculo**, o evento deve estar vinculado à base de IRRF correspondente à folha, para que o valor da pensão seja deduzido do imposto:
+  - **1904 - BASE IRRF:** eventos de pensão da folha normal, da rescisão e das férias;
+  - **1906 - BASE IRRF - 13 SALARIO:** evento de pensão do 13º salário.
+
+| **⚠️** **Atenção**  Se o evento de pensão tiver sequência de cálculo maior ou igual à do evento de IRRF, ou não estiver vinculado à base de IRRF, o imposto é calculado sobre a remuneração total, sem a dedução da pensão. Como resultado, o IRRF descontado fica maior do que o devido e o valor da pensão também pode ficar incorreto, porque as fórmulas consideram o imposto no cálculo.  📚 Para saber mais, acesse: [Erro no Cálculo de IRRF para Funcionário com Pensão Alimentícia](https://ajuda.sankhya.com.br/hc/pt-br/articles/39354152833431). |
+| --- |
 
 ### Fórmulas
 
@@ -110,6 +120,9 @@ Considere a legenda:
 
 ---
 
-![Imagem 1: Acesse também:](https://ajuda.sankhya.com.br/hc/article_attachments/29655752612887) Acesse também:
+#### Artigos relacionados
 
-[Cadastro de Dependente com Pensão Alimentícia](https://ajuda.sankhya.com.br/hc/pt-br/articles/33792842489623-Cadastro-de-Dependente-com-Pens%C3%A3o-Aliment%C3%ADcia)
+- [Como cadastrar dependente para pensão alimentícia](https://ajuda.sankhya.com.br/hc/pt-br/articles/33792842489623)
+- [Como configurar o desconto de pensão alimentícia no 13º salário?](https://ajuda.sankhya.com.br/hc/pt-br/articles/39285956235159)
+- [Erro no Cálculo de IRRF para Funcionário com Pensão Alimentícia](https://ajuda.sankhya.com.br/hc/pt-br/articles/39354152833431)
+- [Como realizar a verificação do cálculo do IRRF em férias com dedução de pensão](https://ajuda.sankhya.com.br/hc/pt-br/articles/39368852802327)

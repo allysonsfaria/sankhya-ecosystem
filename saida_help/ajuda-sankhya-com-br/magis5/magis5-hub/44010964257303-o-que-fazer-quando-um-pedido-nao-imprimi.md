@@ -3,7 +3,7 @@ id: "44010964257303"
 titulo: "O que fazer quando um pedido não imprimiu ou não está sendo impresso no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010964257303-O-que-fazer-quando-um-pedido-n%C3%A3o-imprimiu-ou-n%C3%A3o-est%C3%A1-sendo-impresso-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:51:21Z"
+atualizado_em: "2026-11-11T16:05:20Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048483627", "sync_hash_d6d8eff8b6c1"]
 ---
 
@@ -27,5 +27,3 @@ Verificar por que um pedido não foi impresso pode ser frustrante, mas existem v
 9. Verifique se o aplicativo de impressão do Magis5 Hub não está aberto e logado em outro computador com o mesmo usuário. Se estiver, verifique se as etiquetas estão na fila de impressão da impressora neste computador.
 
 **Lembre-se de que as etiquetas da integração Correios somente são impressas em impressoras Zebra.**
-
-Se você verificou todas as etapas acima e ainda não conseguiu imprimir seus pedidos, [entre em contato com o suporte do Magis5 por meio do chat em sua dashboard](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).

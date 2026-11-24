@@ -3,7 +3,7 @@ id: "42427333327511"
 titulo: "Como funciona a sincronização do app BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427333327511-Como-funciona-a-sincroniza%C3%A7%C3%A3o-do-app-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Geral"
-atualizado_em: "2026-08-03T12:54:16Z"
+atualizado_em: "2026-11-11T16:11:41Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f31d9660e5f2189861e3", "sync_hash_35ca0f189f91"]
 ---
 
@@ -42,5 +42,3 @@ Veja abaixo como executar esse procedimento:
 ---
 
 Manter a sincronização em dia evita divergências na folha de ponto e garante que tudo fique registrado corretamente, tanto para colaboradores quanto para gestores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

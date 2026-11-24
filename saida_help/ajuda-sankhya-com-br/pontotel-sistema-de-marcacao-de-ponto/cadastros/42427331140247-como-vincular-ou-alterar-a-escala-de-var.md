@@ -3,7 +3,7 @@ id: "42427331140247"
 titulo: "Como vincular ou alterar a escala de vários colaboradores (em massa)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427331140247-Como-vincular-ou-alterar-a-escala-de-v%C3%A1rios-colaboradores-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:28Z"
+atualizado_em: "2026-11-11T16:12:01Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee108f74498ab2d96037", "sync_hash_a152434f205c"]
 ---
 
@@ -42,5 +42,3 @@ Este método é ideal para trocas de turno ou para padronizar as jornadas de uma
 ---
 
 Pronto! A plataforma aplicará a nova escala e a data de início para todos os colaboradores que você selecionou.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://suporte.pontotel.com.br/) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "42427484758935"
 titulo: "Por que os e-mails que encaminho para meu endereço do Ploomes não aparecem na minha conta?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427484758935-Por-que-os-e-mails-que-encaminho-para-meu-endere%C3%A7o-do-Ploomes-n%C3%A3o-aparecem-na-minha-conta"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-10T18:02:57Z"
+atualizado_em: "2026-11-11T16:10:26Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452327", "sync_hash_da1c75bf8bd2"]
 ---
 
@@ -75,5 +75,3 @@ O principal motivo para esta regra existir é para evitar que uma pessoa má int
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

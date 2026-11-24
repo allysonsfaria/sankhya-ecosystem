@@ -3,7 +3,7 @@ id: "42951116497047"
 titulo: "Como criar um desconto no produto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951116497047-Como-criar-um-desconto-no-produto"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:52:26Z"
+atualizado_em: "2026-11-11T16:08:47Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266005400", "sync_hash_fa0e7dec0166"]
 ---
 
@@ -43,8 +43,6 @@ O Desconto no Produto altera o preço de itens específicos conforme as regras c
 Cada regra usa uma forma de seleção (Por Filtro, Manual ou Avançado). Para estratégias combinadas, crie regras separadas.
 
 ---
-
-Para mais informações sobre a tela de cadastro de desconto ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

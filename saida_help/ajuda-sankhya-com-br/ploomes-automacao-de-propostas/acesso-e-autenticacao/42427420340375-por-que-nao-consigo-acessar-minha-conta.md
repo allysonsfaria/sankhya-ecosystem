@@ -3,7 +3,7 @@ id: "42427420340375"
 titulo: "Por que não consigo acessar minha conta no Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427420340375-Por-que-n%C3%A3o-consigo-acessar-minha-conta-no-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Acesso e autenticação"
-atualizado_em: "2026-08-10T18:02:18Z"
+atualizado_em: "2026-11-11T16:10:34Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6476795", "sync_hash_8157d364f513"]
 ---
 
@@ -25,8 +25,6 @@ Existem 4 principais motivos de erro de acesso no Ploomes:
 Se a conta estiver bloqueada (por conta expirada ou problemas de pagamento), será exibida uma tela de aviso:
 
 ![Imagem 1: Se a conta estiver bloqueada (por conta expirada ou problemas de pagamento), será exibida uma tela de aviso:](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2095981642/b6ba775b4aa45fad8937a8dee7b1/teeeee.png?expires=1786536000&signature=f23ac71b929242104777500b35b4b6801bb3ca8e230ecdcf381eabb2f9ee4065&req=diAuE8B2nIdbW%2FMW3nq%2BgUwuxeKuOWD%2Fk2Cu6dLaQcXVGRif5A2vwlOQmdTk%0ACv%2FHNBVMdfRBwjinyazy8Lk3Xn8%3D%0A)
-
-Para resolver questões de pagamento, entre em contato com nosso time financeiro pelo e-mail [contasareceber@ploomes.com](mailto:contasareceber@ploomes.com).
 
 ## 2. A senha está incorreta ou seu usuário está inativo
 
@@ -74,10 +72,6 @@ Se o Ploomes não carregar em **app10.ploomes.com**, siga estes passos para veri
    - Caso sua conexão esteja normal, mas o problema persista, pode estar relacionado ao **IP dinâmico** do modem.
    - Para corrigir, **desligue o modem, aguarde 10 segundos e ligue novamente**.
 
-Se o problema continuar, entre em contato com o suporte.
-
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

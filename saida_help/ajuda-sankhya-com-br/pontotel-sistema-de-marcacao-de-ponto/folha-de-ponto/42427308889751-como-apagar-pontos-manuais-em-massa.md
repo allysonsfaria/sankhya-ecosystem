@@ -3,7 +3,7 @@ id: "42427308889751"
 titulo: "Como apagar pontos manuais em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427308889751-Como-apagar-pontos-manuais-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:27Z"
+atualizado_em: "2026-11-11T16:12:47Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d2282f16165a2cb9dc", "sync_hash_2677e1c6c398"]
 ---
 
@@ -37,5 +37,3 @@ Quando é necessário remover diversos registros de ponto para um ou mais colabo
 ---
 
 Remover registros de ponto manualmente é útil para corrigir lançamentos feitos por engano ou ajustar a folha dos colaboradores de acordo com a necessidade do RH.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

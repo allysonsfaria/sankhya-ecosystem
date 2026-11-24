@@ -3,7 +3,7 @@ id: "42692991766807"
 titulo: "Como alterar a data de desligamento em outra competência no processo trabalhista"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42692991766807-Como-alterar-a-data-de-desligamento-em-outra-compet%C3%AAncia-no-processo-trabalhista"
 trilha: "Manual do Produto > Pessoas+ > Processos Trabalhistas > Processo Trabalhista no eSocial"
-atualizado_em: "2026-10-02T17:46:41Z"
+atualizado_em: "2026-10-28T18:28:52Z"
 ---
 
 # Como alterar a data de desligamento em outra competência no processo trabalhista
@@ -137,7 +137,7 @@ Após os envios, consulte os retornos do eSocial para verificar se:
 - Siga a ordem dos eventos indicada pelo sistema para evitar rejeições no eSocial.
 - Antes de iniciar o tratamento da nova competência, confirme se a competência da rescisão original e, quando necessário, a competência do pagamento foram devidamente regularizadas.
 - Após reenviar os eventos da competência original, confirme os retornos antes de prosseguir para a nova competência.
-- Confira os retornos do **S-2299**, **S-2500** e **S-2501** após os respectivos envios.
+- Confira os retornos do **S-2299**, **S-2500** e **S-2501** após os respectivos envios. Para comparar os tributos e o FGTS enviados com os totalizadores **S-5501** e **S-5503**, use o [**Relatório de Conferência de Tributos e FGTS do Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/44601288480535).
 - Sempre mantenha o cadastro do processo trabalhista e as informações do funcionário consistentes com a decisão judicial.
 
 ## Perguntas Frequentes (FAQ)

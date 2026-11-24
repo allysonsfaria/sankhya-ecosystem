@@ -3,7 +3,7 @@ id: "42427389005847"
 titulo: "Como melhorar a segurança de seus dados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427389005847-Como-melhorar-a-seguran%C3%A7a-de-seus-dados"
 trilha: "PLOOMES: Automação de propostas  > Segurança"
-atualizado_em: "2026-08-11T16:14:59Z"
+atualizado_em: "2026-11-11T16:11:24Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_8029622", "sync_hash_a2207d756b2b"]
 ---
 
@@ -69,7 +69,7 @@ A guia anônima não salva seus dados em cache nem senhas. Assim, mesmo que se e
 
 ## Nunca compartilhe dados sensíveis
 
-O time de suporte da Ploomes **nunca** vai pedir a sua senha pessoal, dados de cartão ou quaisquer informações sensíveis. Acessamos as contas dos clientes com um usuário próprio, cujo acesso é liberado pelos administradores da conta.
+Acessamos as contas dos clientes com um usuário próprio, cujo acesso é liberado pelos administradores da conta.
 
 Tenha ciência dos dados que aparecem em prints screens enviados. A página de **Conta bloqueada** após inadimplência, por exemplo, contém campos para preenchimento de dados do cartão. Se for tirar um print, apague os dados ou borre-os usando uma ferramenta de edição.
 

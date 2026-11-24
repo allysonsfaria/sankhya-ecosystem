@@ -3,7 +3,7 @@ id: "42427451867671"
 titulo: "Preservando ou resetando fórmulas ao editar a integração Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427451867671-Preservando-ou-resetando-f%C3%B3rmulas-ao-editar-a-integra%C3%A7%C3%A3o-Sankhya"
 trilha: "PLOOMES: Automação de propostas  > Geral"
-atualizado_em: "2026-08-10T18:01:56Z"
+atualizado_em: "2026-11-11T16:10:39Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_14741545", "sync_hash_c33afaf3932a"]
 ---
 
@@ -138,7 +138,7 @@ Não. A escolha é válida para todas as fórmulas utilizadas pela integração 
 
 **Como saber se minha conta tem fórmulas customizadas?**
 
-Recomenda-se verificar os campos listados neste artigo (Consulta única, Total do Produto, Total da Proposta/Venda, entre outros) e comparar o conteúdo das fórmulas com o padrão da integração. Caso haja dúvidas, consulte o time que realizou a implementação da integração ou acione o suporte Ploomes.
+Recomenda-se verificar os campos listados neste artigo (Consulta única, Total do Produto, Total da Proposta/Venda, entre outros) e comparar o conteúdo das fórmulas com o padrão da integração.
 
 **Como recuperar uma fórmula customizada após o reset?**
 

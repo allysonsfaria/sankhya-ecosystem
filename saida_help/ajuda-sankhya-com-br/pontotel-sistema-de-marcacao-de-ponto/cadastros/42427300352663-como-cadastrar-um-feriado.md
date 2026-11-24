@@ -3,7 +3,7 @@ id: "42427300352663"
 titulo: "Como cadastrar um feriado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427300352663-Como-cadastrar-um-feriado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:25Z"
+atualizado_em: "2026-11-11T16:11:55Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee2ae3cc0b5a1bf3ee2b", "sync_hash_cef0f32059c2"]
 ---
 
@@ -53,4 +53,3 @@ Veja neste artigo como cadastrar um feriado.
 ---
 
 Manter os feriados corretamente cadastrados é essencial para garantir a organização e conformidade nos registros. Caso precise editar ou excluir um feriado, consulte os tutoriais relacionados abaixo.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

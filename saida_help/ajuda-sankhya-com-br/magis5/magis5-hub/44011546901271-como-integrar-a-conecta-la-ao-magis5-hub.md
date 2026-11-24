@@ -3,7 +3,7 @@ id: "44011546901271"
 titulo: "Como integrar a Conecta Lá ao Magis5 HUB?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011546901271-Como-integrar-a-Conecta-L%C3%A1-ao-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:05:31Z"
+atualizado_em: "2026-11-11T16:04:21Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_2559e325ca41", "magis5_204051623037"]
 ---
 
@@ -46,8 +46,6 @@ Venture Shop
 Vertem
 Vik
 Zema
-
-Caso você ainda não tenha uma conta, entre em contato com a **equipe da Conecta Lá** para obter mais informações.
 
 ### Gerando o token na Conecta Lá
 
@@ -144,9 +142,9 @@ Caso sua loja **não faça a emissão de nota fiscal**, é necessário selecion
    **8º** - Mostrar itens dos pedidos na declaração de conteúdo/Nota Fiscal 
    **9º** - Imprimir nota fiscal.
 
-**Observação:** as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir. Leia atentamente o próximo tópico e, em caso de dúvidas, entre em contato com o suporte da Magis5.
+**Observação:** as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir.
 
-![Imagem 8: Observação: as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir. Leia atentamente…](https://ajuda.magis5.com.br/hs-fs/hubfs/image-png-Apr-11-2025-04-20-59-8681-PM.png?width=670&height=468&name=image-png-Apr-11-2025-04-20-59-8681-PM.png)
+![Imagem 8: Observação: as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir.](https://ajuda.magis5.com.br/hs-fs/hubfs/image-png-Apr-11-2025-04-20-59-8681-PM.png?width=670&height=468&name=image-png-Apr-11-2025-04-20-59-8681-PM.png)
 
 **Observações sobre as flags:**
 
@@ -207,7 +205,7 @@ Caso **não utilize** nossa ferramenta de precificação, os campos disponíve
 
 ### Como fazer o preenchimento da aba "Depósitos"
 
-**Observação:** se para o marketplace que esta integrando você deseja efetuar a **configuração de baixa de estoque dos pedidos fulfillment dentro do ERP**, é necessário **acionar o time de Suporte da Magis5 para efetuar a configuração.**
+**Observação:** se para o marketplace que esta integrando você deseja efetuar a **configuração de baixa de estoque dos pedidos fulfillment dentro do ERP**.
 
 Caso **NÃO** tenha necessidade, os campos **"Código do depósito fulfillment"**, **"Código da sua loja ERP no fulfillment"** e "**Código do vendedor no fulfillment"** devem ficar vazios.
 
@@ -255,7 +253,7 @@ Os campos disponíveis nessa aba devem ficar vazios. 
 
 ### Como fazer o preenchimento da aba "Logística"
 
-Se for utilizar alguma integração logística como: Correios, Intelipost ou Mandaê para a emissão de etiquetas de envio da loja que esta integrando, em primeiro momento deve deixar os campos "Integração Logística Correios" e "Dados da Transportadora" definidos como "Selecione" e após concluir a integração do marketplace, acione nosso time de suporte para lhe apoiar na configuração dessa aba.
+Se for utilizar alguma integração logística como: Correios, Intelipost ou Mandaê para a emissão de etiquetas de envio da loja que esta integrando, em primeiro momento deve deixar os campos "Integração Logística Correios" e "Dados da Transportadora" definidos como "Selecione" e após concluir a integração do marketplace.
 
 ### Como fazer o preenchimento da aba "Envio"
 

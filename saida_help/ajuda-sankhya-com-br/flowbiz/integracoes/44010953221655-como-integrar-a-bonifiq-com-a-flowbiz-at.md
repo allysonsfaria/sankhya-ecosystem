@@ -3,7 +3,7 @@ id: "44010953221655"
 titulo: "Como integrar a Bonifiq com a Flowbiz (atualização de pontos)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010953221655-Como-integrar-a-Bonifiq-com-a-Flowbiz-atualiza%C3%A7%C3%A3o-de-pontos"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:51:33Z"
+atualizado_em: "2026-11-11T16:05:20Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_149", "sync_hash_25926f9ca7e2"]
 ---
 
@@ -80,5 +80,3 @@ Preencha os campos da seguinte forma:
 ## Teste a integração
 
 Você pode testar manualmente a atribuição de pontos na Bonifiq e conferir se o saldo foi atualizado no campo da Flowbiz. O dado será refletido automaticamente no perfil do contato e pode ser usado em campanhas, segmentações e mensagens.
-
-Se tiver dúvidas, fale com o nosso time de suporte.

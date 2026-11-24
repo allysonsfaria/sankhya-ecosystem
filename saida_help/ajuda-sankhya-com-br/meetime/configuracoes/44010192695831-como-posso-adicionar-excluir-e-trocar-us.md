@@ -3,7 +3,7 @@ id: "44010192695831"
 titulo: "Como posso adicionar, excluir e trocar usuários?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010192695831-Como-posso-adicionar-excluir-e-trocar-usu%C3%A1rios"
 trilha: "Meetime > Configurações"
-atualizado_em: "2026-10-05T18:32:14Z"
+atualizado_em: "2026-11-11T16:07:23Z"
 rotulos: ["sync_hc", "meetime", "meetime_362", "sync_hash_46df8aae2e19"]
 ---
 
@@ -50,8 +50,6 @@ Ao lado direito do usuário clique nos três risquinhos e em editar:
 ![Imagem 4: Ao lado direito do usuário clique nos três risquinhos e em editar:](https://ajuda.sankhya.com.br/hc/article_attachments/44010212781719)
 
 Nesta tela você poderá editar o papel do usuário e o módulo de acesso. Não é possível alterar o e-mail de acesso.
-
-Caso você precise alterar o e-mail de um usuário já cadastrado deve ser solicitado ao nosso suporte através do e-mail [suporte@meetime.com.br](mailto:suporte@meetime.com.br).
 
 Mas se quiser trocar o acesso para outro usuário, é necessário **excluir** o usuário existente e adicionar o novo. Dessa forma não irá interferir no histórico da operação.
 

@@ -3,7 +3,7 @@ id: "36777482253463"
 titulo: "Sankhya RH Workspace: o que é e como acessar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/36777482253463-Sankhya-RH-Workspace-o-que-%C3%A9-e-como-acessar"
 trilha: "Manual do Produto > Pessoas+ > Conheça o Pessoas+ > Visão Geral do Pessoas+"
-atualizado_em: "2026-09-28T11:47:58Z"
+atualizado_em: "2026-10-30T12:26:36Z"
 rotulos: ["Integração", "Sankhya Rh", "Pessoas+", "Sankhya Pass", "Sankhya RH Workspace", "SSO do Google", "Workspace", "Plataforma", "RH", "Gestão de Pessoas"]
 ---
 
@@ -41,7 +41,7 @@ O **Sankhya RH Workspace** é a plataforma centralizadora das soluções de Ge
 - **Navegação integrada**: troque entre soluções sem fazer login novamente.
 - **Segurança**: autenticação centralizada via Sankhya Pass.
 
-O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criação, edição, bloqueio ou permissões). Essas ações devem ser realizadas diretamente em cada solução por meio de acesso administrador.
+![Imagem 2: O Sankhya RH Workspace e o Sankhya Pass não gerenciam usuários (criação, edição, bloqueio ou permissões). Essas ações…](https://ajuda.sankhya.com.br/hc/article_attachments/36777467524887) O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criação, edição, bloqueio ou permissões). Essas ações devem ser realizadas diretamente em cada solução por meio de acesso administrador.
 
 ### 2. Pré-requisitos
 
@@ -53,7 +53,7 @@ O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criaçã
 
 ### 3. Diagrama de Fluxo
 
-![Imagem 2: 3. Diagrama de Fluxo](https://ajuda.sankhya.com.br/hc/article_attachments/36777618414615)
+![Imagem 3: 3. Diagrama de Fluxo](https://ajuda.sankhya.com.br/hc/article_attachments/36777618414615)
 
 ### 4. Jornada de Uso
 
@@ -64,16 +64,16 @@ O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criaçã
 3. Você será redirecionado para a página de autenticação do Sankhya Pass.
 4. Insira seu **e-mail** e clique em **Próximo**.
 
-   ![Imagem 3: Insira seu e-mail e clique em Próximo .](https://ajuda.sankhya.com.br/hc/article_attachments/36786385913239)
+   ![Imagem 4: Insira seu e-mail e clique em Próximo .](https://ajuda.sankhya.com.br/hc/article_attachments/36786385913239)
 
-**Existem 3 situações para autenticação:**
+![Imagem 5: Existem 3 situações para autenticação:](https://ajuda.sankhya.com.br/hc/article_attachments/36779500716567) **Existem 3 situações para autenticação:**
 
 **A) Se você já utiliza o Sankhya Pass:**
 
 - Digite sua senha;
 - Clique em **Entrar**.
 
-  ![Imagem 4: Clique em Entrar .](https://ajuda.sankhya.com.br/hc/article_attachments/36779516730775)
+  ![Imagem 6: Clique em Entrar .](https://ajuda.sankhya.com.br/hc/article_attachments/36779516730775)
 
 **B) Se você NUNCA utilizou o Sankhya Pass:**
 
@@ -86,7 +86,7 @@ O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criaçã
 - Selecione sua conta Google;
 - A autenticação será feita automaticamente.
 
-  ![Imagem 5: A autenticação será feita automaticamente.](https://ajuda.sankhya.com.br/hc/article_attachments/36779516732183)
+  ![Imagem 7: A autenticação será feita automaticamente.](https://ajuda.sankhya.com.br/hc/article_attachments/36779516732183)
 
 ####
 
@@ -96,7 +96,7 @@ O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criaçã
 6. Clique na solução que deseja acessar.
 7. Clique no botão **Acessar**.
 
-   ![Imagem 6: Clique no botão Acessar .](https://ajuda.sankhya.com.br/hc/article_attachments/36779559312535)
+   ![Imagem 8: Clique no botão Acessar .](https://ajuda.sankhya.com.br/hc/article_attachments/36779559312535)
 
 ####
 
@@ -104,7 +104,7 @@ O Sankhya RH Workspace e o Sankhya Pass **não gerenciam usuários** (criaçã
 
 - Use a **barra de navegação na parte inferior** da tela para alternar entre as soluções sem fazer novo login.
 
-  [GIF animado: Imagem 7: Use a barra de navegação na parte inferior da tela para alternar entre as soluções sem fazer novo login.](https://ajuda.sankhya.com.br/hc/article_attachments/36783526643479)
+  [GIF animado: Imagem 9: Use a barra de navegação na parte inferior da tela para alternar entre as soluções sem fazer novo login.](https://ajuda.sankhya.com.br/hc/article_attachments/36783526643479)
 - Para fazer logout, clique em **Sair da conta** na barra de navegação.
 
 ### 5. Pontos de Atenção

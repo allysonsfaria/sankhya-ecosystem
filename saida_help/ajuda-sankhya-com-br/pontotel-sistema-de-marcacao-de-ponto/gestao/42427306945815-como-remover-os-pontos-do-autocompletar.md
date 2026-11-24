@@ -3,7 +3,7 @@ id: "42427306945815"
 titulo: "Como remover os pontos do autocompletar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427306945815-Como-remover-os-pontos-do-autocompletar"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:52:01Z"
+atualizado_em: "2026-11-11T16:13:04Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_1ea95efb3181", "pontotel_6a3328e4aaab57af5824cac2"]
 ---
 
@@ -39,5 +39,3 @@ Se você utilizou a função de autocompletar e precisa desfazer o preenchimento
 ---
 
 Essa função permite desfazer lançamentos feitos automaticamente sem alterar outros registros já existentes na folha de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

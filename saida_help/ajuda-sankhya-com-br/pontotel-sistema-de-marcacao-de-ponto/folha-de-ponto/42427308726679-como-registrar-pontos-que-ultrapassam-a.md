@@ -3,7 +3,7 @@ id: "42427308726679"
 titulo: "Como registrar pontos que ultrapassam a meia-noite"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427308726679-Como-registrar-pontos-que-ultrapassam-a-meia-noite"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:25Z"
+atualizado_em: "2026-11-11T16:12:48Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329cf6f745041afca32de", "sync_hash_243a35ec4d8e"]
 ---
 
@@ -42,5 +42,3 @@ Neste artigo, veremos como registrar pontos que ultrapassam a meia-noite e como 
 ---
 
 Após realizar os registros corretamente, o sistema conseguirá interpretar a jornada contínua mesmo quando houver troca de data durante o expediente, garantindo cálculos mais precisos de horas trabalhadas, pausas, adicionais e apontamentos relacionados.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

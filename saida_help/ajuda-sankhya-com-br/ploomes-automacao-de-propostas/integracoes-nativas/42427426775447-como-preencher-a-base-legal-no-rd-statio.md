@@ -3,7 +3,7 @@ id: "42427426775447"
 titulo: "Como preencher a base legal no RD Station"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427426775447-Como-preencher-a-base-legal-no-RD-Station"
 trilha: "PLOOMES: Automação de propostas  > Integrações > Integrações nativas"
-atualizado_em: "2026-08-03T12:57:47Z"
+atualizado_em: "2026-11-11T16:11:01Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_8411574", "sync_hash_c97835ee8859"]
 ---
 
@@ -30,5 +30,3 @@ Recebemos dados via RD Station, que são de propriedade do cliente, e tratamos n
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail suporte@ploomes.com.

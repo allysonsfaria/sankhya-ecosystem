@@ -3,7 +3,7 @@ id: "42427378956311"
 titulo: "Como registrar a data de entrada de um negócio em um estágio"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427378956311-Como-registrar-a-data-de-entrada-de-um-neg%C3%B3cio-em-um-est%C3%A1gio"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:20Z"
+atualizado_em: "2026-11-11T16:11:12Z"
 rotulos: ["sync_hc", "ploomes_5452242", "ploomes", "sync_hash_d8bac62b0034"]
 ---
 
@@ -76,5 +76,3 @@ Clique em **Salvar** para concluir a configuração.
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

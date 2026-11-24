@@ -3,7 +3,7 @@ id: "42430131381911"
 titulo: "QR Code - WhatsApp Web"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42430131381911-QR-Code-WhatsApp-Web"
 trilha: "NEPPO: Personalização de atendimento > Omnichannel"
-atualizado_em: "2026-08-11T16:58:53Z"
+atualizado_em: "2026-11-11T16:09:06Z"
 rotulos: ["sync_hc", "neppo", "neppo_413270023", "sync_hash_5939e2db9bf0"]
 ---
 
@@ -42,7 +42,6 @@ Uma mensagem central informando:
 
 No painel lateral, você vê algumas ações disponíveis, mesmo sem um cliente aberto:
 
-- Abrir ticket
 - **WhatsApp Web — Desconectado**
 - Frase Padrão
 - Novo Cliente

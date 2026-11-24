@@ -3,7 +3,7 @@ id: "44011006480279"
 titulo: "Como integrar o Preço Certo com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011006480279-Como-integrar-o-Pre%C3%A7o-Certo-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:52:51Z"
+atualizado_em: "2026-11-11T16:05:10Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051623057", "sync_hash_c99ba129e45f"]
 ---
 
@@ -50,5 +50,3 @@ Você também pode, nesta mesma tela, alterar as situações de venda permitidas
 Finalize clicando em **"Salvar"** no canto inferior direito da página.
 
 Tendo executado os passos demonstrados anteriormente, você terá integrado com sucesso a Magis5 com a ferramenta Preço Certo.
-
-Caso encontrar quaisquer problemas, [não hesite em entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).

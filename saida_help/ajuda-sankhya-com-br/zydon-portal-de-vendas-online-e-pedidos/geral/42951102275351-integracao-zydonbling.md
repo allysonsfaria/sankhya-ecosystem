@@ -3,7 +3,7 @@ id: "42951102275351"
 titulo: "Integração Zydon↔Bling"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951102275351-Integra%C3%A7%C3%A3o-Zydon-Bling"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:52:56Z"
+atualizado_em: "2026-11-11T16:08:46Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266012802", "sync_hash_7a322eb654ec"]
 ---
 
@@ -88,8 +88,6 @@ Para interromper a integração, você pode:
   - Acessar o app **Bling** no menu lateral e clicar em **Mais opções > Desinstalar**
 
 ---
-
-Para obter mais informações ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

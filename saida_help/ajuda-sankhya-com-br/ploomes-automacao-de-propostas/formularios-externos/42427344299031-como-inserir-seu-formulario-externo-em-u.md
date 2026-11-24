@@ -3,7 +3,7 @@ id: "42427344299031"
 titulo: "Como inserir seu Formulário Externo em uma página web"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427344299031-Como-inserir-seu-Formul%C3%A1rio-Externo-em-uma-p%C3%A1gina-web"
 trilha: "PLOOMES: Automação de propostas  > Formulários externos"
-atualizado_em: "2026-08-10T17:59:42Z"
+atualizado_em: "2026-11-11T16:11:24Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452426", "sync_hash_802005fcdca0"]
 ---
 
@@ -38,5 +38,3 @@ O Formulário Externo do Ploomes pode ser inserido em qualquer página do seu si
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

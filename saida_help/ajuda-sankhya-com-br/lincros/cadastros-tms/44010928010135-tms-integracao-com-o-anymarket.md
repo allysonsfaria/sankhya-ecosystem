@@ -3,7 +3,7 @@ id: "44010928010135"
 titulo: "[TMS] Integração com o Anymarket"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010928010135--TMS-Integra%C3%A7%C3%A3o-com-o-Anymarket"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T18:50:02Z"
+atualizado_em: "2026-11-11T16:05:29Z"
 rotulos: ["sync_hc", "lincros", "lincros_13438893", "sync_hash_ecf563c432c3"]
 ---
 
@@ -45,6 +45,6 @@ Basta executar alguns passos, para que os pedidos faturados através das platafo
 
   - Para que o valor do frete calculado no TMS seja enviado à loja virtual através do Anymarket, são necessárias as informações de: faixas de peso, origem e destino condizente com o frete. Para isso é necessário cadastrar o CEP do Centro de Distribuição de onde o produto será despachado como sendo a origem do frete. O destino será o endereço com CEP cadastrado pelo comprador da loja online no momento da compra.
 
-**Importante:** É fundamental que o ambiente Anymarket integrado às plataformas de e-commerce e marketplace esteja ativo e funcionando, com todos os produtos devidamente cadastrados. Todo este processo é feito com o auxílio da equipe de suporte da Anymarket.
+**Importante:** É fundamental que o ambiente Anymarket integrado às plataformas de e-commerce e marketplace esteja ativo e funcionando, com todos os produtos devidamente cadastrados.
 
 "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos"

@@ -3,7 +3,7 @@ id: "42951298861463"
 titulo: "Cadastro de Produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951298861463-Cadastro-de-Produtos"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:00:59Z"
+atualizado_em: "2026-11-11T16:08:30Z"
 rotulos: ["zydon", "sync_hc", "zydon_213269676403", "sync_hash_63c0ce0392d9"]
 ---
 
@@ -57,8 +57,6 @@ A exclusão de um produto remove permanentemente todas as suas informações do 
 Quando um produto é inativado, ele **não ficará disponível para compra**, mesmo que já tenha sido adicionado ao carrinho por algum cliente. Essa opção é ideal para casos em que o produto está temporariamente fora de estoque ou em situações em que a venda precisa ser suspensa, mas sem perder o histórico do item no sistema.
 
 ---
-
-Para obter mais informações sobre o uso da tela de cadastro de produtos ou qualquer outra dúvida relacionada à gestão do catálogo, entre em contato com nossa equipe de suporte.
 
 ---
 

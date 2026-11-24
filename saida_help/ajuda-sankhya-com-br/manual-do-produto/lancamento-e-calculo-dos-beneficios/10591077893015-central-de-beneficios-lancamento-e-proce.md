@@ -3,15 +3,15 @@ id: "10591077893015"
 titulo: "Central de Benefícios+: lançamento e processamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento"
 trilha: "Manual do Produto > Pessoas+ > Benefícios > Lançamento e Cálculo dos Benefícios"
-atualizado_em: "2026-10-15T15:57:36Z"
+atualizado_em: "2026-11-04T13:48:48Z"
 rotulos: ["Rotinas", "Financeiro", "Pessoal", "Folha de Pagamento", "Central de Benefícios +", "br.com.sankhya.rh.CentralBeneficios", "FPATUMOVBEN", "Lançamento de benefícios", "Processamento e integração", "Vinculação de beneficiários", "Benefícios"]
 ---
 
 # Central de Benefícios+: lançamento e processamento
 
-```
- Módulo: Pessoal + > Rotinas Folha
-```
+**Módulo:** Pessoal+
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
+**ID da Tela:** br.com.sankhya.rh.CentralBeneficios
 
 ---
 
@@ -72,13 +72,13 @@ A referência apresentada será a mesma definida anteriormente, porém o campo *
 
 Indique a **"Data de Vencimento"** da nota.
 
-As seções **"Referência de Apuração dos Benefícios"** e **"Referência de Apuração de Faltas, Atestados e Afastamentos"** serão preenchidas automaticamente e apresentarão a **"Data de Início da Referência"** e a **"Data de Fim da Referência"** conforme a Referência escolhida. 
+As seções **"Referência de Apuração dos Benefícios"** e **"Referência de Apuração de Faltas, Atestados e Afastamentos"** serão preenchidas automaticamente e apresentarão a **"Data de Início da Referência"** e a **"Data de Fim da Referência"** conforme a Referência escolhida.
 
 Efetue a marcação **"Fragmenta referência em período"** quando o benefício for calculado em fragmentação.  Nesse caso, defina o período fragmentado correspondente à compra do benefício.
 
 Clique no botão ![Imagem 5: Clique no botão "Confirmar alterações" para salvar o cadastro e confirmar o novo cálculo.](https://ajuda.sankhya.com.br/hc/article_attachments/17705320809751) **"Confirmar alterações"** para salvar o cadastro e confirmar o novo cálculo.
 
-Logo após, são exibidos os botões **"Duplicar"** e**"Excluir"**, sendo que, quando for realizada a duplicação do registro, será apresentado um pop-up para alteração dos campos Referência e Data Vencimento. 
+Logo após, são exibidos os botões ![Imagem 6: Logo após, são exibidos os botões "Duplicar" e "Excluir" , sendo que, quando for realizada a duplicação do registro,…](https://ajuda.sankhya.com.br/hc/article_attachments/20352159537687) **"Duplicar"** e![Imagem 7: Logo após, são exibidos os botões "Duplicar" e "Excluir" , sendo que, quando for realizada a duplicação do registro,…](https://ajuda.sankhya.com.br/hc/article_attachments/20352159550359)**"Excluir"**, sendo que, quando for realizada a duplicação do registro, será apresentado um pop-up para alteração dos campos Referência e Data Vencimento.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)
 
@@ -91,68 +91,68 @@ Assim, será apresentado um pop-up para confirmar se deseja vincular todos os be
 
 Para visualizar os funcionários incluídos, clique no botão **"Beneficiários"** ao lado esquerdo da tela.
 
-[GIF animado: Imagem 6: Para visualizar os funcionários incluídos, clique no botão "Beneficiários" ao lado esquerdo da tela.](https://ajuda.sankhya.com.br/hc/article_attachments/17708283245591)
+[GIF animado: Imagem 8: Para visualizar os funcionários incluídos, clique no botão "Beneficiários" ao lado esquerdo da tela.](https://ajuda.sankhya.com.br/hc/article_attachments/17708283245591)
 
 #### Vincular novos beneficiários
 
 Se for necessária a inclusão de outros beneficiários em uma referência específica para aquele cálculo, clique em **"Incluir beneficiários"**.
 
-![Imagem 7: Se for necessária a inclusão de outros beneficiários em uma referência específica para aquele cálculo, clique em…](https://ajuda.sankhya.com.br/hc/article_attachments/17708357401239)
+![Imagem 9: Se for necessária a inclusão de outros beneficiários em uma referência específica para aquele cálculo, clique em…](https://ajuda.sankhya.com.br/hc/article_attachments/17708357401239)
 
-Selecione os funcionários que deseja incluir e, em seguida, salve a inclusão clicando em ![Imagem 8: Selecione os funcionários que deseja incluir e, em seguida, salve a inclusão clicando em "Incluir beneficiários" .](https://ajuda.sankhya.com.br/hc/article_attachments/17705320809751) **"Incluir beneficiários"**.
+Selecione os funcionários que deseja incluir e, em seguida, salve a inclusão clicando em ![Imagem 10: Selecione os funcionários que deseja incluir e, em seguida, salve a inclusão clicando em "Incluir beneficiários" .](https://ajuda.sankhya.com.br/hc/article_attachments/17705320809751) **"Incluir beneficiários"**.
 
-As **"Informações do beneficiário"** poderão ser visualizadas ao clicar sobre o seu card. 
+As **"Informações do beneficiário"** poderão ser visualizadas ao clicar sobre o seu card.
 
-[GIF animado: Imagem 9: As "Informações do beneficiário" poderão ser visualizadas ao clicar sobre o seu card.](https://ajuda.sankhya.com.br/hc/article_attachments/17708457167127)
+[GIF animado: Imagem 11: As "Informações do beneficiário" poderão ser visualizadas ao clicar sobre o seu card.](https://ajuda.sankhya.com.br/hc/article_attachments/17708457167127)
 
 #### Excluir beneficiários
 
-Caso queira excluir algum beneficiário do cálculo, clique em **"Ativa Seleção"**, no alto da tela à direita. Em seguida, selecione o funcionário e clique no botão **"Remover beneficiários"** e confirme a exclusão.
+Caso queira excluir algum beneficiário do cálculo, clique em ![Imagem 12: Caso queira excluir algum beneficiário do cálculo, clique em "Ativa Seleção" , no alto da tela à direita. Em seguida,…](https://ajuda.sankhya.com.br/hc/article_attachments/17709909866775) **"Ativa Seleção"**, no alto da tela à direita. Em seguida, selecione o funcionário e clique no botão **"Remover beneficiários"** e confirme a exclusão.
 
-![Imagem 10: Caso queira excluir algum beneficiário do cálculo, clique em "Ativa Seleção" , no alto da tela à direita. Em seguida,…](https://ajuda.sankhya.com.br/hc/article_attachments/17710063808791)
+![Imagem 13: Caso queira excluir algum beneficiário do cálculo, clique em "Ativa Seleção" , no alto da tela à direita. Em seguida,…](https://ajuda.sankhya.com.br/hc/article_attachments/17710063808791)
 
 | ℹ️ **Funcionários desligados e transferidos**  Colaboradores desligados ou transferidos que continuam vinculados a um benefício são apresentados normalmente na **Central de Benefícios+**, junto com os demais colaboradores elegíveis. Assim, você consegue:   - conferir o vínculo desses colaboradores ao processar o benefício da competência; - incluir manualmente um colaborador desligado ou transferido que ainda deva ter o benefício calculado (por exemplo, quando o desligamento ocorreu depois do fechamento da competência anterior); - remover o vínculo quando o benefício não fizer mais sentido para aquele colaborador.   A decisão de manter, incluir ou remover esses vínculos fica a critério do Departamento Pessoal, conforme a regra de cada benefício. |
 | --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)
 
-| Imagem 11: (voltar ao topo) | Lançar evento |
+| Imagem 14: (voltar ao topo) | Lançar evento |
 | --- | --- |
 
 Em alguns casos, pode haver a necessidade de inclusão de valores extras que vieram na fatura do benefício, por exemplo, uma segunda via de carteirinha.
 Para isso, tem-se o botão Lançar evento que será exibido quando o botão Ativa Seleção estiver habilitado.
-Após acioná-lo, selecione o funcionário desejado e informe o valor dos custos extras, correspondente a cada funcionário. 
+Após acioná-lo, selecione o funcionário desejado e informe o valor dos custos extras, correspondente a cada funcionário. Esses valores são somados automaticamente ao valor calculado no fechamento do benefício. Consulte como eles são lançados em [Lançar movimentos na folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#Lan%C3%A7armovimentosnafolha).
 
-[GIF animado: Imagem 12: Em alguns casos, pode haver a necessidade de inclusão de valores extras que vieram na fatura do benefício, por exemplo,…](https://ajuda.sankhya.com.br/hc/article_attachments/17710762793495)
+[GIF animado: Imagem 15: Em alguns casos, pode haver a necessidade de inclusão de valores extras que vieram na fatura do benefício, por exemplo,…](https://ajuda.sankhya.com.br/hc/article_attachments/17710762793495)
 
-Caso tenha que inserir um mesmo valor para vários funcionários, clique no botão **"Lançar valor único"**. Selecione as opções desejadas, se será para **"Titulares"** e/ou **"Dependentes"**, se deve **"Substituir valores diferentes de zero"** e informe o **"Valor"**. Em seguida, confirme.
+Caso tenha que inserir um mesmo valor para vários funcionários, clique no botão ![Imagem 16: Caso tenha que inserir um mesmo valor para vários funcionários, clique no botão "Lançar valor único" . Selecione as…](https://ajuda.sankhya.com.br/hc/article_attachments/17713985409687) **"Lançar valor único"**. Selecione as opções desejadas, se será para **"Titulares"** e/ou **"Dependentes"**, se deve **"Substituir valores diferentes de zero"** e informe o **"Valor"**. Em seguida, confirme.
 
-![Imagem 13: Caso tenha que inserir um mesmo valor para vários funcionários, clique no botão "Lançar valor único" . Selecione as…](https://ajuda.sankhya.com.br/hc/article_attachments/17714167121815)
+![Imagem 17: Caso tenha que inserir um mesmo valor para vários funcionários, clique no botão "Lançar valor único" . Selecione as…](https://ajuda.sankhya.com.br/hc/article_attachments/17714167121815)
 
 Quando os valores estiverem preenchidos, para ser realizado o desconto na folha do funcionário, basta clicar no botão **"Escolher eventos"**. Desse modo, o pop-up **"Lançar Eventos"** será apresentado, nele selecione o **"Evento Titulares"** ou o **"Evento Dependentes"**. É importante ressaltar que no evento que não for selecionado deverá ser incluído o código **"0"** para que o botão **"Confirmar"** fique disponível.
 
 Logo após, confirme o lançamento do evento para os beneficiários.
 
-![Imagem 14: Logo após, confirme o lançamento do evento para os beneficiários.](https://ajuda.sankhya.com.br/hc/article_attachments/17714325676823)
+![Imagem 18: Logo após, confirme o lançamento do evento para os beneficiários.](https://ajuda.sankhya.com.br/hc/article_attachments/17714325676823)
 
 **Nota:** os benefícios não podem ser lançados com os mesmos eventos para um mesmo funcionário.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)
 
-| Imagem 15: (voltar ao topo) | Processar/Simular eventos |
+| Imagem 19: (voltar ao topo) | Processar/Simular eventos |
 | --- | --- |
 
 Após a determinação dos eventos deve-se calcular o benefício para que os valores do beneficiário e da empresa sejam preenchidos. Esta rotina é realizada por meio do botão Processar/Simular, em que, todos os beneficiários terão seus valores calculados, não só os que foram vinculados (beneficiários adicionados de maneira avulsa também terão o cálculo realizado). Para isso, retorne ao cálculo clicando no botão **"Configurações Gerais"**.
 
-![Imagem 16: Após a determinação dos eventos deve-se calcular o benefício para que os valores do beneficiário e da empresa sejam…](https://ajuda.sankhya.com.br/hc/article_attachments/17715261388695)
+![Imagem 20: Após a determinação dos eventos deve-se calcular o benefício para que os valores do beneficiário e da empresa sejam…](https://ajuda.sankhya.com.br/hc/article_attachments/17715261388695)
 
 Em seguida, clique no botão Processar/Simular e confirme no pop-up. Verifique se os valores foram recalculados.
 
-![Imagem 17: Em seguida, clique no botão Processar/Simular e confirme no pop-up. Verifique se os valores foram recalculados.](https://ajuda.sankhya.com.br/hc/article_attachments/17715426240535)
+![Imagem 21: Em seguida, clique no botão Processar/Simular e confirme no pop-up. Verifique se os valores foram recalculados.](https://ajuda.sankhya.com.br/hc/article_attachments/17715426240535)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)
 
-| ![Imagem 18: (voltar ao topo)](https://ajuda.sankhya.com.br/hc/article_attachments/42315085773079) | Lançar movimentos na folha |
+| ![Imagem 22: (voltar ao topo)](https://ajuda.sankhya.com.br/hc/article_attachments/42315085773079) | Lançar movimentos na folha |
 | --- | --- |
 
 Após o cálculo é preciso lançar movimentos na folha. Para realizar esta rotina, basta clicar no botão Lançar movimentos na folha, feito isso, os valores serão lançados da seguinte forma:
@@ -165,9 +165,12 @@ Se houver valores extras para o beneficiário, pode ocorrer duas situações:
 1. Se o valor extra e o código de evento estiverem preenchidos, esse valor extra será lançado com o código de evento preenchido na configuração do cálculo do evento, ou seja, um terceiro movimento.
 2. Se o valor extra estiver preenchido, porém, sem o evento, o valor extra do beneficiário será acumulado ao valor do beneficiário e será lançado com o código do evento preenchido no cadastro do benefício. Já se tiver valor extra para a empresa, ele sempre será acumulado ao valor empresa e lançado com o código do evento do cadastro do benefício.
 
+| **⚠️** **Atenção: não inclua os valores extras na fórmula do benefício**  Os valores extras da empresa e do beneficiário são **adicionais** ao valor calculado pela fórmula. O sistema já os soma automaticamente no fechamento do benefício, compondo o valor final.  Por isso, a fórmula cadastrada na tela **Benefícios+** não deve somar nem descontar esses valores. Se a fórmula também os considerar, eles serão contados duas vezes e o valor de fechamento ficará divergente do esperado.  📚 Para saber mais, consulte: [Benefícios+: cadastro de benefícios e fórmulas](https://ajuda.sankhya.com.br/hc/pt-br/articles/4570924321943#Boaspr%C3%A1ticasparacadastrodeF%C3%B3rmulasBenef%C3%ADcios+). |
+| --- |
+
 Ao clicar no botão Lançar movimentos na folha, será apresentado o pop-up com as opções de lançamento de movimento.
 
-![Imagem 19: Ao clicar no botão Lançar movimentos na folha , será apresentado o pop-up com as opções de lançamento de movimento.](https://ajuda.sankhya.com.br/hc/article_attachments/17715818780951)
+![Imagem 23: Ao clicar no botão Lançar movimentos na folha, será apresentado o pop-up com as opções de lançamento de movimento.](https://ajuda.sankhya.com.br/hc/article_attachments/17715818780951)
 
 Defina se será incrementada uma nova sequência para o desconto na folha ou se um movimento que já existe será atualizado. Em seguida, confirme.
 
@@ -175,12 +178,12 @@ Defina se será incrementada uma nova sequência para o desconto na folha ou se 
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)
 
-| Imagem 20: (voltar ao topo) | Exclusão de movimento na folha |
+| Imagem 24: (voltar ao topo) | Exclusão de movimento na folha |
 | --- | --- |
 
 Se houver a necessidade de refazer o processo, por algum erro após o lançamento do movimento, clique em **"Remover movimentos da folha"** e confirme no pop-up.
 
-![Imagem 21: Se houver a necessidade de refazer o processo, por algum erro após o lançamento do movimento, clique em "Remover…](https://ajuda.sankhya.com.br/hc/article_attachments/17716315044119)
+![Imagem 25: Se houver a necessidade de refazer o processo, por algum erro após o lançamento do movimento, clique em "Remover…](https://ajuda.sankhya.com.br/hc/article_attachments/17716315044119)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)
 
@@ -193,9 +196,9 @@ Ao efetuar a marcação **"Gerar lançamento único no Financeiro"**, a folha se
 
 Com a marcação **"Usar parceiro dos Funcionários"** ativada, a folha será integrada por parceiros cadastrados nos funcionários e empresas, e o histórico será o nome do benefício seguido pela referência e nome do funcionário.
 
-![Imagem 22: Com a marcação "Usar parceiro dos Funcionários" ativada, a folha será integrada por parceiros cadastrados nos…](https://ajuda.sankhya.com.br/hc/article_attachments/17717065076759)
+![Imagem 26: Com a marcação "Usar parceiro dos Funcionários" ativada, a folha será integrada por parceiros cadastrados nos…](https://ajuda.sankhya.com.br/hc/article_attachments/17717065076759)
 
-Por meio do botão **Desfazer integração financeira** é possível reverter o status de um cálculo concluído, ou seja, de um cálculo que já realizou a integração ao financeiro.
+Por meio do botão **![Imagem 27: Por meio do botão Desfazer integração financeira é possível reverter o status de um cálculo concluído, ou seja, de um…](https://ajuda.sankhya.com.br/hc/article_attachments/17717288678679) Desfazer integração financeira** é possível reverter o status de um cálculo concluído, ou seja, de um cálculo que já realizou a integração ao financeiro.
 
 | **⚠️** **Atenção**  O botão **Desfazer integração financeira** altera **somente o status do cálculo** na Central de Benefícios+. Os lançamentos já gerados na **Movimentação Financeira não são excluídos nem estornados automaticamente**. |
 | --- |
@@ -210,6 +213,6 @@ Após o estorno ou a exclusão do lançamento na **Movimentação Financeira**, 
 
 Nessa tela também é possível fazer a gestão dos benefícios de forma coletiva, para isso clique em Ativa Seleção. Selecione os benefícios e, em seguida, clique no botão desejado para executar a operação.
 
-[GIF animado: Imagem 23: Nessa tela também é possível fazer a gestão dos benefícios de forma coletiva, para isso clique em Ativa Seleção .…](https://ajuda.sankhya.com.br/hc/article_attachments/17687951406743)
+[GIF animado: Imagem 28: Nessa tela também é possível fazer a gestão dos benefícios de forma coletiva, para isso clique em Ativa Seleção.…](https://ajuda.sankhya.com.br/hc/article_attachments/17687951406743)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015-Central-de-Benef%C3%ADcios-lan%C3%A7amento-e-processamento#top)

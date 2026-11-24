@@ -3,7 +3,7 @@ id: "44012820767383"
 titulo: "[Tracking] - Foto evidência não aparecendo no sistema"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012820767383--Tracking-Foto-evid%C3%AAncia-n%C3%A3o-aparecendo-no-sistema"
 trilha: "Lincros > Tracking > Monitoramento - Tracking"
-atualizado_em: "2026-10-05T19:38:56Z"
+atualizado_em: "2026-11-11T16:03:47Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433229", "sync_hash_af3dbf9735ea"]
 ---
 
@@ -17,7 +17,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13433229", "sync_hash_af3dbf9735ea"]
 
 - Motorista ter anexado comprovante de recebimento da mercadoria por parte do cliente no ato da entrega;
 
-Caso perceba que na tela de monitoramento não está sendo possível ter acesso aos anexos enviados pelos motoristas, através da aba de recebimentos, conforme imagem abaixo, então deve-se entrar em contato com a equipe de Suporte da Lincros.
+Caso perceba que na tela de monitoramento não está sendo possível ter acesso aos anexos enviados pelos motoristas, através da aba de recebimentos, conforme imagem abaixo.
 
 Este processo é necessário pois teremos que abrir uma demanda interna para nossa equipe de infraestrutura (SRE) para que estejam realizando o ajuste da chave de acesso ao repositório de imagens.
 

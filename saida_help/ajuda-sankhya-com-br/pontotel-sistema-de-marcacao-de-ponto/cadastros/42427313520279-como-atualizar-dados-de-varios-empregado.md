@@ -3,7 +3,7 @@ id: "42427313520279"
 titulo: "Como atualizar dados de vários empregados com 'Alterações Múltiplas'"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427313520279-Como-atualizar-dados-de-v%C3%A1rios-empregados-com-Altera%C3%A7%C3%B5es-M%C3%BAltiplas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:32Z"
+atualizado_em: "2026-11-11T16:12:09Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edf0804ceb570e86009c", "sync_hash_ad2e2023f655"]
 ---
 
@@ -71,5 +71,3 @@ Para configurá-los:
 ---
 
 Realizar alterações em massa nos cadastros de empregados é uma forma prática e segura de manter os dados sempre atualizados, economizando tempo e reduzindo erros no dia a dia da gestão.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

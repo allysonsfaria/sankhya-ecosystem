@@ -3,7 +3,7 @@ id: "42426736700951"
 titulo: "Manual Regra Tributária em Lote"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42426736700951-Manual-Regra-Tribut%C3%A1ria-em-Lote"
 trilha: "ASIS: Auditoria e validação de erros fiscais > Base de conhecimento > Manuais Kolossus"
-atualizado_em: "2026-08-03T12:30:59Z"
+atualizado_em: "2026-11-11T16:13:51Z"
 rotulos: ["asis", "sync_hc", "asis_52941201599635", "sync_hash_2c72f3699dc7"]
 ---
 
@@ -76,7 +76,7 @@ Todos os tributos, para 27 Origens e 27 Destinos, subir até 1000 linhas. 
 
 AVISO: Inserido mais informações que no “Exemplo Ideal” o Excel não irá suportar e realizará um bloqueio automático. 
 
-Caso o seu arquivo fique com o status de “EXPORTANDO” por mais de 24horas, provavelmente o Excel não suportou a quantidade gerada e não gerará o relatório, entrar em contato com o suporte. 
+Caso o seu arquivo fique com o status de “EXPORTANDO” por mais de 24horas, provavelmente o Excel não suportou a quantidade gerada e não gerará o relatório.
 
 Caso trabalhe com grandes quantidades de itens, por gentileza, entre em contato com o comercial para melhor solução. 
 

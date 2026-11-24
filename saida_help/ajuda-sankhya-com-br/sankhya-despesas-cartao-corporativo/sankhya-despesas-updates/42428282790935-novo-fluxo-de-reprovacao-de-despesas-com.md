@@ -3,7 +3,7 @@ id: "42428282790935"
 titulo: "Novo fluxo de reprovação de despesas com solicitação de devolução"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428282790935-Novo-fluxo-de-reprova%C3%A7%C3%A3o-de-despesas-com-solicita%C3%A7%C3%A3o-de-devolu%C3%A7%C3%A3o"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Sankhya Despesas Updates > Sankhya Despesas Updates"
-atualizado_em: "2026-08-03T13:28:13Z"
+atualizado_em: "2026-11-11T16:09:12Z"
 rotulos: ["sync_hc", "espresso_despesas", "espresso_despesas_73000671923", "sync_hash_56da5f9abe53"]
 ---
 
@@ -32,5 +32,3 @@ Agora, quando uma despesa de cartão corporativo é reprovada, o aprovador pode 
 **Importante:** essa funcionalidade de reprovar e decidir sobre a devolução está disponível para todos os clientes. Já para fins de integração com Sankhya, é necessário atualizar os modelos de integração para que a devolução gere corretamente o lançamento no financeiro. Nesse caso, entre em contato com o nosso suporte para fazer essa atualização.
 
 ## Suporte e dúvidas
-
-Caso tenha dúvidas ou dificuldades, acesse em [Reprovação de despesas](https://sankhya.zendesk.com/hc/pt-br/articles/42428270758039) ou abra um chamado: suporte@espressoapp.com.br.

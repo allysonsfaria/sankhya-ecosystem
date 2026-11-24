@@ -3,15 +3,13 @@ id: "42427668454935"
 titulo: "Como verificar seus tickets em andamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427668454935-Como-verificar-seus-tickets-em-andamento"
 trilha: "PLOOMES: Automação de propostas  > Suporte"
-atualizado_em: "2026-08-10T18:06:25Z"
+atualizado_em: "2026-11-11T16:09:37Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_8519151", "sync_hash_dc70ec5ee3b4"]
 ---
 
 # Como verificar seus tickets em andamento
 
-Para acessar o módulo de **tickets**, clique no botão do chat de suporte no cabeçalho da página:
-
-![Imagem 1: Para acessar o módulo de tickets , clique no botão do chat de suporte no cabeçalho da página:](https://downloads.intercomcdn.com/i/o/862692721/8c344cd6b365b9f6dc61fe7c/image.png?expires=1786536000&signature=d56580190829e6edd6ac51bbd87ae77f28bebb520ecc08a5b92dac7e52ebf94d&req=fCYlEMB8moNeFb4V1XW4gQuudLW%2FwAUypwEhI%2FajhL%2BszLOSaDix0X6Aj87v%0Ag6VFqRELyWr61D3zKhjVt2CewQ%3D%3D%0A)
+![Imagem 1](https://downloads.intercomcdn.com/i/o/862692721/8c344cd6b365b9f6dc61fe7c/image.png?expires=1786536000&signature=d56580190829e6edd6ac51bbd87ae77f28bebb520ecc08a5b92dac7e52ebf94d&req=fCYlEMB8moNeFb4V1XW4gQuudLW%2FwAUypwEhI%2FajhL%2BszLOSaDix0X6Aj87v%0Ag6VFqRELyWr61D3zKhjVt2CewQ%3D%3D%0A)
 
 Um novo chat será aberto - saia da tela de chat clicando no botão para retorno:
 

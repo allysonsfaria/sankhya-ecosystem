@@ -3,7 +3,7 @@ id: "42427461336087"
 titulo: "Como filtrar produtos por disponibilidade?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427461336087-Como-filtrar-produtos-por-disponibilidade"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:04:03Z"
+atualizado_em: "2026-11-11T16:10:03Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452255", "sync_hash_070781959489"]
 ---
 
@@ -51,5 +51,3 @@ Assim, a aba exibirá apenas os produtos marcados como **Em estoque**.
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "42427470379159"
 titulo: "Integração com Movidesk"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427470379159-Integra%C3%A7%C3%A3o-com-Movidesk"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:02:42Z"
+atualizado_em: "2026-11-11T16:10:32Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5794875", "sync_hash_147a2c2189f8"]
 ---
 
@@ -21,9 +21,7 @@ Esta integração nativa possui dois principais casos de uso:
 
 - Alimentar o **histórico dos clientes** cadastrados no Ploomes com os **tickets** trabalhados no Movidesk (via **Registros de Interação**);
 
-- Abrir um novo **ticket** no Movidesk a partir de um **negócio / card** criado no Ploomes, com posterior atualização deste negócio / card quando o ticket é finalizado.
-
-  ![Imagem 1: Abrir um novo ticket no Movidesk a partir de um negócio / card criado no Ploomes, com posterior atualização deste…](https://downloads.intercomcdn.com/i/o/kg4ewnrl/1249260984/8c813ebbe32930fd0b9543d750b4/https3A2F2Fprod-files-secure.png?expires=1786536000&signature=d3d05d1a012ad7d34703b3f084743e8084f9496ca3757815b47bc5ec68ad4f62&req=dSIjH8t4nYhXXfMW3nq%2BgYdqW4cB9AZWkqhgHov%2B9Ned32M8nr7AyrW5yNyR%0AqtZqy7LWVKxSlmZRydlZeaYLu7Y%3D%0A)
+- ![Imagem 1: Alimentar o histórico dos clientes cadastrados no Ploomes com os tickets trabalhados no Movidesk (via Registros de…](https://downloads.intercomcdn.com/i/o/kg4ewnrl/1249260984/8c813ebbe32930fd0b9543d750b4/https3A2F2Fprod-files-secure.png?expires=1786536000&signature=d3d05d1a012ad7d34703b3f084743e8084f9496ca3757815b47bc5ec68ad4f62&req=dSIjH8t4nYhXXfMW3nq%2BgYdqW4cB9AZWkqhgHov%2B9Ned32M8nr7AyrW5yNyR%0AqtZqy7LWVKxSlmZRydlZeaYLu7Y%3D%0A)
 
 ---
 
@@ -206,7 +204,7 @@ Este mapeamento envia as informações do negócio da Ploomes para o ticket no M
 | Status | Opções pré-cadastradas não múltiplas | Nome do status do ticket. Para alterar esse campo deve ser também informada a justificativa. O status deve ser um existente e que esteja relacionado ao tipo do ticket. \*Caso não informado, será utilizado o status base Novo padrão. **Status**: Aguardando, Cancelado, Em atendimento, Fechado, Novo, Resolvido |
 | Base de Status | Texto Simples | Nome do status base do ticket (Somente leitura). |
 | Justificativa | Opções pré-cadastradas não múltiplas | Nome da justificativa do ticket. Deve ser informada uma justificativa existente que esteja relacionada ao status do ticket. O preenchimento desse campo é obrigatório quando o status do ticket o exigir. Para alterar esse campo deve ser também informado o status. **Justificativas**: Aprovação de orçamento, Equipe de desenvolvimento, Liberação de versão, Retorno do cliente |
-| Data de Criação | Data | Data de abertura do ticket. A data informada deve estar no formato UTC\*. \*Caso não for informada, será preenchida com a data atual. Somente leitura após a criação. |
+| Data de Criação | Data | A data informada deve estar no formato UTC\*. \*Caso não for informada, será preenchida com a data atual. Somente leitura após a criação. |
 | Conta de Email de Origem | Texto Simples | Conta de e-mail na qual o ticket foi recebido (Somente leitura). |
 | Serviço Completo | Opções pré cadastradas múltiplas | Lista com os nomes dos níveis do serviço selecionado no ticket (Somente leitura). |
 | Primeiro Nível do Serviço | Texto Simples | Nome do primeiro nível do serviço selecionado no ticket (Somente leitura). |

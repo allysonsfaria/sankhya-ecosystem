@@ -3,7 +3,7 @@ id: "42427586926615"
 titulo: "Atualizações de Julho de 2025"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427586926615-Atualiza%C3%A7%C3%B5es-de-Julho-de-2025"
 trilha: "PLOOMES: Automação de propostas  > Atualizações do Ploomes"
-atualizado_em: "2026-08-03T13:02:56Z"
+atualizado_em: "2026-11-11T16:09:43Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_11699004", "sync_hash_e62c579f5630"]
 ---
 
@@ -12,7 +12,7 @@ rotulos: ["sync_hc", "ploomes", "ploomes_11699004", "sync_hash_e62c579f5630"]
 ## [01/07/2025] [Correção]
 
 - Identificamos que o erro 500 ao trocar o responsável do cliente estava sendo causado por uma configuração incorreta nas triggers (gatilhos) do banco de dados. Fizemos um ajuste nos filtros dessas triggers, adicionando a verificação do ID da conta (accountId), o que garantiu que elas atuem apenas nos dados corretos. Com isso, o problema foi resolvido.
-- Foi corrigido um problema em que, ao ocorrer um erro relacionado ao envio de e-mails — mas que não era gerado diretamente pela automação em si —, o e-mail de notificação era enviado com a mensagem e o motivo em branco. Agora, nesses casos em que a automação não retorna um erro explícito, será exibida uma mensagem padrão informando que houve uma falha na autorização do e-mail do remetente. Caso o erro persista, o cliente será orientado a entrar em contato com o suporte.
+- Foi corrigido um problema em que, ao ocorrer um erro relacionado ao envio de e-mails — mas que não era gerado diretamente pela automação em si —, o e-mail de notificação era enviado com a mensagem e o motivo em branco. Agora, nesses casos em que a automação não retorna um erro explícito, será exibida uma mensagem padrão informando que houve uma falha na autorização do e-mail do remetente.
 - Na integração com o Docusign os documentos não estavam ficando salvos no cliente após a finalização das assinaturas. Identificamos que o problema ao realizar o download dos documentos foi causado por uma intermitência na API do DocuSign. Para mitigar esse tipo de situação, implementamos uma lógica de retry (tentativas automáticas de repetição) para realizar o download do documento, evitando que esse erro ocorra novamente.
 - Corrigimos um problema na integração com o RD Station que impedia o preenchimento do campo "Origem do cliente" ao importar leads para o Ploomes. Isso acontecia porque, em alguns casos, os dados retornavam nulos e não havia uma tratativa adequada para lidar com essa situação. Agora, a tratativa necessária foi aplicada garantindo que o campo seja preenchido corretamente.
 - Na integração com o Clicksign, identificamos que, em alguns casos, o documento assinado não estava sendo anexado automaticamente na aba Anexos do cliente, devido a uma falha ao tentar baixar o arquivo na Clicksign. Para evitar que isso volte a acontecer, implementamos mecanismos que repetem a tentativa de download automaticamente, como medida preventiva para garantir que o documento seja obtido com sucesso e anexado corretamente.

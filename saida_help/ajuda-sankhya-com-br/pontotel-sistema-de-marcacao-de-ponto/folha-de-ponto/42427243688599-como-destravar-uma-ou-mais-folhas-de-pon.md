@@ -3,7 +3,7 @@ id: "42427243688599"
 titulo: "Como destravar uma ou mais folhas de ponto travadas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427243688599-Como-destravar-uma-ou-mais-folhas-de-ponto-travadas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:21Z"
+atualizado_em: "2026-11-11T16:12:52Z"
 rotulos: ["sync_hc", "pontotel_6a3328f0684e006fbdf5dab7", "pontotel", "sync_hash_e3d5dd7b4cb4"]
 ---
 
@@ -37,5 +37,3 @@ O destravamento de folhas de ponto é um recurso essencial para casos em que aju
 ---
 
 O processo de destravamento foi desenvolvido para proporcionar flexibilidade e segurança à gestão de ponto, permitindo correções rápidas sem comprometer a rastreabilidade dos dados.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

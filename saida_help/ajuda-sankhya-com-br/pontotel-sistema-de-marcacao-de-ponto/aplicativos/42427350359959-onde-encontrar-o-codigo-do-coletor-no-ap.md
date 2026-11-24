@@ -3,13 +3,13 @@ id: "42427350359959"
 titulo: "Onde encontrar o código do coletor no aplicativo BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427350359959-Onde-encontrar-o-c%C3%B3digo-do-coletor-no-aplicativo-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:30Z"
+atualizado_em: "2026-11-11T16:11:40Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f320e456404a59a8075c", "sync_hash_ce12e8d7f862"]
 ---
 
 # Onde encontrar o código do coletor no aplicativo BatePonto
 
-Para fazer o gerenciamento de coletores, buscar dispositivos em relatórios ou abrir um chamado para um determinado dispositivo com nosso time de suporte, o código do coletor é uma informação essencial para identificar o coletor correto.
+Para fazer o gerenciamento de coletores, o código do coletor é uma informação essencial para identificar o coletor correto.
 
 ---
 
@@ -44,5 +44,3 @@ Para fazer o gerenciamento de coletores, buscar dispositivos em relatórios ou a
 ---
 
 Acompanhar e gerenciar o código do coletor garante a integridade do registro de ponto e facilita a administração dos dispositivos da empresa.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

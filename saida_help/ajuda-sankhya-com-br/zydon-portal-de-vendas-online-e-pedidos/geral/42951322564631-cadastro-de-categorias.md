@@ -3,7 +3,7 @@ id: "42951322564631"
 titulo: "Cadastro de Categorias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951322564631-Cadastro-de-Categorias"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:00:39Z"
+atualizado_em: "2026-11-11T16:08:30Z"
 rotulos: ["zydon", "sync_hc", "zydon_213269676399", "sync_hash_88980fc9002f"]
 ---
 
@@ -77,8 +77,6 @@ Essa funcionalidade é especialmente útil para lojas que operam com múltiplos 
 - Produtos associados à categoria excluída precisarão ser realocados para uma nova categoria.
 
 ---
-
-Se tiver dúvidas sobre a tela de gerenciamento de categorias ou qualquer outra funcionalidade do Zydon Admin, entre em contato com nossa equipe de suporte.
 
 ---
 

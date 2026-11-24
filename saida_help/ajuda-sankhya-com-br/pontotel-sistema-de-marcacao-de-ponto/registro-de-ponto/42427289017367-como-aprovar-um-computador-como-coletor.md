@@ -3,7 +3,7 @@ id: "42427289017367"
 titulo: "Como aprovar um computador como coletor para registrar o ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427289017367-Como-aprovar-um-computador-como-coletor-para-registrar-o-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:37Z"
+atualizado_em: "2026-11-11T16:12:33Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e1fdbc43848c3b225b", "sync_hash_d7671295520a"]
 ---
 
@@ -59,5 +59,3 @@ Se for necessário que a aprovação dos coletores seja feita manualmente, é im
 ---
 
 A aprovação do computador como coletor garante a autenticidade dos registros de ponto e a segurança das informações da sua empresa. É recomendado fazer esse procedimento antes de liberar o uso do equipamento para a equipe.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

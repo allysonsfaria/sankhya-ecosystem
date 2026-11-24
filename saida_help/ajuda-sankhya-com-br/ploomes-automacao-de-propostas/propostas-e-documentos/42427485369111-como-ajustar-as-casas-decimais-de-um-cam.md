@@ -3,7 +3,7 @@ id: "42427485369111"
 titulo: "Como ajustar as casas decimais de um campo de porcentagem?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427485369111-Como-ajustar-as-casas-decimais-de-um-campo-de-porcentagem"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:09Z"
+atualizado_em: "2026-11-11T16:10:21Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6027052", "sync_hash_dbc7a2db1766"]
 ---
 
@@ -44,5 +44,3 @@ Para aplicar a alteração também em **propostas já criadas**, acesse a propos
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

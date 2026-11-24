@@ -1,16 +1,163 @@
 {
  "status": "concluido",
- "inicio": "2026-10-22T22:09:26+00:00",
- "fim": "2026-10-22T22:13:39+00:00",
- "total_previsto": 275,
+ "inicio": "2026-11-24T20:26:32+00:00",
+ "fim": "2026-11-24T20:39:43+00:00",
+ "total_previsto": null,
  "contadores": {
   "novos": 0,
   "atualizados": 0,
-  "inalterados": 275,
+  "inalterados": 358,
   "removidos": 0,
-  "ignorados": 0,
-  "erros": 0
+  "ignorados": 1,
+  "erros": 28
  },
- "erros": [],
- "ignorados": []
+ "erros": [
+  {
+   "id": "https://developer.sankhya.com.br/cdn-cgi/l/email-protection",
+   "url": "https://developer.sankhya.com.br/cdn-cgi/l/email-protection",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/marketplace-beta",
+   "url": "https://developer.sankhya.com.br/docs/marketplace-beta",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/areadev.sankhya.com.br",
+   "url": "https://developer.sankhya.com.br/docs/areadev.sankhya.com.br",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/certified-associate-sankhya-developer-banco-de-dados",
+   "url": "https://developer.sankhya.com.br/docs/certified-associate-sankhya-developer-banco-de-dados",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/04_teste",
+   "url": "https://developer.sankhya.com.br/docs/04_teste",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/criação-de-um-add-on-utilizando-o-add-on-studio",
+   "url": "https://developer.sankhya.com.br/docs/criação-de-um-add-on-utilizando-o-add-on-studio",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/11_sdk_sankhya/12_auto_dd.md",
+   "url": "https://developer.sankhya.com.br/11_sdk_sankhya/12_auto_dd.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/11_sdk_sankhya/08_relational_mapping.md",
+   "url": "https://developer.sankhya.com.br/11_sdk_sankhya/08_relational_mapping.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/11_sdk_sankhya/16_merge_on_root.md",
+   "url": "https://developer.sankhya.com.br/11_sdk_sankhya/16_merge_on_root.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/dicionario-de-dados",
+   "url": "https://developer.sankhya.com.br/docs/dicionario-de-dados",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/50_mapstruct.md",
+   "url": "https://developer.sankhya.com.br/docs/50_mapstruct.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/06_dependency_injection.md",
+   "url": "https://developer.sankhya.com.br/docs/06_dependency_injection.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/03_service.md",
+   "url": "https://developer.sankhya.com.br/docs/03_service.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/01_core_concepts.md",
+   "url": "https://developer.sankhya.com.br/docs/01_core_concepts.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/05_bean_validation.md",
+   "url": "https://developer.sankhya.com.br/docs/05_bean_validation.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/07_transactional.md",
+   "url": "https://developer.sankhya.com.br/docs/07_transactional.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/16_merge_on_root.md",
+   "url": "https://developer.sankhya.com.br/docs/16_merge_on_root.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/08_relational_mapping.md",
+   "url": "https://developer.sankhya.com.br/docs/08_relational_mapping.md",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/prepara%C3%A7%C3%A3o-de-ambiente-para-desenvolver-add-on",
+   "url": "https://developer.sankhya.com.br/docs/prepara%C3%A7%C3%A3o-de-ambiente-para-desenvolver-add-on",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/mapeando-servi%C3%A7os",
+   "url": "https://developer.sankhya.com.br/docs/mapeando-servi%C3%A7os",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/sankhyautil-javadoc",
+   "url": "https://developer.sankhya.com.br/docs/sankhyautil-javadoc",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/reference/get_tabelapreco",
+   "url": "https://developer.sankhya.com.br/reference/get_tabelapreco",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/reference/post_pedidos",
+   "url": "https://developer.sankhya.com.br/reference/post_pedidos",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/reference/post_incaltitempedido",
+   "url": "https://developer.sankhya.com.br/reference/post_incaltitempedido",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/inclusão-de-parceiros",
+   "url": "https://developer.sankhya.com.br/docs/inclusão-de-parceiros",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/inclusão-de-pedidos",
+   "url": "https://developer.sankhya.com.br/docs/inclusão-de-pedidos",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/gerar-e-obter-pdf-do-danfe",
+   "url": "https://developer.sankhya.com.br/docs/gerar-e-obter-pdf-do-danfe",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+   "id": "https://developer.sankhya.com.br/docs/teste-publicacao-via-add-on-studio",
+   "url": "https://developer.sankhya.com.br/docs/teste-publicacao-via-add-on-studio",
+   "motivo": "<HTTPError 404: 'Not Found'>"
+  }
+ ],
+ "ignorados": [
+  {
+   "id": "https://developer.sankhya.com.br/docs/03_dynamicform.md",
+   "url": "https://developer.sankhya.com.br/docs/03_dynamicform.md",
+   "motivo": "não é HTML (text/markdown; charset=utf-8)"
+  }
+ ]
 }

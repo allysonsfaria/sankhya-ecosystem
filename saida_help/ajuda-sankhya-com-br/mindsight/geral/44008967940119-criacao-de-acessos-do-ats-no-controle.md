@@ -3,7 +3,7 @@ id: "44008967940119"
 titulo: "👥 Criação de Acessos do ATS no Controle"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008967940119--Cria%C3%A7%C3%A3o-de-Acessos-do-ATS-no-Controle"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:01:32Z"
+atualizado_em: "2026-11-11T16:08:05Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200944669306", "sync_hash_9a7ed0b4f2ce"]
 ---
 
@@ -59,6 +59,3 @@ Sim, o envio de e-mail automático será mantido.
 O usuário será criado apenas no Controle, sem acesso ao ATS.
 
 ### 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

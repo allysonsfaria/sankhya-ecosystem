@@ -3,7 +3,7 @@ id: "42427333839383"
 titulo: "Como registrar o ponto no site BatePonto (web)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427333839383-Como-registrar-o-ponto-no-site-BatePonto-web"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:20Z"
+atualizado_em: "2026-11-11T16:11:37Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f33c57ac77f5ce8e227c", "sync_hash_6b9d41f19d07"]
 ---
 
@@ -102,7 +102,7 @@ Esta é a modalidade mais avançada de segurança. Diferente do simples anexo de
 - O sistema valida sua identidade. Se o reconhecimento for aprovado, o ponto é registrado normalmente.
 - Caso a validação falhe, o registro pode ser bloqueado ou marcado com alerta, dependendo da configuração da empresa.
 
-> 🚨 Importante: As funcionalidades de captura de foto, voz e reconhecimento fac parte do módulo Redução de Riscos no Registro e oferece maior confiabilidade contra marcações indevidas. Caso queira conhecer o módulo ou agendar uma apresentação sem compromisso, entre em contato com nosso Time pelo link: <https://zcal.co/i/wsYUazPX>
+> 🚨 Importante: As funcionalidades de captura de foto, voz e reconhecimento fac parte do módulo Redução de Riscos no Registro e oferece maior confiabilidade contra marcações indevidas.
 
 ---
 
@@ -144,5 +144,3 @@ Para que todas as modalidades funcionem corretamente, é essencial habilitar as 
 - Não é possível registrar o ponto offline pelo site BatePonto, pois o acesso é feito via navegador e requer conexão com a internet. Para registros offline, utilize o [aplicativo BatePonto](https://sankhya.zendesk.com/hc/pt-br/articles/42427228489623).
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

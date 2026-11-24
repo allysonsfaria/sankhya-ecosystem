@@ -3,7 +3,7 @@ id: "42427486809495"
 titulo: "Como enviar um registro de interação por WhatsApp direto da página do cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427486809495-Como-enviar-um-registro-de-intera%C3%A7%C3%A3o-por-WhatsApp-direto-da-p%C3%A1gina-do-cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:41Z"
+atualizado_em: "2026-11-11T16:10:09Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452130", "sync_hash_39056e6fd9d9"]
 ---
 
@@ -36,5 +36,3 @@ Veja também:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

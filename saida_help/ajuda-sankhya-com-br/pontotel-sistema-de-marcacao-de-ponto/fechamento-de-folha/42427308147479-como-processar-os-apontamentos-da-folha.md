@@ -3,7 +3,7 @@ id: "42427308147479"
 titulo: "Como processar os apontamentos da folha no aplicativo Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427308147479-Como-processar-os-apontamentos-da-folha-no-aplicativo-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-07T16:17:46Z"
+atualizado_em: "2026-11-11T16:12:54Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_0115cf19e506", "pontotel_6a3328ee684e006fbdf5dab6"]
 ---
 
@@ -37,5 +37,3 @@ O processamento dos apontamentos é realizado automaticamente pelo sistema. No e
 ---
 
 Processar os apontamentos pelo app Pontotel Gestão é simples e garante que todas as informações estejam corretas antes do fechamento da folha de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

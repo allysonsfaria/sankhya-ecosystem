@@ -3,7 +3,7 @@ id: "42427349586967"
 titulo: "Como realizar uma baixa parcial no banco de horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427349586967-Como-realizar-uma-baixa-parcial-no-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:22Z"
+atualizado_em: "2026-11-11T16:11:47Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2fb2dd286c233ae06a7", "sync_hash_9821a98bead6"]
 ---
 
@@ -55,5 +55,3 @@ Se o objetivo for dar uma baixa total no saldo, encerrando o ciclo atual e inici
 ---
 
 A baixa parcial do saldo de banco de horas é uma ferramenta prática para ajustar o saldo do colaborador sem zerá-lo completamente ou iniciar um novo ciclo de banco de horas. Ao utilizar essa funcionalidade, é importante revisar as datas e os apontamentos para evitar qualquer inconsistência e garantir que os saldos sejam geridos corretamente.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

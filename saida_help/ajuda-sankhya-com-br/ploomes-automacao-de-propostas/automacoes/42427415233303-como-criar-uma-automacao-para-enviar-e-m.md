@@ -3,7 +3,7 @@ id: "42427415233303"
 titulo: "Como criar uma automação para enviar e-mail quando um negócio for ganho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427415233303-Como-criar-uma-automa%C3%A7%C3%A3o-para-enviar-e-mail-quando-um-neg%C3%B3cio-for-ganho"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:46Z"
+atualizado_em: "2026-11-11T16:11:07Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452249", "sync_hash_c0896de665b7"]
 ---
 
@@ -44,7 +44,6 @@ Enviar automaticamente um e-mail quando um negócio é ganho é essencial para g
 - Em **Selecione um campo**, clique em:
 
   - **Criação rápida**
-  - Crie um novo campo chamado **Url do Negócio** do tipo **texto simples** que será responsável por armazenar o link do Negócio.
   - Em **Tipo de preenchimento** troca para **Fórmula** e clique em **Adicionar**.
   - Na tela que será aberta copie e cole a fórmula que será disponibilizada abaixo.
   - Apague o campo **[Negócio.Id]** e insira novamente pelo botão **Campos** para que a variável seja adicionada e a fórmula funcione corretamente.
@@ -77,5 +76,3 @@ return "<a href='<https://app10.ploomes.com/deal/>" + [Negócio.Id] + "'>URL do 
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

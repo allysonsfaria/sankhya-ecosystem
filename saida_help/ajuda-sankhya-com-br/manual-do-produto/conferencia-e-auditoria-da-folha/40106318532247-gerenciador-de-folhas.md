@@ -3,14 +3,14 @@ id: "40106318532247"
 titulo: "Gerenciador de Folhas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Conferência e Auditoria da Folha"
-atualizado_em: "2026-10-20T12:57:50Z"
+atualizado_em: "2026-11-05T14:55:57Z"
 rotulos: ["Relatórios", "Contabilidade", "Financeiro", "eSocial", "Folha de Pagamento", "FPPASTAPADRAO", "Gerenciador de Folhas", "Cálculos", "Pessoal+", "FPRELMEDIAS"]
 ---
 
 # Gerenciador de Folhas
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
 **ID da Tela:** br.com.sankhya.rh.GerenciadorFolha
 
 ---
@@ -20,7 +20,7 @@ rotulos: ["Relatórios", "Contabilidade", "Financeiro", "eSocial", "Folha de Pag
 [Descrição e Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#h_01KQD6DN655TH9862JASM599HD)
 [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#h_01KQD6DN6REXJMHVGW1YZCW0FJ)
 [Conhecendo a tela](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#h_01KQD6DN6ZMDT6J61KA0R5V8C5)
-[Jornada de gerenciamento da folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#tipos-de-folha)
+[Jornada de gerenciamento da folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#jornada-de-gerenciamento-da-folha)
 [Pontos de Atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#h_01KQD6DN87B4BS90Z3G0EZHSN8)
 [Dicas de Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#h_01KQD6DN8CDXP5000HYZ9NW71E)
 [Perguntas Frequentes (FAQ)](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247-Gerenciador-de-Folhas#h_01KQD6DN8H82Q7488P4GAHX2PJ)
@@ -304,19 +304,20 @@ Ao clicar em **Ativa Seleção**, surgem os seguintes botões:
 2. Clique em **Download/Envio de Holerites e Relatórios de Médias**.
 3. Selecione o documento para baixar ou enviar:
 
-   - holerite;
-   - relatório de médias de cálculo;
-   - provisão de 13º salário;
-   - provisão de férias.
+- holerite;
+- relatório de médias de cálculo;
+- provisão de 13º salário;
+- provisão de férias.
 
-   Cada documento pode ser baixado ou enviado separadamente.
+Cada documento pode ser baixado ou enviado separadamente.
+
 4. Se escolher **Baixar**, um arquivo zip será gerado; se **Enviar por e-mail**, o relatório será enviado ao colaborador.
 
-   | ℹ️ **Nota**  Erros no envio ou a ausência de e-mail cadastrado serão apresentados em um pop-up. |
-   | --- |
+| ℹ️ **Nota**  Erros no envio ou a ausência de e-mail cadastrado serão apresentados em um pop-up. |
+| --- |
 
-   | 💡 **Dica**  Para personalizar os relatórios:  1. Acesse o **Painel de Configurações** (Pessoal+ > Configurações). 2. Clique em **Download de Relatório Padrão** e baixe o relatório. 3. Edite o arquivo. 4. Adicione o arquivo na tela **Relatórios Formatados** (Configurações > Avançado). 5. Informe o código do relatório personalizado no campo **Inteiro** do parâmetro **Código Relatório de médias e provisões - FPRELMEDIAS**. |
-   | --- |
+| 💡 **Dica**  Para personalizar os relatórios:   1. Acesse o **Painel de Configurações** (Pessoal+ > Configurações). 2. Clique em **Download de Relatório Padrão** e baixe o relatório. 3. Edite o arquivo. 4. Adicione o arquivo na tela **Relatórios Formatados** (Configurações > Avançado). 5. Informe o código do relatório personalizado no campo **Inteiro** do parâmetro **Código Relatório de médias e provisões - FPRELMEDIAS**. |
+| --- |
 
 🔹**Confirma exclusão:** permite excluir cálculos em lote, incluindo rescisões e avisos prévios cadastrados. Dessa forma, não é necessário excluir individualmente cada aviso prévio.
 
@@ -329,8 +330,8 @@ Para excluir cálculos em lote:
 3. Clique em **Confirma exclusão**.
 4. Leia o alerta apresentado e confirme a exclusão.
 
-   | **⚠️** **Atenção**  A exclusão do cálculo é definitiva. Para recuperar os dados excluídos, será necessário realizar um novo cálculo.  Para excluir apenas uma folha de um colaborador, desative a chave de seleção e clique em **Excluir** no próprio card do colaborador. |
-   | --- |
+| **⚠️** **Atenção**  A exclusão do cálculo é definitiva. Para recuperar os dados excluídos, será necessário realizar um novo cálculo.  Para excluir apenas uma folha de um colaborador, desative a chave de seleção e clique em **Excluir** no próprio card do colaborador. |
+| --- |
 
 🔹**Integração Financeira:** ao clicar, informe dados no pop-up para integrar e confirme a integração.
 
@@ -382,6 +383,8 @@ Quando forem identificadas inconsistências, consulte as abas **Advertências** 
 4. Depois de tratar a situação, clique em **Arquivar**, quando essa opção estiver disponível.
 
 [GIF animado: Imagem 13: Depois de tratar a situação, clique em Arquivar , quando essa opção estiver disponível.](https://ajuda.sankhya.com.br/hc/article_attachments/40184030387223)
+
+Nas folhas de **rescisão**, a aba **Avisos** também mostra o aviso **"Funcionário(a) em período de estabilidade na data de demissão."** para cada colaborador que estava em estabilidade na data de demissão, com o motivo e a data final de cada estabilidade. O aviso é apenas informativo, não impede o fechamento da folha e fica disponível para consulta enquanto a folha existir. Consulte [Como conferir o aviso de estabilidade no cálculo da rescisão](https://ajuda.sankhya.com.br/hc/pt-br/articles/44734791196311).
 
 | ℹ️ **Nota**  **Aviso relacionado ao evento S-1010 (Tabela de Rubricas)**  Quando houver eventos calculados que compõem o eSocial, mas ainda não tenham sido enviados no evento **S-1010**, o sistema pode apresentar a mensagem:  **"Existem eventos calculados na folha que devem ser enviados no evento S-1010 antes do envio do evento S-1200/S-2299."**  Clique no link apresentado no aviso para consultar os eventos que ainda não possuem envio do S-1010.  Os eventos devem ser enviados antes dos eventos periódicos correspondentes (S-1200 e S-2299). |
 | --- |
@@ -518,6 +521,12 @@ Se existirem competências posteriores fechadas, a reabertura deve ocorrer:
 
 Não é possível reabrir uma competência mais antiga enquanto houver competências posteriores que permaneçam fechadas.
 
+**Movimentos fixos na reabertura e no fechamento**
+
+A reabertura não lança novos movimentos nem altera os movimentos fixos já lançados. Ao fechar a competência novamente, o movimento fixo só é copiado para a referência seguinte se ainda não estiver lançado nela e se não tiver sido excluído nela. Por isso, um movimento fixo excluído em uma referência posterior não volta a ser lançado quando uma competência anterior é reaberta e fechada.
+
+Para conhecer a regra completa, consulte o item **Movimento fixo: fechamento, exclusão e reabertura da competência** do artigo [Lançamento de movimento por funcionário](https://ajuda.sankhya.com.br/hc/pt-br/articles/38268572935319#h_movimento_fixo).
+
 **Antes da reabertura**
 
 Se a competência já tiver sido integrada à Contabilidade ou ao Financeiro, verifique as integrações realizadas e desfaça-as quando necessário.
@@ -548,6 +557,7 @@ Após realizar os ajustes:
 - Quando o parâmetro **FPBLOQPORTALRH** estiver habilitado, os holerites não ficam automaticamente disponíveis no Portal RH após o cálculo.
 - O fechamento da competência bloqueia alterações até que seja realizada a reabertura.
 - A reabertura deve respeitar a ordem cronológica, da competência mais recente para a mais antiga.
+- A reabertura não lança novos movimentos nem altera os movimentos fixos já lançados. A cópia dos movimentos fixos para a referência seguinte acontece no fechamento.
 - Antes de reabrir uma competência que já tenha sido integrada, avalie a necessidade de desfazer as integrações.
 - Algumas ações, como integrações, fechamento, reabertura e liberações, dependem das permissões configuradas para o usuário.
 

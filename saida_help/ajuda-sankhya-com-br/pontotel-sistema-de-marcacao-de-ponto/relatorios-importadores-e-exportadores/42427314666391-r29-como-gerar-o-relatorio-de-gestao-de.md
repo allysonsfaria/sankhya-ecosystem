@@ -3,7 +3,7 @@ id: "42427314666391"
 titulo: "R29 - Como gerar o relatório de gestão de banco de horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427314666391-R29-Como-gerar-o-relat%C3%B3rio-de-gest%C3%A3o-de-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:30Z"
+atualizado_em: "2026-11-11T16:12:09Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edeef89c8797c7b3c6db", "sync_hash_f091194f9046"]
 ---
 
@@ -65,5 +65,3 @@ O Relatório R29 é a ferramenta ideal para acompanhar a "saúde" do banco de ho
 ---
 
 O relatório R29 é uma solução prática para quem busca acompanhar de perto o banco de horas da equipe. Utilize este relatório periodicamente para garantir um controle eficiente e atualizado dos saldos, evitando surpresas e facilitando a gestão de jornada e compensações.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

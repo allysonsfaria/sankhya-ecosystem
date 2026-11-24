@@ -3,7 +3,7 @@ id: "42427316408215"
 titulo: "Como criar um usuário para registro de ponto coletivo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427316408215-Como-criar-um-usu%C3%A1rio-para-registro-de-ponto-coletivo"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:26Z"
+atualizado_em: "2026-11-11T16:11:56Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee275f7c2decea42f2db", "sync_hash_515d1bb49bf9"]
 ---
 
@@ -53,5 +53,3 @@ Neste artigo, você aprenderá como criar esse usuário.
 ---
 
 Configurar corretamente o usuário para o registro de ponto coletivo é essencial para garantir um fluxo eficiente e organizado no controle de jornada. Ao seguir as instruções deste artigo, você assegura que os colaboradores possam registrar seus pontos de forma prática e centralizada, enquanto mantém a gestão alinhada às necessidades da sua empresa. Para mais dúvidas ou suporte, nossa equipe está pronta para ajudar!
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

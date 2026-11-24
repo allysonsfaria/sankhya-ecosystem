@@ -3,7 +3,7 @@ id: "44011504086423"
 titulo: "Como ativar/desativar lançamentos de estoque ou contas de uma integração Bling dentro do Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011504086423-Como-ativar-desativar-lan%C3%A7amentos-de-estoque-ou-contas-de-uma-integra%C3%A7%C3%A3o-Bling-dentro-do-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:04:17Z"
+atualizado_em: "2026-11-11T16:04:23Z"
 rotulos: ["sync_hc", "magis5", "magis5_204056235307", "sync_hash_aa81520cbc74"]
 ---
 
@@ -36,5 +36,3 @@ Aqui você poderá ativar ou desativar os controles de lançamento desejados. As
 Tendo feito as alterações desejadas, não se esqueça de clicar em **"Salvar"** para guardar a nova configuração.
 
 ![Imagem 4: Não é possível lançar somente contas! Tendo feito as alterações desejadas, não se esqueça de clicar em "Salvar" para…](https://ajuda.sankhya.com.br/hc/article_attachments/44011504533271)
-
-**Caso encontre quaisquer problemas, não hesite em [entrar em contato com nosso suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)**

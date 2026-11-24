@@ -3,7 +3,7 @@ id: "42427458094359"
 titulo: "Como ativar a Autenticação Multifator somente para o meu usuário?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427458094359-Como-ativar-a-Autentica%C3%A7%C3%A3o-Multifator-somente-para-o-meu-usu%C3%A1rio"
 trilha: "PLOOMES: Automação de propostas  > Acesso e autenticação"
-atualizado_em: "2026-08-10T18:03:21Z"
+atualizado_em: "2026-11-11T16:10:16Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5597177", "sync_hash_25633e13ac3c"]
 ---
 
@@ -26,5 +26,3 @@ A Autenticação Multifator adiciona uma camada extra de segurança ao seu acess
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "42427315605783"
 titulo: "Como registrar um afastamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427315605783-Como-registrar-um-afastamento"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:29Z"
+atualizado_em: "2026-11-11T16:12:03Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee0bd3f25b16dae90061", "sync_hash_c11f4a0472c6"]
 ---
 
@@ -40,5 +40,3 @@ Registrar afastamentos de colaboradores na Pontotel é fundamental para manter a
 ---
 
 Lançar afastamentos de forma adequada garante segurança tanto para a empresa quanto para o colaborador, mantendo o controle da jornada sempre atualizado.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

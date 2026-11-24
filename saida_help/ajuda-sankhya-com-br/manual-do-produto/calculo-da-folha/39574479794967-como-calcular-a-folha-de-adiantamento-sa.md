@@ -3,7 +3,7 @@ id: "39574479794967"
 titulo: "Como calcular a folha de adiantamento salarial"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39574479794967-Como-calcular-a-folha-de-adiantamento-salarial"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Cálculo da Folha"
-atualizado_em: "2026-10-02T15:34:51Z"
+atualizado_em: "2026-10-30T12:26:22Z"
 rotulos: ["eSocial", "ID: br.com.sankhya.rh.CalculoIndFolha", "Folha de Pagamento", "Gerenciador de Folhas", "Configuração Funcionários", "Pessoal+", "Cálculo da Folha de Adiantamento Salarial", "Adiantamento Salarial"]
 ---
 
@@ -78,11 +78,12 @@ Acesso às telas:
 2. Localize o(s) colaborador(es).
 3. Na aba **Contrato**, preencha o campo **% Adiantamento**.
 
-   Exemplo: 40%
+Exemplo: 40%
 
-   ![Imagem 1: Exemplo: 40%](https://ajuda.sankhya.com.br/hc/article_attachments/39745010956183)
+![Imagem 1: Exemplo: 40%](https://ajuda.sankhya.com.br/hc/article_attachments/39745010956183)
 
-   💡 A fórmula do evento padrão Sankhya utiliza esse campo para calcular automaticamente.
+💡 A fórmula do evento padrão Sankhya utiliza esse campo para calcular automaticamente.
+
 4. Após salvar, o sistema passará a considerar mensalmente esse colaborador na folha de adiantamento.
 
 **Configuração de valor no movimento do colaborador**
@@ -92,12 +93,13 @@ Acesso às telas:
 3. Localize o colaborador e selecione o card correspondente.
 4. Na aba **Lançamento**, indique:
 
-   - Tipo de Movimento = Fixo;
-   - Código do Evento de Adiantamento;
-   - Valor.
+- Tipo de Movimento = Fixo;
+- Código do Evento de Adiantamento;
+- Valor.
+
 5. Clique em **Finalizar Adição** para salvar e depois, em **Lançar Movimentos**.
 
-   ![Imagem 2: Clique em Finalizar Adição para salvar e depois, em Lançar Movimentos .](https://ajuda.sankhya.com.br/hc/article_attachments/39745694470167)
+![Imagem 2: Clique em Finalizar Adição para salvar e depois, em Lançar Movimentos .](https://ajuda.sankhya.com.br/hc/article_attachments/39745694470167)
 
 **Antes de calcular:**
 
@@ -106,80 +108,93 @@ Acesso às telas:
 
 ### 3. Jornada de Uso
 
-**(1)** A tela de **Cálculos**(Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:
+![Imagem 3: A tela de Cálculos (Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:](https://ajuda.sankhya.com.br/hc/article_attachments/39574479787415) A tela de **Cálculos** (Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:
 
 1. Pela barra de pesquisa do Sankhya Om;
 
-![Imagem 3: Pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/40299265242647)
+![Imagem 4: Pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/40299265242647)
 
 2. Pelo **Gerenciador de DP** (Pessoal+ > Rotinas Folha), clicando sobre o menu **Cálculos**.
 
-![Imagem 4: Pelo Gerenciador de DP (Pessoal+ > Rotinas Folha), clicando sobre o menu Cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/40299293193495)
+![Imagem 5: Pelo Gerenciador de DP (Pessoal+ > Rotinas Folha), clicando sobre o menu Cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/40299293193495)
 
-**(2)**  O cálculo de folha adiantamento pode ser realizado de duas formas:
+![Imagem 6: O cálculo de folha adiantamento pode ser realizado de duas formas:](https://ajuda.sankhya.com.br/hc/article_attachments/39574479788311)  O cálculo de folha adiantamento pode ser realizado de duas formas:
 
 - [coletiva](https://ajuda.sankhya.com.br/hc/pt-br/articles/39574479794967-Como-calcular-a-folha-de-adiantamento-salarial#h_01KR1E0V7JMDKCZPQ1K74YHP00);
 - [individual](https://ajuda.sankhya.com.br/hc/pt-br/articles/39574479794967-Como-calcular-a-folha-de-adiantamento-salarial#h_01KMN9T6V9VMMTP3H52XTBVM5Y).
 
 Clique sobre a opção desejada.
 
-![Imagem 5: Clique sobre a opção desejada.](https://ajuda.sankhya.com.br/hc/article_attachments/40299265243671)
+![Imagem 7: Clique sobre a opção desejada.](https://ajuda.sankhya.com.br/hc/article_attachments/40299265243671)
 
 #### 🔹Realizar o cálculo coletivo
 
 1. Para calcular todos os colaboradores de uma vez:
 2. Clique em **Coletivo**.
 3. Selecione **Adiantamento** e preencha as etapas abaixo:
-   1. Etapa 1 – **Informações Gerais**
-      1. Informe a **Referência** (mês/ano) e a **Data de Pagamento**.
-      2. Ao marcar a opção **Apenas folhas não calculadas**, serão apresentadas nas próximas etapas somente os colaboradores que não tiveram folhas de pagamento calculadas na referência selecionada.
-   2. Etapa 2 – **Empresas**
-      1. Selecione a(s) **empresa**(s).
-   3. Etapa 3 –**Departamentos**
-      1. Selecione os **departamentos** (opcional).
-   4. Etapa 4 – **Funcionários**
-      1. Defina os **colaboradores**.
-
-         Nesta etapa é possível realizar filtros de seleção para agilizar a escolha dos colaboradores.
-   5. Etapa 5 – **Calcular**
-      1. Clique em **Calcular**.
-4. Acesse a tela [**Gerenciador de Folhas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247) (Pessoal+ > Rotinas Folha) para realizar:
-   1. as devidas conferências;
-   2. confirmação da folha;
-   3. emissão dos recibos de pagamento;
-   4. integrações contábil e financeira;
-   5. liberação da folha para o eSocial.
+4. Etapa 1 – **Informações Gerais**
+   1. Informe a **Referência** (mês/ano) e a **Data de Pagamento**.
+   2. Ao marcar a opção **Apenas folhas não calculadas**, serão apresentadas nas próximas etapas somente os colaboradores que não tiveram folhas de pagamento calculadas na referência selecionada.
+5. Etapa 2 – **Empresas**
+   1. Selecione a(s) **empresa**(s).
+6. Etapa 3 – **Departamentos**
+   1. Selecione os **departamentos** (opcional).
+7. Etapa 4 – **Funcionários**
+   1. Defina os **colaboradores**.
+   Nesta etapa é possível realizar filtros de seleção para agilizar a escolha dos colaboradores.
+8. Etapa 5 – **Calcular**
+   1. Clique em **Calcular**.
+9. Acesse a tela [**Gerenciador de Folhas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247) (Pessoal+ > Rotinas Folha) para realizar:
+10. as devidas conferências;
+11. confirmação da folha;
+12. emissão dos recibos de pagamento;
+13. integrações contábil e financeira;
+14. liberação da folha para o eSocial.
 
 #### 🔹Realizar o cálculo individual
 
 1. Selecione os cards **Individual** e **Adiantamento** respectivamente.
 2. Preencha as etapas:
+3. Etapa 1 – **Informações Gerais**
 
-   1. Etapa 1 – **Informações Gerais**
+```
+- Referência;
 
-      - Referência;
-      - Data de Pagamento;
-      - Empresa;
-      - Funcionário.
+- Data de Pagamento;
 
-      Clique em **Próximo**.
-   2. Etapa 2 – **Calcular**
+- Empresa;
 
-      1. Escolha o modo:
+- Funcionário.
 
-         - **Calcular com log**
-         - **Calcular sem log**
-         - **Calcular com log de incorporações**
+Clique em **Próximo**.
+```
 
-         💡 **Recomendação:** utilize **Calcular com log** para auditoria e conferência.
+2. Etapa 2 – **Calcular**
 
-         O log apresenta:
+```
+1. Escolha o modo:
 
-         - fórmulas principais;
-         - fórmulas auxiliares;
-         - variáveis utilizadas;
-         - funções executadas;
-         - eventos acionados.
+  - **Calcular com log**
+
+  - **Calcular sem log**
+
+  - **Calcular com log de incorporações**
+
+  💡 **Recomendação:** utilize **Calcular com log** para auditoria e conferência.
+
+  O log apresenta:
+
+  - fórmulas principais;
+
+  - fórmulas auxiliares;
+
+  - variáveis utilizadas;
+
+  - funções executadas;
+
+  - eventos acionados.
+```
+
 3. Clique em **Calcular**.
 4. Após o cálculo, realize a [conferência da folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/39318926935191) revisando:
 
@@ -196,15 +211,16 @@ Clique sobre a opção desejada.
 
 5. Após a confirmação, clique em **Documentos** para emitir ou enviar o **holerite de adiantamento**.
 
-   O sistema apresentará o recibo para:
+O sistema apresentará o recibo para:
 
 - impressão;
 - envio por e-mail;
 - conferência interna.
 
 6. Acesse a tela [**Gerenciador de Folhas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247) (Pessoal+ > Rotinas Folha) para realizar:
-   - integrações contábil e financeira;
-   - liberação da folha para o eSocial.
+
+- integrações contábil e financeira;
+- liberação da folha para o eSocial.
 
 ### 4. Pontos de Atenção
 

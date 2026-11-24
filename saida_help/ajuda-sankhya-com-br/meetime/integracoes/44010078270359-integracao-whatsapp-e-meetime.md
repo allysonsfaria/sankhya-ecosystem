@@ -3,7 +3,7 @@ id: "44010078270359"
 titulo: "Integração WhatsApp e Meetime"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010078270359-Integra%C3%A7%C3%A3o-WhatsApp-e-Meetime"
 trilha: "Meetime > Integrações"
-atualizado_em: "2026-10-05T18:29:17Z"
+atualizado_em: "2026-11-11T16:07:45Z"
 rotulos: ["sync_hc", "meetime", "meetime_332", "sync_hash_e9fd349ee94c"]
 ---
 
@@ -91,7 +91,7 @@ Não. Atualmente, não há limitação quanto à quantidade de usuários que pod
 
 ### É possível saber quantos usuários estão integrados mesmo quando compartilham 1 número?
 
-Sim! Caso você precise dessa informação, basta entrar em contato com o nosso Time de Suporte — eles podem ajudar com isso.
+Sim!
 
 ### Como fica o processo de execução de atividades de WhatsApp?
 

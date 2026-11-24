@@ -3,7 +3,7 @@ id: "42427294355351"
 titulo: "R27- Como gerar o relatório de absenteísmo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427294355351-R27-Como-gerar-o-relat%C3%B3rio-de-absente%C3%ADsmo"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:04Z"
+atualizado_em: "2026-11-11T16:12:23Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_705f41d3822a", "pontotel_6a3329ed48abe8c04826beb6"]
 ---
 
@@ -66,5 +66,3 @@ Além das informações individuais por colaborador, o relatório também permit
 ## Conclusão
 
 O **Relatório R27 – Absenteísmo** é uma ferramenta essencial para monitorar ausências, diferenciar motivos voluntários e involuntários e identificar impactos no desempenho da equipe. Com ele, o RH pode tomar decisões mais estratégicas, implementar ações de engajamento e reduzir os índices de absenteísmo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

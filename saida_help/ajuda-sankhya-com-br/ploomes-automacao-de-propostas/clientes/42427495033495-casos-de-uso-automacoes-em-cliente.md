@@ -3,7 +3,7 @@ id: "42427495033495"
 titulo: "Casos de uso - Automações em Cliente"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427495033495-Casos-de-uso-Automa%C3%A7%C3%B5es-em-Cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:04:23Z"
+atualizado_em: "2026-11-11T16:09:55Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7959903", "sync_hash_27fc01605fc6"]
 ---
 
@@ -14,5 +14,3 @@ rotulos: ["sync_hc", "ploomes", "ploomes_7959903", "sync_hash_27fc01605fc6"]
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

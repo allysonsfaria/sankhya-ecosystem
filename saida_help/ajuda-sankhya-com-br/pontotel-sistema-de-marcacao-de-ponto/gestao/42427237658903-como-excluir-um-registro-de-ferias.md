@@ -3,7 +3,7 @@ id: "42427237658903"
 titulo: "Como excluir um registro de férias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427237658903-Como-excluir-um-registro-de-f%C3%A9rias"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-24T12:37:52Z"
+atualizado_em: "2026-11-11T16:13:17Z"
 rotulos: ["sync_hc", "pontotel_6a3328d9a3e16a3e97699872", "pontotel", "sync_hash_09e7ef1db7bd"]
 ---
 
@@ -28,5 +28,3 @@ Remover férias cadastradas é um processo simples e pode ser feito caso tenha l
 ---
 
 Remover férias que já não se aplicam garante que os registros no sistema estejam sempre atualizados e alinhados às necessidades da gestão. Se precisar de ajuda adicional, consulte nossos tutoriais relacionados.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

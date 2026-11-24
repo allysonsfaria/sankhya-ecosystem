@@ -3,7 +3,7 @@ id: "42427332970391"
 titulo: "Como conferir o banco de horas no aplicativo Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427332970391-Como-conferir-o-banco-de-horas-no-aplicativo-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-07T16:17:33Z"
+atualizado_em: "2026-11-11T16:11:44Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f30c54b0cc8d441d7ac3", "sync_hash_1ae6c38945d3"]
 ---
 
@@ -56,4 +56,4 @@ Veja como é simples realizar essa consulta pelo app.
 
 O app Pontotel Gestão oferece uma visão clara e rápida do banco de horas, tanto individualmente na folha quanto de forma consolidada por local de trabalho. Isso facilita o controle, a gestão de compensações e a tomada de decisão.
 
-Se tiver dúvidas sobre os saldos ou precisar de auxílio para interpretar as informações, fale com nosso suporte pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Nossa equipe está pronta para ajudar!
+Nossa equipe está pronta para ajudar!

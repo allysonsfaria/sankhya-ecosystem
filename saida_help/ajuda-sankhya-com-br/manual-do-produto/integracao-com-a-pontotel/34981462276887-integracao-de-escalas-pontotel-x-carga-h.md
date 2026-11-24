@@ -3,7 +3,7 @@ id: "34981462276887"
 titulo: "Integração de Escalas Pontotel x Carga Horária Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34981462276887-Integra%C3%A7%C3%A3o-de-Escalas-Pontotel-x-Carga-Hor%C3%A1ria-Sankhya"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:21Z"
+atualizado_em: "2026-10-30T12:26:02Z"
 rotulos: ["Integração", "Carga Horária", "ID: br.com.sankhya.cadastro.funcionarios", "eSocial", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "ID: br.com.sankhya.rh.CargaHoraria", "Pessoas+", "Escalas"]
 ---
 
@@ -36,7 +36,7 @@ rotulos: ["Integração", "Carga Horária", "ID: br.com.sankhya.cadastro.funcion
 
 ### 1. Descrição da Funcionalidade
 
-A **integração entre Pontotel e Sankhya permite sincronizar automaticamente escalas de trabalho e cargas horárias dos colaboradores**, eliminando o cadastro manual em ambas as plataformas. 
+A **integração entre Pontotel e Sankhya permite sincronizar automaticamente escalas de trabalho e cargas horárias dos colaboradores**, eliminando o cadastro manual em ambas as plataformas.
 
 Ao criar ou atualizar uma escala na Pontotel, ela é integrada e refletida como carga horária no Sankhya Om, facilitando a gestão e garantindo que os dados estejam sempre alinhados para folha de pagamento e obrigações legais (eSocial).
 
@@ -74,9 +74,10 @@ As associações são sincronizadas e refletidas na Pontotel.
 
 **4.4.** Campos integrados: escala (Pontotel) → carga horária (Sankhya)
 
-| **Campo Pontotel** | **Campo Sankhya** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela alimentada no Sankhya: TFPCGH | | |
+| **Campo Pontotel** | **Campo Sankhya** | **Descrição** |
+| Tabela alimentada no Sankhya: TFPCGH |  |  |
 | Código | CODCARGAHOR | É o campo que faz a relação entre as escalas existentes na Pontotel e as cargas horárias existentes na Sankhya. Não deve ser alterado nem na Sankhya, nem na Pontotel para não perder a referência. |
 | Nome da escala | DESCRCARGAHOR | Descrição a ser enviada para o esocial. |
 | Tipo de escala | TPJORNADA | Opções:   2 - Jornada 12 x 36 (12 horas de trabalho seguidas de 36 horas ininterruptas de descanso)   3 - Jornada com horário diário fixo e folga variável    4 - Jornada com horário diário fixo e folga fixa (no domingo)   5 - Jornada com horário diário fixo e folga fixa (exceto no domingo)   6 - Jornada com hr/diário fixo e folga fixa (outro dia da semana), c/ folga adicional periódica no domingo;   7 - Turno ininterrupto de revezamento;   9 - Demais tipos de jornada. |
@@ -98,11 +99,11 @@ As associações são sincronizadas e refletidas na Pontotel.
 
 ### 7. Casos de Uso
 
-✅ **Exemplo Real:** 
+✅ **Exemplo Real:**
 
 Cadastro de uma nova escala "6x1 com pausa de 1 hora" na Pontotel, integrada automaticamente como carga horária no Sankhya Om.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Cadastro de escala na Pontotel sem preencher o tipo de escala, impedindo a integração com o Sankhya Om.
 

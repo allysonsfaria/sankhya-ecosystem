@@ -3,7 +3,7 @@ id: "42427302170263"
 titulo: "Mudanças no menu de navegação do Site Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427302170263-Mudan%C3%A7as-no-menu-de-navega%C3%A7%C3%A3o-do-Site-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-03T12:54:22Z"
+atualizado_em: "2026-11-11T16:11:37Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_17387bb4348d", "pontotel_6a33f3319ea3dba2edbee8a1"]
 ---
 
@@ -105,7 +105,6 @@ Se você está acostumado com o menu anterior, vai ver que eles são bem parecid
 
 1. **Não estou encontrando uma funcionalidade que eu usava antes. O que fazer?**
    Use o **campo de busca** no topo do menu. Digite o nome da funcionalidade e o sistema vai te mostrar onde ela está.
-   Se ainda assim não encontrar, entre em contato com nosso suporte.
 2. **Posso voltar para o menu antigo?**
    Não. O novo menu substitui o anterior para todos os usuários. Mas se você tiver dificuldade em encontrar algo específico, nosso time está à disposição para te ajudar.
 3. **As minhas permissões de acesso mudaram?**
@@ -113,10 +112,8 @@ Se você está acostumado com o menu anterior, vai ver que eles são bem parecid
 4. **O novo menu funciona no aplicativo também?**
    Não. Essa mudança é exclusiva do **Site Gestão** (versão web). Os aplicativos mantém sua estrutura própria.
 5. **Por que algumas ferramentas não aparecem no menu?**
-   Determinadas funcionalidades são disponibilizadas apenas em módulos específicos. Se você não encontrar algum recurso, é possível que o módulo correspondente não esteja contratado em sua conta. Para verificar quais módulos estão ativos no seu ambiente, entre em contato com nosso time de atendimento.
+   Determinadas funcionalidades são disponibilizadas apenas em módulos específicos. Se você não encontrar algum recurso, é possível que o módulo correspondente não esteja contratado em sua conta.
 
 ---
 
 ## Ficou com dúvida?
-
-Se você tiver alguma dificuldade para se adaptar ao novo menu ou não conseguir encontrar alguma funcionalidade, entre em contato com nosso suporte: 📲 [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700)

@@ -3,7 +3,7 @@ id: "44010242870935"
 titulo: "Atualização da integração Magazine Luiza para OpenAPI"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010242870935-Atualiza%C3%A7%C3%A3o-da-integra%C3%A7%C3%A3o-Magazine-Luiza-para-OpenAPI"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:33:55Z"
+atualizado_em: "2026-11-11T16:07:15Z"
 rotulos: ["sync_hc", "magis5", "magis5_205402446929", "sync_hash_3efeda5c46d8"]
 ---
 
@@ -40,7 +40,7 @@ O sistema irá redirecioná-lo para sua conta do Magalu. Selecione a conta que p
 ![Imagem 11: O sistema irá redirecioná-lo para sua conta do Magalu. Selecione a conta que precisa ser atualizada no Magis HUB ao…](https://ajuda.sankhya.com.br/hc/article_attachments/44010277159063)
 ![Imagem 12: O sistema irá redirecioná-lo para sua conta do Magalu. Selecione a conta que precisa ser atualizada no Magis HUB ao…](https://ajuda.sankhya.com.br/hc/article_attachments/44010277287319)
 
-**Se sua conta possuir mais de uma "Pessoa Jurídica"**, por favor, contate o nosso [suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br). Isso é essencial para assegurar que a atualização  seja aplicada na conta correta.
+Isso é essencial para assegurar que a atualização  seja aplicada na conta correta.
 
 Após clicar na conta jurídica correta, você será redirecionado novamente para o Magis5 HUB na tela de **"Marketplaces".**
 

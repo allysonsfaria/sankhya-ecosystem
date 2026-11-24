@@ -3,7 +3,7 @@ id: "42427423992471"
 titulo: "Integração Ploomes e D4Sign"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427423992471-Integra%C3%A7%C3%A3o-Ploomes-e-D4Sign"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:00:11Z"
+atualizado_em: "2026-11-11T16:11:16Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_11636656", "sync_hash_51a7bd27a080"]
 ---
 
@@ -207,7 +207,6 @@ Finalize adicionando o contato do signatário e clicando em “Adicionar”.
 
 Para utilizá-los no processo de assinatura, é necessário:
 
-- Entrar em contato diretamente com a equipe da D4Sign
 - Solicitar a contratação dos pacotes específicos de envio de token por SMS e/ou WhatsApp
 
 ![Imagem 14: Solicitar a contratação dos pacotes específicos de envio de token por SMS e/ou WhatsApp](https://downloads.intercomcdn.com/i/o/kg4ewnrl/1581407936/f2d9c95ac8734f4bb883797709e0/image+%2817%29.png?expires=1786536000&signature=65d5729e4607bc0e28bf5dc2439166c66d6baed85ce290a9a67ed7be2059c29d&req=dSUvF81%2BmohcX%2FMW3nq%2BgaHUO7TTXkLRSBtU4j19MmCfqUDmgcK2pLbTTrja%0AAiWKbKo%2BZqf63wsV3Nv6sajmVRo%3D%0A)
@@ -399,5 +398,3 @@ Alguns recursos oferecidos pela D4Sign não estão disponíveis nessa versão da
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "44010331946263"
 titulo: "Como integrar o Temu no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010331946263-Como-integrar-o-Temu-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:35:04Z"
+atualizado_em: "2026-11-11T16:07:08Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_8d1fa4ba0fbf", "magis5_204055206964"]
 ---
 
@@ -109,9 +109,9 @@ Caso sua loja **não faça a emissão de nota fiscal**, é necessário seleciona
    **8º** - Mostrar itens dos pedidos na declaração de conteúdo/Nota Fiscal 
    **9º** - Imprimir nota fiscal
 
-**Observação:** as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir. Leia atentamente o próximo tópico e, em caso de dúvidas, entre em contato com o suporte da Magis5.
+**Observação:** as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir.
 
-![Imagem 11: Observação: as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir. Leia atentamente…](https://ajuda.sankhya.com.br/hc/article_attachments/44010333336087)
+![Imagem 11: Observação: as opções desmarcadas na imagem possuem detalhes importantes que são explicados a seguir.](https://ajuda.sankhya.com.br/hc/article_attachments/44010333336087)
 
 **Observações sobre as flags:**
 
@@ -157,7 +157,7 @@ Caso **não utilize** nossa ferramenta de precificação, os campos disponíveis
 
 ### Como fazer o preenchimento da aba "Depósitos"
 
-**Observação:** se para o marketplace que esta integrando você deseja efetuar a **configuração de baixa de estoque dos pedidos fulfillment dentro do ERP**, é necessário **acionar o time de Suporte da Magis5 para efetuar a configuração.**
+**Observação:** se para o marketplace que esta integrando você deseja efetuar a **configuração de baixa de estoque dos pedidos fulfillment dentro do ERP**.
 
 Caso **NÃO** tenha necessidade, os campos **"Código do depósito fulfillment"**, **"Código da sua loja ERP no fulfillment"** e "**Código do vendedor no fulfillment"** devem ficar vazios.
 
@@ -205,7 +205,7 @@ Os campos disponíveis nessa aba devem ficar vazios.
 
 ### Como fazer o preenchimento da aba "Logística"
 
-Se for utilizar alguma integração logística como: Correios, Intelipost ou Mandaê para a emissão de etiquetas de envio da loja que esta integrando, em primeiro momento deve deixar os campos "Integração Logística Correios" e "Dados da Transportadora" definidos como "Selecione" e após concluir a integração do marketplace, acione nosso time de suporte para lhe apoiar na configuração dessa aba.
+Se for utilizar alguma integração logística como: Correios, Intelipost ou Mandaê para a emissão de etiquetas de envio da loja que esta integrando, em primeiro momento deve deixar os campos "Integração Logística Correios" e "Dados da Transportadora" definidos como "Selecione" e após concluir a integração do marketplace.
 
 ### Como fazer o preenchimento da aba "Envio"
 

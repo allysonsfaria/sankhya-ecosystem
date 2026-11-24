@@ -3,13 +3,13 @@ id: "31005639163543"
 titulo: "Erro 1898 - Matrícula do Trabalhador no Empregador Anterior inválida - Em caso de funcionário transferido"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/31005639163543-Erro-1898-Matr%C3%ADcula-do-Trabalhador-no-Empregador-Anterior-inv%C3%A1lida-Em-caso-de-funcion%C3%A1rio-transferido"
 trilha: "Solução de Problemas > Pessoal+"
-atualizado_em: "2026-07-29T13:19:12Z"
+atualizado_em: "2026-11-24T14:16:32Z"
 rotulos: ["Folha", "eSocial", "Configuração Funcionários", "Central do eSocial", "Cadastro", "Erro 1898", "Matrícula do Trabalhador no Empregador Anterior inválida", "Em caso de funcionário transferido", "Erro", "Artigo atualizado KCS", "Sankhya RH - KCS"]
 ---
 
 # Erro 1898 - Matrícula do Trabalhador no Empregador Anterior inválida - Em caso de funcionário transferido
 
-**"Mensagem"**: [1898] Matrícula do trabalhador no empregador anterior inválida. Ação sugerida: deve existir um contrato (S-2190 ou S-2200) no RET do empregador anterior com matrícula do trabalhador idêntica.
+Erro 1898:  Matrícula do trabalhador no empregador anterior inválida. Ação sugerida: deve existir um contrato (S-2190 ou S-2200) no RET do empregador anterior com matrícula do trabalhador idêntica.
 
 Nota: Caso o erro 911 também seja apresentado, verifique se a data informada é anterior ao início da obrigatoriedade do empregador ao eSocial.
 
@@ -46,12 +46,20 @@ Acesse o cadastro do funcionário na tela **"Configuração Funcionários"** (Pe
 
 **Situação 3: Configuração do campo "Cadastro Inicial do Vínculo"**
 
-O campo **"Cadastro Inicial do Vínculo"** (na tela de **Configuração Funcionários"** (Pessoal+ » Cadastros » Configuração Funcionários) ou aba **"Admissão"**) deve ser marcado caso o ingresso do trabalhador seja anterior à obrigatoriedade do eSocial. Se o funcionário foi admitido após essa data, o campo deve estar desmarcado. Verifique o status atual e ajuste conforme a regra da data de obrigatoriedade da empresa.
+O campo **"Cadastro Inicial do Vínculo"** (na tela **"Configuração Funcionários"** (Pessoal+ » Cadastros » Configuração Funcionários) ou aba **"Admissão"**) deve ser marcado caso o ingresso do trabalhador seja anterior à obrigatoriedade do eSocial. Se o funcionário foi admitido após essa data, o campo deve estar desmarcado. Verifique o status atual e ajuste conforme a regra da data de obrigatoriedade da empresa.
 
- ![Imagem 5: O campo "Cadastro Inicial do Vínculo" (na tela de Configuração Funcionários" (Pessoal+ » Cadastros » Configuração…](https://ajuda.sankhya.com.br/hc/article_attachments/40922978803863)
+![Imagem 5: O campo "Cadastro Inicial do Vínculo" (na tela "Configuração Funcionários" (Pessoal+ » Cadastros » Configuração…](https://ajuda.sankhya.com.br/hc/article_attachments/40922978803863)
+
+Em caso de **funcionário transferido de outra empresa**, com o campo **"Cadastro Inicial do Vínculo"** marcado, o **"S-2200"** é gerado **sem a matrícula no empregador anterior**. Isso provoca os erros **911** (data/período inválido) e **1898** e, como consequência, a rejeição dos eventos **"S-1200"** (erro 312). Para corrigir:
+
+**(1)** **Desmarque** a opção **"Cadastro Inicial do Vínculo"** no cadastro do funcionário transferido.
+
+**(2)** **Gere novamente** o evento **"S-2200"** com os dados da transferência (**CNPJ** e **matrícula** no empregador anterior) e envie-o ao eSocial.
+
+**(3)** Após o **"S-2200"** ser recepcionado, **reenvie os eventos "S-1200"** que estavam pendentes.
 
 ### CAUSA
 
 - Preenchimento simultâneo de **"Matrícula"** e **"Matrícula Alternativa"**.
 - Divergência entre a matrícula informada no sistema e a registrada no eSocial da empresa anterior.
-- Configuração incorreta do campo **"Cadastro Inicial do Vínculo"** em relação à data de obrigatoriedade.
+- Configuração incorreta do campo **"Cadastro Inicial do Vínculo"** em relação à data de obrigatoriedade. Em funcionário transferido, com o campo marcado, o **"S-2200"** é enviado sem a matrícula no empregador anterior, o que gera os erros 911 e 1898.

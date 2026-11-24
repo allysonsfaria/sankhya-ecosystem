@@ -3,7 +3,7 @@ id: "44010260709783"
 titulo: "Como excluir/descadastrar contatos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010260709783-Como-excluir-descadastrar-contatos"
 trilha: "Flowbiz > Listas de Contatos"
-atualizado_em: "2026-10-05T18:34:05Z"
+atualizado_em: "2026-11-11T16:07:12Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_70", "sync_hash_c7cfd7cb99b9"]
 ---
 
@@ -55,5 +55,3 @@ Na tela que abrir, clique em **Adicionar contato suprimido**:
 Pronto, agora basta escrever o e-mail desejado e clicar em **adicionar**:
 
 ![Imagem 6: Pronto, agora basta escrever o e-mail desejado e clicar em adicionar :](https://ajuda.sankhya.com.br/hc/article_attachments/44010268299799)
-
-Se restarem dúvidas, fale com o suporte pelo chat da ferramenta.

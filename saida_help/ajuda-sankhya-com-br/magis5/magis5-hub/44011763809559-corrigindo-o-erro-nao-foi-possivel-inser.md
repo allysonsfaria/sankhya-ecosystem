@@ -3,7 +3,7 @@ id: "44011763809559"
 titulo: "Corrigindo o Erro: \"Não foi possível inserir o produto\" no Magis5 Hub ao Publicar no Magazine Luiza"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011763809559-Corrigindo-o-Erro-N%C3%A3o-foi-poss%C3%ADvel-inserir-o-produto-no-Magis5-Hub-ao-Publicar-no-Magazine-Luiza"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:10:42Z"
+atualizado_em: "2026-11-11T16:04:09Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048483623", "sync_hash_d9f681cb75a2"]
 ---
 
@@ -42,7 +42,7 @@ Ao editar o produto para fazer as correções necessárias, verifique se os segu
 
 ### Entre em contato com o suporte (se necessário)
 
-Caso o erro persista mesmo após correção do produto, é recomendado entrar em contato com o suporte da Magis5 para obter assistência adicional na resolução do problema. Nossos especialistas poderão analisar o erro específico em mais detalhes e fornecer orientações específicas para o seu caso. [Clique aqui para acessar nosso guia de como abrir um chamado de suporte por chat.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)
+Nossos especialistas poderão analisar o erro específico em mais detalhes e fornecer orientações específicas para o seu caso.
 
 Lembre-se sempre de manter suas informações atualizadas e verificar a integridade dos dados ao cadastrar novos produtos em qualquer plataforma de venda. A correta inserção do GTIN e de outras informações importantes é fundamental para o bom funcionamento do processo de vendas e logística.
 

@@ -3,7 +3,7 @@ id: "42427422977303"
 titulo: "Por que os e-mails que recebo estão indo para o Arquivo?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427422977303-Por-que-os-e-mails-que-recebo-est%C3%A3o-indo-para-o-Arquivo"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-03T12:59:38Z"
+atualizado_em: "2026-11-11T16:10:29Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452329", "sync_hash_b0fb0fd97588"]
 ---
 
@@ -30,5 +30,3 @@ A mensagem vai para **Arquivo** quando:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

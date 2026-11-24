@@ -3,7 +3,7 @@ id: "42427241652119"
 titulo: "Hierarquia das Regras de Cálculo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427241652119-Hierarquia-das-Regras-de-C%C3%A1lculo"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:51:50Z"
+atualizado_em: "2026-11-11T16:13:11Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328dede1116dd76412528", "sync_hash_19f418956031"]
 ---
 
@@ -73,5 +73,3 @@ Nesse dia, o sistema ignorará a "Regra Padrão" e aplicará a regra do **Feriad
 - Mantenha sua gestão **simples**: caso sua operação não exija exceções complexas, utilize a regra de cálculo apenas no cadastro do **empregado**. Isso traz mais clareza para o seu dia a dia e garante que o cálculo da jornada seja sempre consistente e fácil de conferir.
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

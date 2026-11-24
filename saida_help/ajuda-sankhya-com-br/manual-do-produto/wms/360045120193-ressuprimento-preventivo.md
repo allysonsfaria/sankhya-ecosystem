@@ -3,7 +3,7 @@ id: "360045120193"
 titulo: "Ressuprimento Preventivo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360045120193-Ressuprimento-Preventivo"
 trilha: "Manual do Produto > Suprimentos e Estoque > WMS"
-atualizado_em: "2026-10-19T20:58:21Z"
+atualizado_em: "2026-11-16T13:55:10Z"
 rotulos: ["Produtos", "AJUDA DO SKW", "manual", "Configuração", "WMS", "Preventivo", "Qtd. Sug (UN.PK)", "Ressuprimento", "br.com.sankhya.ressuprimentopreventivo", "Ressuprimento Preventivo manual", "Tarefas", "Estoque", "Preferências", "Ressuprimento Preventivo no WMS"]
 ---
 
@@ -37,7 +37,7 @@ A marcação **"Apresentar também pickings sem estoque para ressuprimento"** qu
 
 #### Seção Preferências para Geração de Tarefas
 
-O campo \*\*"Priorização de endereços de origem"\*\*possui duas possibilidades de definição, a saber:
+O campo **"Priorização de endereços de origem"** possui duas possibilidades de definição, a saber:
 
 - Aqueles com mais estoque;
 - Aqueles com menos estoque.
@@ -46,7 +46,7 @@ O campo \*\*"Priorização de endereços de origem"\*\*possui duas possibilidade
 
 Quando a empresa tem um critério configurado no [Cadastro Ordenação do Ressuprimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/44367972382743) e o parâmetro `HABNOVORESSUP` está ligado, esse critério substitui o campo **Priorização de endereços de origem**. Com `HABNOVORESSUP` desligado, vale o que estiver neste campo.
 
-No campo \*\*"Considerar como estoque na origem"\*\*temos duas possibilidades de definição:
+No campo **"Considerar como estoque na origem"** temos duas possibilidades de definição:
 
 - **Qtd. atual no endereço:** Mostra a quantidade nos pulmões de acordo com a quantidade no estoque menos as saídas pendentes no mesmo, ou seja, o estoque real.
 - **Qtd. futura (Estoque + Ent. Pendentes):** Exibe a quantidade de estoque nos pulmões de acordo com o estoque futuro.

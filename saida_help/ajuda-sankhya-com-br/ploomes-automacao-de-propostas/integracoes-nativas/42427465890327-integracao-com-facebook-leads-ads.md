@@ -3,7 +3,7 @@ id: "42427465890327"
 titulo: "Integração com Facebook Leads Ads"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427465890327-Integra%C3%A7%C3%A3o-com-Facebook-Leads-Ads"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:39Z"
+atualizado_em: "2026-11-11T16:10:45Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452431", "sync_hash_d447351a03f9"]
 ---
 
@@ -233,5 +233,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com)

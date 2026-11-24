@@ -3,7 +3,7 @@ id: "39764327648023"
 titulo: "Como calcular o DSR de horistas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39764327648023-Como-calcular-o-DSR-de-horistas"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Adicionais, Horas e Médias da Folha"
-atualizado_em: "2026-10-02T15:37:27Z"
+atualizado_em: "2026-10-28T14:25:51Z"
 rotulos: ["Configuração", "Cálculo", "ID: br.com.sankhya.rh.CalculoIndFolha", "Folha de Pagamento", "Pessoal+", "DSR", "DRS horista", "Tipo de Remuneração", "Cálculo DSR", "Horista"]
 ---
 
@@ -62,6 +62,10 @@ Antes de validar o cálculo, confira:
   - **Salário hora variável**, ou
   - **Salário Horas – Fixo**.
 - Fórmula padrão sem personalizações.
+- Campo **Dia de apuração do ponto** configurado na tela **Empresas** (Pessoal+ > Cadastros).
+
+  Esse campo define o período considerado no cálculo das horas extras e do DSR. Por exemplo, com o dia de apuração 21, o sistema considera o período de 22 do mês anterior a 21 do mês atual, e não do dia 1 ao último dia do mês.
+- **Feriados** do período cadastrados corretamente na tela **Feriados** (Pessoal+ > Cadastros), sem feriados duplicados ou que não se aplicam ao local de trabalho do colaborador.
 
 ### 3. Jornada de Uso
 
@@ -133,13 +137,19 @@ será necessária **personalização de eventos e fórmulas**.
 
 Essa atividade deve ser conduzida por **consultoria especializada**, que poderá inclusive reaproveitar regras já definidas no sistema de ponto para compor a lógica do evento.
 
+**⚠️**Os feriados do período de apuração são considerados dias não úteis no cálculo do DSR. Por isso, um feriado cadastrado em duplicidade altera o resultado.
+
+Quando um feriado é marcado como **Recorrente**, o sistema o mantém automaticamente nos anos seguintes. Não cadastre novamente esse mesmo feriado para o ano seguinte. Antes de calcular a folha, revise na tela **Feriados** se não há registros repetidos para a mesma data.
+
 ### 5. Dicas de Usabilidade
 
 💡 Sempre que houver dúvida sobre "DSR não calculado", valide primeiro:
 
 - se houve lançamento do movimento `SALARIO HORA VARIAVEL`;
 - se o cenário utilizado é salário fixo;
-- se a memória do cálculo (LOG) contém a variável `&DIASTRA`.
+- se a memória do cálculo (LOG) contém a variável `&DIASTRA`;
+- se o **Dia de apuração do ponto** da empresa corresponde ao período que a empresa quer considerar;
+- se há feriados duplicados ou cadastrados indevidamente no período de apuração.
 
 Na maioria dos casos, o chamado ocorre porque espera-se visualizar o DSR separado, mas a empresa utiliza salário hora fixo.
 
@@ -157,3 +167,6 @@ Esse tipo de ajuste deve ser conduzido por um **consultor especializado**.
 - [Cálculo da Folha Mensal](https://ajuda.sankhya.com.br/hc/pt-br/articles/39311261533335)
 - [Lançamento de Atrasos para Desconto de DSR](https://ajuda.sankhya.com.br/hc/pt-br/articles/19672626516119)
 - [Cadastro de Carga Horária](https://ajuda.sankhya.com.br/hc/pt-br/articles/38911679393175)
+- [Como corrigir valores incorretos no cálculo do DSR](https://ajuda.sankhya.com.br/hc/pt-br/articles/39257088183575)
+- [Por que o valor do DSR está incorreto na rescisão](https://ajuda.sankhya.com.br/hc/pt-br/articles/39311697185559)
+- [Como cadastrar Feriados](https://ajuda.sankhya.com.br/hc/pt-br/articles/14046499261719)

@@ -3,7 +3,7 @@ id: "42427446371735"
 titulo: "Por que não aparece nenhum calendário na integração com Outlook?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427446371735-Por-que-n%C3%A3o-aparece-nenhum-calend%C3%A1rio-na-integra%C3%A7%C3%A3o-com-Outlook"
 trilha: "PLOOMES: Automação de propostas  > Tarefas e registros de interação"
-atualizado_em: "2026-08-10T18:04:04Z"
+atualizado_em: "2026-11-11T16:10:02Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452230", "sync_hash_1a4f969b9cbb"]
 ---
 
@@ -43,5 +43,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

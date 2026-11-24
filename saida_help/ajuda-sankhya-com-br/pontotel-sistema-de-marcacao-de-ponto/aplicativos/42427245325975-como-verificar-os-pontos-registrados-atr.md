@@ -3,7 +3,7 @@ id: "42427245325975"
 titulo: "Como verificar os pontos registrados através do Aplicativo BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427245325975-Como-verificar-os-pontos-registrados-atrav%C3%A9s-do-Aplicativo-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T12:52:46Z"
+atualizado_em: "2026-11-11T16:12:35Z"
 rotulos: ["sync_hc", "pontotel_6a3329dfe255d6f1912007e1", "pontotel", "sync_hash_17e264816741"]
 ---
 
@@ -35,5 +35,3 @@ Veja como é simples acessar:
 ---
 
 Com o App BatePonto, você tem a transparência e a segurança jurídica na palma da mão, podendo acessar e consultar seus registros de ponto sempre que precisar.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

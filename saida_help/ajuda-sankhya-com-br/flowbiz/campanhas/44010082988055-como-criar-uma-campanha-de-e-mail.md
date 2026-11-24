@@ -3,7 +3,7 @@ id: "44010082988055"
 titulo: "Como criar uma campanha de e-mail"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010082988055-Como-criar-uma-campanha-de-e-mail"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:30:15Z"
+atualizado_em: "2026-11-11T16:07:40Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_7", "sync_hash_8a2c41b7325e"]
 ---
 
@@ -124,4 +124,4 @@ Aqui está um exemplo de como você poderá verificar as métricas:
 
 💡 **Pronto!** Sua campanha está configurada.
 
-Se precisar de ajuda, é só entrar em contato com nossa equipe de suporte — estamos aqui para ajudar! 😊
+😊

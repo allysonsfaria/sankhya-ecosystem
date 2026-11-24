@@ -3,7 +3,7 @@ id: "44010799504919"
 titulo: "Como solicitar a integração com o Facebook"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010799504919-Como-solicitar-a-integra%C3%A7%C3%A3o-com-o-Facebook"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:46:40Z"
+atualizado_em: "2026-11-11T16:05:52Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_121", "sync_hash_bc3ac00e9439"]
 ---
 
@@ -60,8 +60,8 @@ No menu de configurações, clique em **"Adicionar Novo"** para iniciar o proc
 
 ## Importante
 
-Após a configuração, confirme se a conta do Facebook está associada à página de destino. Caso encontre dificuldades ou o processo não funcione como esperado, entre em contato com nosso suporte pelo chat da plataforma.
+Após a configuração, confirme se a conta do Facebook está associada à página de destino.
 
 - A Flowbiz **não** armazena senha do seu Facebook.
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para ajudar você pelo Chat. Entre em contato!
+Entre em contato!

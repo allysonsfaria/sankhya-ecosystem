@@ -3,7 +3,7 @@ id: "42951435052183"
 titulo: "Listagem de Produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951435052183-Listagem-de-Produtos"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:02:47Z"
+atualizado_em: "2026-11-11T16:08:26Z"
 rotulos: ["zydon", "sync_hc", "zydon_219274779233", "sync_hash_4e23715ee81d"]
 ---
 
@@ -115,8 +115,6 @@ Configuração no Admin:
 ![Imagem 7: Visualização no portal:](https://ajuda.sankhya.com.br/hc/article_attachments/42951423229463)
 
 ---
-
-Para obter mais informações sobre configurações de visualização dos produtos ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

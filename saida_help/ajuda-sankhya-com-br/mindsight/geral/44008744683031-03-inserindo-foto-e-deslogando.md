@@ -3,7 +3,7 @@ id: "44008744683031"
 titulo: "03. Inserindo Foto e Deslogando"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008744683031-03-Inserindo-Foto-e-Deslogando"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:54:24Z"
+atualizado_em: "2026-11-11T16:08:24Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_02587dc8e155", "mindsight_200940754527"]
 ---
 
@@ -42,4 +42,4 @@ Lembre-se de clicar em "**Salvar**" para concluir os ajustes e refletir no siste
 
 Realizando essas ações, você será redirecionado a pagina inicial de login.
 
-Se tiver dúvidas ou precisar de ajuda durante esse processo, **[entre em contato com o time de suporte](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**. Estamos aqui para ajudar! 💜
+Estamos aqui para ajudar! 💜

@@ -2,15 +2,16 @@
 id: "5840766689559"
 titulo: "Boleto rápido API"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/5840766689559-Boleto-r%C3%A1pido-API"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-10-09T19:16:48Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-30T16:47:24Z"
 rotulos: ["Configuração", "Contas", "Boleto", "Financeiro", "COMPDEVACERTO", "Boleto Rápido API", "PERCMULTA", "Boleto Híbrido", "Banco do Brasil", "Boleto Simples", "Banco Itaú", "TAXADIAATRASO", "Banco Santander", "API", "Registro baixa alteração e retorno automático de boletos", "Emitir boletos via API", "Credenciamento configurações específicas por banco", "APIBDEBUG", "FILABOLETA", "Banco Sicoob", "Banco Sicredi", "Sankhya Fintech"]
 ---
 
 # Boleto rápido API
 
-| ```  Módulo: Financeiro > Consultas              Versão disponível: A partir da 4.20 ``` |
+|  |
 | --- |
+| `Módulo: Financeiro > Consultas Versão disponível: A partir da 4.20` |
 
 ---
 
@@ -26,8 +27,9 @@ O **Boleto rápido API** é uma solução do **Sankhya Fintech** que visa aument
 
 Atualmente, os bancos e modalidades ativas para o **Boleto rápido** são:
 
-| **Banco** | **Modalidade** | **Versão** |
+|  |  |  |
 | --- | --- | --- |
+| **Banco** | **Modalidade** | **Versão** |
 | Banco do Brasil | Simples | 4.20 |
 | Banco do Brasil | Híbrido | 4.22 |
 | Banco Itaú | Simples | 4.23 |
@@ -45,8 +47,9 @@ Atualmente, os bancos e modalidades ativas para o **Boleto rápido** são:
 
 ![Imagem 1: Para entender como ocorre a cobrança do serviço Boleto rápido , acesse o artigo Detalhes de cobrança de serviço do…](https://ajuda.sankhya.com.br/hc/article_attachments/21042558210583) Para entender como ocorre a **cobrança do serviço Boleto rápido**, acesse o artigo [Detalhes de cobrança de serviço do boleto rápido](https://ajuda.sankhya.com.br/hc/pt-br/articles/14550240434839-Detalhes-de-cobran%C3%A7a-de-servi%C3%A7o-do-boleto-r%C3%A1pido).
 
-| Configurações e processos para emissão de boletos |
+|  |
 | --- |
+| **Configurações e processos para emissão de boletos** |
 | [Habilitação e configuração do serviço](https://ajuda.sankhya.com.br/hc/pt-br/articles/5840766689559-Boleto-r%C3%A1pido-API#Habilita%C3%A7%C3%A3oeconfigura%C3%A7%C3%A3odoservi%C3%A7o) |
 | [Acompanhamento do serviço Boleto rápido](https://ajuda.sankhya.com.br/hc/pt-br/articles/5840766689559-Boleto-r%C3%A1pido-API#Acompanhamentodoservi%C3%A7oBoletoR%C3%A1pido) |
 | [Boletos anteriores a ativação do serviço](https://ajuda.sankhya.com.br/hc/pt-br/articles/5840766689559-Boleto-r%C3%A1pido-API#Boletosanterioresaativa%C3%A7%C3%A3odoservi%C3%A7o) |
@@ -63,8 +66,6 @@ Atualmente, os bancos e modalidades ativas para o **Boleto rápido** são:
 ### Habilitação e configuração do serviço
 
 O processo de credenciamento ao **Boleto Rápido** agora é condicionado à contratação prévia do serviço.
-
-> ⚠️ **Atenção:** Atualmente, a API opera exclusivamente com contas vinculadas a CNPJ.
 
 ### 1. Pré-requisito: Contratação
 
@@ -119,7 +120,7 @@ O processo é dividido em 6 etapas:
 
 ![Imagem 11: 2. Versões anteriores à 4.28: Não será possível realizar atualizações de credenciamento ou novos credenciamentos em…](https://ajuda.sankhya.com.br/hc/article_attachments/38499218275735)
 
-#### Links para obtenção de Credenciais
+#### acesse também FINAL.png Links para obtenção de Credenciais
 
 - [Como obter as credenciais do Banco do Brasil](https://ajuda.sankhya.com.br/hc/pt-br/articles/21042285386391-Como-obter-as-credenciais-do-Banco-do-Brasil)
 - [Como obter as credenciais do Banco Itaú](https://ajuda.sankhya.com.br/hc/pt-br/articles/21043102851223-Como-obter-as-credenciais-do-Banco-Ita%C3%BA)
@@ -136,7 +137,7 @@ O processo é dividido em 6 etapas:
 
 Com todas as configurações executadas, a conta estará apta para emitir boletos de cobrança por meio da API do banco, eliminando a necessidade de transferência de arquivos de remessa e retorno.
 
-**Nota:** as operações do **Boleto rápido** são gerenciadas e gravadas sob o usuário **"0 - SUP"**, pois se tratam de ações automáticas no sistema.
+\*\*Nota:\*\*as operações do **Boleto rápido** são gerenciadas e gravadas sob o usuário **"0 - SUP"**, pois se tratam de ações automáticas no sistema.
 
 ![Imagem 12: Pode-se acompanhar o histórico e o monitoramento dos boletos por meio da tela Acompanhamento de Boletos - API .](https://ajuda.sankhya.com.br/hc/article_attachments/21042558210583) Pode-se acompanhar o histórico e o monitoramento dos boletos por meio da tela [Acompanhamento de Boletos - API](https://ajuda.sankhya.com.br/hc/pt-br/articles/7215349603223-Acompanhamento-de-Boletos-API).
 
@@ -178,15 +179,14 @@ A **API** monitora os seguintes campos para alterações:
 
 - **Desdobramento e juros/multa:** não é possível alterar o valor de desdobramento (na aba **Lançamento** da tela **Movimentação Financeira**) para boletos emitidos por contas bancárias integradas via **API**. Além disso, os valores de juros e multa inseridos diretamente no Sankhya, seja pela **Movimentação Financeira** ou pela tela **Cálculo de Juros e Multas** não são transmitidos. Se precisar ajustar esses valores, será necessário renegociar o título.
 - **Prazos para alteração e cancelamento:**
+
   - **banco do Brasil:** após gerar o boleto, há um prazo de **30 minutos** para alterar a data de vencimento ou cancelar o boleto. Depois disso, as solicitações são enviadas ao banco;
   - **banco Itaú:** o prazo é de **24 horas** para realizar alterações ou cancelar. Após esse período, as solicitações também são enviadas ao banco;
   - **banco Santander:** não há tempo mínimo necessário para realizar alterações.
-
 - **Restrições para alteração:**
 
   - no banco do Brasil, não é possível alterar a data de vencimento de boletos vencidos;
   - para todos os bancos, não é possível alterar títulos já pagos, liquidados ou baixados.
-
 - **Informações de juros e multa:** os valores de juros e multa retornam no campo **"Vlr Juros"** da resposta da **API** e são preenchidos automaticamente na **Movimentação Financeira**.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/5840766689559-Boleto-r%C3%A1pido-API#top)
@@ -200,13 +200,13 @@ Ao realizar a [Renegociação de títulos](https://ajuda.sankhya.com.br/hc/pt-br
 
 **Nota:** ao gerar um título, o envio automático para o banco ocorrerá exclusivamente no momento da geração do boleto, diretamente na tela de Renegociação de títulos.
 
-**Observação:** a **Conta** usada na renegociação é definida pelo parâmetro **"Conta Padrão para Financeiro - CONTAPADRAOFIN"**. Se não houver conta informada neste parâmetro, será usada a conta do primeiro financeiro escolhido. Além disso, para renegociação de títulos com contas ativas na API, a marcação **"Manter nosso número para 1 título?"** não pode estar ativa. 
+**Observação:** a **Conta** usada na renegociação é definida pelo parâmetro **"Conta Padrão para Financeiro - CONTAPADRAOFIN"**. Se não houver conta informada neste parâmetro, será usada a conta do primeiro financeiro escolhido. Além disso, para renegociação de títulos com contas ativas na API, a marcação **"Manter nosso número para 1 título?"** não pode estar ativa.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/5840766689559-Boleto-r%C3%A1pido-API#top)
 
 ### Compensação financeira
 
-Esta rotina é realizada por meio da tela [Compensação financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045115073-Compensa%C3%A7%C3%A3o-Financeira#top). Nela, você pode usar o valor total de uma receita para quitar uma despesa, o que resulta na baixa do título original. 
+Esta rotina é realizada por meio da tela [Compensação financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045115073-Compensa%C3%A7%C3%A3o-Financeira#top). Nela, você pode usar o valor total de uma receita para quitar uma despesa, o que resulta na baixa do título original.
 
 Quando a compensação total envolve boletos registrados pela **API** do banco, o sistema envia automaticamente uma instrução para **baixar ou cancelar** o boleto de cobrança.
 
@@ -228,7 +228,7 @@ Você pode cancelar um boleto emitido por uma conta configurada com a API do ban
 
 Confirme para realizar a exclusão do registro e do boleto vinculado a ele;
 
-![Imagem 14: no Portal de Vendas , selecione a nota já confirmada e acione o botão "Cancelar Nota" . Ao confirmar a exclusão será…](https://ajuda.sankhya.com.br/hc/article_attachments/16116104455191) no [Portal de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601454-Portal-de-Vendas-Atributos-da-Tela), selecione a nota já confirmada e acione o botão **"Cancelar Nota"**. Ao confirmar a exclusão será apresentado um pop-up para ser informada a **"Justificativa"** do cancelamento. Feito isso, a nota será cancelada. 
+![Imagem 14: no Portal de Vendas , selecione a nota já confirmada e acione o botão "Cancelar Nota" . Ao confirmar a exclusão será…](https://ajuda.sankhya.com.br/hc/article_attachments/16116104455191) no [Portal de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601454-Portal-de-Vendas-Atributos-da-Tela), selecione a nota já confirmada e acione o botão **"Cancelar Nota"**. Ao confirmar a exclusão será apresentado um pop-up para ser informada a **"Justificativa"** do cancelamento. Feito isso, a nota será cancelada.
 
 Ainda existem outras situações em que o cancelamento do boleto ocorre automaticamente:
 
@@ -264,9 +264,9 @@ Essa ação desativa todas as contas credenciadas e realiza o cancelamento do se
 
 **TOP de baixa para recebimentos - RCBTOPBAIXA:** se o campo TOP Baixa boleto estiver vazio na tela Contas, a TOP de baixa seguirá a configuração realizada neste parâmetro.
 
-**Conta Padrão para Financeiro - CONTAPADRAOFIN:**na renegociação será utilizada a **"Conta"** informada neste parâmetro. Se não houver conta informada neste parâmetro, será usada a conta referente ao primeiro financeiro escolhido.
+\*\*Conta Padrão para Financeiro - CONTAPADRAOFIN:\*\*na renegociação será utilizada a **"Conta"** informada neste parâmetro. Se não houver conta informada neste parâmetro, será usada a conta referente ao primeiro financeiro escolhido.
 
-**Calcula valor liquido boleta? - VLRLIQBOL:** quando este parâmetro estiver ligado e uma conta for configurada para emitir os boletos via API do banco será enviado para o campo **"Valor Original"** o valor apresentado no campo **"Vlr. Líquido"**. Caso o parâmetro esteja desligado, o **"Vlr. Desdobramento"** será enviado para o campo Valor Original. 
+**Calcula valor liquido boleta? - VLRLIQBOL:** quando este parâmetro estiver ligado e uma conta for configurada para emitir os boletos via API do banco será enviado para o campo **"Valor Original"** o valor apresentado no campo **"Vlr. Líquido"**. Caso o parâmetro esteja desligado, o **"Vlr. Desdobramento"** será enviado para o campo Valor Original.
 
 **Controla boleto por fila? - FILABOLETA:** o serviço API não trabalha com a configuração de **"Fila de Boleto"**.
 

@@ -3,7 +3,7 @@ id: "42429510389911"
 titulo: "Pesquisar tickets"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42429510389911-Pesquisar-tickets"
 trilha: "NEPPO: Personalização de atendimento > Ticket"
-atualizado_em: "2026-08-11T15:49:43Z"
+atualizado_em: "2026-11-11T16:09:08Z"
 rotulos: ["sync_hc", "neppo", "neppo_207126532", "sync_hash_96a63fecbe45"]
 ---
 
@@ -26,7 +26,6 @@ O objetivo da funcionalidade é permitir que os usuários visualizem e filtrem t
   - **ID:** Permite buscar um ticket específico pelo seu **identificador único**.
   - **Cliente:** Filtra os tickets vinculados a um determinado cliente
 - **Botão "Filtrar":** Aplica os filtros selecionados.
-- **Botão "Criar Ticket":** (localizado no canto superior direito) abre o drawer o de criação de ticket.
 - **Download/exportação** no lado direito: faz o download dos itens selecionados em CSV
 
 ---
@@ -58,7 +57,6 @@ O objetivo da funcionalidade é permitir que os usuários visualizem e filtrem t
 
 ## Comportamentos esperados
 
-- Ao clicar no botão “Criar Ticket”, o usuário é redirecionado o drawer de novo ticket.
 - Ao selecionar filtros e clicar em “Filtrar”, a lista é atualizada conforme os critérios escolhidos.
 - A aba “Meus Tickets” mostra apenas os tickets atribuídos ao usuário autenticado.
 - O botão de busca realiza a filtragem instantânea de tickets pelo texto digitado.

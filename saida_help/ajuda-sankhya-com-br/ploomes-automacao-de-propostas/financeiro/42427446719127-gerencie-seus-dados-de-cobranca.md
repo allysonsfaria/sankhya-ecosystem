@@ -3,7 +3,7 @@ id: "42427446719127"
 titulo: "Gerencie seus dados de cobrança"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427446719127-Gerencie-seus-dados-de-cobran%C3%A7a"
 trilha: "PLOOMES: Automação de propostas  > Financeiro"
-atualizado_em: "2026-08-11T16:14:39Z"
+atualizado_em: "2026-11-11T16:09:59Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452376", "sync_hash_d2d3b381b385"]
 ---
 
@@ -39,7 +39,7 @@ Nesta aba, você pode visualizar as informações cadastrais e financeiras da su
 - Alterar o método de pagamento
 - Solicitar [cancelamento da conta](https://sankhya.zendesk.com/hc/pt-br/articles/42427344619799)
 
-**⚠️ Atenção**: caso seja necessário alterar dados cadastrais de cobrança (como razão social, CNPJ ou e-mails de cobrança), é preciso entrar em contato diretamente com o time Financeiro pelo e-mail [contasareceber@ploomes.com](mailto:contasareceber@ploomes.com) para solicitar a atualização.
+**⚠️ Atenção**: caso seja necessário alterar dados cadastrais de cobrança (como razão social, CNPJ ou e-mails de cobrança).
 
 ## Próximo pagamento
 
@@ -86,5 +86,3 @@ Para mais informações sobre como baixar a Nota Fiscal, veja [este artigo](http
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Entre em contato com o time financeiro pelo e-mail [contasareceber@ploomes.com](mailto:contasareceber@ploomes.com).

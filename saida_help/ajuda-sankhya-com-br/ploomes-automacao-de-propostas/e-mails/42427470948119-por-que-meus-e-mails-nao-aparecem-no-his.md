@@ -3,7 +3,7 @@ id: "42427470948119"
 titulo: "Por que meus e-mails não aparecem no histórico completo?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427470948119-Por-que-meus-e-mails-n%C3%A3o-aparecem-no-hist%C3%B3rico-completo"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-10T18:02:50Z"
+atualizado_em: "2026-11-11T16:10:29Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5754576", "sync_hash_983b47c70d76"]
 ---
 
@@ -36,5 +36,3 @@ Nesses casos, é necessário realizar a associação manualmente ou utilizar a o
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

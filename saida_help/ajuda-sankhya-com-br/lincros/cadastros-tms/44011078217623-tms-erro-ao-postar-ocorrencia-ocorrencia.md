@@ -3,7 +3,7 @@ id: "44011078217623"
 titulo: "[TMS]  Erro ao Postar Ocorrência: Ocorrência Não Encontrada para a Transportadora Específica."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011078217623--TMS-Erro-ao-Postar-Ocorr%C3%AAncia-Ocorr%C3%AAncia-N%C3%A3o-Encontrada-para-a-Transportadora-Espec%C3%ADfica"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T18:54:01Z"
+atualizado_em: "2026-11-11T16:05:05Z"
 rotulos: ["sync_hc", "lincros", "lincros_13439704", "sync_hash_85262305e58c"]
 ---
 
@@ -36,6 +36,5 @@ rotulos: ["sync_hc", "lincros", "lincros_13439704", "sync_hash_85262305e58c"]
    - Após selecionar as ocorrências, clique em **Salvar**.
    - Retorne à funcionalidade de postagem de ocorrências e verifique se a ocorrência está disponível.
    - ![Imagem 5: Retorne à funcionalidade de postagem de ocorrências e verifique se a ocorrência está disponível.](https://ajuda.sankhya.com.br/hc/article_attachments/44011049050903)
-   - Caso o problema persista, entre em contato com o suporte técnico para análise mais detalhada.
 
 Este artigo orienta sobre a solução para o erro ao postar a ocorrência em uma NF, quando a ocorrência não é localizada para uma transportadora específica. O problema ocorre porque a transportadora não possui a ocorrência cadastrada. Para resolver, é necessário acessar o cadastro de ocorrências da transportadora e copiar as ocorrências desejadas de outra empresa como base.

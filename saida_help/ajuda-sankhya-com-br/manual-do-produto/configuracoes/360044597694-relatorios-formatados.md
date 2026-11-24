@@ -3,7 +3,7 @@ id: "360044597694"
 titulo: "Relatórios Formatados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597694-Relat%C3%B3rios-Formatados"
 trilha: "Manual do Produto > Configurações e Cadastros > Configurações"
-atualizado_em: "2026-10-22T20:59:23Z"
+atualizado_em: "2026-11-04T13:27:36Z"
 rotulos: ["manual", "Configuração", "Impressão", "Relatórios Formatados", "Relatórios", "Modelos", "Relatório Dependente", "Agendar Relatório", "br.com.sankhya.core.cfg.relformatados", "Relatórios Formatados manual", "iReport", "Sankhya Place", "Uso do iReport para Relatórios Personalizados no Sankhya-Om"]
 ---
 
@@ -23,7 +23,7 @@ A atualização desta ferramenta poderá ser feita através do site [JasperForge
 
 **Nota:** existem recursos avançados que poderão ser utilizados, que estão disponíveis nos tutoriais do iReport, disponibilizados no site **JasperForge.org.** Pelos tutoriais, pode-se aprender como utilizar estes **recursos avançados** para elaborar um relatório e importá-lo para o Sankhya-Om.
 
-![Imagem 1: O plugin para iReport da Sankhya, permite que o usuário crie, visualize e edite relatórios , sem a necessidade de…](https://ajuda.sankhya.com.br/hc/article_attachments/16746706765079) O plugin para iReport da Sankhya, permite que o usuário crie, visualize e edite relatórios, sem a necessidade de acessar o **SankhyaOm** no navegador, no entanto, não será funcional para clientes com contratos posteriores à 02/2023, já que o método de login à API não considera o novo formato com o Gateway que utiliza o Bearer Token.
+![Imagem 1: O plugin para iReport da Sankhya, permite que o usuário crie, visualize e edite relatórios, sem a necessidade de…](https://ajuda.sankhya.com.br/hc/article_attachments/16746706765079) O plugin para iReport da Sankhya, permite que o usuário crie, visualize e edite relatórios, sem a necessidade de acessar o **SankhyaOm** no navegador, no entanto, não será funcional para clientes com contratos posteriores à 02/2023, já que o método de login à API não considera o novo formato com o Gateway que utiliza o Bearer Token.
 
 **Observação:** caso o usuário receba este erro, faça o download do relatório no iReport e depois importe-o para o Sankhya.
 
@@ -49,9 +49,9 @@ A tela de Relatórios Formatados permite a criação e visualização de informa
 
 **Nome do arquivo contendo:** O sistema buscará o nome do arquivo na [Aba Arquivos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597694-Relat%C3%B3rios-Formatados#h_01EY8HDF7EW2KY8NV6NXQ6WTFH) do relatório Formatado.
 
-**Categoria:** Este campo possui a opção de **"Marcar/Desmarcar todos"**, na qual pode-se buscar pelo relatório desejado através de sua categoria; este campo é alimentado de acordo com o preenchimento do campo "Categoria" na grade a direita.
+**Categoria:** Este campo possui a opção de \*\*"Marcar/\*\***Desmarcar todos"**, na qual pode-se buscar pelo relatório desejado através de sua categoria; este campo é alimentado de acordo com o preenchimento do campo "Categoria" na grade a direita.
 
-Para filtrar as informações de maneira rápida, pode-se ainda fazer uso do botão ![Imagem 4: Para filtrar as informações de maneira rápida, pode-se ainda fazer uso do botão , localizado à frente de cada campo na…](https://ajuda.sankhya.com.br/hc/article_attachments/16746734821015) ![Imagem 5: Para filtrar as informações de maneira rápida, pode-se ainda fazer uso do botão , localizado à frente de cada campo na…](https://ajuda.sankhya.com.br/guide-media/01GW9W7BDNWW53KGSXVZA7ZR06), localizado à frente de cada campo na grade a direita.
+Para filtrar as informações de maneira rápida, pode-se ainda fazer uso do botão ![Imagem 4: Para filtrar as informações de maneira rápida, pode-se ainda fazer uso do botão , localizado à frente de cada campo na…](https://ajuda.sankhya.com.br/hc/article_attachments/16746734821015) ![Imagem 5: Para filtrar as informações de maneira rápida, pode-se ainda fazer uso do botão , localizado à frente de cada campo na…](https://ajuda.sankhya.com.br/guide-media/01GW9W7BDNWW53KGSXVZA7ZR06) , localizado à frente de cada campo na grade a direita.
 
 **Nota:** ao realizar a criação de um filtro, o sistema conta com um recurso disponibilizado pelo botão **"Desprezar não informados"**; aplicando o filtro, pode-se ter situações em que não é necessário preencher todos os seus dados; neste caso, o referido botão, insere parâmetros padrão no lugar dos parâmetros não informados pelo usuário (esta inserção é um comportamento interno do sistema). Em um filtro que conta com o campo **"Cód. Empresa"** por exemplo, caso este não seja informado na aplicação do filtro, o sistema irá preenchê-lo com o valor padrão zero.
 
@@ -61,13 +61,13 @@ Saiba como enviar relatórios por e-mail clicando na opção, [Conhecendo o Sank
 
 ## Incluindo um Novo Relatório
 
-Ao incluir um novo relatório nesta tela, este poderá ser inserido no conceito do Sankhya Place. Para isso, é necessário habilitar a marcação **"Permitir instalar Sankhya Place?"** da tela [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios), aba [Segurança](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abasegurana), e, em seguida, ao clicar no botão para a inclusão de um relatório, será apresentado o pop-up **"Buscar soluções no Sankhya Store"** com as soluções disponíveis no Sankhya Place. 
+Ao incluir um novo relatório nesta tela, este poderá ser inserido no conceito do Sankhya Place. Para isso, é necessário habilitar a marcação **"Permitir instalar Sankhya Place?"** da tela [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios), aba [Segurança](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abasegurana), e, em seguida, ao clicar no botão para a inclusão de um relatório, será apresentado o pop-up **"Buscar soluções no Sankhya Store"** com as soluções disponíveis no Sankhya Place.
 
 Desse modo, defina o pacote que deseja efetuar o download e verifique se a solução é gratuita ou paga. A saber:
 
 **Soluções gratuitas**
 
-Caso você queira instalar uma solução gratuita, basta clicar em **"Instalar"** e aceitar os termos de uso da loja de soluções. 
+Caso você queira instalar uma solução gratuita, basta clicar em **"Instalar"** e aceitar os termos de uso da loja de soluções.
 
 [GIF animado: Imagem 6: Caso você queira instalar uma solução gratuita, basta clicar em "Instalar" e aceitar os termos de uso da loja de…](https://ajuda.sankhya.com.br/hc/article_attachments/8099915941271)
 
@@ -78,7 +78,7 @@ Caso você queira instalar uma solução gratuita, basta clicar em **"Instalar"*
 
 Antes de iniciarmos a instalação do pacote pago, é importante ressaltarmos que o usuário responsável pela aquisição do respectivo pacote deverá realizar o login com o Sankhya ID. Através desse usuário o sistema identificará quem é o parceiro/CNPJ responsável por essa aquisição.
 
-Desse modo, é de extrema importância atentar-se aos usuários que terão permissão para executar o download de pacotes no Place. Para tal, acesse a tela [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios), aba [Segurança](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abasegurana) e verifique a configuração da marcação**"Permite instalar pacote Sankhya Place?"**.
+Desse modo, é de extrema importância atentar-se aos usuários que terão permissão para executar o download de pacotes no Place. Para tal, acesse a tela [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios), aba [Segurança](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abasegurana) e verifique a configuração da marcação **"Permite instalar pacote Sankhya Place?"**.
 
 Agora, para realizar o download da solução, clique em **"Instalar"**, assim, será apresentado um pop-up com as informações do pedido. Para concluir a compra é necessário aceitar as seguintes condições:
 
@@ -98,7 +98,7 @@ Caso você queira realizar a inserção de um novo registro fora deste contexto,
 
 ## Painel Principal
 
-Alternando a grade onde são exibidos os relatórios, para o **"Modo formulário"**, realiza-se o cadastro de um novo relatório. 
+Alternando a grade onde são exibidos os relatórios, para o **"Modo formulário"**, realiza-se o cadastro de um novo relatório.
 
 ![Imagem 9: Alternando a grade onde são exibidos os relatórios, para o "Modo formulário" , realiza-se o cadastro de um novo…](https://ajuda.sankhya.com.br/hc/article_attachments/4957201581847)
 
@@ -108,11 +108,15 @@ Alternando a grade onde são exibidos os relatórios, para o **"Modo formulário
 
 **Última alteração e Usuário:** Esses campos são de preenchimento automático, e têm o objetivo de monitorar as alterações realizadas.
 
-**Tela/Instância:** Informe aqui, a tela que está relacionada ao relatório. Ao lado deste campo tem**-**se um botão de filtro para definição de quando o relatório será apresentado.
+**Tela/Instância:** Informe aqui, a tela que está relacionada ao relatório. Ao lado deste campo tem\*\*-\*\*se um botão de filtro para definição de quando o relatório será apresentado. A pesquisa do campo apresenta apenas as instâncias ativas cadastradas no Dicionário de Dados.
 
 Através deste botão, deve-se **"filtrar"** qual tela terá vínculo ao relatório formatado, ou seja, qual poderá receber a opção de impressão do relatório formatado. A elaboração do filtro é estabelecida conforme a tela/instância que foi especificada neste cadastro. O filtro se baseia nos campos contidos nesta tela/instância. Este filtro também não utiliza "variáveis", ou seja, seus critérios são sempre fixos, pré-estabelecidos.
 
-Por exemplo, para utilização do relatório formatado na Central de Vendas, deve-se informar no campo **"Tela/Instância"** o **"CabeçalhoNota"**. É necessário também indicar o Tipo de Movimento ao qual o relatório corresponde, já a Central pode referenciar notas, pedidos, ou devoluções, tanto de compras, quanto de vendas, até mesmo as movimentações internas. Sendo assim, basta informar no "Filtro" o campo "Tipo de Movimento", comparando com o tipo desejado (venda, compra, etc). 
+Por exemplo, para utilização do relatório formatado na Central de Vendas, deve-se informar no campo **"Tela/Instância"** o **"CabeçalhoNota"**. É necessário também indicar o Tipo de Movimento ao qual o relatório corresponde, já a Central pode referenciar notas, pedidos, ou devoluções, tanto de compras, quanto de vendas, até mesmo as movimentações internas. Sendo assim, basta informar no "Filtro" o campo "Tipo de Movimento", comparando com o tipo desejado (venda, compra, etc).
+
+**ℹ️ Nota**
+
+Na [Venda Assistida](https://ajuda.sankhya.com.br/hc/pt-br/articles/4466143201431), o vínculo do relatório formatado deve ser realizado diretamente pela tabela **TGFCVR**.
 
 Através deste filtro existente junto ao campo Tela/Instância no cadastro dos relatórios formatados, não só as telas que são personalizáveis poderão conter a opção para imprimir os relatórios formatados, a Central de Vendas, assim como os Portais também poderão receber essa personalização.
 
@@ -134,7 +138,7 @@ Para mais detalhes de como a opção **"Relatórios Formatados"** se apresenta n
 
 Caso seja necessária a impressão sem a paginação, pode-se adicionar a propriedade de relatório **"ignore.virtualization"** como **"true"** e o sistema não virtualizará e gerará tudo em uma só página. Abaixo tem-se as duas maneiras de adicionar a propriedade:
 
-- Adicionar a linha **<property name="ignore.virtualization" value="true"/>** logo abaixo da linha **<property name="ireport.y" value="0"/>** no relátorio;
+- Adicionar a linha  logo abaixo da linha  no relátorio;
 - Através do IReport executar a inserção da propriedade.
 
 ![Imagem 10: Através do IReport executar a inserção da propriedade.](https://ajuda.sankhya.com.br/hc/article_attachments/4957281642263)
@@ -169,11 +173,11 @@ O botão **"Executar"** localizado no alto do pop-up, é o responsável por exec
 
 #### Incluindo um agendamento
 
-Clique no botão ![Imagem 14: Clique no botão para "Adicionar agendamento" , d epois, preencha o campo "Descrição" .](https://ajuda.sankhya.com.br/hc/article_attachments/16746706769943) para **"Adicionar agendamento"**, depois, preencha o campo **"Descrição"**.
+Clique no botão ![Imagem 14: Clique no botão para "Adicionar agendamento" , depois, preencha o campo "Descrição" .](https://ajuda.sankhya.com.br/hc/article_attachments/16746706769943) para **"Adicionar agendamento"**, depois, preencha o campo **"Descrição"**.
 
-![Imagem 15: Clique no botão para "Adicionar agendamento" , d epois, preencha o campo "Descrição" .](https://ajuda.sankhya.com.br/hc/article_attachments/4957410342935)
+![Imagem 15: Clique no botão para "Adicionar agendamento" , depois, preencha o campo "Descrição" .](https://ajuda.sankhya.com.br/hc/article_attachments/4957410342935)
 
-Depois de preenchida a Descrição, ao clicar no botão ![Imagem 16: Depois de preenchida a Descrição , ao clicar no botão , serão apresentadas as seguintes informações :](https://ajuda.sankhya.com.br/hc/article_attachments/16746706773399), serão apresentadas as seguintes informações:
+Depois de preenchida a Descrição, ao clicar no botão ![Imagem 16: Depois de preenchida a Descrição, ao clicar no botão , serão apresentadas as seguintes informações:](https://ajuda.sankhya.com.br/hc/article_attachments/16746706773399) , serão apresentadas as seguintes informações:
 
 **"É possível personalisar o email enviado através de um arquivo de um modelo de impressão. Existem duas opções:**
 
@@ -211,7 +215,7 @@ Esse caminho deverá ser copiado por completo para o campo **"Arquivo de Modelo 
 - As funções suportadas são as de manipulação de modelos de impressão(PDES) e funções de manipulação de string.
 - O arquivo de imagem deve ser colocado na pasta configurada pelo parâmetro 'SERVDIRMOD'. Exemplo: Considerando-se um arquivo de imagem com o nome "logo.jpg", no modelo ficará da seguinte forma:
 
-<img src="&img-embutida:logo.jpg" alt="Sankhya" />
+`<img src="&img-embutida:logo.jpg" alt="Sankhya" />`
 
 - O arquivo de modelo é associado ao agendamento, no primeiro passo do wizard. Caso o modelo não seja informado, será enviado o e-mail padrão.
 - Abaixo pode-se observar um exemplo de configuração de arquivo; neste modelo nota-se a variável **&descrel**, que refere-se à descrição do relatório e pode ser usada no Assunto do email ou no Corpo do email, como visto abaixo:
@@ -222,11 +226,11 @@ Esse caminho deverá ser copiado por completo para o campo **"Arquivo de Modelo 
 
 Email de exemplo (Relatório: &descrel)
 
-**<b>**Olá,**</b>**
+**Olá,**
 
-**<p>**Este é um email de exemplo para demonstrar como o arquivo **<i>**modelo.html**</i>** deve ser escrito.**</p>**
+**Este é um email de exemplo para demonstrar como o arquivo modelo.html deve ser escrito.**
 
-**<p><font color=1100EE><b>**Obrigado pela atenção!!!**</b></font></p>**
+**Obrigado pela atenção!!!**
 
 A informação a ser inserida no campo **"Usuário responsável"** se refere ao usuário encarregado do envio do relatório/documento por e-mail, onde este será notificado caso a mensagem não seja enviada por algum erro de conexão ou mesmo, e-mail inválido.
 
@@ -242,9 +246,9 @@ Feito isso, defina o destinatário (parceiros) que irão receber o relatório:
 
 Nesta etapa, pode-se selecionar a opção **"Usar lista variável de destinatários e parâmetros"**. Com essa opção, pode-se especificar, através de uma query, um comportamento personalizado para envio de relatórios.
 
-**Nota:** para evitar ambiguidades, a identificação dos destinatários é realizada pelo nome do destinatário seguido de seu e-mail. O e-mail só é exibido se o mesmo estiver informado na tela de destinatários. 
+**Nota:** para evitar ambiguidades, a identificação dos destinatários é realizada pelo nome do destinatário seguido de seu e-mail. O e-mail só é exibido se o mesmo estiver informado na tela de destinatários.
 
-**Atenção:** **O limite de destinatários a serem apresentados nessa tela é controlado pelo parâmetro** **AGDRELPAGSZ ( Qtd registros carregados destinatário agendamento relatório).**
+**Atenção:** **O limite de destinatários a serem apresentados nessa tela é controlado pelo parâmetro** **AGDRELPAGSZ** **( Qtd registros carregados destinatário agendamento relatório).**
 
 Na etapa seguinte, a janela que se abre tem um painel dividido em duas abas. Na aba **"Consulta SQL"** especifique a query que ira influenciar no comportamento do envio dos relatórios. Neste espaço, através da query mencionada, pode-se selecionar vários destinatários para envio do e-mail, onde estes deverão ser separados pelo caractere **"vírgula (,)"**; isso fará com que o e-mail seja enviado para todos os destinatários informados.
 
@@ -256,7 +260,7 @@ Utilizando uma instrução SQL, pode-se personalizar um comportamento para que o
 
 Caso a consulta não retorne valor para este campo, o sistema necessitará da informação do campo **"Email"** que o envio possa ser realizado. Os demais campos são úteis para montar o relatório enviado para o e-mail.
 
-Na aba **"Campos Obrigatórios"** constam os campos que a query obrigatoriamente deve consultar, a fim de fazer com que o sistema busque estas informações no banco de dados. Os campos **"CODCON"** e Email são fundamentais em todos os agendamentos deste tipo, pois são estas informações utilizadas pelo sistema para enviar os e-mails. O campo CODCON corresponde ao **"Código do Destinatário"** da tela **"BI Móvel > Cadastro > Destinatários"**.  
+Na aba **"Campos Obrigatórios"** constam os campos que a query obrigatoriamente deve consultar, a fim de fazer com que o sistema busque estas informações no banco de dados. Os campos **"CODCON"** e Email são fundamentais em todos os agendamentos deste tipo, pois são estas informações utilizadas pelo sistema para enviar os e-mails. O campo CODCON corresponde ao **"Código do Destinatário"** da tela \*\*"\*\***BI Móvel > Cadastro > Destinatários"**.
 
 ![Imagem 21: Na aba "Campos Obrigatórios" constam os campos que a query obrigatoriamente deve consultar, a fim de fazer com que o…](https://ajuda.sankhya.com.br/hc/article_attachments/4958758724247)
 
@@ -270,7 +274,7 @@ Realizados os procedimentos acima, o agendamento cadastrado será apresentado em
 
 Ao clicar no botão **"Duplicar"**, o sistema duplicará o registro (agendamento) referente a linha em foco na grade, duplicando assim todas as informações; para alterar alguma informação basta dar um duplo clique na linha que se deseja alterar e percorrer as etapas alterando o que for necessário.
 
-**Observação:**caso haja um agendamento com 5 destinatários na tela de Relatórios Formatados e ocorrer um erro, por exemplo, no terceiro destinatário, o erro será exibido também nos dois relatórios seguintes. Isso irá impedir que esses relatórios sejam processados e forneçam um feedback ao usuário. Contudo, ao processar o agendamento pelo [Controle de Jobs](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594634-Controle-de-Jobs), os relatórios subsequentes serão processados mesmo que haja erros anteriores.
+**Observação:** caso haja um agendamento com 5 destinatários na tela de Relatórios Formatados e ocorrer um erro, por exemplo, no terceiro destinatário, o erro será exibido também nos dois relatórios seguintes. Isso irá impedir que esses relatórios sejam processados e forneçam um feedback ao usuário. Contudo, ao processar o agendamento pelo [Controle de Jobs](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594634-Controle-de-Jobs), os relatórios subsequentes serão processados mesmo que haja erros anteriores.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597694-Relat%C3%B3rios-Formatados#top)
 
@@ -292,7 +296,7 @@ A opção **"Localizar lançador"**, apresenta a listagem de todos os lançadore
 
 Para alterar a **"Descrição"** de um lançador, selecione-o na grade. Ao preencher o campo Descrição, serão habilitados automaticamente os botões **"Salvar"** e **"Cancelar"**, dessa forma o modo **"Alteração de Descrição"** será ativado.
 
-Ao pressionar o botão Salvar, será confirmada a alteração da descrição. 
+Ao pressionar o botão Salvar, será confirmada a alteração da descrição.
 
 Caso seja selecionado o botão Cancelar, o modo Alteração de descrição será desabilitado, voltando para o estado normal da tela.
 
@@ -334,17 +338,17 @@ Exemplo:
 
 #### TGFCAB
 
-CAB.NUNOTA = **$P{PK\_**NUNOTA**}**
+CAB.NUNOTA = **$P{PK\_NUNOTA}**
 
 #### TGFFIN
 
-FIN.NUFIN = **$P{PK\_**NUFIN**}**
+FIN.NUFIN = **$P{PK\_NUFIN}**
 
 #### TGFPRO
 
-PRO.CODPROD = **$P{PK\_**CODPROD**}**
+PRO.CODPROD = **$P{PK\_CODPROD}**
 
-**Observação:** selecionando diversos itens na grade dos Portais, ao extrair o relatório formatado, o sistema irá considerar todos os registros selecionados e gerar um único arquivo para impressão. 
+**Observação:** selecionando diversos itens na grade dos Portais, ao extrair o relatório formatado, o sistema irá considerar todos os registros selecionados e gerar um único arquivo para impressão.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597694-Relat%C3%B3rios-Formatados#top)
 

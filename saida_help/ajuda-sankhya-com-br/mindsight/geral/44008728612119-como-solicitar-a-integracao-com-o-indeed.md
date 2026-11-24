@@ -3,7 +3,7 @@ id: "44008728612119"
 titulo: "📢 Como solicitar a integração com o Indeed"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008728612119--Como-solicitar-a-integra%C3%A7%C3%A3o-com-o-Indeed"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:54:14Z"
+atualizado_em: "2026-11-11T16:08:25Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200940754520", "sync_hash_5211cfdc7fd8"]
 ---
 
@@ -61,6 +61,3 @@ Com a confirmação, suas vagas estarão visíveis no Indeed, sem necessidade de
 ![Indeed](https://ajuda.sankhya.com.br/hc/article_attachments/44008703379095)
 
 ### 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

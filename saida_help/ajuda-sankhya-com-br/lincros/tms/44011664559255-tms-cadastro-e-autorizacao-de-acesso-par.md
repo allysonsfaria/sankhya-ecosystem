@@ -3,7 +3,7 @@ id: "44011664559255"
 titulo: "[TMS] - Cadastro e Autorização de Acesso para Integração com TMS e SSW na Plataforma Lincros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011664559255--TMS-Cadastro-e-Autoriza%C3%A7%C3%A3o-de-Acesso-para-Integra%C3%A7%C3%A3o-com-TMS-e-SSW-na-Plataforma-Lincros"
 trilha: "Lincros > TMS"
-atualizado_em: "2026-10-05T19:08:29Z"
+atualizado_em: "2026-11-11T16:04:15Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434781", "sync_hash_a7e8995bdbbb"]
 ---
 
@@ -81,6 +81,6 @@ Segue exemplo do e-mail referente a rejeição:
 
 ## Alteração de Perfil para Integração:
 
-Após a criação do usuário e aceite da empresa, registre um chamado com nosso time de suporte ao cliente para solicitar o ajuste de perfil do usuário criado de perfil 'Transportadora' para 'WebService Transportadora'.
+Após a criação do usuário e aceite da empresa.
 
 Com essa alteração, o usuário poderá utilizar a integração com o TMS através das APIs ou SSW.

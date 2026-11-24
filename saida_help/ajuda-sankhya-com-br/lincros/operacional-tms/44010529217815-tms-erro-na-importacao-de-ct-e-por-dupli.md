@@ -3,7 +3,7 @@ id: "44010529217815"
 titulo: "[TMS] - Erro na importação de CT-e por duplicidade de numeração com CT-e de Serviço da transportadora"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010529217815--TMS-Erro-na-importa%C3%A7%C3%A3o-de-CT-e-por-duplicidade-de-numera%C3%A7%C3%A3o-com-CT-e-de-Servi%C3%A7o-da-transportadora"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T18:40:46Z"
+atualizado_em: "2026-11-11T16:06:28Z"
 rotulos: ["sync_hc", "lincros", "lincros_16528123", "sync_hash_ab49915c4dc6"]
 ---
 
@@ -34,8 +34,6 @@ rotulos: ["sync_hc", "lincros", "lincros_16528123", "sync_hash_ab49915c4dc6"]
 - Esse ajuste não está disponível para o cliente via sistema — a tela de cadastro do CT-e de Serviço é restrita ao perfil Transportador e não expõe exclusão/edição de número e série para esse cenário;
 - A correção (ajuste da série do CT-e de Serviço conflitante) precisa ser feita pela equipe Lincros diretamente na base;
 - Após o ajuste, reimporte o XML do CT-e afetado. Se a nota fiscal vinculada já estiver "Finalizada", será necessário reabri-la (botão "Reabrir" na tela de edição da nota) antes da reimportação.
-
-**Como solicitar**: abra um chamado com o suporte Lincros informando:
 
 - Número e série do CT-e de Serviço conflitante;
 - Transportadora emissora;

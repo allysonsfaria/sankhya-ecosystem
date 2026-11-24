@@ -3,7 +3,7 @@ id: "42427400363543"
 titulo: "Checklist para integração de Produtos no Omie"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427400363543-Checklist-para-integra%C3%A7%C3%A3o-de-Produtos-no-Omie"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:57Z"
+atualizado_em: "2026-11-11T16:10:53Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7984505", "sync_hash_3f2796abc870"]
 ---
 
@@ -123,5 +123,3 @@ Esse comportamento é uma limitação do Omie e, por consequência, impacta a in
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

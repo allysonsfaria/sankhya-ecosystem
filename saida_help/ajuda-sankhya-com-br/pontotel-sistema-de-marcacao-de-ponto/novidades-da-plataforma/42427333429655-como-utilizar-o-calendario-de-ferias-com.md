@@ -3,7 +3,7 @@ id: "42427333429655"
 titulo: "Como utilizar o Calendário de Férias com IA"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427333429655-Como-utilizar-o-Calend%C3%A1rio-de-F%C3%A9rias-com-IA"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-07T16:17:29Z"
+atualizado_em: "2026-11-11T16:11:39Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f3246f08bddca91dc2b5", "sync_hash_df7d37623aa7"]
 ---
 
@@ -93,4 +93,3 @@ Isso garante que a tecnologia trabalhe a favor da sua **gestão**, sem tirar a a
 O Calendário de Férias centraliza todas as informações necessárias para que você saia das planilhas e, com o apoio do Assistente, faça um planejamento estratégico, visual e seguro das ausências do seu time.
 
 Quer saber mais sobre **Gestão de Férias**? Consulte o [Guia completo](https://sankhya.zendesk.com/hc/pt-br/articles/42427281992343).
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

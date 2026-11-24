@@ -2,8 +2,8 @@
 id: "30699173129751"
 titulo: "A baixa de título não foi realizada de forma automática na Movimentação financeira"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/30699173129751-A-baixa-de-t%C3%ADtulo-n%C3%A3o-foi-realizada-de-forma-autom%C3%A1tica-na-Movimenta%C3%A7%C3%A3o-financeira"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Dúvidas frequentes "
-atualizado_em: "2026-07-29T13:13:03Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Dúvidas frequentes "
+atualizado_em: "2026-11-10T22:32:15Z"
 rotulos: ["Configuração", "Parceiro", "Movimentação Financeira", "Financeiro", "Venda Mais", "Erro"]
 ---
 
@@ -28,11 +28,12 @@ Lá, você encontrará um log com os motivos que impediram a baixa, permitindo t
 
 Faça o download do relatório e verifique o motivo pelo qual a baixa não aconteceu. Na tabela abaixo constam alguns dos principais motivos e suas respectivas soluções:
 
-| **Motivo macro** | **Motivo detalhado** | **O que fazer?** |
+|  |  |  |
 | --- | --- | --- |
+| **Motivo macro** | **Motivo detalhado** | **O que fazer?** |
 | **Divergências de          dados** | Valor retornado pelo parceiro      de crédito diverge do valor          líquido do título no sistema. | Conferir o valor que esperava            receber e o que o parceiro                pagou, validar e baixar                        manualmente. |
 | **Regras de negócio      internas** | Contabilidade fechada. | Baixar manualmente conforme as    regras atuais de cada empresa. |
-| Liberação de limites pendente. | Solicitar aprovação ao                        responsável e baixar                            manualmente. |
-| Conta bancária sem saldo. | Informar um saldo na conta              bancária e baixar manualmente. |
+| Liberação de limites pendente. | Solicitar aprovação ao                        responsável e baixar                            manualmente. |  |
+| Conta bancária sem saldo. | Informar um saldo na conta              bancária e baixar manualmente. |  |
 | **Falhas de                        conectividade** | API do parceiro fora do ar no      horário estabelecido. | Verifique os títulos a serem                baixados, e realize o processo          manualmente. |
-| API da Sankhya fora do ar no      horário estabelecido. | Verifique os títulos a serem                baixados, e realize o processo          manualmente. |
+| API da Sankhya fora do ar no      horário estabelecido. | Verifique os títulos a serem                baixados, e realize o processo          manualmente. |  |

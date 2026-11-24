@@ -3,7 +3,7 @@ id: "44013289150231"
 titulo: "[TMS] - Componentes de Arredondamento de Peso"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013289150231--TMS-Componentes-de-Arredondamento-de-Peso"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:53:40Z"
+atualizado_em: "2026-11-11T16:03:36Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432713", "sync_hash_f6cab38315c7"]
 ---
 
@@ -16,7 +16,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13432713", "sync_hash_f6cab38315c7"]
 **Considerações**:
 
 - Os componentes formatoArredondamento e mascaraArredondamento foram criados para atender as negociações das transportadoras que utilizam o cálculo do frete peso por fração de Kg inteira, arredondando para cima ou para baixo o peso nominal/cubado, para atribuir a tarifa;
-- Este cadastro deve ser solicitado para o time de Suporte da Lincros, pois somente o Suporte tem acesso ao cadastro de Componentes de Frete;
 
 ## Abaixo segue um exemplo:
 
@@ -34,7 +33,7 @@ Caso a transportadora utilize o arredondamento de peso para baixo, o Frete peso 
 
 ## formatoArredondamento:
 
-2. Após ter os componentes cadastrados e configurados pelo time de Suporte da Lincros;
+2.
 
 3. Acessar a Tabela de fretes cuja a negociação inclui arredondamento de peso, e inserir os seguintes componentes nas Generalidades da tabela:
 

@@ -3,7 +3,7 @@ id: "42427671153431"
 titulo: "Como identificar todos os campos (padrões e customizados) e suas chaves no Ploomes para desenvolvimento através da API"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427671153431-Como-identificar-todos-os-campos-padr%C3%B5es-e-customizados-e-suas-chaves-no-Ploomes-para-desenvolvimento-atrav%C3%A9s-da-API"
 trilha: "PLOOMES: Automação de propostas  > API & Webhooks"
-atualizado_em: "2026-08-11T16:14:09Z"
+atualizado_em: "2026-11-11T16:09:24Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452436", "sync_hash_10c34a9cde3a"]
 ---
 
@@ -179,4 +179,4 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 
 ---
 
-Dúvidas, comentários ou sugestões? Entre em contato com nosso time de suporte! Nos vemos online.
+Dúvidas, comentários ou sugestões? Nos vemos online.

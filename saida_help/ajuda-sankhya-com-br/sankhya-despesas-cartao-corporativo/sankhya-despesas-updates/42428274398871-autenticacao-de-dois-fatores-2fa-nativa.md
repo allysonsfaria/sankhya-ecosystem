@@ -3,7 +3,7 @@ id: "42428274398871"
 titulo: "Autenticação de Dois Fatores (2FA) nativa no Sankhya Despesas!"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428274398871-Autentica%C3%A7%C3%A3o-de-Dois-Fatores-2FA-nativa-no-Sankhya-Despesas"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Sankhya Despesas Updates > Sankhya Despesas Updates"
-atualizado_em: "2026-08-03T13:25:41Z"
+atualizado_em: "2026-11-11T16:09:13Z"
 rotulos: ["sync_hc", "espresso_despesas", "espresso_despesas_73000671922", "sync_hash_9650c01eb55e"]
 ---
 
@@ -30,7 +30,5 @@ A partir de agora, a segurança extra no login e nas transações (como o Pix) p
 3. Pronto — o token de segurança passa a ser gerado direto pelo Sankhay Despesas.
 
 ## Suporte e dúvidas
-
-Caso tenha dúvidas ou dificuldades, entre em contato com: suporte@espressoapp.com.br.
 
 Este artigo foi útil?

@@ -3,7 +3,7 @@ id: "42427393039511"
 titulo: "Relatórios: Negócios criados por vendedor"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427393039511-Relat%C3%B3rios-Neg%C3%B3cios-criados-por-vendedor"
 trilha: "PLOOMES: Automação de propostas  > Relatórios e metas"
-atualizado_em: "2026-08-11T16:15:01Z"
+atualizado_em: "2026-11-11T16:11:26Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452211", "sync_hash_0903b36e42ce"]
 ---
 
@@ -53,5 +53,3 @@ O relatório exibe uma tabela com o usuário Criador e a quantidade de Negócios
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

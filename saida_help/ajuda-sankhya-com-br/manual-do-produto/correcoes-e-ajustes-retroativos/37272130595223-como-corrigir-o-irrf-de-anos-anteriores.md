@@ -3,7 +3,7 @@ id: "37272130595223"
 titulo: "Como corrigir o IRRF de anos anteriores no eSocial (S-1210)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37272130595223-Como-corrigir-o-IRRF-de-anos-anteriores-no-eSocial-S-1210"
 trilha: "Manual do Produto > Pessoas+ > Encargos e Obrigações Legais > Nova DIRF e Informe de Rendimentos > Correções e ajustes retroativos"
-atualizado_em: "2026-10-02T15:56:15Z"
+atualizado_em: "2026-10-30T12:26:13Z"
 rotulos: ["XML", "Impostos", "DIRF", "eSocial", "Pessoal+", "IRRF", "ID: br.com.sankhya.mgepes.TFPAjusteAnualIRRF", "IRRF – Períodos Anteriores eSocial"]
 ---
 
@@ -53,8 +53,6 @@ Com base no leiaute da versão **S-1.3 do eSocial**, os dados que antes eram inf
 
 A proposta é garantir **conformidade legal**, **rastreabilidade** e **segurança das informações**, permitindo correções pontuais que impactam o IRRF, o Informe de Rendimentos e a conferência entre folha e eSocial.
 
-######
-
 ### 1. Descrição da Funcionalidade
 
 Na tela **IRRF – Períodos Anteriores eSocial**, é possível **visualizar, incluir, editar e excluir** informações já transmitidas no S-1210, desde que respeitadas as regras legais e de validação do eSocial.
@@ -92,8 +90,6 @@ O **eSocial** exige a transmissão de informações de remuneração, desconto
 | **Dependentes omitidos** | Falta de dependentes cadastrados na época. | Funcionário tinha 2 filhos, foi considerado 1. |
 | **Correção de dados pessoais** | CPF | CPF do dependente |
 
-######
-
 ### 2. Pré-requisitos
 
 **Permissões Necessárias:**
@@ -108,26 +104,24 @@ O **eSocial** exige a transmissão de informações de remuneração, desconto
 
 - O período deve estar com folha de pagamento já calculada, processada e com todos os eventos do ano anterior enviados para o eSocial através dos eventos S-1210.
 
-######
-
 ### 3. Jornada de Uso
 
-**(1)** Acesse a tela **IRRF - Períodos Anteriores eSocial** (Pessoal+ > Rotinas Folha).
+![Imagem 1: Acesse a tela IRRF - Períodos Anteriores eSocial (Pessoal+ > Rotinas Folha).](https://ajuda.sankhya.com.br/hc/article_attachments/37275670744727) Acesse a tela **IRRF - Períodos Anteriores eSocial** (Pessoal+ > Rotinas Folha).
 
-**(2)** Informe os filtros: **Empresa**,**Funcionário**,**Ano anterior e** **Período de apuração** conforme o mês que teve evento S-1210 enviado.
+![Imagem 2: Informe os filtros: Empresa , Funcionário , Ano anterior e Período de apuração conforme o mês que teve evento S-1210…](https://ajuda.sankhya.com.br/hc/article_attachments/37275612230039) Informe os filtros: **Empresa**, **Funcionário**, **Ano anterior e** **Período de apuração** conforme o mês que teve evento S-1210 enviado.
 
-**(3)** Clique no botão **Aplicar**.
+![Imagem 3: Clique no botão Aplicar .](https://ajuda.sankhya.com.br/hc/article_attachments/37275670746391) Clique no botão **Aplicar**.
 
-![Imagem 1: (3) Clique no botão Aplicar .](https://ajuda.sankhya.com.br/hc/article_attachments/37313909102103)
+![Imagem 4: Clique no botão Aplicar .](https://ajuda.sankhya.com.br/hc/article_attachments/37313909102103)
 
 A tela exibe os dados do colaborador já transmitidos ao eSocial, organizados por abas.
 
-**(4)** Edite os dados permitidos nas abas:
+![Imagem 5: Edite os dados permitidos nas abas:](https://ajuda.sankhya.com.br/hc/article_attachments/37275729321111) Edite os dados permitidos nas abas:
 
 | [**Dependentes S-1210**](https://ajuda.sankhya.com.br/hc/pt-br/articles/37272130595223-Como-corrigir-o-IRRF-de-anos-anteriores-no-eSocial-S-1210#h_01KDN4W1YYSS4X5WJ48T15TYPR) | [**Informações de Imposto de Renda**](https://ajuda.sankhya.com.br/hc/pt-br/articles/37272130595223-Como-corrigir-o-IRRF-de-anos-anteriores-no-eSocial-S-1210#h_01KDN67A5218N3VNEKP2X0KHT2) | [**Reembolsos Médico**](https://ajuda.sankhya.com.br/hc/pt-br/articles/37272130595223-Como-corrigir-o-IRRF-de-anos-anteriores-no-eSocial-S-1210#h_01KDNCHEDFKMY4A8SWJ8GX7ZSS) | [**Plano de Saúde**](https://ajuda.sankhya.com.br/hc/pt-br/articles/37272130595223-Como-corrigir-o-IRRF-de-anos-anteriores-no-eSocial-S-1210#h_01KDNH7ZZ70D0Q5TVB603TC50K) |
 | --- | --- | --- | --- |
 
-#### **(1)** Aba Dependentes S-1210
+#### \*\***(1)**\*\*Aba Dependentes S-1210
 
 Esta aba facilita o ajuste anual das informações de dependentes que impactam o **Imposto de Renda**, a **DIRF via eSocial** e o **Informe de Rendimentos**.
 
@@ -141,51 +135,49 @@ Nela é possível:
 
 As ações respeitam integralmente o leiaute do eSocial.
 
-**(3)Inclusão ou edição de dependentes**
+\*\***(3)**\*\***Inclusão ou edição de dependentes**
 
-[GIF animado: Imagem 2: (3) Inclusão ou edição de dependentes](https://ajuda.sankhya.com.br/hc/article_attachments/37338523556375)
+[GIF animado: Imagem 6: \*\* (3) \*\* Inclusão ou edição de dependentes](https://ajuda.sankhya.com.br/hc/article_attachments/37338523556375)
 
-Ao clicar no botão **"Cadastrar Dependentes S-1210"**:
+Ao clicar no botão ![Imagem 7: Ao clicar no botão "Cadastrar Dependentes S-1210" :](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar Dependentes S-1210"**:
 
 1. Todos os campos ficam habilitados para edição.
 2. Após preencher e salvar as informações, escolha se deseja replicar as correções para os meses seguintes.
 
-   - ao **confirmar**, a inclusão/alteração do dependente será replicada automaticamente para todas as referências futuras que ainda não tenham o mesmo CPF;
-   - se clicar em **Não** ou fechar o pop-up, somente o mês atual será corrigido.
+- ao **confirmar**, a inclusão/alteração do dependente será replicada automaticamente para todas as referências futuras que ainda não tenham o mesmo CPF;
+- se clicar em **Não** ou fechar o pop-up, somente o mês atual será corrigido.
+
 3. Ao final, o sistema exibe a mensagem:
 
-   **"Dependente incluído com sucesso."**
+**"Dependente incluído com sucesso."**
 
-As informações passam a compor o grupo de dependentes **<infoDep>** com as tags correspondentes ao evento **S-1210**, exatamente como serão enviadas ao eSocial.
+As informações passam a compor o grupo de dependentes  com as tags correspondentes ao evento **S-1210**, exatamente como serão enviadas ao eSocial.
 
-**(3)Exclusão de dependentes**
+\*\***(3)**\*\***Exclusão de dependentes**
 
-[GIF animado: Imagem 3: (3) Exclusão de dependentes](https://ajuda.sankhya.com.br/hc/article_attachments/37338586115479)
+[GIF animado: Imagem 8: \*\* (3) \*\* Exclusão de dependentes](https://ajuda.sankhya.com.br/hc/article_attachments/37338586115479)
 
 Para excluir um dependente:
 
 1. Clique no **ícone de lixeira**.
 2. Ao confirmar a exclusão, o sistema pergunta:
 
-   **"Deseja excluir este dependente nas referências seguintes?"**
+**"Deseja excluir este dependente nas referências seguintes?"**
 
-   - Se **confirmar**: o dependente será removido da referência atual e de todas as referências futuras em que ele existir.
-   - Se clicar em **Não**: a exclusão ocorrerá somente na referência atual.
+- Se **confirmar**: o dependente será removido da referência atual e de todas as referências futuras em que ele existir.
+- Se clicar em **Não**: a exclusão ocorrerá somente na referência atual.
+
 3. O sistema exibe a mensagem:
 
-   **"Dependente excluído com sucesso."**
+\*\*"\*\***Dependente excluído com sucesso."**
 
 Após a exclusão, o dependente não será mais considerado na geração do XML do **S-1210** daquela referência.
 
 ---
 
-######
+#### \*\***(1)**\*\*Aba Informações do Imposto de Renda
 
-#### **(1)** Aba Informações do Imposto de Renda
-
-######
-
-Esta aba permite ajustar manualmente as **deduções de dependentes** que impactam o IRRF enviado ao eSocial, a **DIRF** e o **Informe de Rendimentos**. 
+Esta aba permite ajustar manualmente as **deduções de dependentes** que impactam o IRRF enviado ao eSocial, a **DIRF** e o **Informe de Rendimentos**.
 
 ⚠️ As deduções lançadas aqui **não são consideradas no cálculo da folha do período de origem**. Elas existem exclusivamente para ajuste e envio correto das informações ao eSocial (S-1210).
 
@@ -199,28 +191,27 @@ Esta aba permite ajustar manualmente as **deduções de dependentes** que impact
 
 **(2)** **Dedução dos rendimentos tributáveis**
 
-######
+\*\***(3)**\*\***Inclusão de dedução de dependente**
 
-**(3)Inclusão de dedução de dependente**
-
-[GIF animado: Imagem 4: (3) Inclusão de dedução de dependente](https://ajuda.sankhya.com.br/hc/article_attachments/37338688849431)
+[GIF animado: Imagem 9: \*\* (3) \*\* Inclusão de dedução de dependente](https://ajuda.sankhya.com.br/hc/article_attachments/37338688849431)
 
 Para incluir uma dedução:
 
-1. Clique no botão **"Cadastrar Dedução dos rendimentos tributáveis"** da aba.
+1. Clique no botão ![Imagem 10: Clique no botão "Cadastrar Dedução dos rendimentos tributáveis" da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar Dedução dos rendimentos tributáveis"** da aba.
 2. Preencha os campos obrigatórios:
 
-   - **Tipo de rendimento**:
+- **Tipo de rendimento**:
 
-     - 11 – Remuneração mensal
-     - 12 – 13º salário
-     - 13 – Férias
-   - **CPF do dependente**:
+  - 11 – Remuneração mensal
+  - 12 – 13º salário
+  - 13 – Férias
+- **CPF do dependente**:
 
-     - CPF já configurado no cadastro de dependentes do colaborador, ou no grupo **Dependente – S-1210**.
-   - **Valor da dedução**:
+  - CPF já configurado no cadastro de dependentes do colaborador, ou no grupo **Dependente – S-1210**.
+- **Valor da dedução**:
 
-     - Numérico, entre 1 e 14 caracteres.
+  - Numérico, entre 1 e 14 caracteres.
+
 3. Salve o registro.
 
 Após salvar:
@@ -233,9 +224,9 @@ Após salvar:
 - **Não é permitida a replicação** das deduções para referências seguintes.
 - Caso a mesma dedução seja necessária em outros períodos, a inclusão deve ser feita **manualmente em cada referência**.
 
-**(3)Exclusão de dedução**
+\*\***(3)**\*\***Exclusão de dedução**
 
-[GIF animado: Imagem 5: (3) Exclusão de dedução](https://ajuda.sankhya.com.br/hc/article_attachments/37338731245719)
+[GIF animado: Imagem 11: \*\* (3) \*\* Exclusão de dedução](https://ajuda.sankhya.com.br/hc/article_attachments/37338731245719)
 
 Para excluir uma dedução:
 
@@ -251,9 +242,7 @@ Para excluir uma dedução:
 
 Esta sub-aba é usada para **registrar**, **ajustar** ou **remover processos administrativos ou judiciais** que resultam em **exigibilidade suspensa de Imposto de Renda**.
 
-######
-
-**(3)Inclusão de informações de processo**
+\*\***(3)**\*\***Inclusão de informações de processo**
 
 Só poderá incluir um processo somente se:
 
@@ -262,7 +251,7 @@ Só poderá incluir um processo somente se:
 
   ⚠️ Não é permitido replicar informações de processos para referências seguintes. Cada período de apuração deve ser ajustado **manual** e **individualmente**.
 
-**1.** Para incluir, clique no botão **"Cadastrar informações de processo"** na barra de ferramentas da aba.
+**1.** Para incluir, clique no botão ![Imagem 12: 1. Para incluir, clique no botão "Cadastrar informações de processo" na barra de ferramentas da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar informações de processo"** na barra de ferramentas da aba.
 
 **2.** Preencha os dados do processo conforme as abas disponíveis, seguindo as mesmas regras da tela **Processos – Tributos (S-1210)** e do leiaute oficial do eSocial.
 
@@ -278,7 +267,7 @@ Só poderá incluir um processo somente se:
 
 Após salvar, as informações passam a compor o **XML do S-1210**, no grupo **perAnt / nrRec1210Orig**, gerado **em janeiro do ano seguinte** ao período de apuração.
 
-**(3)Edição de informações de processo**
+\*\***(3)**\*\***Edição de informações de processo**
 
 A edição é permitida quando já houve **envio anterior do S-1210** contendo dados do processo.
 
@@ -286,9 +275,9 @@ A edição é permitida quando já houve **envio anterior do S-1210** contendo d
 
 Após salvar, as alterações são refletidas no **XML do S-1210**, em janeiro do ano seguinte ao período ajustado.
 
-**(3)Exclusão de informações de processo**
+\*\***(3)**\*\***Exclusão de informações de processo**
 
-Para excluir um processo, utilize o **ícone de lixeira**da aba.
+Para excluir um processo, utilize o **ícone de lixeira**![Imagem 13: Para excluir um processo, utilize o ícone de lixeira da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37339431908119)da aba.
 
 O sistema verifica se existem eventos no período com **código de incidência 9XXX (exceto 9067)**:
 
@@ -309,16 +298,16 @@ Após confirmar:
 
 Esta sub-aba é utilizada para **incluir, editar, visualizar e excluir beneficiários de pensão alimentícia** que impactam o Imposto de Renda.
 
-![Imagem 6: Esta sub-aba é utilizada para incluir, editar, visualizar e excluir beneficiários de pensão alimentícia que impactam o…](https://ajuda.sankhya.com.br/hc/article_attachments/37339431909015)
+![Imagem 14: Esta sub-aba é utilizada para incluir, editar, visualizar e excluir beneficiários de pensão alimentícia que impactam o…](https://ajuda.sankhya.com.br/hc/article_attachments/37339431909015)
 
-**(3)Inclusão de beneficiário de pensão alimentícia**
+\*\***(3)**\*\***Inclusão de beneficiário de pensão alimentícia**
 
 A inclusão só será liberada se, no período de apuração, existir evento **calculado em folha** e enviado ao eSocial nos eventos de pagamento com:
 
 - **Código de incidência =** **51, 52, 53 ou 54**;
 - **Tipo de rubrica** = **2 (desconto)**.
 
-1. Clique no botão **"Cadastrar Pensão Alimentícia**" na barra de ferramentas da aba.
+1. Clique no botão ![Imagem 15: 1. Clique no botão "Cadastrar Pensão Alimentícia " na barra de ferramentas da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar Pensão Alimentícia**" na barra de ferramentas da aba.
 
 2. Preencha os campos conforme o leiaute atual do eSocial.
 
@@ -338,27 +327,27 @@ Após salvar:
 
 - O sistema exibe a mensagem:
   "**Beneficiário da pensão alimentícia incluído com sucesso."**
-- O grupo **<penAlim>** é criado e incluído no evento **S-1210** da referência.
+- O grupo  é criado e incluído no evento **S-1210** da referência.
 
-**(3)Edição de beneficiário**
+\*\***(3)**\*\***Edição de beneficiário**
 
 Todos os campos do grupo **Pensão Alimentícia** ficam liberados para edição e as validações são as mesmas aplicadas na inclusão.
 
 Após salvar, as alterações são refletidas no **XML do S-1210** da referência.
 
-**(3)Exclusão de beneficiário**
+\*\***(3)**\*\***Exclusão de beneficiário**
 
 **Não é permitido excluir todos os beneficiários** se existirem, no período de apuração, eventos calculados com código de incidência **51, 52, 53 ou 54**.
 
-1. Clique no **ícone de lixeira**na barra de ferramentas.
+1. Clique no \*\*ícone de lixeira![Imagem 16: 1. Clique no **ícone de lixeira **na barra de ferramentas.](https://ajuda.sankhya.com.br/hc/article_attachments/37339431908119)\*\*na barra de ferramentas.
 
 2. O sistema exibe a confirmação:
-**"Tem certeza que deseja excluir este beneficiário de pensão alimentícia?"**
+\*\*"\*\***Tem certeza que deseja excluir este beneficiário de pensão alimentícia?"**
 
 - Ao confirmar:
 
   - a mensagem de sucesso da operação é exibida;
-  - o grupo **<penAlim>** é removido do período de apuração;
+  - o grupo  é removido do período de apuração;
   - a exclusão é refletida no **XML do S-1210**.
 - Se cancelar:
 
@@ -370,14 +359,14 @@ Nesta sub-aba pode-se **visualizar, incluir, editar e excluir descontos de previ
 
 As informações registradas nessa aba são consideradas na **geração do evento S-1210**, garantindo conformidade com o leiaute do eSocial e **rastreabilidade** dos ajustes realizados no período anual.
 
-**(3)Inclusão de previdência complementar**
+\*\***(3)**\*\***Inclusão de previdência complementar**
 
 A inclusão só é liberada se, no período de apuração, existir evento **calculado em folha** e enviado ao eSocial nos eventos de pagamento com:
 
 - **código de incidência** = **46, 47, 48, 61, 62, 63, 64, 65 ou 66**;
 - **tipo de rubrica** = **2 (desconto)**.
 
-1. Clique no botão **"Cadastrar Informações da Previdência Complementar"** na barra de ferramentas da aba.
+1. Clique no botão ![Imagem 17: 1. Clique no botão "Cadastrar Informações da Previdência Complementar" na barra de ferramentas da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar Informações da Previdência Complementar"** na barra de ferramentas da aba.
 
 2. Preencha os campos conforme o leiaute atual do eSocial.
 
@@ -395,26 +384,26 @@ A inclusão só é liberada se, no período de apuração, existir evento **calc
 Após salvar:
 
 - O sistema exibe a mensagem de sucesso da inclusão;
-- O grupo **<previdCompl>** é criado e incluído no evento **S-1210** da referência.
+- O grupo  é criado e incluído no evento **S-1210** da referência.
 
 (3)**Edição de registros da previdência complementar**
 
 Todos os campos do grupo **Informações da previdência complementar** ficam liberados para edição e as validações são as mesmas aplicadas na inclusão.
 
-Após salvar, grupo **<previdCompl>** é atualizado na geração do XML do **S-1210**.
+Após salvar, grupo  é atualizado na geração do XML do **S-1210**.
 
-**(3)Exclusão de registros de previdência complementar**
+\*\***(3)**\*\***Exclusão de registros de previdência complementar**
 
 **Não é permitido excluir todos os registros** se existirem, no período de apuração, eventos calculados com código de incidência **46, 47, 48, 61, 62, 63, 64, 65 ou 66**.
 
-1. Clique no **ícone de lixeira**na barra de ferramentas.
+1. Clique no **ícone de lixeira**![Imagem 18: 1. Clique no ícone de lixeira na barra de ferramentas.](https://ajuda.sankhya.com.br/hc/article_attachments/37339431908119)na barra de ferramentas.
 
 2. O sistema exibe a confirmação:
 **"Tem certeza que deseja excluir este registro?"**
 
 - Ao confirmar:
 
-  - O grupo **<previdCompl>** é removido do XML do **S-1210**;
+  - O grupo  é removido do XML do **S-1210**;
   - A exclusão é registrada na base de dados.
 - Se cancelar:
 
@@ -422,24 +411,20 @@ Após salvar, grupo **<previdCompl>** é atualizado na geração do XML do **S-1
 
 ---
 
-######
-
 #### **(1)** Aba Reembolsos Médico
-
-######
 
 Esta aba permite **gerenciar os reembolsos de despesas médicas** informados ao eSocial, garantindo que esses dados estejam corretos, auditáveis e compatíveis com o cálculo do IRRF.
 
-![Imagem 7: Esta aba permite gerenciar os reembolsos de despesas médicas informados ao eSocial, garantindo que esses dados estejam…](https://ajuda.sankhya.com.br/hc/article_attachments/37340175785367)
+![Imagem 19: Esta aba permite gerenciar os reembolsos de despesas médicas informados ao eSocial, garantindo que esses dados estejam…](https://ajuda.sankhya.com.br/hc/article_attachments/37340175785367)
 
-**(3)Inclusão de reembolso médico**
+\*\***(3)**\*\***Inclusão de reembolso médico**
 
 A inclusão só é liberada se a combinação de **CNPJ da Operadora + Registro ANS** **não existir** nos cadastros já informados.
 
 - Se **já existir**: o sistema exibe mensagem informando que o cadastro já existe no grupo **Reembolso Médico**.
 - Se **não existir**: é permitido incluir o reembolso do **titular** e/ou **dependentes**, conforme as regras abaixo.
 
-1. Clique no botão **"Cadastrar Reembolsos médico"** na barra de ferramentas da aba.
+1. Clique no botão ![Imagem 20: 1. Clique no botão "Cadastrar Reembolsos médico" na barra de ferramentas da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar Reembolsos médico"** na barra de ferramentas da aba.
 
 2. Preencha os campos conforme o leiaute atual do eSocial.
 
@@ -475,27 +460,27 @@ Mensagens de erro são exibidas em caso de:
 3. Após salvar:
 
 - O sistema exibe a mensagem de sucesso da inclusão;
-- O grupo **<infoReembMed>** é criado e incluído no evento **S-1210** da referência.
+- O grupo  é criado e incluído no evento **S-1210** da referência.
 
-**(3)Edição de reembolso médico**
+\*\***(3)**\*\***Edição de reembolso médico**
 
 Todos os campos do grupo **Reembolsos Médico** ficam liberados para edição e as validações são as mesmas aplicadas na inclusão e seguem o comportamento atual dos campos.
 
-Após salvar, o grupo **<infoReembMed>** é atualizado na geração do XML do **S-1210**.
+Após salvar, o grupo  é atualizado na geração do XML do **S-1210**.
 
 (3)**Exclusão de reembolso médico**
 
-1. Clique no **ícone de lixeira**na barra de ferramentas.
+1. Clique no **ícone de lixeira**![Imagem 21: 1. Clique no ícone de lixeira na barra de ferramentas.](https://ajuda.sankhya.com.br/hc/article_attachments/37339431908119)na barra de ferramentas.
 
 2. O sistema exibe o alerta:
 
-**"Tem certeza que deseja excluir este registro?**
+\*\*"\*\***Tem certeza que deseja excluir este registro?**
 **Ao excluir esse registro, o cálculo do período de apuração XX/XXXX ficará em desconformidade com o eSocial."**
 
 - Se confirmar:
 
   - A mensagem de sucesso da exclusão é exibida;
-  - O grupo **<infoReembMed>** é removido do XML do **S-1210**;
+  - O grupo  é removido do XML do **S-1210**;
   - A exclusão é registrada na base de dados.
 - Se cancelar:
 
@@ -503,17 +488,13 @@ Após salvar, o grupo **<infoReembMed>** é atualizado na geração do XML do **
 
 ---
 
-######
-
 #### **(1)** Aba Plano de Saúde
-
-######
 
 A aba **Plano de Saúde** é utilizada para gerenciar informações de plano de saúde enviadas ao eSocial.
 
-![Imagem 8: A aba Plano de Saúde é utilizada para gerenciar informações de plano de saúde enviadas ao eSocial.](https://ajuda.sankhya.com.br/hc/article_attachments/37340243570839)
+![Imagem 22: A aba Plano de Saúde é utilizada para gerenciar informações de plano de saúde enviadas ao eSocial.](https://ajuda.sankhya.com.br/hc/article_attachments/37340243570839)
 
-**(3)Inclusão de plano de saúde**
+\*\***(3)**\*\***Inclusão de plano de saúde**
 
 A inclusão só é liberada se, no período de apuração, existir **evento calculado em folha** e enviado ao eSocial nos eventos de pagamento com:
 
@@ -521,7 +502,7 @@ A inclusão só é liberada se, no período de apuração, existir **evento calc
 - **natureza de rubrica** = **9219**, e
 - **tipo de rubrica** = **2 (desconto)**.
 
-1. Clique no botão **"Cadastrar Plano de Saúde"** na barra de ferramentas da aba.
+1. Clique no botão ![Imagem 23: 1. Clique no botão "Cadastrar Plano de Saúde" na barra de ferramentas da aba.](https://ajuda.sankhya.com.br/hc/article_attachments/37315787628567) **"Cadastrar Plano de Saúde"** na barra de ferramentas da aba.
 
 2. Preencha os campos conforme o leiaute atual do eSocial.
 
@@ -556,13 +537,13 @@ Para cada dependente informado:
 Após salvar:
 
 - O sistema exibe a mensagem de sucesso da inclusão;
-- O grupo **<planSaude>** é criado e incluído no evento **S-1210.**
+- O grupo  é criado e incluído no evento **S-1210.**
 
 (3)**Edição de plano de saúde**
 
 Todos os campos do grupo **Plano de Saúde** ficam liberados para edição e os campos de valores do titular e dos dependentes seguem as **mesmas validações da inclusão**.
 
-Após salvar, o grupo **<planSaude>** é atualizado na geração do XML do **S-1210**.
+Após salvar, o grupo  é atualizado na geração do XML do **S-1210**.
 
 (3)**Exclusão de plano de saúde**
 
@@ -576,22 +557,20 @@ Nesses casos, o sistema bloqueia a exclusão e informa que o cálculo ficará em
 
 Para excluir:
 
-1. Clique no **ícone de lixeira**.
+1. Clique no **ícone de lixeira![Imagem 24: 1. Clique no ícone de lixeira .](https://ajuda.sankhya.com.br/hc/article_attachments/37339431908119)**.
 
 2. O sistema exibe um pop-up para confirmação:
 
 - Se confirmar:
 
   - A mensagem de sucesso da exclusão é exibida;
-  - O grupo **<planSaude>** é removido do XML do **S-1210**;
+  - O grupo  é removido do XML do **S-1210**;
   - A exclusão é registrada.
 - Se cancelar:
 
   - Nenhuma alteração é realizada.
 
 ---
-
-####
 
 #### **(2)** Edição múltipla de informações do IRRF
 
@@ -603,61 +582,70 @@ O botão **Edição Múltipla** permite realizar **edições em massa** das info
 
 Essa funcionalidade evita a necessidade de editar funcionário por funcionário e garante mais agilidade e consistência nas informações enviadas ao eSocial (evento **S-1210**).
 
-[GIF animado: Imagem 9: Essa funcionalidade evita a necessidade de editar funcionário por funcionário e garante mais agilidade e consistência…](https://ajuda.sankhya.com.br/hc/article_attachments/38025871422871)
+[GIF animado: Imagem 25: Essa funcionalidade evita a necessidade de editar funcionário por funcionário e garante mais agilidade e consistência…](https://ajuda.sankhya.com.br/hc/article_attachments/38025871422871)
 
 1. Ao clicar em **Edição Múltipla**, o sistema habilita a edição em lote das seguintes abas:
 
-   - Informações da Previdência Complementar;
-   - Informações de Processos;
-   - Reembolsos Médicos;
-   - Plano de Saúde.
+- Informações da Previdência Complementar;
+- Informações de Processos;
+- Reembolsos Médicos;
+- Plano de Saúde.
+
 2. Defina os filtros obrigatórios:
-   - **Empresa**: exibe todas as empresas cadastradas no sistema;
-   - **Período**: permite selecionar referências dentro do mesmo ano.
+
+- **Empresa**: exibe todas as empresas cadastradas no sistema;
+- **Período**: permite selecionar referências dentro do mesmo ano.
+
 3. Acesse a aba na qual realizará a correção. Apenas os campos permitidos para edição coletiva são exibidos em cada aba:
-   - **Informações da Previdência Complementar**
 
-     - Número de inscrição da entidade de previdência
-   - **Informações de Processos**
+- **Informações da Previdência Complementar**
 
-           ⚠️**Número do processo** não pode ser alterado.
+  - Número de inscrição da entidade de previdência
+- **Informações de Processos**
 
-     - Tipo de processo
-     - Código do indicativo da suspensão
-     - **Detalhamento das Deduções**
+        ⚠️**N\*\*\*\*úmero do processo** não pode ser alterado.
 
-       ⚠️ **Indicativo de apuração de valores** não é editável.
-     - CNPJ da entidade de previdência
-   - **Reembolsos Médicos**
+  - Tipo de processo
+  - Código do indicativo da suspensão
+  - **Detalhamento das Deduções**
 
-     - CNPJ da operadora
-     - Registro ANS
-   - **Plano de Saúde**
+    ⚠️ **Indicativo de apuração de valores** não é editável.
+  - CNPJ da entidade de previdência
+- **Reembolsos Médicos**
 
-     - CNPJ da operadora
-     - Registro ANS
+  - CNPJ da operadora
+  - Registro ANS
+- **Plano de Saúde**
+
+  - CNPJ da operadora
+  - Registro ANS
+
 4. Faça as alterações e clique em **Confirmar**.
 
-   O sistema apresenta a seguinte mensagem:
+O sistema apresenta a seguinte mensagem:
 
-   **Deseja aplicar as alterações aos períodos selecionados?**
-   As mudanças serão aplicadas a todos os trabalhadores que possuam os registros modificados.
+**Deseja aplicar as alterações aos períodos selecionados?**
+As mudanças serão aplicadas a todos os trabalhadores que possuam os registros modificados.
 
-   Clicando em:
+Clicando em:
 
-   - **Sim**: aplica as alterações para todos os trabalhadores e períodos selecionados.
-   - **Não**: cancela a ação e mantém as informações originais.
+- **Sim**: aplica as alterações para todos os trabalhadores e períodos selecionados.
+- **Não**: cancela a ação e mantém as informações originais.
+
 5. Após a confirmação, o sistema apresenta um pop-up de acompanhamento do processamento das alterações, exibindo um resumo com:
-   - Campos alterados;
-   - Referências impactadas;
-   - Trabalhadores impactados.
+
+- Campos alterados;
+- Referências impactadas;
+- Trabalhadores impactados.
+
 6. Ao clicar em um registro do painel, o sistema abre a tela com as informações já atualizadas.
 
-   As alterações realizadas por edição múltipla:
+As alterações realizadas por edição múltipla:
 
-   - São consideradas no **XML do evento S-1210**;
-   - Afetam **somente os períodos anteriores selecionados**;
-   - São refletidas automaticamente nos próximos envios ao eSocial.
+- São consideradas no **XML do evento S-1210**;
+- Afetam **somente os períodos anteriores selecionados**;
+- São refletidas automaticamente nos próximos envios ao eSocial.
+
 7. Ao clicar em um registro do painel, o sistema abre a tela com as informações já atualizadas.
 
 📌 **Importante**
@@ -665,16 +653,16 @@ A edição múltipla é processada **uma alteração por vez**. Para realizar um
 
 8.  Para retornar a tela principal, basta clicar no botão **Edição única**.
 
-**(5)** Para desfazer alterações, utilize o botão **Reverter edição**no painel principal ou em cada aba. Desse modo, o sistema restaura o dado anterior que estava no eSocial.
+![Imagem 26: Para desfazer alterações, utilize o botão Reverter edição no painel principal ou em cada aba. Desse modo, o sistema…](https://ajuda.sankhya.com.br/hc/article_attachments/37275771162135) Para desfazer alterações, utilize o botão **Reverter edição** no painel principal ou em cada aba. Desse modo, o sistema restaura o dado anterior que estava no eSocial.
 
 #### Geração e envio das informações retificadas
 
 | Clientes que utilizam **MGE** devem **obrigatoriamente gerar e enviar o evento S-1210 da competência janeiro** pela **Central do eSocial do Pessoal+**.  O **Pessoal+** realiza esse processo com o fluxo adequado para as informações dos Períodos Anteriores, garantindo o envio correto das informações ao eSocial.  Por favor, utilize o módulo **Pessoal+** para prosseguir com a geração. |
 | --- |
 
-**(6)** Após as alterações, acesse a **Central do eSocial**, para gerar e enviar o evento S-1210 da referência de janeiro para registrar as correções.
+![Imagem 27: Após as alterações, acesse a Central do eSocial , para gerar e enviar o evento S-1210 da referência de janeiro para…](https://ajuda.sankhya.com.br/hc/article_attachments/37275729323927) Após as alterações, acesse a **Central do eSocial**, para gerar e enviar o evento S-1210 da referência de janeiro para registrar as correções.
 
-[GIF animado: Imagem 10: (6) Após as alterações, acesse a Central do eSocial , para gerar e enviar o evento S-1210 da referência de janeiro para…](https://ajuda.sankhya.com.br/hc/article_attachments/37314135714711)
+[GIF animado: Imagem 28: Após as alterações, acesse a Central do eSocial , para gerar e enviar o evento S-1210 da referência de janeiro para…](https://ajuda.sankhya.com.br/hc/article_attachments/37314135714711)
 
 Selecione a referência de janeiro, gere os eventos de pagamento, e faça o envio. Assim, mesmo que no período de apuração atual não tenha valores a pagar referente ao IRRF, o sistema vai montar o arquivo XML com o grupo InfoIRComplem incluindo:
 
@@ -685,7 +673,6 @@ Selecione a referência de janeiro, gere os eventos de pagamento, e faça o envi
 **⚠️**O eSocial considera o limite de até 13 ocorrências do grupo InfoIRComplem no XML de envio, conforme Manual de Orientações do eSocial.
 
 Após gerar e enviar o evento S-1210, as correções do IRRF feitas para o ano anterior serão informadas ao eSocial. Mesmo que o funcionário não esteja mais ativo ou não tenha valores a pagar no mês atual, o sistema garante que os dados corrigidos sejam enviados.
- 
 
 ### 4. Pontos de Atenção
 
@@ -709,21 +696,21 @@ Após gerar e enviar o evento S-1210, as correções do IRRF feitas para o ano a
 
  Corrigir o CPF de um dependente informado incorretamente no S-1210 do ano anterior.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Tentar corrigir dados fora do mês de janeiro.
 
 ## FAQ – Dúvidas Frequentes
 
-**1.Para que serve a tela IRRF – Períodos Anteriores eSocial?**
+**1.** **Para que serve a tela** **IRRF – Períodos Anteriores eSocial?**
 
 Essa tela permite **corrigir informações do IRRF já enviadas ao eSocial (evento S-1210)** referentes ao **ano anterior**, sem a necessidade de reabrir ou recalcular a folha de pagamento original.
 
-**2.Em quais meses posso realizar as correções?**
+**2.** **Em quais meses posso realizar as correções?**
 
 As correções **só podem ser feitas no mês de janeiro**, sempre referentes ao **ano-calendário anterior**, conforme as regras do eSocial para ajuste anual.
 
-**3.Quais informações podem ser corrigidas nessa tela?**
+**3.** **Quais informações podem ser corrigidas nessa tela?**
 
 É possível **incluir, editar ou excluir**, conforme regras de cada aba:
 
@@ -742,18 +729,18 @@ Todas as alterações respeitam o **leiaute oficial do eSocial**.
 **Não.** As informações ajustadas **não alteram o cálculo da folha de pagamento do período original**.
 Elas existem exclusivamente para **corrigir e reenviar os dados ao eSocial via S-1210**.
 
-**5.As correções são replicadas automaticamente para outros meses?**
+**5.** **As correções são replicadas automaticamente para outros meses?**
 
 Depende da informação:
 
 - **Dependentes S-1210**: alteração de CPF dos dependentes podem ser replicadas para referências seguintes, se confirmar.
 - **Deduções, processos, pensão, previdência, plano de saúde e reembolsos médico**: **não são replicados**. Cada período deve ser ajustado individualmente.
 
-**6.Posso corrigir informações de um funcionário desligado?**
+**6.** **Posso corrigir informações de um funcionário desligado?**
 
 **Sim.** A tela permite corrigir dados **inclusive de funcionários desligados**, desde que haja evento S-1210 enviado no período a ser ajustado.
 
-**7.O que acontece após salvar uma correção?**
+**7.** **O que acontece após salvar uma correção?**
 
 Ao salvar:
 
@@ -765,7 +752,7 @@ Ao salvar:
   - data e hora da ação.
 - As alterações ficam prontas para **envio ou reenvio ao eSocial**.
 
-**8.É possível excluir qualquer informação?**
+**8.** **É possível excluir qualquer informação?**
 
 **Não.** A exclusão é **bloqueada** quando:
 
@@ -797,8 +784,8 @@ Após concluir os ajustes:
 2. Gere e envie o evento **S-1210** da referência.
 3. O sistema incluirá automaticamente:
 
-   - as correções dos meses do ano anterior;
-   - os dados do mês atual, se existirem.
+- as correções dos meses do ano anterior;
+- os dados do mês atual, se existirem.
 
 **12. O sistema envia correções mesmo sem IRRF a pagar?**
 
@@ -813,8 +800,6 @@ A rastreabilidade garante:
 - auditoria;
 - segurança jurídica;
 - histórico completo de ajustes realizados.
-
-######
 
 ## Artigos Relacionados
 

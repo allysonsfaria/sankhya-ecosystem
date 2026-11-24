@@ -3,7 +3,7 @@ id: "44011092586263"
 titulo: "Como efetuar a integração da iSet com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011092586263-Como-efetuar-a-integra%C3%A7%C3%A3o-da-iSet-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:54:59Z"
+atualizado_em: "2026-11-11T16:05:00Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_e4c45b6eb5d5", "magis5_204051622056"]
 ---
 
@@ -68,4 +68,4 @@ Finalize clicando em **"Realizar Integração"**.
 
 ![Imagem 9: Finalize clicando em "Realizar Integração" .](https://ajuda.sankhya.com.br/hc/article_attachments/44011093376023)
 
-Após isto, sua integração com a Loja Integrada será concluída. Caso encontrar quaisquer problemas, não hesite em [entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
+Após isto, sua integração com a Loja Integrada será concluída.

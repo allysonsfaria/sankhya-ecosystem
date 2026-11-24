@@ -3,7 +3,7 @@ id: "44010264295191"
 titulo: "Como Editar ou Excluir o Botão de WhatsApp nas Landing Pages"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010264295191-Como-Editar-ou-Excluir-o-Bot%C3%A3o-de-WhatsApp-nas-Landing-Pages"
 trilha: "Flowbiz > Landing Pages"
-atualizado_em: "2026-10-05T18:33:43Z"
+atualizado_em: "2026-11-11T16:07:16Z"
 rotulos: ["sync_hc", "flowbiz", "sync_hash_71f897aab55a", "flowbiz_43"]
 ---
 
@@ -33,4 +33,4 @@ E caso queira alterar o número do WhatsApp será necessário clicar para acessa
 
 Por último, clique em "Salvar"!
 
-Esperamos ter ajudado! Qualquer dúvida, chame nosso suporte. Estamos sempre prontos para ajudar!
+Esperamos ter ajudado! Estamos sempre prontos para ajudar!

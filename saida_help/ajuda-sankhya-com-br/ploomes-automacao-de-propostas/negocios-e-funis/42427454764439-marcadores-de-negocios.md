@@ -3,7 +3,7 @@ id: "42427454764439"
 titulo: "Marcadores de negócios"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427454764439-Marcadores-de-neg%C3%B3cios"
 trilha: "PLOOMES: Automação de propostas  > Negócios e funis"
-atualizado_em: "2026-08-10T18:02:46Z"
+atualizado_em: "2026-11-11T16:10:30Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_8002245", "sync_hash_baeedec76a2b"]
 ---
 
@@ -105,5 +105,3 @@ Já em abas aparece dessa forma (se o campo está incluído como uma coluna):
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "35032053719959"
 titulo: "Integração de Ocorrências Sankhya x Dispensas e Afastamentos Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/35032053719959-Integra%C3%A7%C3%A3o-de-Ocorr%C3%AAncias-Sankhya-x-Dispensas-e-Afastamentos-Pontotel"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:25Z"
+atualizado_em: "2026-10-30T12:26:03Z"
 rotulos: ["Configuração", "Ocorrências", "Integração", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "ID: br.com.sankhya.rh.LancamentoOcorrencias", "Pessoas+", "Afastamentos", "Dispensas"]
 ---
 
@@ -72,7 +72,7 @@ Os **anexos incluídos no lançamento** (ex: atestado ou outros comprovantes) **
 
 #### Integração do lançamento de Ocorrências
 
-O sistema valida o tipo de ocorrência e pré-requisitos. 
+O sistema valida o tipo de ocorrência e pré-requisitos.
 
 **1. Ocorrências Exclusivas de Afastamento**
 
@@ -134,34 +134,36 @@ As ocorrências caracterizadas como afastamentos refletem na folha, abonando dia
 
   ![Imagem 6: folha.](https://ajuda.sankhya.com.br/hc/article_attachments/35035268479511)
 
-É possível definir para os afastamentos se os lançamentos integrados no cadastro e folha do colaborador devem removê-lo do REP-P durante o afastamento. Caso seja removido, ele não estará disponível nos coletores para registro de ponto. 
+É possível definir para os afastamentos se os lançamentos integrados no cadastro e folha do colaborador devem removê-lo do REP-P durante o afastamento. Caso seja removido, ele não estará disponível nos coletores para registro de ponto.
 
 #### Campos integrados
 
 **Ocorrência (Sankhya) → Dispensa (Pontotel)**
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela consultada no Sankhya: TFPOCO e TFPHIS | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabela consultada no Sankhya: TFPOCO e TFPHIS |  |  |
 | CODEMP | Código do funcionário | O código do empregador e código do funcionário são utilizados para identificar na  Pontotel o empregado cujo período deverá ser abonado. O código do cadastro do  empregado na Pontotel deverá ter código igual à concatenação CODEMP+CODFUNC. |
-| CODFUNC |
+| CODFUNC |  |  |
 | CODEMP | Código | Código único que identifica o lançamento na Pontotel e permite que o mesmo seja atualizado. |
-| CODFUNC |
-| NUOCOR |
+| CODFUNC |  |  |
+| NUOCOR |  |  |
 | DESCRHISTOCOR | Motivo padrão | A descrição da ocorrência no Sankhya Om integra como motivo padrão. |
 | DTINICOCOR | Data hora início | Data e horário de início do abono. |
 | DTFINALOCOR | Data hora fim | Data e horário do fim do abono. |
 
 **Ocorrência (Sankhya) → Afastamento (Pontotel)**
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela consultada no Sankhya: TFPOCO e TFPHIS | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabela consultada no Sankhya: TFPOCO e TFPHIS |  |  |
 | CODEMP | Código do funcionário | O código do empregador e código do funcionário são utilizados para identificar na Pontotel empregado cujo período deverá ser abonado. O código do cadastro do empregado na Pontotel deverá ter código igual à concatenação CODEMP+CODFUNC. |
-| CODFUNC |
+| CODFUNC |  |  |
 | CODEMP | Código | Código único que identifica o lançamento na Pontotel e permite que o mesmo seja atualizado. |
-| CODFUNC |
-| NUOCOR |
+| CODFUNC |  |  |
+| NUOCOR |  |  |
 | DESCRHISTOCOR | Nome da Jornada | A descrição da ocorrência no Sankhya Om integra com nome da jornada na Pontotel. |
 | DTINICOCOR | Data início | Data início do abono. |
 | DTFINALOCOR | Data fim | Data do fim do abono, se não estiver preenchida, é considerado como indeterminado. |
@@ -169,7 +171,7 @@ As ocorrências caracterizadas como afastamentos refletem na folha, abonando dia
 ### 5. Pontos de Atenção
 
 - O fluxo contempla a inclusão, atualização e também a exclusão das ocorrências, que devem ser realizadas no Sankhya Om para refletirem na Pontotel (caso contrário, a dispensa será novamente atualizada conforme as informações que constam na Sankhya).
-- Ocorrências sem data final ou apenas com data de retorno prevista não integram.
+- Ocorrências sem data final ou apenas com data de retorno previstanão integram.
 - Afastamentos podem não conter data fim preenchida, abonando por um período indeterminado.
 - Folha travada impede integração; destrave antes de lançar ou atualizar.
 - Tipos "fixo" têm configuração padrão, mas tipos não "fixo" podem ser ajustados conforme regras do cliente.
@@ -184,11 +186,11 @@ As ocorrências caracterizadas como afastamentos refletem na folha, abonando dia
 
 ### 7. Casos de Uso
 
-✅ **Exemplo Real:** 
+✅ **Exemplo Real:**
 
 Lançamento de atestado médico no Sankhya Om, com data final preenchida, integrado automaticamente como dispensa na folha do empregado na Pontotel.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Tentar integrar dispensa sem data final ou com folha travada no Sankhya Om, impedindo o abono na Pontotel.
 

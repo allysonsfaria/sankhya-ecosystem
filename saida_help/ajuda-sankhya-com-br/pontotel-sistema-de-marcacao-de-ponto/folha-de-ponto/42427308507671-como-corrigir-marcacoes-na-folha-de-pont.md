@@ -3,7 +3,7 @@ id: "42427308507671"
 titulo: "Como corrigir marcações na folha de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427308507671-Como-corrigir-marca%C3%A7%C3%B5es-na-folha-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:42Z"
+atualizado_em: "2026-11-11T16:12:51Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328f19c6d1f3e0680adb9", "sync_hash_9dfeee206446"]
 ---
 
@@ -47,5 +47,3 @@ Se você identificou registros de ponto incorretos ou incompletos na folha de um
 ---
 
 Manter a folha de ponto sempre atualizada e correta é fundamental para garantir a transparência e a segurança dos registros. Revise todos os ajustes antes de finalizar o fechamento da folha.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

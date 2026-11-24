@@ -2,8 +2,8 @@
 id: "14550240434839"
 titulo: "Contratação e cobrança dos serviços Sankhya Finance: Automação Bancária"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/14550240434839-Contrata%C3%A7%C3%A3o-e-cobran%C3%A7a-dos-servi%C3%A7os-Sankhya-Finance-Automa%C3%A7%C3%A3o-Banc%C3%A1ria"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-10-06T17:04:09Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-29T18:40:06Z"
 rotulos: ["Cobrança", "Financeiro", "Sankhya ID", "Boleto Híbrido", "Banco do Brasil", "boleto rápido", "Serviço \"Boleto Rápido\": Registro automático de boletos", "Tarifação: Cobrança por boleto liquidado", "Modalidades: Simples híbrido com QRCode", "Fintech", "Contratação", "Marketplace Sankhya"]
 ---
 
@@ -77,11 +77,13 @@ A contratação oficial dos serviços ocorre por meio do [**Marketplace Sankhya*
 2. Ao clicar em **Quero Conhecer**, a jornada de contratação é iniciada.
 3. O Sankhya Om apresenta o add-on correspondente aos serviços, com seus respectivos detalhes.
 4. Ao selecionar **Avançar**, são exibidas as seguintes informações:
-   - Pacote(s) disponível(is)
-   - Valor mensal do pacote
-   - Quantidade de transações inclusas
-   - Valor por transação excedente
-   - Serviços contemplados
+
+- Pacote(s) disponível(is)
+- Valor mensal do pacote
+- Quantidade de transações inclusas
+- Valor por transação excedente
+- Serviços contemplados
+
 5. Selecionado o pacote desejado, ao clicar em **Teste 30 dias grátis**, serão apresentados os Termos e Condições de Uso.
 6. Após marcar a opção **Li e concordo** e clicar em **Iniciar teste**, o usuário estará realizando o **aceite eletrônico formal do contrato**, com plena validade jurídica.
 
@@ -238,7 +240,7 @@ Para cancelamento do contrato, temos as seguintes premissas:
 1. Acesse a rotina **Assistente de Melhores Práticas** e selecione um dos serviços atualmente credenciado.
 2. Clique em **Iniciar/Continuar** e visualize a etapa inicial. Nessa etapa constará o botão **Cancelar contrato**, por onde será possível executar o respectivo cancelamento.
 
-   ![Imagem 5: Clique em Iniciar/Continuar e visualize a etapa inicial. Nessa etapa constará o botão Cancelar contrato , por onde será…](https://ajuda.sankhya.com.br/hc/article_attachments/43169930601879)
+![Imagem 5: Clique em Iniciar/Continuar e visualize a etapa inicial. Nessa etapa constará o botão Cancelar contrato , por onde será…](https://ajuda.sankhya.com.br/hc/article_attachments/43169930601879)
 
 **🚨 Risco operacional**
 

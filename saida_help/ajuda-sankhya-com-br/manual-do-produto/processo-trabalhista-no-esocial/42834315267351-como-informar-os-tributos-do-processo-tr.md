@@ -3,7 +3,7 @@ id: "42834315267351"
 titulo: "Como informar os tributos do processo trabalhista (S-2501)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42834315267351-Como-informar-os-tributos-do-processo-trabalhista-S-2501"
 trilha: "Manual do Produto > Pessoas+ > Processos Trabalhistas > Processo Trabalhista no eSocial"
-atualizado_em: "2026-10-02T17:46:26Z"
+atualizado_em: "2026-10-28T18:28:53Z"
 rotulos: ["Processo Trabalhista", "br.com.sankhya.ProcessoTrabalhista", "Evento S-2501", "Informações de Tributos Decorrentes"]
 ---
 
@@ -41,152 +41,155 @@ O cadastro deve ser realizado somente quando houver informações tributárias d
 3. Clique em **Incluir nova informação de tributos**.
 4. Preencha as seções abaixo, conforme o processo trabalhista.
 
-   #### Referência de Pagamento
+#### Referência de Pagamento
 
-   Informe os dados referentes ao pagamento dos valores decorrentes do processo:
+Informe os dados referentes ao pagamento dos valores decorrentes do processo:
 
-   - **Referência de pagamento:** informe a referência quando a empresa estiver autorizada, por decisão judicial ou acordo, a parcelar os valores da condenação e houver mais de uma referência de pagamento.
-   - **Observação:** descreva informações relacionadas ao pagamento da parcela prevista no acordo ou sentença.
-   - **Inclusão realizada via Portal do eSocial?**: marque essa opção quando o registro tiver sido enviado ao eSocial diretamente pelo Portal do eSocial.
-   - **Nº de Recibo eSocial (S-2501)**: informe o número do recibo quando o evento S-2501 já tiver sido enviado pelo Portal do eSocial.
+- **Referência de pagamento:** informe a referência quando a empresa estiver autorizada, por decisão judicial ou acordo, a parcelar os valores da condenação e houver mais de uma referência de pagamento.
+- **Observação:** descreva informações relacionadas ao pagamento da parcela prevista no acordo ou sentença.
+- **Inclusão realizada via Portal do eSocial?**: marque essa opção quando o registro tiver sido enviado ao eSocial diretamente pelo Portal do eSocial.
+- **Nº de Recibo eSocial (S-2501)**: informe o número do recibo quando o evento S-2501 já tiver sido enviado pelo Portal do eSocial.
 
-     | **⚠️** **Atenção**  Quando o S-2501 tiver sido enviado pelo Portal do eSocial, informe o número do recibo e gere o evento S-2501 na Central do eSocial para a referência de pagamento. Nesse caso, não é necessário realizar um novo envio do evento. |
-     | --- |
+  | **⚠️** **Atenção**  Quando o S-2501 tiver sido enviado pelo Portal do eSocial, informe o número do recibo e gere o evento S-2501 na Central do eSocial para a referência de pagamento. Nesse caso, não é necessário realizar um novo envio do evento. |
+  | --- |
 
-   Clique em **Finalizar Adição** para salvar as informações.
+Clique em **Finalizar Adição** para salvar as informações.
 
-   - **Informações do Imposto de Renda por Código de Receita**
+- **Informações do Imposto de Renda por Código de Receita**
 
-     [GIF animado: Imagem 2: Informações do Imposto de Renda por Código de Receita](https://ajuda.sankhya.com.br/hc/article_attachments/42888782988823)
+  [GIF animado: Imagem 2: Informações do Imposto de Renda por Código de Receita](https://ajuda.sankhya.com.br/hc/article_attachments/42888782988823)
 
-     Para informar valores de Imposto de Renda, clique em **Incluir Valor Receita IR**.
+  Para informar valores de Imposto de Renda, clique em **Incluir Valor Receita IR**.
 
-     Para facilitar o preencimento das seções, você pode expandir somente a seção que precisa informar dados.
+  Para facilitar o preencimento das seções, você pode expandir somente a seção que precisa informar dados.
 
-     - **Imposto de Renda por Código de Receita**
+  - **Imposto de Renda por Código de Receita**
 
-       Selecione o **Código de Receita relativo a Imposto de Renda Retido na Fonte** e informe o **Valor relativo ao imposto para o CR**, considerando:
+    Selecione o **Código de Receita relativo a Imposto de Renda Retido na Fonte** e informe o **Valor relativo ao imposto para o CR**, considerando:
 
-       - **Rendimento mensal**;
-       - **13º salário**.
-     - **Informações Complementares vinculadas ao Código de Receita**
+    - **Rendimento mensal**;
+    - **13º salário**.
+  - **Informações Complementares vinculadas ao Código de Receita**
 
-       Quando aplicável, informe:
+    Quando aplicável, informe:
 
-       - Rendimento tributável mensal do Imposto de Renda;
-       - Rendimento tributável do IR de 13º - Tributação exclusiva;
-       - Rendimento isento, portador moléstia grave c/ laudo;
-       - Rendimento isento, portador moléstia grave c/ laudo - 13º salário;
-       - Parcela isenta de aposentadora - Benef. com 65 anos ou mais;
-       - Parcela isenta de aposentadoria - Benef. com 65 anos ou mais - 13º salário;
-       - Juros de mora por atraso de pagamento de salário;
-       - Juros de mora por atraso de pagamento de salário - 13º salário;
-       - Previdência Oficial;
-       - Previdência Oficial - 13º salário;
-       - Outros rendimentos isentos ou não tributáveis;
+    - Rendimento tributável mensal do Imposto de Renda;
+    - Rendimento tributável do IR de 13º - Tributação exclusiva;
+    - Rendimento isento, portador moléstia grave c/ laudo;
+    - Rendimento isento, portador moléstia grave c/ laudo - 13º salário;
+    - Parcela isenta de aposentadora - Benef. com 65 anos ou mais;
+    - Parcela isenta de aposentadoria - Benef. com 65 anos ou mais - 13º salário;
+    - Juros de mora por atraso de pagamento de salário;
+    - Juros de mora por atraso de pagamento de salário - 13º salário;
+    - Previdência Oficial;
+    - Previdência Oficial - 13º salário;
+    - Outros rendimentos isentos ou não tributáveis;
 
-         | **⚠️** **Atenção**  O campo **Outros rendimentos isentos ou não tributáveis** não é habilitado quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** for **188651 (IRRF - RRA)**. |
-         | --- |
-       - Descrição de rendimentos isentos ou não tributáveis.
+      | **⚠️** **Atenção**  O campo **Outros rendimentos isentos ou não tributáveis** não é habilitado quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** for **188651 (IRRF - RRA)**. |
+      | --- |
+    - Descrição de rendimentos isentos ou não tributáveis.
 
-         Deve ser preenchida obrigatoriamente quando o campo **Outros rendimentos isentos ou não tributáveis** estiver preenchido com um valor maior que zero.
-     - **Rendimentos isentos exclusivos do Código de Receita IRRF-CCP/NINTER**
+      Deve ser preenchida obrigatoriamente quando o campo **Outros rendimentos isentos ou não tributáveis** estiver preenchido com um valor maior que zero.
+  - **Rendimentos isentos exclusivos do Código de Receita IRRF-CCP/NINTER**
 
-       Esta seção é habilitada para preenchimento quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** estiver com a opção **056152 (IRRF - CCP/NINTER)** selecionada.
+    Esta seção é habilitada para preenchimento quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** estiver com a opção **056152 (IRRF - CCP/NINTER)** selecionada.
 
-       Informe, quando aplicável, os valores relativos a:
+    Informe, quando aplicável, os valores relativos a:
 
-       - diárias;
-       - ajuda de custo;
-       - indenização e rescisão de contrato;
-       - PDV;
-       - acidentes de trabalho;
-       - abono pecuniário;
-       - auxílio-moradia.
-     - **Informações complementares relativas a RRA**
+    - diárias;
+    - ajuda de custo;
+    - indenização e rescisão de contrato;
+    - PDV;
+    - acidentes de trabalho;
+    - abono pecuniário;
+    - auxílio-moradia.
+  - **Informações complementares relativas a RRA**
 
-       Esta seção é desabilitada quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** estiver com o código **593656 (IRRF - Decisão da Justiça do Trabalho)** selecionado.
+    Esta seção é desabilitada quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** estiver com o código **593656 (IRRF - Decisão da Justiça do Trabalho)** selecionado.
 
-       Quando habilitada, preencha:
+    Quando habilitada, preencha:
 
-       - **Descrição dos Rendimentos Recebidos Acumuladamente**;
-       - **Quantidade de meses relativos ao RRA**;
-       - **Valor das custas judiciais**.
+    - **Descrição dos Rendimentos Recebidos Acumuladamente**;
+    - **Quantidade de meses relativos ao RRA**;
+    - **Valor das custas judiciais**.
 
-       O campo **Valor total das despesas com advogados** é preenchido automaticamente com a soma dos valores informados no campo **Valor da despesa** da seção **Identificação dos Advogados**, caso exista uma ou mais discriminações de valores por advogado cadastrado.
-     - **Identificação dos Advogados**
+    O campo **Valor total das despesas com advogados** é preenchido automaticamente com a soma dos valores informados no campo **Valor da despesa** da seção **Identificação dos Advogados**, caso exista uma ou mais discriminações de valores por advogado cadastrado.
+  - **Identificação dos Advogados**
 
-       Informe os dados do(s) advogado/escritório(s) contratado(s) pelo reclamante.
+    Informe os dados do(s) advogado/escritório(s) contratado(s) pelo reclamante.
 
-       Para habilitar essa seção, os dados da seção **Informações complementares relativas a RRA** devem estar preenchidos e válidos.
-     - **Dedução do rendimento tributável relativa a dependentes**
+    Para habilitar essa seção, os dados da seção **Informações complementares relativas a RRA** devem estar preenchidos e válidos.
+  - **Dedução do rendimento tributável relativa a dependentes**
 
-       Informe os dados do(s) dependente(s) e o **Valor da Dedução**.
+    Informe os dados do(s) dependente(s) e o **Valor da Dedução**.
 
-       O valor informado deve ser menor ou igual ao valor da dedução por dependente definido na legislação do Imposto de Renda vigente.
-     - **Informação dos beneficiários da pensão alimentícia**
+    O valor informado deve ser menor ou igual ao valor da dedução por dependente definido na legislação do Imposto de Renda vigente.
+  - **Informação dos beneficiários da pensão alimentícia**
 
-       Informe os dados do(s) dependente(s) e o **Valor da Pensão** com o valor líquido da pensão já calculado.
-     - Após preencher as informações, salve o registro.
+    Informe os dados do(s) dependente(s) e o **Valor da Pensão** com o valor líquido da pensão já calculado.
+  - Após preencher as informações, salve o registro.
 
-       Para alterar ou excluir um valor cadastrado, utilize os botões **Editar Valor Receita IR** ou **Excluir Valor Receita IR**.
-   - **Processos Administrativos/Judiciais**
+    Para alterar ou excluir um valor cadastrado, utilize os botões **Editar Valor Receita IR** ou **Excluir Valor Receita IR**.
+- **Processos Administrativos/Judiciais**
 
-     | **⚠️** **Atenção**  Não será habilitada para preenchimento quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** estiver com a opção **593656 (IRRF - RRA Decisão da Justiça do Trabalho)** selecionada. |
-     | --- |
+  | **⚠️** **Atenção**  Não será habilitada para preenchimento quando o **Código de Receita relativo a Imposto de Renda Retido na Fonte** estiver com a opção **593656 (IRRF - RRA Decisão da Justiça do Trabalho)** selecionada. |
+  | --- |
 
-     A seção permite informar processos contra a administração pública que tenham influência no cálculo das contribuições devidas ao:
+  A seção permite informar processos contra a administração pública que tenham influência no cálculo das contribuições devidas ao:
 
-     1. Regime Geral da Previdência Social (RGPS);
-     2. Fundo de Garantia de Tempo de Serviço (FGTS);
-     3. Imposto de Renda (IRRF) e/ou demais tributos.
+  1. Regime Geral da Previdência Social (RGPS);
+  2. Fundo de Garantia de Tempo de Serviço (FGTS);
+  3. Imposto de Renda (IRRF) e/ou demais tributos.
 
-     [GIF animado: Imagem 3: Imposto de Renda (IRRF) e/ou demais tributos.](https://ajuda.sankhya.com.br/hc/article_attachments/42888956006679)
+  [GIF animado: Imagem 3: Imposto de Renda (IRRF) e/ou demais tributos.](https://ajuda.sankhya.com.br/hc/article_attachments/42888956006679)
 
-     Para cadastrar um processo:
+  Para cadastrar um processo:
 
-     - Clique em **Incluir Processos IRRF 593656**.
-     - Selecione o processo relacionado a não retenção de tributos ou aos depósitos judiciais.
-     - Informe os respectivos valores.
-     - Salve as informações.
+  - Clique em **Incluir Processos IRRF 593656**.
+  - Selecione o processo relacionado a não retenção de tributos ou aos depósitos judiciais.
+  - Informe os respectivos valores.
+  - Salve as informações.
 
-   #### Identificação do Período e Base de Cálculo dos Tributos
+#### Identificação do Período e Base de Cálculo dos Tributos
 
-   [GIF animado: Imagem 4: Identificação do Período e Base de Cálculo dos Tributos](https://ajuda.sankhya.com.br/hc/article_attachments/42889120041751)
+[GIF animado: Imagem 4: Identificação do Período e Base de Cálculo dos Tributos](https://ajuda.sankhya.com.br/hc/article_attachments/42889120041751)
 
-   Para cadastrar os períodos e as bases de cálculo:
+Para cadastrar os períodos e as bases de cálculo:
 
-   - Clique em Incluir **Período/Base Cálculo**.
-   - Preencha as informações do período e das bases de cálculo.
-     - **Referência da informação:** será obrigatória quando o valor da **Base de Cálculo Contribuição Previdenciária - Remuneração** e/ou **Base de Cálculo Contribuição Previdenciária -13º Salário** for maior que zero.
-   - Preencha as **Informações das Contribuições Sociais por Código de Receita**;
+- Clique em Incluir **Período/Base Cálculo**.
+- Preencha as informações do período e das bases de cálculo.
 
-     As informações referentes às contribuições sociais e de IRRF correspondentes a cada base de cálculo devem ser realizadas de acordo com o determinado no processo.
+  - **Referência da informação:** será obrigatória quando o valor da **Base de Cálculo Contribuição Previdenciária - Remuneração** e/ou **Base de Cálculo Contribuição Previdenciária -13º Salário** for maior que zero.
+- Preencha as **Informações das Contribuições Sociais por Código de Receita**;
 
-     - Clique em Incluir **Código e Valor**.
-     - Escolha o **Código de Receita** correspondente.
-     - Informe o valor apurado para cada base de cálculo, utilizando a alíquota disponibilizada na **Tabela 29 do eSocial**.
-     - Salve a informação.
+  As informações referentes às contribuições sociais e de IRRF correspondentes a cada base de cálculo devem ser realizadas de acordo com o determinado no processo.
 
-       Para alterar ou excluir um registro, utilize os botões **Editar CP por Código Receita** ou **Excluir CP por Código Receita**.
-     - Após preencher as informações do período, clique em **Incluir**.
+  - Clique em Incluir **Código e Valor**.
+  - Escolha o **Código de Receita** correspondente.
+  - Informe o valor apurado para cada base de cálculo, utilizando a alíquota disponibilizada na **Tabela 29 do eSocial**.
+  - Salve a informação.
 
-       Os períodos cadastrados podem ser alterados ou excluídos pelos botões **Editar período/base de cálculo de tributos** ou **Excluir período/base de cálculo de tributos**.
+    Para alterar ou excluir um registro, utilize os botões **Editar CP por Código Receita** ou **Excluir CP por Código Receita**.
+  - Após preencher as informações do período, clique em **Incluir**.
+
+    Os períodos cadastrados podem ser alterados ou excluídos pelos botões **Editar período/base de cálculo de tributos** ou **Excluir período/base de cálculo de tributos**.
+
 5. Clique em **Finalizar edição**.
 
-   Repita o procedimento para cada período necessário.
+Repita o procedimento para cada período necessário.
+
 6. Após finalizar o cadastro das informações, libere os tributos para envio ao eSocial:
 
-   [GIF animado: Imagem 5: Após finalizar o cadastro das informações, libere os tributos para envio ao eSocial:](https://ajuda.sankhya.com.br/hc/article_attachments/42889268635543)
+[GIF animado: Imagem 5: Após finalizar o cadastro das informações, libere os tributos para envio ao eSocial:](https://ajuda.sankhya.com.br/hc/article_attachments/42889268635543)
 
-   - Clique em **Ativa seleção de Processos Trabalhista**.
-   - Selecione o(s) registro(s) desejado(s).
-   - Clique em **Liberar tributos selecionados**.
-   - Confirme a liberação.
+- Clique em **Ativa seleção de Processos Trabalhista**.
+- Selecione o(s) registro(s) desejado(s).
+- Clique em **Liberar tributos selecionados**.
+- Confirme a liberação.
 
-   A liberação permite o tratamento das informações para envio do evento **S-2501** ao eSocial.
+A liberação permite o tratamento das informações para envio do evento **S-2501** ao eSocial.
 
-   Para excluir um cadastro neste menu, selecione o registro e clique em **Remover tributos selecionados**.
+Para excluir um cadastro neste menu, selecione o registro e clique em **Remover tributos selecionados**.
 
 ### 4. Pontos de Atenção
 
@@ -206,6 +209,7 @@ O cadastro deve ser realizado somente quando houver informações tributárias d
 - Confira os valores das bases de cálculo antes de liberar os tributos.
 - Quando houver parcelamento, organize as referências de pagamento antes de realizar o cadastro.
 - Revise as informações de RRA, despesas com advogados, dependentes e pensão alimentícia antes de finalizar.
+- Após o retorno do **S-5501**, use o [**Relatório de Conferência de Tributos e FGTS do Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/44601288480535) para comparar os tributos informados com os valores consolidados pelo eSocial.
 
 ## Perguntas Frequentes (FAQ)
 

@@ -3,7 +3,7 @@ id: "42428210934295"
 titulo: "Como contestar uma compra realizada com o cartão Sankhya Despesas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428210934295-Como-contestar-uma-compra-realizada-com-o-cart%C3%A3o-Sankhya-Despesas"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Conta Digital + Cartões > Conta Digital + Cartões"
-atualizado_em: "2026-08-03T13:24:36Z"
+atualizado_em: "2026-11-11T16:09:15Z"
 rotulos: ["sync_hc", "espresso_despesas", "espresso_despesas_73000672015", "sync_hash_a8d91b849e03"]
 ---
 
@@ -53,8 +53,6 @@ Ao identificar perda, roubo, furto ou uma compra não reconhecida, bloqueie imed
 Comunique o administrador ou responsável financeiro da sua empresa para que seja realizado o cancelamento definitivo do cartão, quando necessário.
 
 ### 3. Solicite a contestação
-
-O titular da conta deverá abrir um chamado junto ao suporte, informando os detalhes da transação que deseja contestar.
 
 Durante a solicitação, tenha em mãos todas as informações e documentos que possam ajudar na análise do caso.
 

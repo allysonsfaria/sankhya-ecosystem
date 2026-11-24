@@ -3,7 +3,7 @@ id: "44013459505943"
 titulo: "[TMS] - Como Vincular e Desvincular o Cadastro de Transportadoras à Empresa no Sistema Lincros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013459505943--TMS-Como-Vincular-e-Desvincular-o-Cadastro-de-Transportadoras-%C3%A0-Empresa-no-Sistema-Lincros"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:57:39Z"
+atualizado_em: "2026-11-11T16:03:31Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432472", "sync_hash_155eeab02673"]
 ---
 
@@ -11,7 +11,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13432472", "sync_hash_155eeab02673"]
 
 ## 1. Problema Relatado pelo Cliente
 
-O cliente solicitou para cadastrar uma transportadora no TMS. Como o cadastro de transportadora é um cadastro único na base do TMS, novos cadastros de transportadora só podem ser feito por um analista de Suporte da Lincros. Mas, o cliente pode consultar previamente se o cadastro que ele solicitou já existe no TMS, e se sim, realizar o vínculo desse cadastro de transportadoras à empresa dele no TMS Lincros. Este artigo explica como o cliente, antes de solicitar um cadastro ao time de Suporte,
+O cliente solicitou para cadastrar uma transportadora no TMS. Como o cadastro de transportadora é um cadastro único na base do TMS, novos cadastros de transportadora só podem ser feito por um analista de Suporte da Lincros. Mas, o cliente pode consultar previamente se o cadastro que ele solicitou já existe no TMS, e se sim, realizar o vínculo desse cadastro de transportadoras à empresa dele no TMS Lincros.
 
 pode consultar se o cadastro da transportadora já existe, como vinculá-lo corretamente à empresa, e como desvincular o cadastro caso necessário.
 
@@ -34,8 +34,7 @@ pode consultar se o cadastro da transportadora já existe, como vinculá-lo corr
    Se o cadastro da transportadora for encontrado, significa que ele existe mas não foi vinculado ainda à empresa, portanto, basta selecioná-lo e clicar em **"OK"** para concluir o processo de vínculo.
 5. **Finalização do Vínculo**
    Com isso, a transportadora estará vinculada à empresa. O cadastro da transportadora poderá ser utilizado nos processos do sistema, como **Tabela de Frete**, **Notas Fiscais**, **Pré-conhecimentos**, **Embarques**, **Ordens de Coleta**, entre outros.
-6. **Caso o Cadastro Não Seja Encontrado**
-   Se o cadastro da transportadora não for localizado, é necessário abrir um chamado para o time de **Suporte ao cliente da Lincros**. No chamado, encaminhe o cadastro completo da transportadora para que ele seja replicado no sistema e vinculado à empresa.
+6. No chamado, encaminhe o cadastro completo da transportadora para que ele seja replicado no sistema e vinculado à empresa.
 
 ---
 
@@ -54,7 +53,6 @@ pode consultar se o cadastro da transportadora já existe, como vinculá-lo corr
 
 - O cadastro de transportadora no sistema Lincros é único e disponível para todos os clientes, o que significa que é possível ter múltiplos clientes utilizando o mesmo cadastro de transportadora.
 - É sempre recomendado verificar se o cadastro da transportadora já existe antes de solicitar a criação de um novo, para evitar duplicidade de dados.
-- Caso o cadastro da transportadora não exista no sistema, o time de Suporte ao Cliente da Lincros deverá ser contatada para replicar o cadastro.
 
 ---
 

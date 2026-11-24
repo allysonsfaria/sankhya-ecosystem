@@ -3,7 +3,7 @@ id: "42427259347095"
 titulo: "Como anular ou excluir uma marcação de ponto incorreta"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427259347095-Como-anular-ou-excluir-uma-marca%C3%A7%C3%A3o-de-ponto-incorreta"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:37Z"
+atualizado_em: "2026-11-11T16:12:41Z"
 rotulos: ["sync_hc", "pontotel_6a3329d9e448e05ba5b05448", "sync_hash_5abf69f14f16", "pontotel"]
 ---
 
@@ -49,5 +49,3 @@ Já os pontos manuais (cor verde, amarelo, vermelho ou azul), lançados por um u
 ---
 
 Esse processo deve ser feito com atenção para evitar remoção de pontos válidos. Manter os dados limpos e atualizados garante mais segurança e precisão para toda a equipe, além de ter um cálculo de apontamentos correto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

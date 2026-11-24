@@ -3,7 +3,7 @@ id: "44009227524631"
 titulo: "🐇 Integração com o Jooble"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009227524631--Integra%C3%A7%C3%A3o-com-o-Jooble"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:07:17Z"
+atualizado_em: "2026-11-11T16:07:59Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946677831", "sync_hash_6600f283af08"]
 ---
 
@@ -21,7 +21,6 @@ rotulos: ["sync_hc", "mindsight", "mindsight_200946677831", "sync_hash_6600f283a
 
 A ativação é feita de forma interna. Para ativar, basta solicitar:
 
-- **Ao nosso time de Suporte ao Cliente**, ou
 - **Diretamente ao seu Gerente de Conta**
 
 Após a ativação, a opção **Jooble** ficará disponível na aba **Publicação** de cada vaga.
@@ -35,6 +34,3 @@ Após a ativação, a opção **Jooble** ficará disponível na aba **Publicaç�
 - A vaga pode ser publicada simultaneamente em outros canais como **LinkedIn**, **CareerJet**, entre outros.
 
 ### 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

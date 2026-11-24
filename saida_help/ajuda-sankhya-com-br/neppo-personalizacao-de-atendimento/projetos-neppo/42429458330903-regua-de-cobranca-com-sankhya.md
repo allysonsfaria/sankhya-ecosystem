@@ -3,7 +3,7 @@ id: "42429458330903"
 titulo: "Régua de cobrança com Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42429458330903-R%C3%A9gua-de-cobran%C3%A7a-com-Sankhya"
 trilha: "NEPPO: Personalização de atendimento > Projetos Neppo"
-atualizado_em: "2026-08-11T17:13:39Z"
+atualizado_em: "2026-11-11T16:09:10Z"
 rotulos: ["sync_hc", "neppo", "neppo_176881665", "sync_hash_a0eec0c3d3cf"]
 ---
 
@@ -83,7 +83,7 @@ Para iniciar, é necessário ter dois tipos de templates cadastrados no Broker d
 
 **Exemplo de template:**
 
-| Prezado cliente &{NOME\_PARCEIRO},  Sua(s) fatura(s) está(ão) se aproximando do vencimento.  Dados do título(s):  &Número\_Nota  Qualquer dúvida, entre em contato conosco respondendo esta mensagem. |
+| Prezado cliente &{NOME\_PARCEIRO},  Sua(s) fatura(s) está(ão) se aproximando do vencimento.  Dados do título(s):  &Número\_Nota  Qualquer dúvida. |
 | --- |
 
 Para concluir, realize o cadastro dos templates dentro da Neppo.

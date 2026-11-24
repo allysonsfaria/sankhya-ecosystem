@@ -3,7 +3,7 @@ id: "34631564024599"
 titulo: "Integração de Folha <> Gestão de Talentos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34631564024599-Integra%C3%A7%C3%A3o-de-Folha-Gest%C3%A3o-de-Talentos"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com Gestão de Talentos e ATS"
-atualizado_em: "2026-09-26T01:41:47Z"
+atualizado_em: "2026-10-30T12:25:58Z"
 rotulos: ["Configuração", "Integração", "Folha de Pagamento", "Mindsight", "Fluxo de integração entre os dados", "Integração de Folha <> Gestão de Talentos", "RH", "Gestão de Talentos"]
 ---
 
@@ -47,7 +47,7 @@ rotulos: ["Configuração", "Integração", "Folha de Pagamento", "Mindsight", "
 
 ### 1. Descrição da Funcionalidade
 
-A integração entre **Sankhya Om** (Folha) e **Mindsight** (Gestão de Talentos) permite que todo o processo de recrutamento, seleção e admissão seja realizado de forma digital e automatizada. 
+A integração entre **Sankhya Om** (Folha) e **Mindsight** (Gestão de Talentos) permite que todo o processo de recrutamento, seleção e admissão seja realizado de forma digital e automatizada.
 
 O RH abre a requisição de vaga no Sankhya Om, que é enviada ao Mindsight para condução do recrutamento. Após aprovação, os dados do colaborador são sincronizados automaticamente, eliminando redigitação e agilizando processos.
 
@@ -155,9 +155,9 @@ Durante a integração, o sistema consulta as tabelas:
   - **registro anterior**:
     - encerrado com end\_date na data de transferência;
 
-      💡 Aqui, os logs dessa alteração podem acontecer de duas maneiras diferentes. 
+      💡 Aqui, os logs dessa alteração podem acontecer de duas maneiras diferentes.
 
-      1 - Ao puxar os dados da Sankhya, se o novo registro vier primeiro, o anterior será encerrado e o novo será criado. Depois, quando passar pelo registro antigo, não haverá ação. Nesse caso, portanto, haverá um log de criação e um sem ação. 
+      1 - Ao puxar os dados da Sankhya, se o novo registro vier primeiro, o anterior será encerrado e o novo será criado. Depois, quando passar pelo registro antigo, não haverá ação. Nesse caso, portanto, haverá um log de criação e um sem ação.
 
       2 - Ao puxar os dados da Sankhya, se o registro antigo vier primeiro, ele será encerrado. Depois, quando passar pelo registro novo, ele será criado. Nesse caso, portanto, haverá um log de modificação e um de criação.
     - Preenche campos de desligamento e motivo conforme tabela de-para.
@@ -182,18 +182,21 @@ Durante a integração, o sistema consulta as tabelas:
 
 1. **Quais dados são integrados entre Sankhya Om e Mindsight?**
 
-   Nome, CPF, e-mail, cargo, área, tipo de contrato, empresa, filial e local de trabalho.
+Nome, CPF, e-mail, cargo, área, tipo de contrato, empresa, filial e local de trabalho.
+
 2. **A sincronização é automática?**
 
-   Sim, ocorre uma vez por dia, podendo variar conforme fila ou instabilidades.
+Sim, ocorre uma vez por dia, podendo variar conforme fila ou instabilidades.
+
 3. **O que fazer em caso de erro de conexão?**
 
-   Verifique o firewall/VPN e libere os IPs do Gateway: 
+Verifique o firewall/VPN e libere os IPs do Gateway:
 
-   144.22.228.211 e 144.22.217.141.
+144.22.228.211 e 144.22.217.141.
+
 4. **Dados de ponto e férias são integrados?**
 
-   Não, apenas dados básicos de admissão e movimentação.
+Não, apenas dados básicos de admissão e movimentação.
 
 ## Artigos Relacionados
 

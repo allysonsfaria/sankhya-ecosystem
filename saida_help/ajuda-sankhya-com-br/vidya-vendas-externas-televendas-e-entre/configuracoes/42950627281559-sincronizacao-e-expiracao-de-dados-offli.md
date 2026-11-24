@@ -3,7 +3,7 @@ id: "42950627281559"
 titulo: "Sincronização e Expiração de Dados Offline"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950627281559-Sincroniza%C3%A7%C3%A3o-e-Expira%C3%A7%C3%A3o-de-Dados-Offline"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Configurações"
-atualizado_em: "2026-08-24T16:59:33Z"
+atualizado_em: "2026-11-11T16:09:01Z"
 rotulos: ["sync_hc", "vidya", "vidya_593582", "sync_hash_ea82924ac6cc"]
 ---
 
@@ -31,8 +31,6 @@ A equipe de vendas externa fica sem acesso a informações cruciais (como tabela
 3. **Estipular Prazo Offline:** Localize o parâmetro **"Tempo para dados offline"** e digite o número de **horas** que os dados poderão ser consultados sem internet antes de expirar.
 4. **Ativar Gatilho de Entrada:** Ligue a chave seletora **"Sincronizar ao iniciar"** para que o app busque atualizações toda vez que for aberto.
 5. **Propagação da Regra:** Salve as alterações e peça para os vendedores abrirem e fecharem o aplicativo uma vez enquanto estiverem conectados à internet para baixar a nova regra.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se as opções e parâmetros citados não estiverem visíveis ou acessíveis no seu painel web.
 - Caso o aplicativo ignore o prazo configurado e continue bloqueando os dados ou exigindo sincronização antes do tempo determinado

@@ -3,7 +3,7 @@ id: "42427641905815"
 titulo: "Como integrar o Ploomes com o Bling (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427641905815-Como-integrar-o-Ploomes-com-o-Bling-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:41Z"
+atualizado_em: "2026-11-11T16:09:28Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9011064", "sync_hash_6a9b773bbd14"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_9011064", "sync_hash_6a9b773bbd14"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o Bling
 
@@ -64,4 +62,4 @@ A cada proposta, card ou cliente **ganho**, **perdido**, **criado** **ou quando 
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.co](mailto:suporte@pluga.co)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.

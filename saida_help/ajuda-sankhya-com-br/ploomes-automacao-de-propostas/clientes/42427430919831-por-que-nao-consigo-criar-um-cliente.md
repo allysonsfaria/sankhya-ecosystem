@@ -3,7 +3,7 @@ id: "42427430919831"
 titulo: "Por que não consigo criar um cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427430919831-Por-que-n%C3%A3o-consigo-criar-um-cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:01:57Z"
+atualizado_em: "2026-11-11T16:10:38Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7942969", "sync_hash_2eefd15c943a"]
 ---
 
@@ -52,5 +52,3 @@ Por exemplo, se o seu perfil de usuário não tiver permissão para criar client
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

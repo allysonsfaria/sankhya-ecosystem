@@ -3,7 +3,7 @@ id: "42950647442327"
 titulo: "Erro ao Acessar o Vidya Force: \"Servidor ou Porta não Encontrado\""
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950647442327-Erro-ao-Acessar-o-Vidya-Force-Servidor-ou-Porta-n%C3%A3o-Encontrado"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Configurações"
-atualizado_em: "2026-08-24T16:07:33Z"
+atualizado_em: "2026-11-11T16:09:03Z"
 rotulos: ["sync_hc", "vidya", "vidya_593579", "sync_hash_6dd3ce8ad906"]
 ---
 
@@ -31,8 +31,6 @@ Ao tentar acessar o link de login do Vidya Force através de navegadores web (Ch
 2. **Desativar Trava de HTTPS:** Se o navegador alterar o link para https automaticamente, clique no ícone de cadeado/informação ao lado da URL, vá em "Configurações do site" (ou "Permissões"), localize a opção "Conteúdo não seguro" e altere para **Permitir**. Em seguida, recarregue a página.
 3. **Higienização do Navegador:** Pressione **Ctrl + Shift + Del**, marque a caixa "Imagens e arquivos em cache", clique em "Limpar dados" e tente o acesso novamente.
 4. **Rota de Contingência:** Caso o navegador siga bloqueando, tente o acesso por uma guia anônima, utilize outro navegador (como o Firefox) ou acione o link alternativo seguro: `[https://ssl-force.vidyacode.com.br/force/vendas](https://ssl-force.vidyacode.com.br/force/vendas)`.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o erro de conectividade persistir mesmo após aplicar as limpezas e configurações em mais de um navegador diferente.
 - Se a tela mudar de comportamento mas exibir códigos de erro internos do servidor (ex: Erro 500) ou uma tela totalmente branca.

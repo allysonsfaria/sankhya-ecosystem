@@ -3,7 +3,7 @@ id: "44010250082327"
 titulo: "Como realizar o credenciamento e liberação de emissores na SEFAZ do Paraná (PR)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010250082327-Como-realizar-o-credenciamento-e-libera%C3%A7%C3%A3o-de-emissores-na-SEFAZ-do-Paran%C3%A1-PR"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:34:20Z"
+atualizado_em: "2026-11-11T16:07:11Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051623032", "sync_hash_e97e27cf7b42"]
 ---
 
@@ -40,4 +40,4 @@ Em seguida, selecione a opção "**NOTA FISCAL ELETRÔNICA - NFE MODELO 55 - EM
 
 ![Imagem 6: Em seguida, selecione a opção " NOTA FISCAL ELETRÔNICA - NFE MODELO 55 - EMISSOR NF-e " clique em Continuar .](https://ajuda.sankhya.com.br/hc/article_attachments/44010313392535)
 
-Após clicar em **Continuar**, você verá uma notificação sobre a necessidade de liberação pelo emissor. Não se preocupe, a aprovação é imediata. Se encontrar algum problema, nossa equipe de Suporte está à disposição para ajudar.
+Após clicar em **Continuar**, você verá uma notificação sobre a necessidade de liberação pelo emissor. Não se preocupe, a aprovação é imediata.

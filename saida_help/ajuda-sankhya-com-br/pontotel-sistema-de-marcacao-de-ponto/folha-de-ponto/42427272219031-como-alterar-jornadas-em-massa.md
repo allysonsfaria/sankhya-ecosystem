@@ -3,7 +3,7 @@ id: "42427272219031"
 titulo: "Como alterar jornadas em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427272219031-Como-alterar-jornadas-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:49Z"
+atualizado_em: "2026-11-11T16:13:15Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328dad5e120f02892ce4a", "sync_hash_11603f1df170"]
 ---
 
@@ -49,5 +49,3 @@ Veja abaixo como alterar jornadas em massa, para um ou mais colaboradores, atrav
 ---
 
 Esse recurso otimiza o tempo da equipe de RH e garante que todos os colaboradores envolvidos tenham o ponto registrado corretamente e de maneira padronizada.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

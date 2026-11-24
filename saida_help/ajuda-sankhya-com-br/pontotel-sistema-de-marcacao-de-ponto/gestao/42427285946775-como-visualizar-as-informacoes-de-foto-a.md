@@ -3,7 +3,7 @@ id: "42427285946775"
 titulo: "Como visualizar as informações de foto, áudio e localização das marcações de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427285946775-Como-visualizar-as-informa%C3%A7%C3%B5es-de-foto-%C3%A1udio-e-localiza%C3%A7%C3%A3o-das-marca%C3%A7%C3%B5es-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-07T16:17:48Z"
+atualizado_em: "2026-11-11T16:13:00Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e7f19e2eb798027069", "sync_hash_748f2cd0436a"]
 ---
 
@@ -54,5 +54,3 @@ Nos detalhes do registro, serão exibidos:
 ---
 
 Foto, áudio e localização das marcações de ponto reforçam a segurança dos registros e simplifica o acompanhamento das jornadas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

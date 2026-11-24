@@ -3,7 +3,7 @@ id: "44009608032663"
 titulo: "03. O que pode causar problemas no salvamento automático?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009608032663-03-O-que-pode-causar-problemas-no-salvamento-autom%C3%A1tico"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:16:58Z"
+atualizado_em: "2026-11-11T16:07:52Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200949273990", "sync_hash_76d23a75c042"]
 ---
 
@@ -18,4 +18,3 @@ Conforme mencionamos no artigo **[Realizando a avaliação de desempenho,](http
 - Certifique-se que a sua conexão de internet esteja estável e que permita a página carregar corretamente;
 - Abra a avaliação em uma janela ou guia anônima e realize um novo teste;
 - Verifique com a área de T.I. da sua empresa para não existir nenhum bloqueador de cache ou proxy;
-- Se ainda persistir, entre em contato com o nosso time de suporte conforme os contatos informados no artigo: **[Como entrar em contato com o suporte?](https://sankhya.zendesk.com/hc/pt-br/articles/44009209579415)**

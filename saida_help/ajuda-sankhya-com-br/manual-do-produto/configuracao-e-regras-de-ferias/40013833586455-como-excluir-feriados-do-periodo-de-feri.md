@@ -3,7 +3,7 @@ id: "40013833586455"
 titulo: "Como excluir feriados do período de férias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/40013833586455-Como-excluir-feriados-do-per%C3%ADodo-de-f%C3%A9rias"
 trilha: "Manual do Produto > Pessoas+ > Férias > Configuração e Regras de Férias"
-atualizado_em: "2026-10-02T15:40:59Z"
+atualizado_em: "2026-10-28T15:04:31Z"
 rotulos: ["Configuração", "CLT", "Folha de Pagamento", "Férias", "Regras de Cálculo", "Pessoal+", "br.com.sankhya.rh.regras.calculo", "Feriados não computados em férias"]
 ---
 
@@ -11,7 +11,7 @@ rotulos: ["Configuração", "CLT", "Folha de Pagamento", "Férias", "Regras de C
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Cadastros > Regras de Cálculo > Aba Propriedades > Sub-aba Férias
-**ID da Tela:** br.com.sankhya.rh.regras.calculo
+**ID da Tela:** br.com.sankhya.rh.RegrasCalculo
 
 ---
 

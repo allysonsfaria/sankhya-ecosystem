@@ -3,7 +3,7 @@ id: "44011007214871"
 titulo: "[TMS] - Redefinição de senha de usuário empresa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011007214871--TMS-Redefini%C3%A7%C3%A3o-de-senha-de-usu%C3%A1rio-empresa"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T18:52:59Z"
+atualizado_em: "2026-11-11T16:05:09Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_4b92d56b0674", "lincros_13439944"]
 ---
 
@@ -35,7 +35,5 @@ Tela de histórico informando que houve uma solicitação de alteração de senh
 Exemplo do e-mail de alteração de senha que é enviado para o usuário.
 
 ![Imagem 4: Exemplo do e-mail de alteração de senha que é enviado para o usuário.](https://ajuda.sankhya.com.br/hc/article_attachments/44011007834263)
-
-Se ainda assim houver impasses no processo, favor entrar em contato conosco através das nossas plataformas de suporte (chat, telefone, ticket).
 
   "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos"

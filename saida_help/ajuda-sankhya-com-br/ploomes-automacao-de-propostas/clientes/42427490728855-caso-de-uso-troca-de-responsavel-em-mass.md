@@ -3,7 +3,7 @@ id: "42427490728855"
 titulo: "Caso de uso: Troca de responsável em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427490728855-Caso-de-uso-Troca-de-respons%C3%A1vel-em-massa"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:03:31Z"
+atualizado_em: "2026-11-11T16:10:13Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7942870", "sync_hash_f9f029cfbc98"]
 ---
 
@@ -62,5 +62,3 @@ Após a conclusão da alteração, a aba ficará vazia. Isso ocorre porque o fil
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

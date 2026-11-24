@@ -3,7 +3,7 @@ id: "42428250091799"
 titulo: "Melhorias nas Exportações de Despesas!"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428250091799-Melhorias-nas-Exporta%C3%A7%C3%B5es-de-Despesas"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Sankhya Despesas Updates > Sankhya Despesas Updates"
-atualizado_em: "2026-08-03T13:25:39Z"
+atualizado_em: "2026-11-11T16:09:14Z"
 rotulos: ["sync_hc", "espresso_despesas", "espresso_despesas_73000672108", "sync_hash_a204eb08b6db"]
 ---
 
@@ -53,4 +53,4 @@ Não. A mudança vale para as próximas exportações geradas a partir de agora.
 
 ## Suporte e dúvidas
 
-Ficou com alguma dúvida sobre as novas colunas ou sobre como usar essas informações? Fale com a nossa equipe de suporte enviando e-mail para suporte@espressoapp.com.br  ☕
+Ficou com alguma dúvida sobre as novas colunas ou sobre como usar essas informações?

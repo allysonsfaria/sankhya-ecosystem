@@ -2,12 +2,10 @@
 id: "https://developer.sankhya.com.br/docs/migrando-extensoes-que-usam-o-dwf-para-o-add-on-studio"
 titulo: "Migração DWF para o Add-on Studio"
 url: "https://developer.sankhya.com.br/docs/migrando-extensoes-que-usam-o-dwf-para-o-add-on-studio"
-atualizado_em: "2026-03-09T12:03:12.000Z"
+trilha: "Docs > Migrando Extensoes Que Usam O Dwf Para O Add On Studio"
 ---
 
 # Migração DWF para o Add-on Studio
-
-<br />
 
 # Migrando Extensões Desenvolvidas com DWF para o Add-on Studio
 
@@ -17,18 +15,18 @@ A manutenção de extensões desenvolvidas com o **DWF (Development Wizard Frame
 
 Com o lançamento do **Add-on Studio**, esse processo se torna mais simples e eficiente, permitindo a evolução e manutenção das extensões diretamente na nova ferramenta, eliminando a dependência do DWF. Para isso, é necessário restaurar e importar o dicionário de dados para a nova estrutura.
 
-***
+---
 
 ## 📋 Pré-requisitos
 
 Antes de iniciar a migração, certifique-se de ter:
 
-* ✅ Backup completo do dicionário de dados legado (arquivo `.xml`)
-* ✅ Scripts de banco de dados (`mssqlserver.sql` e `oracle.sql`)
-* ✅ Código-fonte completo do add-on legado (classes Java e recursos)
-* ✅ Projeto template configurado de acordo com as configurações do addon a ser migrado (veja seção [Configurando o Projeto do Add-on Studio](https://developer.sankhya.com.br/docs/03_conf_addonstudio))
+- ✅ Backup completo do dicionário de dados legado (arquivo `.xml`)
+- ✅ Scripts de banco de dados (`mssqlserver.sql` e `oracle.sql`)
+- ✅ Código-fonte completo do add-on legado (classes Java e recursos)
+- ✅ Projeto template configurado de acordo com as configurações do addon a ser migrado (veja seção [Configurando o Projeto do Add-on Studio](https://developer.sankhya.com.br/docs/03_conf_addonstudio))
 
-***
+---
 
 ## 🚀 Processo de Migração
 
@@ -38,7 +36,7 @@ A migração é dividida em três etapas principais:
 2. **Importação e Conversão do Dicionário de Dados**
 3. **Migração do Código-Fonte**
 
-***
+---
 
 ## 1. Configuração do Projeto Template
 
@@ -77,7 +75,7 @@ meu-addon-migrado/
             └── html5/       # HTML, CSS, JS
 ```
 
-***
+---
 
 ## 2. Como Restaurar e Importar o Dicionário de Dados
 
@@ -87,9 +85,9 @@ Acessando o projeto template já configurado, dentro da sua IDE favorita (Intell
 
 Normalmente os arquivos serão encontrados em:
 
-* `meu-projeto.war/WEB-INF/dictionary/metadata.xml`
-* `meu-projeto.war/WEB-INF/script/mssqlserver.sql`
-* `meu-projeto.war/WEB-INF/script/oracle.sql`
+- `meu-projeto.war/WEB-INF/dictionary/metadata.xml`
+- `meu-projeto.war/WEB-INF/script/mssqlserver.sql`
+- `meu-projeto.war/WEB-INF/script/oracle.sql`
 
 Caso contrário basta localizar os arquivos no seu computador.
 
@@ -107,7 +105,7 @@ Caso contrário basta localizar os arquivos no seu computador.
 
 A partir do terminal, aberto no diretório raiz do seu **projeto template configurado** e execute:
 
-```bash
+```
 ./gradlew importAndConvertDD -PlocationMetadata=/meu-backup-dwf/metadata.xml -PlocationScripts=/meu-backup-dwf/scripts/
 ```
 
@@ -115,15 +113,15 @@ A partir do terminal, aberto no diretório raiz do seu **projeto template config
 >
 > Substitua os caminhos pelos caminhos reais dos seus arquivos:
 >
-> * `locationMetadata` deve apontar para um arquivo `.xml`
-> * `locationScripts` deve apontar para um **diretório** contendo os scripts SQL nomeados como `mssqlserver.sql` e `oracle.sql`
+> - `locationMetadata` deve apontar para um arquivo `.xml`
+> - `locationScripts` deve apontar para um **diretório** contendo os scripts SQL nomeados como `mssqlserver.sql` e `oracle.sql`
 
 ### 2.3. Resultado da Importação
 
 O comando analisará o dicionário de dados legado e o adaptará para o novo formato. Os arquivos convertidos serão armazenados em:
 
-* **`datadictionary/`** - Metadados estruturados por contexto (menus, tabelas, tabelas nativas etc.)
-* **`dbscripts/`** - Scripts de banco versionados (V1.xml, V2.xml, etc.)
+- **`datadictionary/`** - Metadados estruturados por contexto (menus, tabelas, tabelas nativas etc.)
+- **`dbscripts/`** - Scripts de banco versionados (V1.xml, V2.xml, etc.)
 
 #### Estrutura de Metadados Gerada
 
@@ -142,7 +140,7 @@ datadictionary/
 >
 > Veja [Dicionário de Dados (Data Dictionary)](https://developer.sankhya.com.br/docs/01_dicionario-de-dados)
 
-***
+---
 
 ## 3. Migração do Código-Fonte
 
@@ -156,7 +154,7 @@ Copie a estrutura de pacotes do projeto legado para o novo projeto, mantendo a o
 
 Copie arquivos da pasta resources caso existam do projeto legado para o novo projeto.
 
-***
+---
 
 ## 4. Problemas Comuns e Soluções
 
@@ -166,7 +164,7 @@ Copie arquivos da pasta resources caso existam do projeto legado para o novo pro
 
 **Solução**: Edite o XML da tabela em `datadictionary/` e adicione a tag `<primaryKey>`:
 
-```xml
+```
 <table name="MINHATABELA">
     <primaryKey>
         <field name="CODIGO"/>
@@ -193,25 +191,31 @@ Copie arquivos da pasta resources caso existam do projeto legado para o novo pro
 
 **Solução**: Certifique-se de que o diretório contém os arquivos `mssqlserver.sql` e `oracle.sql`.
 
-***
+---
 
 ## 💡 Dicas Importantes
 
 > **✅ Boas Práticas**
 >
-> * Sempre mantenha backup do código legado antes de iniciar a migração
-> * Migre funcionalidades de forma incremental (feature por feature)
-> * Utilize DTOs para entrada/saída de serviços (nunca exponha entidades)
-> * Aproveite a migração para melhorar a arquitetura e aplicar padrões modernos
-> * Configure versionamento de código (Git) desde o início
+> - Sempre mantenha backup do código legado antes de iniciar a migração
+> - Migre funcionalidades de forma incremental (feature por feature)
+> - Utilize DTOs para entrada/saída de serviços (nunca exponha entidades)
+> - Aproveite a migração para melhorar a arquitetura e aplicar padrões modernos
+> - Configure versionamento de código (Git) desde o início
 >
 > **⚠️ Cuidados**
 >
-> * Não use prefixo `AD_` em tabelas customizadas (reservado para uso interno)
-> * Valide todas as primary keys após a conversão
-> * Teste todas as funcionalidades críticas antes de ir para produção
-> * Revise e ajuste os XMLs gerados automaticamente
+> - Não use prefixo `AD_` em tabelas customizadas (reservado para uso interno)
+> - Valide todas as primary keys após a conversão
+> - Teste todas as funcionalidades críticas antes de ir para produção
+> - Revise e ajuste os XMLs gerados automaticamente
 
-***
+---
 
 **Sucesso na sua migração! 🚀**
+
+Updated 9 months ago
+
+---
+
+Did this page help you?

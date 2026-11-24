@@ -3,7 +3,7 @@ id: "42427237531671"
 titulo: "Como lançar uma suspensão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427237531671-Como-lan%C3%A7ar-uma-suspens%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:51Z"
+atualizado_em: "2026-11-11T16:13:19Z"
 rotulos: ["sync_hc", "sync_hash_f280a808cb43", "pontotel", "pontotel_6a3328d838b56ff2a303c1d1"]
 ---
 
@@ -60,5 +60,3 @@ Registrar uma suspensão na folha do colaborador no sistema Pontotel é simples 
 ---
 
 Registrar uma suspensão corretamente assegura a organização e precisão nos relatórios e registros da empresa.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

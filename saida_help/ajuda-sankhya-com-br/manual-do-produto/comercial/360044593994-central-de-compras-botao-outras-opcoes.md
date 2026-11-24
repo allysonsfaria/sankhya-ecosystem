@@ -3,7 +3,7 @@ id: "360044593994"
 titulo: "Central de Compras | Botão Outras Opções"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-07-29T14:19:05Z"
+atualizado_em: "2026-11-16T13:19:53Z"
 rotulos: ["Conferência", "Configurações", "Abrir Conferência", "Abrir Conferência p/ Cancelamento ou Exclusão", "Anexar Documentos", "Calcular Frete / Valor por Fórmula", "Compensar devolução", "Conheça as novidades", "Desligar a Nota dos Pedidos", "Distribuir Juro/Desconto entre Produtos", "Financeiro de Fretes", "Histórico Alteração Campo Pendente", "Ligar a Nota com Pedidos", "Recalcular Custos/Preços automaticamente", "Refazer o Financeiro", "Resumo de Impostos", "Simulação de frete com escolha de transportadora", "Ver solicitações de liberação", "Distribuir Perc. Desc. até Desc. Máximo", "Importar números de série da planilha", "Importar Xml de nota fiscal eletrônica", "Importar Xml de nota fiscal eletrônica (Substituindo itens)", "Importar Xml de nota fiscal eletrônica (Vinculando pedido)", "Central de Compras | Botão Outras Opções manual", "Configuração", "Central de Compras", "Outros Impostos", "Transporte", "Impostos", "Financeiro", "Excluir financeiro de frete extra nota", "br.com.sankhya.com.mov.CentralNotas", "Compensar Devolução", "Distribuir Descontos", "Documentos Eletrônicos"]
 ---
 
@@ -17,8 +17,9 @@ rotulos: ["Conferência", "Configurações", "Abrir Conferência", "Abrir Confer
 
 O botão **"Outras Opções..."** na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras), é representado pelo ícone ![Imagem 1: O botão "Outras Opções..." na Central de Compras , é representado pelo ícone você pode encontrá-lo na parte superior…](https://ajuda.sankhya.com.br/hc/article_attachments/5527361781015)você pode encontrá-lo na parte superior direita da tela; de acordo com o tipo de movimento que está sendo analisado, temos diferentes opções disponibilizadas para uso, ou seja, para um Pedido de Compra são apresentadas funcionalidades diferentes de para uma Nota de Devolução de Compra por exemplo, e assim sucessivamente. Porém, algumas opções são comuns para dois ou mais tipos de movimento. Aqui, iremos expor cada uma delas:
 
-| [Anexar Documentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#anexardocumentos) |  | [Calcular Frete / Valor Manual](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#calcularfretevalormanual) |
+|  |  |  |
 | --- | --- | --- |
+| [Anexar Documentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#anexardocumentos) |  | [Calcular Frete / Valor Manual](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#calcularfretevalormanual) |
 | [Calcular Frete / Valor por Fórmula](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#calcularfretevalorporfrmula) |  | [Compensar devolução](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#compensardevoluo) |
 | [Distribuir Juro/Desconto entre Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#distribuirjurodescontoentreprodutos) |  | [Distribuir Perc. Desc. até Desc. Máximo](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#distribuirperc.desc.atdesc.mximo) |
 | [Enviar / Reenviar e-mail](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#enviarreenviare-mail) |  | [Enviar e-mail com seleção de destinatários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#enviare-mailcomseleodedestinatrios) |
@@ -97,9 +98,10 @@ Ainda nesta etapa, pode-se fazer o uso de filtros personalizados para localizaç
 
 Além disso, é necessário definir como será realizado o cálculo de compensação, ou seja, **"Proporcional"** ou **"Manual"**. Sendo de maneira **"Proporcional"**, o título da devolução será compensado proporcionalmente entre as pendências selecionadas. Já de forma **"Manual"**, cada título pendente é compensado pelo seu valor total, até que todo o valor da devolução seja compensado. Os títulos são compensados na ordem definida por você.
 
-**Nota:** caso haja títulos já compensados, estes poderão ser estornados, caso assim queira. Para essa ação, basta clicar no botão ![Imagem 4: Nota: caso haja títulos já compensados, estes poderão ser estornados, caso assim queira. Para essa ação, basta clicar…](https://ajuda.sankhya.com.br/hc/article_attachments/20612681337879) **"Estornar"** na grade que esses títulos serão exibidos.
+| **ℹ️ Nota**  Caso haja títulos já compensados, estes poderão ser estornados, caso assim queira. Para essa ação, basta clicar no botão ![Imagem 4: Caso haja títulos já compensados, estes poderão ser estornados, caso assim queira. Para essa ação, basta clicar no…](https://ajuda.sankhya.com.br/hc/article_attachments/20612681337879) **"Estornar"** na grade que esses títulos serão exibidos. |
+| --- |
 
-3) A etapa final consiste em acionar o botão **"Compensar"**; com isso, a compensação será processada e serão exibidas outras três opções:
+3. A etapa final consiste em acionar o botão **"Compensar"**; com isso, a compensação será processada e serão exibidas outras três opções:
 
 - **Compensar próximo título:** Esta opção será apresentada, caso existam outros títulos a serem compensados; por esta opção, o sistema retorna o foco na primeira etapa citada;
 - **Ver títulos baixados:** Através desta opção serão apresentados os **"Títulos baixados"** e os **"Títulos em aberto"**;
@@ -107,11 +109,12 @@ Além disso, é necessário definir como será realizado o cálculo de compensa�
 
 Ao efetuar a compensação, alguns títulos poderão ser baixados parcialmente. Neste caso, o título original será baixado e a pendência será lançada em um novo título, que será a cópia do título original.
 
-**Importante:** As notas de devolução ligadas às suas respectivas notas de origem, que por sua vez fizeram parte do processo de compensação de devolução, tem seu valor abatido do valor desta nota de origem ao final do processo, ou seja, o documento de origem é modificado, o que nos remete aos boletos correspondentes à estes títulos que também sofrem modificação. Diante deste cenário, depois da compensação realizada, teremos a necessidade de efetuar a reimpressão do boleto e/ou seu envio por e-mail ao cliente, para que o mesmo efetue seu pagamento.
+| **⚠️ Atenção**  As notas de devolução ligadas às suas respectivas notas de origem, que por sua vez fizeram parte do processo de compensação de devolução, tem seu valor abatido do valor desta nota de origem ao final do processo, ou seja, o documento de origem é modificado, o que nos remete aos boletos correspondentes à estes títulos que também sofrem modificação. Diante deste cenário, depois da compensação realizada, teremos a necessidade de efetuar a reimpressão do boleto e/ou seu envio por e-mail ao cliente, para que o mesmo efetue seu pagamento. |
+| --- |
 
 Caso os títulos envolvidos na compensação tenham gerado boletos, ao final do procedimento de compensação, os boletos modificados serão exibidos na grade com esta mesma nomenclatura.
 
-A partir disso, pode-se realizar com a ![Imagem 5: A partir disso, pode-se realizar com a " Reimpressão " ou " Reenvio " dos documentos em questão. Ao clicar em "…](https://ajuda.sankhya.com.br/hc/article_attachments/5528057127575) **"Reimpressão"** ou ![Imagem 6: A partir disso, pode-se realizar com a " Reimpressão " ou " Reenvio " dos documentos em questão. Ao clicar em "…](https://ajuda.sankhya.com.br/hc/article_attachments/5528093384087) **"Reenvio"**  dos documentos em questão. Ao clicar em **"Reimprimir boletos"**, será aberto um questionamento a respeito da reimpressão a ser executada. Tem-se as seguintes possibilidades:
+A partir disso, pode-se realizar com a ![Imagem 5: A partir disso, pode-se realizar com a "Reimpressão" ou "Reenvio" dos documentos em questão. Ao clicar em "Reimprimir…](https://ajuda.sankhya.com.br/hc/article_attachments/5528057127575) **"Reimpressão"** ou ![Imagem 6: A partir disso, pode-se realizar com a "Reimpressão" ou "Reenvio" dos documentos em questão. Ao clicar em "Reimprimir…](https://ajuda.sankhya.com.br/hc/article_attachments/5528093384087) **"Reenvio"**  dos documentos em questão. Ao clicar em **"Reimprimir boletos"**, será aberto um questionamento a respeito da reimpressão a ser executada. Tem-se as seguintes possibilidades:
 
 - Se você clicar no botão **"Todos"**, serão impressos os boletos referentes aos títulos da grade;
 - Optando-se por **"Selecionados"** será impresso o boleto correspondente ao título selecionado na grade;
@@ -124,7 +127,8 @@ Definindo-se por Reenviar boletos será aberto o pop-up **"Destinatários (opcio
 - Quando não informado nenhum endereço de e-mail e o parceiro da nota a qual o boleto pertence não possuir e-mail especificado, a mensagem será enviada para o e-mail de todos os contatos que possuírem e-mail definido utilizando o primeiro deles como destinatário e os demais como cópia;
 - Não sendo informado nenhum endereço de e-mail, e o parceiro e seus contatos não possuírem endereço de e-mail especificado, nenhuma mensagem de e-mail será gerada.
 
-**Observação:** Nos parâmetros **"TOP baixa da despesa na compensação de devolução - TOPBAIDESPDEV"** e **"TOP baixa da receita na compensação de devolução - TOPBAIRECDEV"** deverão ser inseridos o código dos **"Tipo de Operação - TOP"** utilizados nas baixas da compensação, quando se tratar de um título de receita e quando este for de despesa, respectivamente.
+| **ℹ️ Nota**  Nos parâmetros **"TOP baixa da despesa na compensação de devolução - TOPBAIDESPDEV"** e **"TOP baixa da receita na compensação de devolução - TOPBAIRECDEV"** deverão ser inseridos o código dos **"Tipo de Operação - TOP"** utilizados nas baixas da compensação, quando se tratar de um título de receita e quando este for de despesa, respectivamente. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -138,7 +142,7 @@ Essa opção inclui nas parcelas da nota os respectivos descontos. Vejamos um ex
 
 ---
 
-![Imagem 7: I nformações adicionais sobre a proporcionalização do desconto:](https://ajuda.sankhya.com.br/hc/article_attachments/21562623083927) **Informações adicionais sobre a proporcionalização do desconto:**
+![Imagem 7: Informações adicionais sobre a proporcionalização do desconto:](https://ajuda.sankhya.com.br/hc/article_attachments/21562623083927) **Informações adicionais sobre a proporcionalização do desconto:**
 
 O cálculo da proporcionalização do desconto é realizado distribuindo o desconto no total da nota entre os itens. Assim, durante o cálculo é criado um coeficiente de distribuição do desconto com a fórmula abaixo:
 
@@ -268,7 +272,7 @@ Por outro lado, ao clicar nesta opção, o desconto será R$5,40 e R$2,40, pois 
 
 A opção Enviar / Reenviar e-mail, como sua descrição menciona, realiza o envio ou reenvio do documento que se encontra selecionado na grade, ou seja, um Pedido de Compra, Nota Fiscal de Compra ou uma Devolução de Compra.
 
-Os destinatários que irão receber o e-mail enviado por esta opção (parceiro, usuário por exemplo), devem ser cadastrados previamente na tela [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abae-mailsdatop"), aba E-mails da TOP.
+Os destinatários que irão receber o e-mail enviado por esta opção (parceiro, usuário por exemplo), devem ser cadastrados previamente na tela [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abae-mailsdatop%22), aba E-mails da TOP.
 
 Além disso, para envio do e-mail, no [Cadastro de Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Empresas#abaendereo), aba Endereço e no [Cadastro de Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abaidentificao), aba Identificação, temos o campo **"Email"** que em ambos os locais, deve estar devidamente preenchido.
 
@@ -296,7 +300,8 @@ Considerando os parâmetros de chave EMAILASSUNTTOP e USATIPMOVEMAIL e o campo D
 - Com o parâmetro EMAILASSUNTTOP desligado e o parâmetro USATIPMOVEMAIL ligado, o assunto do e-mail e a descrição do anexo serão a descrição de um dos tipos de movimentos acima mencionados;
 - Com o parâmetro EMAILASSUNTTOP desligado e o parâmetro USATIPMOVEMAIL desligado, o assunto do e-mail e a descrição do anexo serão a descrição cadastrada no campo Descrição do e-mail. Se o campo não possuir valor a descrição do email/anexo será a descrição padrão "nota".
 
-**Observação:** O parâmetro EMAILASSUNTTOP é soberano sobre o parâmetro USATIPMOVEMAIL e sobre o campo Descrição do e-mail.
+| **ℹ️ Nota**  O parâmetro EMAILASSUNTTOP é soberano sobre o parâmetro USATIPMOVEMAIL e sobre o campo Descrição do e-mail. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -323,7 +328,8 @@ Além disso, esta opção estará acessível para os seguintes tipos de moviment
 
 Ao confirmar a nota, será aberto o pop-up **"Movimentação Financeira - Frete"** para o lançamento da despesa. É necessário que o **"Vencimento do frete"** extra-nota seja informado; caso não seja, o sistema não abrirá o pop-up Movimentação Financeira - Frete e exibirá uma mensagem informando tal ocorrência.
 
-**Nota:** para que o pop-up Movimentação Financeira - Frete seja apresentado, o parâmetro **"Substituio Tributria embutida no preo - STEMBUT"** deve estar desligado. 
+| **ℹ️ Nota**  Para que o pop-up Movimentação Financeira - Frete seja apresentado, o parâmetro **"Substituio Tributria embutida no preo - STEMBUT"** deve estar desligado. |
+| --- |
 
 Dentre os campos contidos no referido pop-up, alguns já serão apresentados com seu conteúdo preenchido de forma automática. Este conteúdo será alimentado de acordo com os dados do financeiro da nota. Vejamos abaixo a listagem destes campos:
 
@@ -341,15 +347,20 @@ Dentre os campos contidos no referido pop-up, alguns já serão apresentados com
 - Origem;
 - IRRF Retido.
 
-**Observação:** após a baixa do financeiro de frete, é criado um vínculo na tabela **"Frete para Nota Financeiro"**. Sempre que essa ligação for estabelecida, não será possível abrir o pop-up Movimentação Financeira - Frete.
+| **ℹ️ Nota**  Após a baixa do financeiro de frete, é criado um vínculo na tabela **"Frete para Nota Financeiro"**. Sempre que essa ligação for estabelecida, não será possível abrir o pop-up Movimentação Financeira - Frete. |
+| --- |
 
-**Nota:** caso o Financeiro de Frete Extra-Nota já esteja lançado e surja a necessidade de realizar sua exclusão, você deverá fazê-lo pela tela de [Movimentação Financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601874-Movimenta%C3%A7%C3%A3o-Financeira-Atributos-da-Tela), assim como demonstramos abaixo:
+| **ℹ️ Nota**  Caso o Financeiro de Frete Extra-Nota já esteja lançado e surja a necessidade de realizar sua exclusão, você deverá fazê-lo pela tela de [Movimentação Financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601874-Movimenta%C3%A7%C3%A3o-Financeira-Atributos-da-Tela), assim como demonstramos abaixo: |
+| --- |
 
-[GIF animado: Imagem 9: Nota: caso o Financeiro de Frete Extra-Nota já esteja lançado e surja a necessidade de realizar sua exclusão, você…](https://ajuda.sankhya.com.br/hc/article_attachments/15423723810455)
+[GIF animado: Imagem 9: Caso o Financeiro de Frete Extra-Nota já esteja lançado e surja a necessidade de realizar sua exclusão, você deverá…](https://ajuda.sankhya.com.br/hc/article_attachments/15423723810455)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
 ### Importar Xml de nota fiscal eletrônica
+
+| **⚠️ Atenção**  A importação de XML pela Central, disponível no botão **Outras Opções**, é uma rotina descontinuada, sucedida pelo **Portal de Importação de XML** (**Comercial › Rotinas › Portal de Importação de XML**). Por se tratar de rotina descontinuada, ela não recebe novas implementações ou melhorias, e comportamentos não previstos nela não são tratados como correção.  Para importar XML de documentos fiscais eletrônicos, utilize o Portal de Importação de XML, onde a rotina segue em evolução. Para saber mais, acesse [Portal de importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354). |
+| --- |
 
 Nesse tópico, iremos acordar sobre os procedimentos de Importação de XML. Esse procedimento consiste na inclusão automática dos itens de uma **"Nota Fiscal de compra"** através da Importação da NF-e do fornecedor. De posse do arquivo XML da Nota de Compra, é feita a importação dos dados, e estes são inseridos na Nota de Compra. São eles:
 
@@ -357,7 +368,8 @@ Nesse tópico, iremos acordar sobre os procedimentos de Importação de XML. Ess
 
 [Importar Xml de nota fiscal eletrônica (Vinculando pedido)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#importarxmldenotafiscaleletrnicavinculandopedido)
 
-**Importante:** Para efetuar a importação do arquivo XML o cabeçalho da nota deve ser preenchido, podendo ou não, a nota conter itens.
+| **⚠️ Atenção**  Para efetuar a importação do arquivo XML o cabeçalho da nota deve ser preenchido, podendo ou não, a nota conter itens. |
+| --- |
 
 Veremos nesse tópico sobre a Importação de XML de nota fiscal eletrônica:
 
@@ -398,7 +410,8 @@ Ainda sobre a opção Não calcula e digita, caso existam valores que componham 
 
 Os dados de impostos ICMS/IPI só serão considerados na importação, caso a opção **“Calcula ICMS?”** na tela [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa) estiver ativada.
 
-**Observação:** O sistema irá alertá-lo caso um dos produtos da nota de compra não se encontre cadastrado no campo **"Grupo prod."** da opção **"Restrições/Exceções"** localizado no botão [Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#botooutrasopes...) do cadastro de [Tipos de Operações - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP), para que dessa forma, você possa realizar as devidas tratativas.
+| **ℹ️ Nota**  O sistema irá alertá-lo caso um dos produtos da nota de compra não se encontre cadastrado no campo **"Grupo prod."** da opção **"Restrições/Exceções"** localizado no botão [Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#botooutrasopes...) do cadastro de [Tipos de Operações - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP), para que dessa forma, você possa realizar as devidas tratativas. |
+| --- |
 
 #### Produtos
 
@@ -415,7 +428,8 @@ Caso não seja encontrado no cadastro do Parceiro um código equivalente, tem-se
 
 Se em todas as situações citadas acima, não tiverem sido encontrados produtos equivalentes aos produtos do arquivo XML ou vários produtos foram encontrados, ou ainda o produto foi encontrado, mas a Unidade informada não condiz com o arquivo XML, o sistema abrirá um pop-up denominado **"Cadastre os produtos equivalentes"** para que sejam informados o produto e unidade, correspondentes aos dados do arquivo.
 
-**Importante:** Na grade, somente são informados os produtos do arquivo XML que estão com incompatibilidade, portanto, na importação dos itens da nota podem ser apresentados produtos além dos que foram visualizados neste.
+| **⚠️ Atenção**  Na grade, somente são informados os produtos do arquivo XML que estão com incompatibilidade, portanto, na importação dos itens da nota podem ser apresentados produtos além dos que foram visualizados neste. |
+| --- |
 
 Deve-se informar o **"Produto"** que será utilizado como equivalente ao item do arquivo XML, você efetuará essa escolha.
 
@@ -433,11 +447,14 @@ São exibidas também a **"Descrição do Produto"**, a **"Quantidade Negociada"
 
 Ao informar o Produto e a Unidade que será equivalente, clicando-se no botão **"Registrar Cód. Prod. do Fornec."** o sistema irá gravar na Aba Produtos Equivalentes do Cadastro de Parceiros os dados do Produto.
 
-**Observação:** Ao realizar a importação de um arquivo XML, onde nele existam itens com a CST 060, os dados contidos nas tag's **<vBCSTRet>** e **<vICMSSTRet>** irão alimentar os campos **"Base de Cálc. da ST de oper. ant."** e **"Vlr. ICMS da ST de oper. ant."**, respectivamente, pois estas tag's se referem à ST retida anteriormente.
+| **ℹ️ Nota**  Ao realizar a importação de um arquivo XML, onde nele existam itens com a CST 060, os dados contidos nas tag's **<vBCSTRet>** e **<vICMSSTRet>** irão alimentar os campos **"Base de Cálc. da ST de oper. ant."** e **"Vlr. ICMS da ST de oper. ant."**, respectivamente, pois estas tag's se referem à ST retida anteriormente. |
+| --- |
 
-**Importante:** Existe a possibilidade do produto que é equivalente ao produto do arquivo XML ter controle adicional de estoque, exigindo ao inseri-lo na nota a informação do controle. Para que seja possível inseri-lo na nota de compra no arquivo XML, é necessário que a tag <**nlote**> esteja preenchida; caso não esteja, será apresentada uma mensagem informando tal ocorrência.
+| **⚠️ Atenção**  Existe a possibilidade do produto que é equivalente ao produto do arquivo XML ter controle adicional de estoque, exigindo ao inseri-lo na nota a informação do controle. Para que seja possível inseri-lo na nota de compra no arquivo XML, é necessário que a tag <**nlote**> esteja preenchida; caso não esteja, será apresentada uma mensagem informando tal ocorrência. |
+| --- |
 
-**Observação:** No processo de Importação de XML, realizado através do [Portal de importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML) ou por meio da Central de Compras, caso a empresa trabalhe com [Regras de Negócio](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598014-Regras-de-Neg%C3%B3cio), estas poderão ser aplicadas durante a inclusão/alteração do cabeçalho ou de itens da nota de compra.
+| **ℹ️ Nota**  No processo de Importação de XML, realizado através do [Portal de importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML) ou por meio da Central de Compras, caso a empresa trabalhe com [Regras de Negócio](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598014-Regras-de-Neg%C3%B3cio), estas poderão ser aplicadas durante a inclusão/alteração do cabeçalho ou de itens da nota de compra. |
+| --- |
 
 As regras de negócio cadastradas e vinculadas ao Tipo de Operação - TOP utilizado na nota em questão, serão acionadas. Caso seja determinado um Usuário Liberador para algum evento oriundo de uma regra de negócio, a solicitação de liberação será realizada normalmente, tanto na importação do arquivo XML da NF-e pela Central de Compras, como pelo Portal de importação de XML.
 
@@ -451,7 +468,8 @@ Se a nota de compra possuir vínculo com vários pedidos de compra, o sistema n�
 
 O parâmetro **"Usa o número da nota na duplicata? - IMPUSANNFEFIN"** interfere nesta rotina da seguinte forma: Quando habilitado, na importação do XML, o sistema usará o valor da tag <**nNF**> para preencher o campo **"Nro Nota"** do Financeiro (isto é usado quando o número da tag <**nDup**> possui mais de 10 dígitos, para evitar erros de largura acima do limite), quando desabilitado o sistema usará o valor da tag <**nDup**>, conforme é originalmente.
 
-**Nota:** O arquivo eletrônico (XML) possui um layout previamente definido pela Receita, contendo as informações necessárias para que esta possa avaliar e fiscalizar as emissões de notas. Para manutenção deste controle pela Receita, são definidas versões do arquivo eletrônico e cada uma destas versões, pode conter alterações em seu layout; atualmente a Receita está acatando emissões de NF-e's e a geração de XML's das versões **2.00** e **3.10**, sendo que nesta última, também é validada a assinatura digital do arquivo importado. O Sankhya-Om está preparado para trabalhar nas duas versões de layout.
+| **ℹ️ Nota**  O arquivo eletrônico (XML) possui um layout previamente definido pela Receita, contendo as informações necessárias para que esta possa avaliar e fiscalizar as emissões de notas. Para manutenção deste controle pela Receita, são definidas versões do arquivo eletrônico e cada uma destas versões, pode conter alterações em seu layout; atualmente a Receita está acatando emissões de NF-e's e a geração de XML's das versões **2.00** e **3.10**, sendo que nesta última, também é validada a assinatura digital do arquivo importado. O Sankhya-Om está preparado para trabalhar nas duas versões de layout. |
+| --- |
 
 Durante a importação do XML, os produtos do XML poderão possuir a informação de origem e NCM diferente da informação de origem configurada no Cadastro do Produto, para tal verificação primeiramente será analisada a configuração executada no campo **"Empresa"** e no campo **"Origem do Produto"** aba **"Impostos / Informações por Empresa"**, caso não seja encontrada nenhuma informação para a empresa da nota, será verificada a configuração do campo **"Origem do Produto"** aba **"Geral"**. Após está análise caso hajam divergências, será exibido o pop-up **"Ocorrências na importação do XML da nota"** informando os dados da nota e as divergências ocorridas no processo.
 
@@ -473,7 +491,8 @@ Ao proceder com a importação, os impostos serão tratados da seguinte maneira,
 - Quando marcado como **"Calcula e digita"** - o sistema faz as valida diferenças e gera os avisos se houver diferenças e importa o valor dos impostos do XML;
 - Quando marcado como **"Calcula na confirmação"** - o sistema NÃO gera avisos, NÃO importa o valor dos impostos do XML e calcula o valor dos impostos de acordo com as configurações no momento da confirmação da nota.
 
-**Observação:** Ao utilizar a opção Importar Xml de nota fiscal eletrônica (Substituindo itens) o sistema não trará a unidade de compra de forma automática, para que assim, você possa informar a unidade do produto a ser comprado.
+| **ℹ️ Nota**  Ao utilizar a opção Importar Xml de nota fiscal eletrônica (Substituindo itens) o sistema não trará a unidade de compra de forma automática, para que assim, você possa informar a unidade do produto a ser comprado.  A importação de XML pela Central é uma rotina descontinuada e não recebe novas implementações ou melhorias. Utilize o [Portal de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354). |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -492,13 +511,15 @@ Na utilização desta opção de Importação, o XML em questão deve ser equiva
 - O pedido deve estar confirmado;
 - Os itens devem estar pendentes.
 
-**Nota:** Durante o processo de importação, realizando-se este procedimento com mais de um pedido, caso seja apresentada a seguinte mensagem:
+| **ℹ️ Nota**  Durante o processo de importação, realizando-se este procedimento com mais de um pedido, caso seja apresentada a seguinte mensagem: |
+| --- |
 
 **"Não é permitido importar XML em nota originada de mais de um pedido."**
 
 Deve-se efetuar a importação utilizando-se da opção **"Importar XML de nota fiscal eletrônica (Substituindo Itens)"**, pois em caso de agrupamento de pedidos, é necessário substituir os itens dos pedidos, pelos itens presentes no XML.
 
-**Observação:** Quando selecionada a opção Importar XML de nota fiscal eletrônica (Vinculando pedido), se existir algum item em edição, o sistema irá cancelar a edição deste item e fará a validação normal. Se existir item cadastrado na nota, uma mensagem será exibida.
+| **ℹ️ Nota**  Quando selecionada a opção Importar XML de nota fiscal eletrônica (Vinculando pedido), se existir algum item em edição, o sistema irá cancelar a edição deste item e fará a validação normal. Se existir item cadastrado na nota, uma mensagem será exibida. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -528,8 +549,9 @@ A partir da linha 3, o conteúdo será alterado de acordo com a quantidade de s�
 
 Vejamos um exemplo de uma planilha:
 
-| Nunota | 0000 | |
+|  |  |  |
 | --- | --- | --- |
+| Nunota | 0000 |  |
 | SEQ | CODPROD | SERIE |
 | 1 | 5012 |  |
 | 2 | 5073 |  |
@@ -549,8 +571,9 @@ Se na nota de compra não houver nenhum produto inserido, será emitida mensagem
 
 A quantidade de séries de cada produto, deve ser igual à quantidade negociada. Vejamos um exemplo:
 
-| Nunota | 0000 | |
+|  |  |  |
 | --- | --- | --- |
+| Nunota | 0000 |  |
 | SEQ | CODPROD | SERIE |
 | 1 | 5012 |  |
 | 2 | 5073 |  |
@@ -632,7 +655,8 @@ Esta opção é utilizada quando efetua-se alguma modificação (inserção de p
 
 Caso tenha sido feita alguma alteração no financeiro (acréscimo ou retirada de alguma parcela com consequente redivisão do valor final da nota, por exemplo), e seja necessário retornar as informações iniciais, ao selecionar a opção Refazer o Financeiro, o sistema procede com a restauração dos dados do financeiro do documento de acordo com o [Tipo de Negociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045113513-Tipo-de-Negocia%C3%A7%C3%A3o) utilizado no lançamento.
 
-**Observação:** caso o Tipo de Negociação da nota seja alterado após o pedido ter sido faturado, ao Refazer o Financeiro do pedido, a data de vencimento deste será recalculada conforme a data atual. 
+| **ℹ️ Nota**  Caso o Tipo de Negociação da nota seja alterado após o pedido ter sido faturado, ao Refazer o Financeiro do pedido, a data de vencimento deste será recalculada conforme a data atual. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -640,7 +664,8 @@ Caso tenha sido feita alguma alteração no financeiro (acréscimo ou retirada d
 
 A opção Resumo de Impostos quando acionada, exibe um pop-up com esta mesma nomenclatura, contendo o nome dos Impostos e suas respectivas Base, Alíquota e Valor, que foram calculados baseando-se em configurações prévias (alíquotas de ICMS, PIS, COFINS, CSSL, por exemplo) no documento em questão.
 
-**Observação:** Quando o campo **"Cálculo de ICMS, IPI e ISS"** presente na aba Impostos do cadastro do Tipo de Operação - TOP estiver definido com a opção **"Calcula na Confirmação"** e o Status da nota estiver diferente de **"Liberada"**, se for solicitada a visualização do Resumo dos impostos antes de confirmar a nota, no rodapé do pop-up será apresentada a seguinte mensagem de alerta:
+| **ℹ️ Nota**  Quando o campo **"Cálculo de ICMS, IPI e ISS"** presente na aba Impostos do cadastro do Tipo de Operação - TOP estiver definido com a opção **"Calcula na Confirmação"** e o Status da nota estiver diferente de **"Liberada"**, se for solicitada a visualização do Resumo dos impostos antes de confirmar a nota, no rodapé do pop-up será apresentada a seguinte mensagem de alerta: |
+| --- |
 
 **"Alguns impostos são calculados apenas na confirmação."**
 
@@ -650,7 +675,7 @@ A opção Resumo de Impostos quando acionada, exibe um pop-up com esta mesma nom
 
 Quando a marcação **"Salvar doc. confirmado sem perguntar"** localizada no Cadastro do Tipo de Operação - TOP, aba Geral estiver acionada, ao realizar a edição dos itens de um pedido/nota que já foi confirmada o pop-up **"Salvar documento confirmado"** não será apresentado questionando quais dados serão salvos:
 
-![Imagem 10: Quando a marcação "Salvar doc. confirmado sem perguntar" localizada no Cadastro do Tipo de Operação - TOP , aba Geral…](https://ajuda.sankhya.com.br/hc/article_attachments/5528610448279)
+![Imagem 10: Quando a marcação "Salvar doc. confirmado sem perguntar" localizada no Cadastro do Tipo de Operação - TOP, aba Geral…](https://ajuda.sankhya.com.br/hc/article_attachments/5528610448279)
 
 A opção Salvar documento confirmado permitirá a visualização do referido pop-up para que as alterações do documento já confirmado sejam salvas de acordo com o desejado.
 
@@ -811,7 +836,8 @@ Na grade inferior são apresentadas as ocorrências relacionadas a cada document
 
 A **"Data"**, a **"Hora do Acompanhamento"** e a **"Referência"** devem ser obrigatoriamente preenchidas; esta última informação define o aspecto ao qual se refere a **"Ocorrência"**, que é o último ponto a ser inserido na tela.
 
-**Nota:** Ocorrências adicionadas manualmente poderão ser alteradas e/ou excluídas por qualquer pessoa (com acessos à consulta/alteração da tela). Já ocorrências adicionadas automaticamente pelo sistema não poderão ser alteradas ou excluídos por ninguém. Ocorrências de erros de validações de NF-e, são exemplos de informações adicionadas automaticamente.
+| **ℹ️ Nota**  Ocorrências adicionadas manualmente poderão ser alteradas e/ou excluídas por qualquer pessoa (com acessos à consulta/alteração da tela). Já ocorrências adicionadas automaticamente pelo sistema não poderão ser alteradas ou excluídos por ninguém. Ocorrências de erros de validações de NF-e, são exemplos de informações adicionadas automaticamente. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -836,7 +862,8 @@ Também atuando neste processo, temos o parâmetro **"Data para cálculo de cust
 - Quando o parâmetro for definido como **"Data da Nota de Complemento"** o cálculo do custo da Nota de Complemento será realizado como se fosse uma entrada normal utilizando como base a sua **"Data de Negociação"**;
 - Quando configurado com **"Data da Nota de Origem"**, a Nota de Complemento será "anexada" com a sua respectiva **"Nota de Origem"** e o cálculo será feito somando as duas, com base na **"Data de Entrada"** da Nota de Origem. Contudo, para este tipo de configuração, se existir uma compra ou venda do produto entre a data da Nota de Origem e a Data da Nota de Complemento, o parâmetro não irá influenciar nos cálculos, pois os custos ficariam divergentes devido à diferença do saldo de estoque entre as datas.
 
-**Nota:** A configuração efetuada no parâmetro de chave DTCOMPCALCCUSTO também será considerada na realização do cálculo de custos que ocorre na confirmação de notas nas Centrais.
+| **ℹ️ Nota**  A configuração efetuada no parâmetro de chave DTCOMPCALCCUSTO também será considerada na realização do cálculo de custos que ocorre na confirmação de notas nas Centrais. |
+| --- |
 
 Com o parâmetro **"Totaliza nota complemento s/ considerar quantidade? - TOTCOMPLSEMQTDE"** habilitado, você poderá realizar o lançamento de uma Nota de Complemento sem informar a sua quantidade, preenchendo-a apenas os valores de impostos.
 
@@ -844,7 +871,8 @@ Com o parâmetro **"Totaliza nota complemento s/ considerar quantidade? - TOTCOM
 
 Mediante definições pré-estabelecidas pela SEFAZ por meio de Nota Técnica, a NF-e Complementar de Produtor Rural, deverá seguir as especificações abaixo, mesmo que possua características de complemento. Diante disso, pode-se emitir uma NF-e de Complemento **"Modelo de Documento 55"** que referencia uma NF de Produtor Rural utilizando os **"Modelos de Documentos 04 ou 1B"**.
 
-**Observação:** O sistema permitirá a emissão de NF-e Complementar de Produtor Rural onde o emissor da nota seja caracterizado como Pessoa Física (CPF).
+| **ℹ️ Nota**  O sistema permitirá a emissão de NF-e Complementar de Produtor Rural onde o emissor da nota seja caracterizado como Pessoa Física (CPF). |
+| --- |
 
 Selecionando uma NF de Produtor Rural emitida no sistema e acionando a opção [Complemento...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#complemento...), é necessário que você considere as seguintes configurações:
 
@@ -859,7 +887,8 @@ Em relação a NF de Origem temos:
 - No campo **"Tipo de Emissão"**, selecione a opção **"Complementar"** (aba Impostos);
 - Na aba [Impressão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaimpresso), campo **"NF-e"** utilizee a opção **"Complementar"**.
 
-**Nota:** sobre a TOP de Complemento utilizada, considere as demais marcações padrões pertinentes a emissão de uma NF-e Convencional, como por exemplo, calcular os impostos PIS e COFINS, numeração automática, dentre outros.
+| **ℹ️ Nota**  Sobre a TOP de Complemento utilizada, considere as demais marcações padrões pertinentes a emissão de uma NF-e Convencional, como por exemplo, calcular os impostos PIS e COFINS, numeração automática, dentre outros. |
+| --- |
 
 Após o lançamento da NF-e de Complemento, você deve confirmá-la e gerar seu respectivo lote. Assim, o XML desta NF-e será devidamente gerado mesmo que tenha como referência um modelo em que o emissor da nota de origem seja Pessoa Física (CPF). Portanto, mediante as informações mencionadas, pode-se realizar o procedimento de encaminhado do arquivo XML para a SEFAZ, contemplando assim, suas determinâncias.
 
@@ -891,7 +920,8 @@ Para utilização da opção **"Gerar Nota de Remessa"**, atente-se para as conf
 
 Se você efetuar a marcação **"Gerar se parc. destinatário preenchido"**, fará com que a remessa seja gerada apenas se na nota de venda ou de compra estiver informado o **"Parceiro Destinatário"**, ou seja, neste caso, este parceiro será utilizado como Parceiro da Nota de Remessa.
 
-**Observação:** Não é permitido **"Cancelar"** diretamente a Nota de Remessa. Você deve cancelar a Nota de Venda ou Compra (Nota Principal) que gerou a remessa para que, a partir disso, possam ser canceladas as duas Notas, a nota principal e também a remessa. As Notas de Remessa serão identificadas pelo campo **"Número Remessa"** (NUREM) preenchido no cabeçalho da Nota (TGFCAB). A Nota Principal, que é a que poderá ser excluída, é reconhecida pela TOP que deve ter a marcação Gerar se parc. destinatário preenchido selecionada.
+| **ℹ️ Nota**  Não é permitido **"Cancelar"** diretamente a Nota de Remessa. Você deve cancelar a Nota de Venda ou Compra (Nota Principal) que gerou a remessa para que, a partir disso, possam ser canceladas as duas Notas, a nota principal e também a remessa. As Notas de Remessa serão identificadas pelo campo **"Número Remessa"** (NUREM) preenchido no cabeçalho da Nota (TGFCAB). A Nota Principal, que é a que poderá ser excluída, é reconhecida pela TOP que deve ter a marcação Gerar se parc. destinatário preenchido selecionada. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -939,23 +969,26 @@ Caso não seja cadastrado nenhuma informação nesta aba, ao clicar na opção D
 
 **"TOP X não tem documentação cadastrada."**
 
-**Nota:** Se for selecionado mais de registro na grade, a opção Documentação do tipo de Operação- TOP não será apresentada.
+| **ℹ️ Nota**  Se for selecionado mais de registro na grade, a opção Documentação do tipo de Operação- TOP não será apresentada. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
 ## Pesagem
 
-Funcionalidade disponível para lançamentos realizados com o Tipo de Movimento: C-Compras e que estejam com o campo "Tipo de Movimento Armazenagem", da aba [Armazéns](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaarmaz%C3%A9ns) da TOP, configurado com a opção Romaneio. Ao acioná-la, será aberta a tela de [Pesagem](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595054) contextualizada nos respectivos tickets aos quais as notas estão vinculadas. Caso não encontre um ticket para a referida nota, será exibida uma mensagem informando que não há Pesagem vinculada a ela. 
+Funcionalidade disponível para lançamentos realizados com o Tipo de Movimento: C-Compras e que estejam com o campo "Tipo de Movimento Armazenagem", da aba [Armazéns](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaarmaz%C3%A9ns) da TOP, configurado com a opção Romaneio. Ao acioná-la, será aberta a tela de [Pesagem](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595054) contextualizada nos respectivos tickets aos quais as notas estão vinculadas. Caso não encontre um ticket para a referida nota, será exibida uma mensagem informando que não há Pesagem vinculada a ela.
 
-**Nota:** Este é um recurso específico do módulo opcional **30935-Comercialização de Grãos/W**.
+| **ℹ️ Nota**  Este é um recurso específico do módulo opcional **30935-Comercialização de Grãos/W**. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
 ## Laudo
 
-Funcionalidade disponível para lançamentos realizados com o Tipo de Movimento: C-Compras e que estejam com o campo Tipo de Movimento Armazenagem da aba Armazéns da TOP, configurado com a opção Romaneio. Ao acioná-la, será aberta a tela de [Laudo de Classificação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595074) contextualizada nos respectivos laudos aos quais as notas estão vinculadas. Caso não encontre um laudo para a referida nota, será exibida uma mensagem informando que não há Laudo vinculado a ela. 
+Funcionalidade disponível para lançamentos realizados com o Tipo de Movimento: C-Compras e que estejam com o campo Tipo de Movimento Armazenagem da aba Armazéns da TOP, configurado com a opção Romaneio. Ao acioná-la, será aberta a tela de [Laudo de Classificação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595074) contextualizada nos respectivos laudos aos quais as notas estão vinculadas. Caso não encontre um laudo para a referida nota, será exibida uma mensagem informando que não há Laudo vinculado a ela.
 
-**Nota:** este é um recurso específico do módulo opcional **30935-Comercialização de Grãos/W**.
+| **ℹ️ Nota**  Este é um recurso específico do módulo opcional **30935-Comercialização de Grãos/W**. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593994-Central-de-Compras-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 

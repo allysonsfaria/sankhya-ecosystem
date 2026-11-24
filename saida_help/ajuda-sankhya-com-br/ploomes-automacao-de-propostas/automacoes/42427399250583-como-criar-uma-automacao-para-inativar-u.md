@@ -3,7 +3,7 @@ id: "42427399250583"
 titulo: "Como criar uma automação para inativar um cliente após X dias sem contato?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427399250583-Como-criar-uma-automa%C3%A7%C3%A3o-para-inativar-um-cliente-ap%C3%B3s-X-dias-sem-contato"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:44Z"
+atualizado_em: "2026-11-11T16:11:08Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452244", "sync_hash_4705b1ebe677"]
 ---
 
@@ -62,5 +62,3 @@ Registrar quando um cliente fica há **X dias sem contato** é essencial para ma
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

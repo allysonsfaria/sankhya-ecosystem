@@ -3,7 +3,7 @@ id: "44010856282263"
 titulo: "Por que os números de receita do Jornadas e do Google Analytics são diferentes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010856282263-Por-que-os-n%C3%BAmeros-de-receita-do-Jornadas-e-do-Google-Analytics-s%C3%A3o-diferentes"
 trilha: "Flowbiz > Jornadas"
-atualizado_em: "2026-10-05T18:49:19Z"
+atualizado_em: "2026-11-11T16:05:35Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_146", "sync_hash_a1077fb240fd"]
 ---
 
@@ -44,4 +44,4 @@ O Jornadas só considera a receita quando o cliente clica no link do e-mail e fi
 
 ## 🤝 Precisa de ajuda?
 
-Se ainda tiver dúvidas sobre os relatórios ou quiser ajuda para analisar algum caso específico, é só falar com a gente pelo chat da plataforma ou pelo e-mail [suporte@flowbiz.com.br](mailto:suporte@flowbiz.com.br). Estamos por aqui para te ajudar!
+Se ainda tiver dúvidas sobre os relatórios ou quiser ajuda para analisar algum caso específico. Estamos por aqui para te ajudar!

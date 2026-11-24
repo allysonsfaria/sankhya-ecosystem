@@ -3,7 +3,7 @@ id: "360045112113"
 titulo: "Cadastro de Produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos"
 trilha: "Manual do Produto > Configurações e Cadastros > Cadastros"
-atualizado_em: "2026-09-15T12:18:56Z"
+atualizado_em: "2026-10-26T19:22:24Z"
 rotulos: ["Produtos", "AJUDA DO SKW", "manual", "Consignação", "Configuração", "Complemento", "Parceiro", "PARCIMPFICI", "COPITEMCOMPPRO", "Amostra", "CONFMODGRDPESQ", "ORDENAFILTROS", "Anexo", "Apresentar nas tarefas do WMS", "Código da Empresa", "Consignante", "DESCONSMARCPROD", "DESCRCOMPL", "Descrição complemento", "DESCRLOCAL", "DESCRLOCALIZ", "DESCRMARCA", "DESCRPESOLIQ", "DESCRREF", "EAN13", "EAN14", "FATCONTLOCBEM", "Grupo de ICMS 2", "Imprimir Etiquetas", "Itens da nota", "Origem do Produto", "Peso Líquido", "br.com.sankhya.core.cad.produtos", "Produtos  manual", "ORDENARABAS", "Impostos", "Componentes", "Documentos", "Estoque", "CONTROLEADEMP", "LOTAUTKIT", "LIMITIMGPROD", "PRIDVCEN", "Cadastro", "UTILGRUPPF", "criando produtos"]
 ---
 
@@ -19,8 +19,9 @@ Atualmente, em uma empresa de comercialização de itens palpáveis, o produto �
 
 Esta documentação permitirá ter uma visão completa de como efetuar o cadastro de um produto. Servirá também de apoio à consultas futuras para esclarecimentos de dúvidas, quanto à parametrização, principais tipos de erros e as possíveis maneiras de corrigi-los.
 
-| Funcionalidades da tela | |
+|  |  |
 | --- | --- |
+| **Funcionalidades da tela** |  |
 | [Painel Principal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#painelprincipal) | [Aba Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral) |
 | [Aba Medicamentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedicamentos) | [Aba Venda](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abavenda) |
 | [Aba Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos) | [Aba Plan. de Compra de Peças](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaplan.decompradepeas) |
@@ -52,7 +53,7 @@ Localizado no alto da tela, o Painel Principal reúne os dados que servirão de 
 
 O campo **"Código"** pode ser preenchido de forma manual ou automática; esta definição é feita pelo botão ![Imagem 2: O campo "Código" pode ser preenchido de forma manual ou automática; esta definição é feita pelo botão "Configuração da…](https://ajuda.sankhya.com.br/hc/article_attachments/16343426954903) **"Configuração da tela"** localizado na parte superior da tela. Informe neste campo, a numeração responsável por identificá-lo em todas as rotinas em que ele estiver presente.
 
-No campo **"Descrição"** aponte o nome do produto que está sendo cadastrado.
+No campo **"Descrição"** aponteo nome do produto que está sendo cadastrado.
 
 Assim, ao habilitar a marcação **"Ativo"**, possibilitará movimentações com o produto. Caso contrário, torna-o inativo, impossibilitando a sua utilização.
 
@@ -70,7 +71,7 @@ O campo **"Complemento"** tem a finalidade de comportar as informações complem
 
 No campo **"Grupo"**, informe a qual grupo pertence o produto em questão. Sendo que, é necessário realizar previamente o cadastro dos grupos através da tela [Grupos de Produtos/Serviços](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598294-Grupos-de-Produtos-Servi%C3%A7os).
 
-A unidade de venda do produto, ou seja, a forma como o produto está sendo vendido é indicada no campo **"Unidade padrão"**. Tem-se como exemplo de unidade de venda o Quilo, Metro, Litro, Peças, entre outros. 
+A unidade de venda do produto, ou seja, a forma como o produto está sendo vendido é indicada no campo **"Unidade padrão"**. Tem-se como exemplo de unidade de venda o Quilo, Metro, Litro, Peças, entre outros.
 
 **Observação:** recomenda-se a configuração o campo Unidade padrão com a menor unidade do produto. Desta forma, nesta mesma rotina na aba [Unidades Alternativas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaunidadesalternativas) configure as demais unidades do produto. Abaixo tem-se um exemplo:
 
@@ -116,12 +117,13 @@ No campo **"Endereço da Imagem"** informe o diretório (pasta) na máquina onde
 
 O campo **"Usado como"** tem a finalidade de identificar qual é a funcionalidade do produto para a empresa. Um produto pode ser aplicado de acordo com as seguintes opções:
 
-| - Embalagem; - Subproduto; - Prod.Intermediário; - Demonstração; - Brinde; - Consumo, - Venda (fabricação própria); - Revenda; | - Brinde (NF); - Imobilizado; - Matéria-prima; - Outros insumos; - Em processo; - Revenda (por fórmula); - Terceiros. |
+|  |  |
 | --- | --- |
+| - Embalagem; - Subproduto; - Prod.Intermediário; - Demonstração; - Brinde; - Consumo, - Venda (fabricação própria); - Revenda; | - Brinde (NF); - Imobilizado; - Matéria-prima; - Outros insumos; - Em processo; - Revenda (por fórmula); - Terceiros. |
 
 ---
 
-**![Imagem 5: Informações adicionais sobre o campo Usado como :](https://ajuda.sankhya.com.br/hc/article_attachments/16090015459095) Informações adicionais sobre o campo Usado como:**
+**![Imagem 5: Informações adicionais sobre o campo Usado como:](https://ajuda.sankhya.com.br/hc/article_attachments/16090015459095) Informações adicionais sobre o campo Usado como:**
 
 Para que a Numeração de Lote das Matérias-Primas no processo de compra seja gerada automaticamente, o campo Usado como necessita estar configurado com a opção **"Matéria-Prima"** e na aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedidaseestoque), sub-aba [Controle adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontroleadicional), o campo **"Controlar por"** deve indicar a opção **"Número do lote"**.
 
@@ -143,8 +145,9 @@ Para emitir corretamente uma nota de brinde, você deve usar um **Tipo de Opera�
 
 Caso o parâmetro **"Gerar notas com CFOP de Aquisição de Energ. Elétrica no C500 - GERNFENERC500"** esteja ligado, ao gerar o EFD Contribuições com a nota modelo 55 de emissão de terceiros, e este possuir algum item configurado como Consumo, e algum dos CFOP's:
 
-| - 1251; - 1252; - 1254; - 1255; - 1256; - 1257; - 2251; | - 2252; - 2253; - 2254; - 2255; - 2256; - 2257. |
+|  |  |
 | --- | --- |
+| - 1251; - 1252; - 1254; - 1255; - 1256; - 1257; - 2251; | - 2252; - 2253; - 2254; - 2255; - 2256; - 2257. |
 
 O Registro C500 será preenchido, se não possui nenhum dos CFOP's mencionados acima, este sairá no Registro C100, pois este em questão ocorre por nota, e não por item. Portanto no Registro C500 será gerado todos os itens independente da CFOP, pois este será gerado por item.
 
@@ -159,7 +162,7 @@ Para isso, é necessário que:
   - **Pessoa Física** (Cadastro de Parceiros → campo **“Tipo de Pessoa”** = Física); ou
   - **Microempreendedor Individual (MEI)** ([Cadastro de Parceiros](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros) → campo **“Tipo de Pessoa”** = Física e opção **“Microempreendedor Individual”** marcada na aba [Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal)).
 
-Ao atender a esses dois requisitos, você garante que a tag <indBemMovelUsado> será incluída corretamente no XML.
+Ao atender a esses dois requisitos, você garante que a tag  será incluída corretamente no XML.
 
 ![Imagem 7: Para mais informações acesse a categoria da Reforma Tributária ou o Guia da Reforma .](https://ajuda.sankhya.com.br/hc/article_attachments/16089265951767) Para mais informações acesse a categoria da [Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/categories/34702076010775-Reforma-tribut%C3%A1ria) ou o [Guia da Reforma](https://www.sankhya.com.br/guia-reforma-tributaria/#introducao).
 
@@ -202,8 +205,9 @@ Para excluir a imagem, é necessário clicar no botão ![Imagem 10: Para excluir
 
 O campo **"Ordem Medida"** tem como funcionalidade organizar em ordem crescente na [Consulta de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109353-Consulta-de-Produtos), os produtos que apresentem semelhança em sua descrição. Assim, preencha o referido campo com a sequência que se deseja apresentar os produtos. Tem-se abaixo um exemplo desta funcionalidade:
 
-| **Produto** | | | |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **Produto** |  |  |  |
 | **Código** | **Descrição** | **Compl.   Descrição** | **Ordem   Medida** |
 | 41408 | Abraçadeira de nylon foxlux PT | 280X 3,5 | 1 |
 | 41409 | Abraçadeira de nylon foxlux PT | 200 x 4,8 | 2 |
@@ -277,7 +281,7 @@ A marcação **"Permite comprar este produto?"** tem como funcionalidade bloque
 
 **"O produto XXX não está permitido para compra."**
 
-**Importante:** associado à esta marcação, tem-se o parâmetro **"Desconsiderar proibição de compra do produto? - DESCONSMARCPROD"**; nele informe as TOP's (separadas por vírgula, caso exista mais de uma) que, ao serem utilizadas no lançamento de um pedido/nota de compra, irão desconsiderar a validação de Permite comprar este produto? (quando desativada) para os produtos adquiridos. 
+**Importante:** associado à esta marcação, tem-se o parâmetro **"Desconsiderar proibição de compra do produto? - DESCONSMARCPROD"**; nele informe as TOP's (separadas por vírgula, caso exista mais de uma) que, ao serem utilizadas no lançamento de um pedido/nota de compra, irão desconsiderar a validação de Permite comprar este produto? (quando desativada) para os produtos adquiridos.
 
 Ao acionar a marcação **"Solicita Compra?"**, estará informando que o produto faz parte do processo de Solicitação de Compra. Para isso, no cadastro de [Tipos de Operações - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP), aba [Validações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abavalida%C3%A7%C3%B5es), as marcações **"Faturar Produtos com Estoque na Confirmação?"** e **"Gera Solicitação de Compra na Confirmação?"** devem estar acionadas;
 
@@ -301,7 +305,7 @@ Nesta seção são apresentados os campos **"Qtd. Identificadores"**, onde será
 
 Ambos os campos, fazem parte do processo [Integração da balança no Processo de Conferência](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045111913-Integra%C3%A7%C3%A3o-da-balan%C3%A7a-no-Processo-de-Confer%C3%AAncia).
 
-[[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral) 
+[[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral)
 
 #### Seção NFCom
 
@@ -317,8 +321,9 @@ Esta aba estará disponível para configuração quando o parâmetro **"Habilita
 
 Essa aba possui as seguintes seções:
 
-| [Seção Termolábil](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oTermol%C3%A1bil) | [Seção Classificação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oClassifica%C3%A7%C3%A3o) |
+|  |  |
 | --- | --- |
+| [Seção Termolábil](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oTermol%C3%A1bil) | [Seção Classificação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oClassifica%C3%A7%C3%A3o) |
 | [Seção Categoria](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oCategoria) | [Seção Classe terapêutica](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oClasseterap%C3%AAutica) |
 
 ---
@@ -357,7 +362,7 @@ O código do registro que identifica que o medicamento está regularizado junto 
 O campo **"Motivo Isenção Anvisa"** permite discriminar as informações adicionais referentes ao produto que corresponde a um medicamento, conforme detalhes da ANVISA.
 
 O campo **"Indicador de Tipo de Referência da BC do ICMS ST"** apenas será apresentado se o parâmetro **"Habilitar Aba de Medicamentos no Cad Produto? - MEDICAMENTOS"** estiver ligado. Ele é destinado exclusivamente para a geração do campo 6 - IND\_MED do [Registro C173](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-EFD-Fiscal-ICMS-IPI-#registroc173) do [EFD - ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-EFD-Fiscal-ICMS-IPI-), não tendo impacto em outro registro ou cálculos relacionados à operações com medicamentos.
-Nesse campo tem-se as seguintes opções: 
+Nesse campo tem-se as seguintes opções:
 
 - 0 - Base de cálculo referente ao preço tabelado ou preço máximo sugerido;
 - 1 - Base cálculo - Margem de valor agregado;
@@ -413,7 +418,6 @@ Quando o campo % Desconto máximo estiver preenchido, ao efetuar uma venda, caso
   Nesse cenário, a validação poderá ocorrer também no cabeçalho da nota, por meio do **Evento 2 – Desconto Produto**. O sistema calcula o valor máximo de desconto permitido para o pedido, considerando a soma do desconto máximo permitido de cada item:
 
   - Para produtos em promoção, o valor máximo de desconto considerado será o valor unitário calculado do item, podendo chegar até 100% do valor do produto;
-
   - Para produtos que não estão em promoção, o cálculo respeita o percentual informado no campo **% Desconto Máximo**, multiplicado pelo valor total do item (considerando a quantidade).
 
   O sistema então realiza a seguinte validação no cabeçalho:
@@ -549,13 +553,13 @@ Para a montagem de Kit's (cesta básica), siga os seguintes passos:
 
 ![Imagem 16: Na alteração/inclusão dos Componentes, o produto Cesta Básica deverá estar com a marcação "Integrar com Econect"…](https://ajuda.sankhya.com.br/hc/article_attachments/24595215069975) Na alteração/inclusão dos Componentes, o produto Cesta Básica deverá estar com a marcação **"Integrar com Econect"** efetivada;
 
-![Imagem 17: Selecione os produtos que farão parte da Cesta Básica . Todos os produtos selecionados como componentes da Cesta Básica…](https://ajuda.sankhya.com.br/hc/article_attachments/25993945648663) Selecione os produtos que farão parte da Cesta Básica. Todos os produtos selecionados como componentes da Cesta Básica deverão estar marcados como **"Ativos"** e Integrar com Econect. Os produtos também deverão possuir tabela de preços cadastrada, onde a mesma também deverá estar marcada Integrar com Econect. Todos os produtos da Cesta deverão dispor das mesmas configurações de um produto normal que é integrado com SOCIN;
+![Imagem 17: Selecione os produtos que farão parte da Cesta Básica. Todos os produtos selecionados como componentes da Cesta Básica…](https://ajuda.sankhya.com.br/hc/article_attachments/25993945648663) Selecione os produtos que farão parte da Cesta Básica. Todos os produtos selecionados como componentes da Cesta Básica deverão estar marcados como **"Ativos"** e Integrar com Econect. Os produtos também deverão possuir tabela de preços cadastrada, onde a mesma também deverá estar marcada Integrar com Econect. Todos os produtos da Cesta deverão dispor das mesmas configurações de um produto normal que é integrado com SOCIN;
 
 ![Imagem 18: Caso o produto na Cesta tenha um preço diferenciado do preço de venda unitário, deve-se preencher os campos "Preço" ou…](https://ajuda.sankhya.com.br/hc/article_attachments/24595215084311) Caso o produto na Cesta tenha um preço diferenciado do preço de venda unitário, deve-se preencher os campos **"Preço"** ou **"Desconto"** da aba [Componentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abacomponentes);
 
 ![Imagem 19: Após finalizar a montagem da Cesta, a mesma deverá ter a marcação Integrar com Econect realizada. Caso exista algum…](https://ajuda.sankhya.com.br/hc/article_attachments/24595215090071) Após finalizar a montagem da Cesta, a mesma deverá ter a marcação Integrar com Econect realizada. Caso exista algum erro de configuração em algum componente da Cesta, o sistema emitirá uma mensagem de alerta, para que seja feita a devida correção para a importação do produto;
 
-![Imagem 20: Para que a Cesta seja enviada para o PDV , a integração deverá ser executada.](https://ajuda.sankhya.com.br/hc/article_attachments/24959949531287) Para que a Cesta seja enviada para o PDV, a integração deverá ser executada.
+![Imagem 20: Para que a Cesta seja enviada para o PDV, a integração deverá ser executada.](https://ajuda.sankhya.com.br/hc/article_attachments/24959949531287) Para que a Cesta seja enviada para o PDV, a integração deverá ser executada.
 
 É importante mencionar que, para produtos que utilizam balança (horti-fruti por exemplo), a marcação **"Utilizar Balança"** deverá ser habilitada na aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedidaseestoque), na sub-aba [Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abaestoque).
 
@@ -567,8 +571,9 @@ Para produtos fracionáveis, a marcação **"Decimais para quantidade"** contida
 
 Nesta aba, possuem as seguintes seções:
 
-| [Seção FETHAB](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oFETHAB) |
+|  |
 | --- |
+| [Seção FETHAB](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oFETHAB) |
 | [Seção Imobilizado](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oImobilizado) |
 | [Seção Contabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oContabilidade) |
 | [Seção Prodepe](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oProdepe) |
@@ -662,7 +667,7 @@ Nesta seção é possível selecionar até quatro contas contábeis, utilizando 
 
 Existe a possibilidade de criação de campos adicionais para determinar as contas contábeis, elas são criadas a partir da tela [Dicionário de Dados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294-Dicion%C3%A1rio-de-Dados), vinculando a tabela **"TGFPRO"** na tabela **"TCBPLA"** através da aba [Ligações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294-Dicion%C3%A1rio-de-Dados#abaligaes).
 
-![Imagem 22: Para mais informações, acesse o tópico Contas Flexíveis na Contabilização do artigo TOP Contabilização .](https://ajuda.sankhya.com.br/hc/article_attachments/16089265951767) Para mais informações, acesse o tópico [Contas Flexíveis na Contabilização](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044608174-TOP-Contabiliza%C3%A7%C3%A3o#contasflexveisnacontabilizao) do artigo [TOP Contabilização](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044608174-TOP-Contabiliza%C3%A7%C3%A3o#top). 
+![Imagem 22: Para mais informações, acesse o tópico Contas Flexíveis na Contabilização do artigo TOP Contabilização .](https://ajuda.sankhya.com.br/hc/article_attachments/16089265951767) Para mais informações, acesse o tópico [Contas Flexíveis na Contabilização](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044608174-TOP-Contabiliza%C3%A7%C3%A3o#contasflexveisnacontabilizao) do artigo [TOP Contabilização](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044608174-TOP-Contabiliza%C3%A7%C3%A3o#top).
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos)
 
@@ -793,13 +798,14 @@ A fórmula usual empregada com as outras classificações é:
 
 A seguir, confira o enquadramento (Cód. Enq. Legal IPI Entrada ou Saída) adequado para cada tipo de Código Sit. Trib. IPI de Entrada ou Código Sit. Trib. IPI de Saída:
 
-| **Código Sit. Trib. IPI Entrada ou Saída** | **Cód. Enq. Legal IPI Entrada ou Saída** |
+|  |  |
 | --- | --- |
-| Código Sit. Trib. IPI Entrada = 02  Cód. Sit. Trib. IPI Saída = 52 | Enquadramento de 301 a 399 |
-| Código Sit. Trib. IPI Entrada = 04  Cód. Sit. Trib. IPI Saída = 54 | Enquadramento de 001 a 099 |
-| Código Sit. Trib. IPI Entrada = 05  Cód. Sit. Trib. IPI Saída = 55 | Enquadramento de 101 a 199 |
+| **Código Sit. Trib. IPI Entrada ou Saída** | **Cód. Enq. Legal IPI Entrada ou Saída** |
+| Código Sit. Trib. IPI Entrada = 02 Cód. Sit. Trib. IPI Saída = 52 | Enquadramento de 301 a 399 |
+| Código Sit. Trib. IPI Entrada = 04 Cód. Sit. Trib. IPI Saída = 54 | Enquadramento de 001 a 099 |
+| Código Sit. Trib. IPI Entrada = 05 Cód. Sit. Trib. IPI Saída = 55 | Enquadramento de 101 a 199 |
 
-Para mais informações relacionados à tabela de códigos de enquadramento legal de IPI, consulte a NT 2015.002 disponível no link: <http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=mCnJajU4BKU=> 
+Para mais informações relacionados à tabela de códigos de enquadramento legal de IPI, consulte a NT 2015.002 disponível no link: <http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=mCnJajU4BKU=>
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos)
 
@@ -817,7 +823,7 @@ NCM - NCM / SH - NOMENCLATURA COMUM DO MERCOSUL / SISTEMA HARMONIZADO DE DESIGNA
 - Essa vantagem tributária será efetivamente formalizada durante o processo do despacho aduaneiro, quando o importador deverá estar de posse do Certificado de Origem, para eventual apresentação às autoridades aduaneiras, documento esse emitido pela entidade autorizada no país do exportador, no qual devem constar os fundamentos legais do acordo comercial que está sendo aproveitado nessa operação. A falta de apresentação do certificado de origem ocasiona a perda dessas vantagens, implicando o pagamento pelo importador do Imposto de Importação com as alíquotas normais.
 - Note que da classificação incorreta das mercadorias na NCM/SH decorrem, além do pagamento de eventuais diferenças de alíquota na classificação correta, multas a serem aplicadas sobre o importador brasileiro, cujo valor corresponde, no mínimo, a 1% do valor aduaneiro, dependendo do tipo de infração.
 
-**Observação:** a informação de NCM no DANFE e no XML da Nota (na tag **<NCM>**), será o conteúdo informado neste campo. Se o mesmo se encontrar vazio, a informação de NCM será retirada do campo **"Código Fiscal (NPC, NBM)"**, aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI#abageral), no cadastro de [Alíquotas de IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI). Sendo que, a referida informação estará configurada no campo **"IPI"**, aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos), Cadastro de Produtos.
+**Observação:** a informação de NCM no DANFE e no XML da Nota (na tag ), será o conteúdo informado neste campo. Se o mesmo se encontrar vazio, a informação de NCM será retirada do campo **"Código Fiscal (NPC, NBM)"**, aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI#abageral), no cadastro de [Alíquotas de IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI). Sendo que, a referida informação estará configurada no campo **"IPI"**, aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos), Cadastro de Produtos.
 
 Os campos **"Grupo PIS"**, **"Grupo COFINS"** e **"Grupo CSLL"** serão preenchidos com os seus respectivos grupos, estes grupos necessitam estar previamente cadastrados nas telas [Alíquotas de PIS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600434-Al%C3%ADquotas-de-PIS), [Alíquotas de COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108813-Al%C3%ADquotas-de-COFINS) e [Alíquotas de CSLL](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109933-Al%C3%ADquotas-de-CSLL).
 
@@ -839,7 +845,7 @@ Efetue as marcações **"Tem IPI na venda"** e **"Tem IPI na compra"** quando o
 
 O IPI - Imposto sobre Produtos Industrializados de competência Federal é um imposto com valores de alíquotas diversas. Quando este imposto for incidir na venda do produto, no campo **"IPI"** será indicado o código referente ao IPI, que deverá estar previamente cadastrado na tela [Alíquotas de IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI).
 
-**Nota:** ao processar tributos na tela dos impostos retornados pela IMendes ([Integração Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360053043573-Integra%C3%A7%C3%A3o-Impostos)), o campo IPI será preenchido automaticamente e as marcações **"Tem IPI na Venda"** e **"Tem IPI na Compra"** habilitadas conforme as tributações retornadas. 
+**Nota:** ao processar tributos na tela dos impostos retornados pela IMendes ([Integração Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360053043573-Integra%C3%A7%C3%A3o-Impostos)), o campo IPI será preenchido automaticamente e as marcações **"Tem IPI na Venda"** e **"Tem IPI na Compra"** habilitadas conforme as tributações retornadas.
 
 Configure os campos **"Cód. Sit. Trib. IPI Entrada"** e **"Cód. Sit. Trib. IPI Saída"** de acordo com a situação tributária de entrada e saída do produto e/ou da empresa.
 
@@ -861,9 +867,9 @@ Os campos **"EAN/GTIN Produto p/ NF-e"** e **"Cód. Produto p/ NF-e/NFC-e/CF-e"*
 
 - Para que o sistema grave as alterações realizadas no campo Cód. Produto p/ NF-e/NFC-e/CF-e, habilite o parâmetro **"Gerar registro 0205 para a Referência no EFD - EFDGER0205REF"**. Deste modo, se o referido campo tiver sido alterado da opção **"Código do Produto"** para **"Referência"**, ao realizar a geração do registro 0200 o sistema irá gerar o registro 0205 e não uma nova linha do registro 0200.
 - Os documentos CF-e são de uso exclusivo do [Sankhya Checkout](https://ajuda.sankhya.com.br/hc/pt-br/sections/360009668474-Sankhya-Checkout).
-- Ao realizar uma venda CF-e no [PDV Web](https://ajuda.sankhya.com.br/hc/pt-br/articles/8046603009047-PDV-Web), a tag **<cProd>** do XML da nota será impressa conforme a definição do campo Cód. Produto p/ NF-e/NFC-e/CF-e, sendo as opções **"Código do Produto"**, que se refere ao campo Código do Painel Principal dessa tela, ou a opção **"Referência"**, que corresponde à informação do campo **"Referência"** da aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral). Porém, se a opção Referência for selecionada, e o campo correspondente a este estiver vazio, o sistema irá utilizar do campo Código.
-- Em relação ao campo EAN/GTIN Produto p/ NF-e, quando as opções **"Código de Barras Estoque"** e **"Cód.Barras da Unid. Alternativa ou Referência"** estiverem selecionadas, o campo 04 do Registro 0200 da [EFD ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044607614-EFD-Escritura%C3%A7%C3%A3o-Fiscal-Digital-ICMS-IPI#top) será preenchido com o número do código de barras do Produto. Além disso, a opção selecionada no campo EAN/GTINproduto p/ NF-e, definirá qual o código de barras do produto será utilizado para preencher a tag <**cEAN**> e <**cEANTrib**> do xml das notas NFC-e. O [Sankhya Checkout](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595394-Sankhya-Checkout) validará o código de barras de acordo com a tabela de prefixos da GS1 e o CFOP ao realizar o cálculo de imposto na tela [Administração de Checkout](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050978053-Administra%C3%A7%C3%A3o-de-Checkout).
-- Quando se tratar de troca de produtos, o sistema irá preencher as tags <**cEAN**> e <**cEANTrib**> com o código de barras do novo produto.
+- Ao realizar uma venda CF-e no [PDV Web](https://ajuda.sankhya.com.br/hc/pt-br/articles/8046603009047-PDV-Web), a tag  do XML da nota será impressa conforme a definição do campo Cód. Produto p/ NF-e/NFC-e/CF-e, sendo as opções **"Código do Produto"**, que se refere ao campo Código do Painel Principal dessa tela, ou a opção **"Referência"**, que corresponde à informação do campo **"Referência"** da aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral). Porém, se a opção Referência for selecionada, e o campo correspondente a este estiver vazio, o sistema irá utilizar do campo Código.
+- Em relação ao campo EAN/GTIN Produto p/ NF-e, quando as opções **"Código de Barras Estoque"** e **"Cód.Barras da Unid. Alternativa ou Referência"** estiverem selecionadas, o campo 04 do Registro 0200 da [EFD ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044607614-EFD-Escritura%C3%A7%C3%A3o-Fiscal-Digital-ICMS-IPI#top) será preenchido com o número do código de barras do Produto. Além disso, a opção selecionada no campo EAN/GTINproduto p/ NF-e, definirá qual o código de barras do produto será utilizado para preencher a tag <\*\*cEAN\*\*> e <\*\*cEANTrib\*\*> do xml das notas NFC-e. O [Sankhya Checkout](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595394-Sankhya-Checkout) validará o código de barras de acordo com a tabela de prefixos da GS1 e o CFOP ao realizar o cálculo de imposto na tela [Administração de Checkout](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050978053-Administra%C3%A7%C3%A3o-de-Checkout).
+- Quando se tratar de troca de produtos, o sistema irá preencher as tags <\*\*cEAN\*\*> e <\*\*cEANTrib\*\*> com o código de barras do novo produto.
 - Ao habilitar o parâmetro **"Validar EAN/GTIN do Produto na emissão da NF-e/NFC - VALEANGTINPROD"**, se os campos **"EAN/GTIN Produto p/ NF-e:"** e **"EAN/GTIN Unid.Tributação:"** (Cadastro de Produtos, aba [Unidades Alternativas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abaunidadesalternativas)) estiverem selecionados com uma opção diferente de **"Não informar"**, as informações referente ao EAN/GTIN não poderão ser nulas.
 
 Os dados informados no campo **"MVA Original para DRCST"** serão utilizados na geração dos registros 2113 com a modalidade 30 (Venda para Simples Nacional).
@@ -938,8 +944,9 @@ Os demais produtosque serão enviados/locados (remessa/retorno no Portal de Vend
 
 As funções desta aba podem ser encontradas abaixo:
 
-| [Sub-aba Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaGerals) |
+|  |
 | --- |
+| [Sub-aba Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaGerals) |
 | [Sub-aba 0220 UND Conversão - EFD](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Subaba0220UNDConvers%C3%A3oEFD) |
 | [Botão Alterar Un. Alternativa...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Bot%C3%A3oAlterarUn.Alternativa...) |
 | [Botão Mostrar histórico...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Bot%C3%A3oMostrarhist%C3%B3rico...) |
@@ -999,13 +1006,13 @@ Ative a marcação **"Unid. Tributação"** caso deseje que as informações ref
 
 **Observação:** o sistema irá buscar a Unidade Alternativa com a marcação Unid. Tributação ativada, independentemente do status da Unidade Alternativa, e transferir essa informação para o XML e DANFE. O campo Unid. Tributação tem prioridade sobre o campo ativo. Caso todas as Unidades Alternativas possuam **"não"** na opção Unid. Tributação, a Unidade Alternativa utilizada na emissão da nota será considerada tanto como unidade de comercialização como unidade de tributação no XML.
 
-A definição da unidade de tributação informada no XML da nota fiscal eletrônica é feita automaticamente pelo sistema, conforme o tipo de operação realizada. Para operações de exportação, o sistema verifica se o cadastro do Produto possui o campo **“Descrição Un. Tributação Exportação”** preenchido; se existir, essa será a unidade utilizada no XML. 
+A definição da unidade de tributação informada no XML da nota fiscal eletrônica é feita automaticamente pelo sistema, conforme o tipo de operação realizada. Para operações de exportação, o sistema verifica se o cadastro do Produto possui o campo **“Descrição Un. Tributação Exportação”** preenchido; se existir, essa será a unidade utilizada no XML.
 
 Caso não esteja preenchido, mas a opção **“Un. Tributação Exportação em Toneladas”** esteja marcada, o sistema utilizará a unidade 'TON'. Se ambas as opções estiverem configuradas, prevalece a informação da **“Descrição Un. Tributação Exportação”**. Já para operações destinadas ao mercado interno, o sistema mantém o comportamento padrão e utiliza a unidade alternativa marcada como **“Unid. Tributação”** no cadastro do produto. Dessa forma, elimina-se a necessidade de ajustes manuais, garantindo que a unidade de tributação correta seja preenchida automaticamente no documento fiscal, conforme o contexto da operação.
 
 O parâmetro **"Aceita unidade alternativa igual a principal? - UNALTIGUAL"**, permite ou não que seja efetuado o cadastro de Unidades Alternativas iguais à Unidade Principal. Sendo que, ao incluir uma Unidade Alternativa igual a Unidade Principal do produto, a quantidade deverá necessariamente ser igual a 1.
 
-Ao acionar a marcação **"Un. Tributação Exportação em Toneladas"** tem-se o envio do valor **"TON"** na TAG **<uTrib>** quando o CFOP corresponder ao 1501, 2501,5501, 5502, 5504, 5505, 6501, 6502, 6504, 6505, 7101, 7102, 7127, 7501 ou 7949.
+Ao acionar a marcação **"Un. Tributação Exportação em Toneladas"** tem-se o envio do valor **"TON"** na TAG  quando o CFOP corresponder ao 1501, 2501,5501, 5502, 5504, 5505, 6501, 6502, 6504, 6505, 7101, 7102, 7127, 7501 ou 7949.
 
 **Observação:** caso deseje que o sistema realize a conversão para Unidade Alternativa, a Un. Tributação Exportação em Toneladas não deverá ser ativada. Pode ser utilizado também o valor descrito no campo **"Descrição Un. Tributação Exportação"** quando informado, e se o CFOP for algum dos que estão mencionados acima.
 
@@ -1033,9 +1040,9 @@ Ou seja, 4,10 x 0,913415 = 3,7450015.
 
 Assim, o sistema irá arredondar para 3,75 (considerando só duas casas decimais) x 20 (multiplicador da quantidade) = 75,00. Se o parâmetro estiver configurado com o valor de 4 casas decimais, arredonda-se para 3,7450 (considerando 4 casas decimais) x 20 (multiplicador da quantidade) = 74,90.
 
-![Imagem 34: O sistema irá considerar Unidades Alternativas por Controle Adicional de Estoque , sendo que, o campo "Controle" nesta…](https://ajuda.sankhya.com.br/hc/article_attachments/25993945648663) O sistema irá considerar Unidades Alternativas por Controle Adicional de Estoque, sendo que, o campo **"Controle"** nesta aba, só poderá ser preenchido quando o controle adicional de estoque (aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedidaseestoque), sub-aba [Controle adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontroleadicional), campo **"Controlar por"**) for do tipo **"Livre"** ou **"Lista"**. Estando configurado como Lista, os controles cadastrados serão apresentados nesta aba com o nome do campo de acordo com o campo **"Título"** da aba Medidas e Estoques.
+![Imagem 34: O sistema irá considerar Unidades Alternativas por Controle Adicional de Estoque, sendo que, o campo "Controle" nesta…](https://ajuda.sankhya.com.br/hc/article_attachments/25993945648663) O sistema irá considerar Unidades Alternativas por Controle Adicional de Estoque, sendo que, o campo **"Controle"** nesta aba, só poderá ser preenchido quando o controle adicional de estoque (aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedidaseestoque), sub-aba [Controle adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontroleadicional), campo **"Controlar por"**) for do tipo **"Livre"** ou **"Lista"**. Estando configurado como Lista, os controles cadastrados serão apresentados nesta aba com o nome do campo de acordo com o campo **"Título"** da aba Medidas e Estoques.
 
-![Imagem 35: Ao começar a utilizar Unidade Alternativa , é necessário conferir se os TXT's possuem tratamento para a mesma. Assim…](https://ajuda.sankhya.com.br/hc/article_attachments/24595215084311) Ao começar a utilizar Unidade Alternativa, é necessário conferir se os TXT's possuem tratamento para a mesma. Assim sendo, deverá existir tratamento para os campos **"Unidade"**, **"Quantidade"** e **"Valor Unitário"**, conforme descrição abaixo:
+![Imagem 35: Ao começar a utilizar Unidade Alternativa, é necessário conferir se os TXT's possuem tratamento para a mesma. Assim…](https://ajuda.sankhya.com.br/hc/article_attachments/24595215084311) Ao começar a utilizar Unidade Alternativa, é necessário conferir se os TXT's possuem tratamento para a mesma. Assim sendo, deverá existir tratamento para os campos **"Unidade"**, **"Quantidade"** e **"Valor Unitário"**, conforme descrição abaixo:
 
 Impressão Unidade Alternativa
 
@@ -1060,7 +1067,7 @@ Para isso, é necessário:
 
 [GIF animado: Imagem 36: Acessar as Preferências da Empresa , filtrar a empresa a ser utilizada, selecionar no Botão Outras Opções... a opção…](https://ajuda.sankhya.com.br/hc/article_attachments/4402111991319)
 
-Feito isso, pode-se lançar uma nota utilizando a unidade alternativa, aprová-la e constatar no XML que a descrição virá concatenada com a tag **<infAdProd>**, juntamente com os demais campos em uso, selecionados nas Preferências da Empresa. Se o referido parâmetro estiver habilitado, a descrição de unidade/qtd para o DANFE não será apresentada no XML, somente as demais opções configuradas no XML.
+Feito isso, pode-se lançar uma nota utilizando a unidade alternativa, aprová-la e constatar no XML que a descrição virá concatenada com a tag , juntamente com os demais campos em uso, selecionados nas Preferências da Empresa. Se o referido parâmetro estiver habilitado, a descrição de unidade/qtd para o DANFE não será apresentada no XML, somente as demais opções configuradas no XML.
 
 No campo **"Descrição Un. Tributação Exportação"**, informe a unidade alternativa que será convertida, para que, assim, o sistema realize a conversão da unidade digitada na venda para exportação. De forma que, na geração do XML, o preenchimento deste fará com que a tag seja enviada com o valor selecionado no referido campo caso este possua os seguintes CFOP's:
 
@@ -1078,7 +1085,6 @@ No campo **"Descrição Un. Tributação Exportação"**, informe a unidade alte
 - 7102;
 - 7127;
 - 7501;
-- 7949.
 
 **Observação:** ao gerar uma nota de complemento modificando a unidade do produto. Para que não haja conversão das unidades alternativas do produto deverá desabilitar a marcação Unid. Tributação e no campo Descrição Un. Tributação Exportação nenhuma opção selecionada.
 
@@ -1094,41 +1100,41 @@ Recomenda-se ativar este parâmetro ao desabilitar a marcação **"Ativo"** loca
 
 ---
 
-A marcação **"Unidade de Tributação para RECOB"** quando habilitada, ativa o cálculo de PIS e COFINS sobre a receita gerada pela venda de álcool por cooperativas a comerciantes varejistas, aplicando as alíquotas de 19,81 e 91,10 por metro cúbico de álcool, respectivamente. 
+A marcação **"Unidade de Tributação para RECOB"** quando habilitada, ativa o cálculo de PIS e COFINS sobre a receita gerada pela venda de álcool por cooperativas a comerciantes varejistas, aplicando as alíquotas de 19,81 e 91,10 por metro cúbico de álcool, respectivamente.
 
-Caso já exista um cadastro de uma Unidade Alternativa para o produto da nota que possua a marcação acima habilitada, não será possível configurar uma nova, caso o usuário tente, a seguinte mensagem surgirá na tela: 
+Caso já exista um cadastro de uma Unidade Alternativa para o produto da nota que possua a marcação acima habilitada, não será possível configurar uma nova, caso o usuário tente, a seguinte mensagem surgirá na tela:
 
 **“Já existe outra unidade alternativa para este produto com a opção Unidade de Tributação para RECOB marcada, portanto, essa operação não poderá ser realizada”**
 
 Para que o cálculo do PIS e do COFINS seja registrado no pop-up **"Consultar/Alterar Dados do Imposto do Item..."**, na grade de [Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#gradedeitens), botão ![Imagem 38: Para que o cálculo do PIS e do COFINS seja registrado no pop-up "Consultar/Alterar Dados do Imposto do Item..." , na…](https://ajuda.sankhya.com.br/hc/article_attachments/16089681762455) **"Outras Opções"** das Centrais de [Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas) e de [Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras), considerando o cálculo por meio do benefício RECOB, use as seguintes configurações:
 
-- Cadastre um grupo específico para o **"Produto"** e **"Empresa"**da nota nas telas [Alíquotas de PIS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600434-Al%C3%ADquotas-de-PIS) e/ou [Alíquotas de COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108813-Al%C3%ADquotas-de-COFINS), com CST igual a 03 e tipo de alíquota igual a **"Valor"**, definindo as alíquotas pertinentes a cada imposto;
+- Cadastre um grupo específico para o **"Produto"** e \*\*"Empresa"\*\*da nota nas telas [Alíquotas de PIS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600434-Al%C3%ADquotas-de-PIS) e/ou [Alíquotas de COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108813-Al%C3%ADquotas-de-COFINS), com CST igual a 03 e tipo de alíquota igual a **"Valor"**, definindo as alíquotas pertinentes a cada imposto;
 - Vincule o grupo criado nos campos **"Grupo PIS"** e **"Grupo COFINS"** da aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos) do Cadastro de Produtos configurando a unidade alternativa a ser usada para a tributação do PIS e COFINS;
 - Habilite a marcação Unidade de Tributação para RECOB;
 - Acesse a tela [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP), efetuue as marcações **"Calcula PIS"** e **"Calcula COFINS"** da aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral).
 
-Desse modo, quando incluir uma nota de saída no [Portal de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612654-Portal-de-Vendas) com os dados acima configurados para o cálculo do PIS e COFINS, o benefício estará incluído no cálculo, sendo que: 
+Desse modo, quando incluir uma nota de saída no [Portal de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612654-Portal-de-Vendas) com os dados acima configurados para o cálculo do PIS e COFINS, o benefício estará incluído no cálculo, sendo que:
 
 - **Base de Cálculo** é a quantidade negociada no documento, convertida com base no volume de tributação configurado na aba Unidades Alternativas da tela Cadastro de Produtos que tenha a marcação Unidade Tributação para RECOB habilitada;
 - **Base Cálc. Reduzida** é a quantidade negociada no documento, convertida com base no volume de tributação configurado na aba Unidades Alternativas da tela Cadastro de Produtos que tenha a marcação Unidade Tributação para RECOB habilitada, aplicando-se a redução se houver;
 - **Alíquota** será preenchida conforme configuração das telas Alíquotas de PIS e Alíquotas de COFINS;
 - **Valor** será o resultado da Base Cálc. Reduzida x Alíquota.
 
-Com o cadastro realizado, ao gerar um XML da NF-e em arquivo para conferência aplicando as alíquotas informadas acima, por exemplo, o documento conterá os grupos de tags **<PISQtde>** e **<COFINSQte>** no produto, além das tags **<vPIS>** e **<vCOFINS>** do grupo totalizador, sendo que: 
+Com o cadastro realizado, ao gerar um XML da NF-e em arquivo para conferência aplicando as alíquotas informadas acima, por exemplo, o documento conterá os grupos de tags  e  no produto, além das tags  e  do grupo totalizador, sendo que:
 
 (1)** PISQtde:**
 
-- **<qBCProd>**0,5**</qBCProd>** será igual ao conteúdo do campo Base Cálc. Reduzida da TGFDIN do imposto PIS;
-- **<vAliqProd>**19,81**</vAliqProd>** será igual ao conteúdo do campo Alíquota da TGDIN do imposto PIS;
-- **<vPIS>** 9,90**</vPIS>** será igual ao conteúdo do campo Valor da TGFDIN do imposto PIS;
+- **0,5** será igual ao conteúdo do campo Base Cálc. Reduzida da TGFDIN do imposto PIS;
+- **19,81** será igual ao conteúdo do campo Alíquota da TGDIN do imposto PIS;
+- 9,90\*\*\*\* será igual ao conteúdo do campo Valor da TGFDIN do imposto PIS;
 
 (1)** COFINSQtde:**
 
-- **<qBCProd>**0,5**</qBCProd>** será igual ao conteúdo do campo Base Cálc. Reduzida da TGFDIN do imposto PIS;
-- **<vAliqProd>**91,10**</vAliqProd>** será igual ao conteúdo do campo Alíquota da TGDIN do imposto PIS;
-- **<vCOFINS>**45,60**</vCOFINS>** será igual ao conteúdo do campo Valor da TGFDIN do imposto PIS.
+- **0,5** será igual ao conteúdo do campo Base Cálc. Reduzida da TGFDIN do imposto PIS;
+- **91,10** será igual ao conteúdo do campo Alíquota da TGDIN do imposto PIS;
+- **45,60** será igual ao conteúdo do campo Valor da TGFDIN do imposto PIS.
 
-Dessa forma, ao gerar o arquivo na tela de [EFD Contribuições](https://ajuda.sankhya.com.br/hc/pt-br/articles/4407916885271-EFD-Contribui%C3%A7%C3%B5es-PIS-COFINS), e validar no PVA, o registro C170 será preenchido da seguinte forma: 
+Dessa forma, ao gerar o arquivo na tela de [EFD Contribuições](https://ajuda.sankhya.com.br/hc/pt-br/articles/4407916885271-EFD-Contribui%C3%A7%C3%B5es-PIS-COFINS), e validar no PVA, o registro C170 será preenchido da seguinte forma:
 
 (1)** PIS:**
 
@@ -1221,8 +1227,9 @@ No Cadastro de Produtos, a família é uma forma de agrupar produtos afins, para
 
 Tem-se abaixo um exemplo de utilização desta aba:
 
-| **Produtos da família: Geladeira 250 Litros** | |
+|  |  |
 | --- | --- |
+| **Produtos da família: Geladeira 250 Litros** |  |
 | **Descrição** | **Preço** |
 | Geladeira 250L Branca 220V | R$ 800,00 |
 | Geladeira 250L Azul 220V | R$ 800,00 |
@@ -1257,16 +1264,17 @@ Quando houver exceção por empresa, ou seja, alguma linha nesta aba, o sistema 
 
 Utilize as seguintes sub-abas para configurar:
 
-| [Sub-aba Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#SubabaGeral) | [Sub-aba Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#SubabaImpostos) |
+|  |  |
 | --- | --- |
+| [Sub-aba Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#SubabaGeral) | [Sub-aba Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#SubabaImpostos) |
 
 ---
 
 ### Sub-aba Geral
 
-No campo **"Grade Produto"** selecione a grade de produtos definida na tela **"Modelo de Grade"** para realizar as configurações utilizadas em produtos que possuírem produtos controlados por grade. 
+No campo **"Grade Produto"** selecione a grade de produtos definida na tela **"Modelo de Grade"** para realizar as configurações utilizadas em produtos que possuírem produtos controlados por grade.
 
-**Importante:** os módulos [Cotação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045113993), [WMS](https://ajuda.sankhya.com.br/hc/pt-br/sections/360007733394-WMS), [Produção](https://ajuda.sankhya.com.br/hc/pt-br/sections/360007784253-Produ%C3%A7%C3%A3o-W) e a [Fila de Conferência](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612074-Fila-de-Confer%C3%AAncia) não suportam o [Controle de Produtos por Grade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045269813-Controle-de-Produtos-por-Grade). 
+**Importante:** os módulos [Cotação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045113993), [WMS](https://ajuda.sankhya.com.br/hc/pt-br/sections/360007733394-WMS), [Produção](https://ajuda.sankhya.com.br/hc/pt-br/sections/360007784253-Produ%C3%A7%C3%A3o-W) e a [Fila de Conferência](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612074-Fila-de-Confer%C3%AAncia) não suportam o [Controle de Produtos por Grade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045269813-Controle-de-Produtos-por-Grade).
 
 É possível criar exceções por empresa no [Cadastro de Grupo de produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598294-Grupos-de-Produtos-Servi%C3%A7os). Os campos **"Empresa"** e **"Grupo ICMS"** presentes na aba [Impostos por Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598294-Grupos-de-Produtos-Servi%C3%A7os#abaimpostosporempresa), funcionarão da mesma forma que aqui no Cadastro de Produtos. Quando houver uma empresa e um grupo cadastrado neste campos, o sistema considerará as exceções na alíquota de ICMS para o grupo escolhido.
 
@@ -1302,7 +1310,7 @@ A marcação **"Calcular DIFAL?"** permite singularizar o cálculo do DIFAL asso
 
 ![Imagem 51: Calcular DIFAL, aba Impostos / Informações por empresa desmarcado - o sistema verifica se a marcação Calcular DIFAL na…](https://ajuda.sankhya.com.br/hc/article_attachments/24595215069975) Calcular DIFAL, aba Impostos / Informações por empresa desmarcado - o sistema verifica se a marcação Calcular DIFAL na aba Impostos está realizada, e caso afirmativo, prossegue com o cálculo do DIFAL;
 
-![Imagem 52: Calcular DIFAL, aba Impostos / Informações por empresa desmarcado e Calcular DIFAL , aba Impostos também desmarcado - o…](https://ajuda.sankhya.com.br/hc/article_attachments/25993945648663) Calcular DIFAL, aba Impostos / Informações por empresa desmarcado e Calcular DIFAL, aba Impostos também desmarcado - o cálculo do DIFAL não irá ocorrer para o produto em questão.
+![Imagem 52: Calcular DIFAL, aba Impostos / Informações por empresa desmarcado e Calcular DIFAL, aba Impostos também desmarcado - o…](https://ajuda.sankhya.com.br/hc/article_attachments/25993945648663) Calcular DIFAL, aba Impostos / Informações por empresa desmarcado e Calcular DIFAL, aba Impostos também desmarcado - o cálculo do DIFAL não irá ocorrer para o produto em questão.
 
 Caso o produto se enquadre em alguma alíquota em específico, esta alíquota será informada no campo **"Alíquota Geral"**.
 
@@ -1314,16 +1322,18 @@ Existem operações que as empresas importam mercadorias diretamente do exterior
 
 Suponha-se que tenha sido definido as alíquotas de ICMS de modo que o produto possua a tributação sempre igual a Tributada e c/ cobrança de substituição (10) e os cadastros nessa aba da seguinte forma:
 
-| **Empresa** | **Origem do Produto** |
+|  |  |
 | --- | --- |
+| **Empresa** | **Origem do Produto** |
 | 1 | 0 |
 | 3 | 1 |
 | 2 | 2 |
 
 Sendo assim, quando houver movimentações deste produto com essas empresas o sistema se comportará da seguinte forma:
 
-| **Quando movimentar com a empresa** | **Gera CST** |
+|  |  |
 | --- | --- |
+| **Quando movimentar com a empresa** | **Gera CST** |
 | 1 | 010 |
 | 2 | 110 |
 | 3 | 210 |
@@ -1338,25 +1348,25 @@ CST = 110
 
 O sinal de soma (+), neste caso, apresenta somente a junção dos valores dos campos, não somando os dois matematicamente. Enquanto que, no XML o sistema deverá gerar o mesmo da seguinte forma:
 
-**<orig>1</orig>** - origem do produto
+**1** - origem do produto
 
-**<CST>10</CST>** - tributação do produto
+**10** - tributação do produto
 
 **CST Impresso no DANFE:** 110
 
 Ao imprimir uma nota de venda com a empresa 1, cuja a origem do produto é 0, então o resultado seria o seguinte:
 
-**<orig>0</orig>** - origem do produto
+**0** - origem do produto
 
-**<CST>10</CST>** - tributação do produto
+**10** - tributação do produto
 
 **CST Impresso no DANFE:** 010
 
 Caso realizasse a venda com a empresa 3 cuja a origem do produto é 3, o resultado seria:
 
-**<orig>2</orig>** - origem do produto
+**2** - origem do produto
 
-**<CST>10</CST>** - tributação do produto
+**10** - tributação do produto
 
 **CST Impresso no DANFE:** 210
 
@@ -1404,7 +1414,7 @@ No campo **"Grade Produto"** selecione o modelo utilizado caso o **"Controle Adi
 
 ### Sub-aba Impostos
 
-Defina no campo **"Enquadrado no Reintegra/Prev."** para quais empresas deseja gerar o registro R2060 do [EFD REINF](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045116553) utilizando as opções abaixo: 
+Defina no campo **"Enquadrado no Reintegra/Prev."** para quais empresas deseja gerar o registro R2060 do [EFD REINF](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045116553) utilizando as opções abaixo:
 
 - **Gerar:** ao escolher esta opção com o campo **"Cód. Atividade CPRB (Reintegra/Prev.)"** da aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113#abaimpostos) preenchido, o sistema irá gerar o registro R2060 do EFD-REINF com as informações cadastradas na rotina Cód. Atividades Produtos e Serviços p/ CPRB. Caso o campo Cód. Atividade CPRB (Reintegra/Prev.) esteja em branco, então o sistema irá verificar o campo **"Código Atividade Reintegra/Prev"** também da aba Impostos e buscará as informações na aba [Reintegra/Prev](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abareintegraprevidncia) da [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa) para gerar o registro R2060.
 - **Não Gerar:** selecionando esta opção, o registro R2060 do EFD-REINF não será gerado mesmo se a marcação **"Enquadrado no Reintegra/Prev."** da aba Impostos estiver habilitada.
@@ -1414,9 +1424,15 @@ Defina no campo **"Enquadrado no Reintegra/Prev."** para quais empresas deseja g
 
 ## Aba Classificação por Produto
 
-Informe nesta aba, um classificador que necessita estar previamente cadastrado na tela [Classificadores de produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598434-Classificadores-de-Produtos), sendo este responsável por classificar o produto cadastrado.
+Nesta aba, você vincula o produto a uma ou mais classificações, informando-as no campo **Classificação**. As classificações precisam ter sido cadastradas antes na tela [Classificadores de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598434-Classificadores-de-Produtos).
 
-![Imagem 53: Informe nesta aba, um classificador que necessita estar previamente cadastrado na tela Classificadores de produtos ,…](https://ajuda.sankhya.com.br/hc/article_attachments/4402112293143)
+![Aba Classificação por Produto do Cadastro de Produtos com o campo Classificação](https://ajuda.sankhya.com.br/hc/article_attachments/4402112293143)
+
+O produto pode ser vinculado a qualquer classificação, inclusive a uma que tenha outras classificações abaixo dela na estrutura (itens Filhos). Isso porque a estrutura de classificadores não trabalha com o conceito de níveis analíticos e sintéticos.
+
+**⚠️ Atenção**
+
+O vínculo entre o produto e a classificação não depende da estrutura de classificadores. Se você remover a classificação da estrutura, ela continua vinculada ao produto, mas o produto deixa de aparecer ao filtrar pelo **Painel Classificadores** da **Consulta de Produtos**.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#top)
 
@@ -1430,7 +1446,7 @@ Além disso, no painel **"Outras Informações"** da [Consulta de Produtos](http
 
 [GIF animado: Imagem 55: Além disso, no painel "Outras Informações" da Consulta de Produtos , tem-se a opção "Produtos Alternativos" onde será…](https://ajuda.sankhya.com.br/hc/article_attachments/14147354221975)
 
-**Observação:** quando um produto principal estiver cadastrado em um [Grupo de produtos/serviços](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598294) com o campo **"Valida Estoque"** definido como **"Pela Empresa, mas aceita"**, o sistema irá apresentar o pop-up para escolha do produto alternativo, não sendo possível efetivar a inserção do produto principal sem estoque na [Grade de Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#gradedeitens).
+\*\*Observação:\*\*quando um produto principal estiver cadastrado em um [Grupo de produtos/serviços](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598294) com o campo **"Valida Estoque"** definido como **"Pela Empresa, mas aceita"**, o sistema irá apresentar o pop-up para escolha do produto alternativo, não sendo possível efetivar a inserção do produto principal sem estoque na [Grade de Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#gradedeitens).
 
 Produtos de uma mesma família compartilham o mesmo preço. Normalmente são os mesmos produtos com variações em características que não afetam o preço, como cor, voltagem ou outros. Tem-se abaixo um exemplo prático:
 
@@ -1601,10 +1617,11 @@ Utilizando esta rotina juntamente com a ativação do parâmetro **"Utiliza Stat
 
 ## Aba Medidas e Estoque
 
-Nesta aba, realize as definições singulares acerca de cada produto, ou seja, se o item será tratado no estoque com base em algum critério e qual será esse critério, qual o peso líquido e bruto do produto, qual coloração será utilizada ao consultá-lo em outras rotinas do sistema, entre outros aspectos. 
+Nesta aba, realize as definições singulares acerca de cada produto, ou seja, se o item será tratado no estoque com base em algum critério e qual será esse critério, qual o peso líquido e bruto do produto, qual coloração será utilizada ao consultá-lo em outras rotinas do sistema, entre outros aspectos.
 
-| [Sub-aba Medidas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abamedidas) | [Sub-aba Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abaestoque) |
+|  |  |
 | --- | --- |
+| [Sub-aba Medidas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abamedidas) | [Sub-aba Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abaestoque) |
 | [Sub-aba Controle adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontroleadicional) | [Sub-aba Cores p/ Consulta de Preços...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacorespconsultadepreoseestoquesctrlp) |
 
 ---
@@ -1707,7 +1724,7 @@ Já os parâmetros **"Locais p/ desconsiderar produtos na explosão do KIT - DES
 
 Quando o campo **"% Aviso Var. Custo"** estiver diferente de zero, significa que, ao efetuar uma compra, o recálculo do custo verificará o valor que está informado neste campo, se este valor for maior que o descrito, o sistema emitirá uma mensagem informando que o valor do custo está maior que o percentual informado.
 
-**Nota:** a marcação **"Imprime laudo por lote"** foi migrada do MGE, assim, no momento, a mesma não possui funcionalidade no **Sankhya Om**. 
+**Nota:** a marcação **"Imprime laudo por lote"** foi migrada do MGE, assim, no momento, a mesma não possui funcionalidade no **Sankhya Om**.
 
 Preencha o campo **"% Quebra Técnica"** com até 4 dígitos.
 
@@ -1884,8 +1901,9 @@ Nesta aba é possível que se configure qual regra de WMS será utilizada para s
 
 Nesta aba, estão disponíveis ainda as seguintes seções:
 
-| [Seção Data de Validade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oDatadeValidade) | [Seção Diversos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oDiversos) |
+|  |  |
 | --- | --- |
+| [Seção Data de Validade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oDatadeValidade) | [Seção Diversos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oDiversos) |
 | [Seção Norma de Paletização](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Se%C3%A7%C3%A3oNormadePaletiza%C3%A7%C3%A3o) |  |
 
 ---
@@ -1916,9 +1934,9 @@ Tem-se um agrupamento mínimo de 5 produtos e o pedido foi feito com 20 produtos
 
 Ao habilitar a marcação **"Coletar Série na Conferência de Expedição do WMS?"**, o coletor TotalCross irá solicitar os dados de série dos produtos no momento da Conferência de Saída ou Conferência do Pedido por unidade do produto quando o **"Tipo de Separação"** acontecer **"Por Produto"**, ou seja, se a conferência tiver 10 produtos, deve ser informado uma série para cada um deles.
 
-**Nota:** o número da série inserida deve ser alfanumérico, ou seja, uma série com letras e números.
+\*\*Nota:\*\*o número da série inserida deve ser alfanumérico, ou seja, uma série com letras e números.
 
-Além disso, caso queira, pode-se também excluir as séries conforme a necessidade. 
+Além disso, caso queira, pode-se também excluir as séries conforme a necessidade.
 
 Os campos **"Desvio máximo tolerado na conferência da separação"** e **"Desvio mínimo tolerado na conferência da separação"** permitem configurar uma tolerância de desvio de acordo com a unidade do produto no ato da conferência da separação. Deste modo, possibilitando o envio de uma quantidade diferente da que foi solicitada no ato da venda. Para tanto, é necessário que alguns pontos sejam atendidos:
 
@@ -1976,7 +1994,7 @@ Para que o sistema realize as validações acima, o parâmetro **"Exigir norma d
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abawms)
 
-#### Seção Diversos
+#### Seção\*\*\*\*Diversos
 
 Esta seção dispõe do campo **"Percentual para separação pulmão (0-100)"**, em que informa-se o percentual a ser considerado pelo sistema, para que o produto em questão seja separado no pulmão, no picking ou em ambos no ato do envio da onda de separação para expedição. Este percentual será aplicado ao estoque máximo cadastrado para o endereço vinculado ao produto, chegando assim, à quantidade de decisão.
 
@@ -2114,7 +2132,7 @@ Com a configuração acima realizada, na aba [Estoque](https://ajuda.sankhya.com
 
 [GIF animado: Imagem 81: Com a configuração acima realizada, na aba Estoque , acione o botão "Cadastrar Estoque" , assim, no campo "Controle"…](https://ajuda.sankhya.com.br/hc/article_attachments/9086307360535)
 
-Agora, clique em **"Confirmar"**, desse modo, o campo Controle será alterado com a informação definida no pop-up. No nosso caso, ele foi modificado para "TAM/COR = TM:M/CR:AZ", indicando que o Tamanho selecionado foi Médio e a Cor configurada foi Azul. 
+Agora, clique em **"Confirmar"**, desse modo, o campo Controle será alterado com a informação definida no pop-up. No nosso caso, ele foi modificado para "TAM/COR = TM:M/CR:AZ", indicando que o Tamanho selecionado foi Médio e a Cor configurada foi Azul.
 
 Para finalizar a configuração, verifique se os campos obrigatórios foram preenchidos e acione o botão **"Salvar"**. Feito isso, os campos serão desabilitados para edição.
 
@@ -2126,8 +2144,9 @@ Analise aqui as opções contidas no botão ![Imagem 82: Analise aqui as opçõe
 
 Abaixo a descrição de cada uma delas:
 
-| [Calcular Cód.Barra EAN13 para todos registros (Estoque)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#CalcularC%C3%B3d.BarraEAN13paratodosregistros(Estoque)) |
+|  |
 | --- |
+| [Calcular Cód.Barra EAN13 para todos registros (Estoque)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#CalcularC%C3%B3d.BarraEAN13paratodosregistros(Estoque)) |
 | [Imprimir Etiquetas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#ImprimirEtiquetas) |
 | [Calcular Cód.Barra EAN13 p/ todos registros os que não possuam Cód.Barra (Estoque)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#CalcularC%C3%B3d.BarraEAN13p/todosregistrososquen%C3%A3opossuamC%C3%B3d.Barra(Estoque)) |
 | [Cadastro Rápido p/ Controle de Grade](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#CadastroR%C3%A1pidop/ControledeGrade) |
@@ -2140,7 +2159,7 @@ Esta opção calculará o Cód.Barra EAN13 para esta aba, com isso, espera-se qu
 
 **Imprimir Etiquetas**
 
-Quando acionada, é exibido do pop-up **"Impressão de etiquetas"** que comporta os campos para configuração da impressão de etiquetas do estoque. 
+Quando acionada, é exibido do pop-up **"Impressão de etiquetas"** que comporta os campos para configuração da impressão de etiquetas do estoque.
 
 ![Imagem 83: Quando acionada, é exibido do pop-up "Impressão de etiquetas" que comporta os campos para configuração da impressão de…](https://ajuda.sankhya.com.br/hc/article_attachments/9087467934743)
 
@@ -2201,7 +2220,7 @@ Tem-se o cálculo do Cód.Barra EAN13 somente para os registros de Estoque que n
 
 Para utilizar esta opção, é necessário que na aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abamedidaseestoque), sub-aba [Controle Adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#sub-abacontroleadicional), o campo **"Controlar Por"** esteja configurado com a opção **"Grade"**.
 
-Ao acionar esta opção, será apresentado o pop-up **"Cadastro Rápido p/ Controle de Grade**". Nele, é possível configurar os itens do controle de grade relacionado ao produto. 
+Ao acionar esta opção, será apresentado o pop-up **"Cadastro Rápido p/ Controle de Grade**". Nele, é possível configurar os itens do controle de grade relacionado ao produto.
 
 ![Imagem 84: Ao acionar esta opção, será apresentado o pop-up "Cadastro Rápido p/ Controle de Grade ". Nele, é possível configurar…](https://ajuda.sankhya.com.br/hc/article_attachments/9214228151447)
 
@@ -2209,8 +2228,9 @@ Assim, selecione um ou mais itens do controle de grade e informe a **"Empresa"**
 
 Pode-se ainda informar os seguintes dados:
 
-| - Parceiro - Tipo - Estoque Mínimo | - Estoque Máximo - Cód. de Barras - Ativo |
+|  |  |
 | --- | --- |
+| - Parceiro - Tipo - Estoque Mínimo | - Estoque Máximo - Cód. de Barras - Ativo |
 
 Caso tenha configurado mais de um item, ao clicar em **"Confirmar"** será gerado um registro para cada variação de produto configurada. Observe:
 
@@ -2236,8 +2256,9 @@ Esta aba é ativada quando a opção **"Imobilizado"** estiver selecionada no ca
 
 Além disso, essa aba conta com as seguintes sub-abas:
 
-| [Sub-aba Estrutura](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abaestrutura) | [Sub-aba Taxas do produto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abataxasdoproduto) |
+|  |  |
 | --- | --- |
+| [Sub-aba Estrutura](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abaestrutura) | [Sub-aba Taxas do produto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abataxasdoproduto) |
 | [Sub-aba Contas do produto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontasdoproduto) | [Sub-aba Bens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-ababens) |
 | [Botão Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#botaooutrasopcoes) |  |
 
@@ -2261,7 +2282,7 @@ A estrutura é usada para configurar os detalhes ou as informações complementa
 
 **Tamanho:** determina em números de caracteres o tamanho do campo.
 
-**Lista:** serve para criar uma lista para escolha posterior. Ex: vermelho, verde, azul. Deve-se escrever cada item em uma linha e teclar <ENTER> para saltar para a linha seguinte.
+**Lista:** serve para criar uma lista para escolha posterior. Ex: vermelho, verde, azul. Deve-se escrever cada item em uma linha e teclar  para saltar para a linha seguinte.
 
 **Observação:** as informações contidas aqui, preencherão o campo **"Descrição do bem"** localizado na sub-aba Bens, aba Geral, que será explanada mais adiante neste documento.
 
@@ -2280,14 +2301,15 @@ Indique aqui a data e a respectiva taxa de depreciação do bem. Estas informaç
 
 Esta sub-aba possuem as seguintes funcionalidades:
 
-| [Taxa Fiscal/Contábil Tradicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-aba20TaxaFiscal/Cont%C3%A1bilTradicional) | [Taxa p/Ajuste Lei 11.638](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaTaxap/AjusteLei11.638) |
+|  |  |
 | --- | --- |
+| [Taxa Fiscal/Contábil Tradicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-aba20TaxaFiscal/Cont%C3%A1bilTradicional) | [Taxa p/Ajuste Lei 11.638](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaTaxap/AjusteLei11.638) |
 
 ---
 
 **Taxa Fiscal/Contábil Tradicional**
 
-Por meio dessa sub-aba, as taxas de depreciação serão calculadas da maneira padrão. 
+Por meio dessa sub-aba, as taxas de depreciação serão calculadas da maneira padrão.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abataxasdoproduto)
 
@@ -2301,8 +2323,9 @@ Ao preencher esta sub-aba, o sistema atenderá à legislação Fiscal/Contábil 
 
 ![Imagem 89: Sub-aba Contas do produto](https://ajuda.sankhya.com.br/hc/article_attachments/4402119832727)
 
-| [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaGeral) | [PIS/COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaPIS/COFINS) |
+|  |  |
 | --- | --- |
+| [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaGeral) | [PIS/COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaPIS/COFINS) |
 
 ---
 
@@ -2358,7 +2381,7 @@ Nesta aba, são inseridas as contas para contabilização do crédito PIS/COFINS
 
 Informe as Contas Contábeis e Contra-Partidas de Crédito de PIS e COFINS, bem como seus respectivos Históricos.
 
-![Imagem 90: Informe as Contas Contábeis e Contra-Partidas de Crédito de PIS e COFINS , bem como seus respectivos Históricos .](https://ajuda.sankhya.com.br/hc/article_attachments/4402125561111)
+![Imagem 90: Informe as Contas Contábeis e Contra-Partidas de Crédito de PIS e COFINS, bem como seus respectivos Históricos.](https://ajuda.sankhya.com.br/hc/article_attachments/4402125561111)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontasdoproduto) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#top)
 
@@ -2370,8 +2393,9 @@ No campo **"Código do Bem"** informe manualmente o código do Bem.
 
 Esta aba deve ser usada para consulta ou para implantação de bens.
 
-| [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Geralw) | [Depreciações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaDeprecia%C3%A7%C3%A3o) |
+|  |  |
 | --- | --- |
+| [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Geralw) | [Depreciações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaDeprecia%C3%A7%C3%A3o) |
 | [Impostos Recuperáveis](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaImpostosRecuper%C3%A1veis) | [Taxas Específicas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaTaxasEspec%C3%ADficas) |
 | [Contas do Bem](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaContasdoBem) | [CIAP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaCIAP) |
 | [Despesas Vinculadas aos Bens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#AbaDespesasVinculadasaosBens) |  |
@@ -2388,7 +2412,7 @@ O campo **"Bem atual"** será preenchido com o produto que deu origem ao bem. Ab
 
 Na compra de uma casa, efetua-se um cadastro desse bem. Após a execução de uma reforma nesta casa, ela passará a ser outro bem, já que o seu valor de mercado aumentará. Sendo assim, deve-se cadastrar outro bem (reforma da casa) e, no referido campo, indica-se a casa que foi cadastrada no momento da compra.
 
-No campo **"Departamento"**, indique o setor ao qual o bem pertence. Departamento é uma nomenclatura adequada ao imobilizado, os departamentos são locais cadastrados na rotina [Locais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602894-Locais). Vale ressaltar que, quando este campo estiver preenchido, ao gerar o [Relatório Contábil do Patrimonial](https://ajuda.sankhya.com.br/hc/pt-br/articles/4447889227415) com a marcação **"Imprimir o departamento nos relatórios analíticos"** habilitada, será apresentado o código e a descrição do departamento em que o Bem se encontra. 
+No campo **"Departamento"**, indique o setor ao qual o bem pertence. Departamento é uma nomenclatura adequada ao imobilizado, os departamentos são locais cadastrados na rotina [Locais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602894-Locais). Vale ressaltar que, quando este campo estiver preenchido, ao gerar o [Relatório Contábil do Patrimonial](https://ajuda.sankhya.com.br/hc/pt-br/articles/4447889227415) com a marcação **"Imprimir o departamento nos relatórios analíticos"** habilitada, será apresentado o código e a descrição do departamento em que o Bem se encontra.
 
 **Observação:** para que o **"Cód. Departamento"** seja preenchido no momento da emissão da baixa do bem, realize as seguintes configurações:
 
@@ -2547,8 +2571,9 @@ Inteiro - 48.
 
 Nesta aba, existem as seguintes funcionalidades:
 
-| [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaGeral) |
+|  |
 | --- |
+| [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaGeral) |
 | [Crédito Extemporâneo (Registro G126)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#Sub-abaCr%C3%A9ditoExtempor%C3%A2neo(RegistroG126)) |
 
 ---
@@ -2630,7 +2655,7 @@ Informe na opção **"Informar iniciais p/ cód. Bem"**, as iniciais do código 
 
 Esta funcionalidade somente estará disponível se no botão Configurações da tela, opção Númeração..., a opção **"Numeração automática"** estiver desmarcada. Nestas ocasiões, o campo **"Código do bem"** estará disponível para preenchimento, de modo que o sistema preenche as iniciais que foram configuradas e o usuário consegue inserir mais informações. Quando a Numeração estiver definida como automática, o campo Código do bem não estará disponível para edição.
 
-![Imagem 101: Esta funcionalidade somente estará disponível se no botão Configurações da tela , opção Númeração... , a opção…](https://ajuda.sankhya.com.br/hc/article_attachments/4402127350807)
+![Imagem 101: Esta funcionalidade somente estará disponível se no botão Configurações da tela, opção Númeração..., a opção "Numeração…](https://ajuda.sankhya.com.br/hc/article_attachments/4402127350807)
 
 **Gerar cópias deste bem:** ao clicar no botão **"Gerar Códigos"** será apresentada na grade uma prévia de como será gerada a codificação dos bens inseridos. Ao clicar em **"Concluir"** será feita a inclusão dos bens.
 
@@ -2642,8 +2667,9 @@ Esta funcionalidade somente estará disponível se no botão Configurações da 
 
 Os recursos e componentes já cadastrados no sistema, precisam ser vinculados aos produtos acabados, seguindo sua respectiva estrutura. Este vínculo é realizado através destas sub-abas:
 
-| [Recursos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#recursos) | [Pesagem](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#pesagem) |
+|  |  |
 | --- | --- |
+| [Recursos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#recursos) | [Pesagem](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#pesagem) |
 | [Capacidades por Recurso](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#capacidadesporrecurso) | [Kanban](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#kanban) |
 | [Componentes de Manufatura](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#componentesdemanufatura) |  |
 
@@ -2742,7 +2768,7 @@ Além disso, para a geração do Registro 0200, e assim, a geração do campo 12
 
 Esta aba permitirá a realização de upload de documentos/anexos que poderão ser anexados no Cadastro do Produto.
 
-![Imagem 108: Esta aba permitirá a realização de upload de documentos/anexos que poderão ser anexados no Cadastro do Produto .](https://ajuda.sankhya.com.br/hc/article_attachments/4402126697239)
+![Imagem 108: Esta aba permitirá a realização de upload de documentos/anexos que poderão ser anexados no Cadastro do Produto.](https://ajuda.sankhya.com.br/hc/article_attachments/4402126697239)
 
 O botão ![Imagem 109: O botão "Visualizar" ficará habilitado sempre que uma das linhas da grade estiver selecionada e permitirá que o anexo…](https://ajuda.sankhya.com.br/hc/article_attachments/16090012376087) **"Visualizar"** ficará habilitado sempre que uma das linhas da grade estiver selecionada e permitirá que o anexo seja visualizado.
 
@@ -2805,9 +2831,9 @@ Depois, preencha o campo **"Tipo de Rastreamento"**, de acordo com as seguintes 
 
 ## Aba Controle FCI
 
-![Imagem 113: Para habilitar esta aba, ligue o parâmetro "Usa FCI Junto com Lote?-USAFCIJUNTOLOTE" .](https://ajuda.sankhya.com.br/hc/article_attachments/16082119232151) Para habilitar esta aba, ligue o parâmetro**"Usa FCI Junto com Lote?-USAFCIJUNTOLOTE"**.
+![Imagem 113: Para habilitar esta aba, ligue o parâmetro**"Usa FCI Junto com Lote?-USAFCIJUNTOLOTE"**.](https://ajuda.sankhya.com.br/hc/article_attachments/16082119232151) Para habilitar esta aba, ligue o parâmetro\*\*"Usa FCI Junto com Lote?-USAFCIJUNTOLOTE"\*\*.
 
-![Imagem 114: Para habilitar esta aba, ligue o parâmetro "Usa FCI Junto com Lote?-USAFCIJUNTOLOTE" .](https://ajuda.sankhya.com.br/hc/article_attachments/6141728444823)
+![Imagem 114: Para habilitar esta aba, ligue o parâmetro**"Usa FCI Junto com Lote?-USAFCIJUNTOLOTE"**.](https://ajuda.sankhya.com.br/hc/article_attachments/6141728444823)
 
 O número do FCI vem informado na nota fiscal de entrada e somente poderá ser definido no Cadastro do Produto se a origem do produto estiver definida como 3, 5 ou 8. Desse modo, ao efetuar a entrada da nota no sistema, cadastre nesta aba, os dados de controle de FCI do produto, por meio dos seguintes campos:
 
@@ -2852,7 +2878,7 @@ Por meio da opção **"Filtros personalizados"** poderão ser determinado filtro
 
 **Usa multipl. de valor so em vendas (ped/notas/dev) - MULTVLRSOVENDAS:** ao habilitá-lo, não será considerado para os pedidos, notas e devoluções de compra o campo Multiplicador para Valor, pois este parâmetro determina que o multiplicador de valor só deve ser usado nos pedidos, notas e devoluções de venda.
 
-**UFs permitem o envio de 8 caracteres na tag cBenef - UFPER8CTAGCBENE:** neste parâmetro serão incluídas no campo **"Texto"**, as UFs que devem preencher com 8 caracteres a tag **<cBenef>** (campo **"Cód. de Benefício Fiscal na UF"**, aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos) desta tela).
+**UFs permitem o envio de 8 caracteres na tag cBenef - UFPER8CTAGCBENE:** neste parâmetro serão incluídas no campo **"Texto"**, as UFs que devem preencher com 8 caracteres a tag  (campo **"Cód. de Benefício Fiscal na UF"**, aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos) desta tela).
 
 **Nota:** este parâmetro não será aplicado quando tratar-se de empresas do estado do Paraná que são optantes pelo Simples Nacional.
 

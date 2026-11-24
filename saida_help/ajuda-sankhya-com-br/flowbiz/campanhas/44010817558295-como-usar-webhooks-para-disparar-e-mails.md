@@ -3,7 +3,7 @@ id: "44010817558295"
 titulo: "Como Usar Webhooks para Disparar E-mails Automáticos na Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010817558295-Como-Usar-Webhooks-para-Disparar-E-mails-Autom%C3%A1ticos-na-Flowbiz"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:47:27Z"
+atualizado_em: "2026-11-11T16:05:47Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_145", "sync_hash_c7b2617dc93f"]
 ---
 
@@ -78,7 +78,7 @@ Caso o e-mail ainda não esteja na sua lista, cadastre-o assim:
 
 1. Qual Endpoint Usar?
 
-Certifique-se de usar o endpoint correto da sua conta Flowbiz. Verifique com seu time de suporte qual está ativo:
+Certifique-se de usar o endpoint correto da sua conta Flowbiz.
 
 <https://mbiz.mailclick.me/api.php>
 

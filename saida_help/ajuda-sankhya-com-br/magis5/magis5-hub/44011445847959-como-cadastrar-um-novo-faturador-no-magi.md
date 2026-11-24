@@ -3,7 +3,7 @@ id: "44011445847959"
 titulo: "Como cadastrar um novo Faturador no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011445847959-Como-cadastrar-um-novo-Faturador-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:03:17Z"
+atualizado_em: "2026-11-11T16:04:25Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_9450cdbb46dd", "magis5_204048108325"]
 ---
 
@@ -98,5 +98,3 @@ Após carregar o **Certificado Digital**, clique novamente no botão **"Salvar"*
 Pronto seu faturador já estará pronto para ser utilizado!
 
 ![Imagem 12: Após carregar o Certificado Digital , clique novamente no botão "Salvar" , localizado no canto superior da tela. Pronto…](https://ajuda.magis5.com.br/hs-fs/hubfs/image-png-Jul-22-2025-07-16-11-7530-PM.png?width=862&height=105&name=image-png-Jul-22-2025-07-16-11-7530-PM.png)
-
-**Caso encontre algum problema, não hesite em [entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)**

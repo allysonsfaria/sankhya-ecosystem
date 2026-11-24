@@ -3,7 +3,7 @@ id: "44012162758551"
 titulo: "[TMS] - Criação de Perfil e Validação de Permissões"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012162758551--TMS-Cria%C3%A7%C3%A3o-de-Perfil-e-Valida%C3%A7%C3%A3o-de-Permiss%C3%B5es"
 trilha: "Lincros > TMS > Sistema - TMS"
-atualizado_em: "2026-10-05T19:21:43Z"
+atualizado_em: "2026-11-11T16:03:58Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434267", "sync_hash_7f67aa80b305"]
 ---
 
@@ -53,7 +53,7 @@ Abaixo explico o que cada uma das flags do campo "Perfis" significa:
 
 ## 3. Atribuição de Permissões ao Perfil:
 
-Após a criação do perfil, para incluir as permissões, como por exemplo: visualizar a tela de faturas, NF-e e/ou CT-e e afins, deve ser aberto um ticket com o time de suporte, sendo necessário incluir as permissões que deseja que o perfil tenha.
+Após a criação do perfil, para incluir as permissões, como por exemplo: visualizar a tela de faturas, NF-e e/ou CT-e e afins, sendo necessário incluir as permissões que deseja que o perfil tenha.
 
 Caso deseje saber quais permissões um perfil criado previamente no TMS possui, pode ser usado o relatório "Relatórios > Permissões por perfil" que está disponível nessa tela: Relatórios > Permissões por perfil.
 

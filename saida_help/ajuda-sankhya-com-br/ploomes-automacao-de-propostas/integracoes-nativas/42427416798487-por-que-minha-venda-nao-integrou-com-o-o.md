@@ -3,7 +3,7 @@ id: "42427416798487"
 titulo: "Por que minha venda não integrou com o Omie?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427416798487-Por-que-minha-venda-n%C3%A3o-integrou-com-o-Omie"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:23Z"
+atualizado_em: "2026-11-11T16:10:50Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5602899", "sync_hash_146a5e4ef370"]
 ---
 
@@ -31,10 +31,8 @@ Na maioria dos casos, uma venda não é integrada porque algum dado obrigatório
 
 O campo não pode conter uma string vazia ("").
 
-Se todos os itens acima estiverem corretos e a venda continuar sem ser enviada para o Omie, entre em contato com o Suporte informando o **link da venda** para que possamos analisar o motivo.
+Se todos os itens acima estiverem corretos e a venda continuar sem ser enviada para o Omie.
 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

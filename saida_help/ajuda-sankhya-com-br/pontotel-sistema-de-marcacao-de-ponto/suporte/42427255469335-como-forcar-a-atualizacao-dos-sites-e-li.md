@@ -3,7 +3,7 @@ id: "42427255469335"
 titulo: "Como forçar a atualização dos sites e limpar o cache do navegador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427255469335-Como-for%C3%A7ar-a-atualiza%C3%A7%C3%A3o-dos-sites-e-limpar-o-cache-do-navegador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Suporte"
-atualizado_em: "2026-08-07T16:17:56Z"
+atualizado_em: "2026-11-11T16:13:21Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33285fc4d5cb41c4f05f37", "sync_hash_cfd5d009ca51"]
 ---
 
@@ -111,4 +111,4 @@ Esse código indica qual a versão está sendo carregada no seu navegador. É co
 
 ---
 
-Se, mesmo após limpar o cache, o problema continuar ou se você tiver dúvidas sobre qualquer etapa deste artigo, entre em contato com nossa equipe de suporte pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

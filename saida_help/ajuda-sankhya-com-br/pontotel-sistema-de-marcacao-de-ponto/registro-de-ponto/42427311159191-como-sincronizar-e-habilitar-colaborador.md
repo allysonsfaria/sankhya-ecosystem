@@ -3,7 +3,7 @@ id: "42427311159191"
 titulo: "Como sincronizar e habilitar colaboradores para o registro de ponto (REP-P)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427311159191-Como-sincronizar-e-habilitar-colaboradores-para-o-registro-de-ponto-REP-P"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:53:01Z"
+atualizado_em: "2026-11-11T16:12:25Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_7f8e59357c58", "pontotel_6a3329eaede6e64be4eb4b27"]
 ---
 
@@ -28,5 +28,3 @@ Veja como ativar essa sincronização:
 ---
 
 Pronto! Após concluir o processo, os colaboradores selecionados estarão sincronizados. Eles já podem acessar o coletor (app ou web) e registrar o ponto normalmente.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

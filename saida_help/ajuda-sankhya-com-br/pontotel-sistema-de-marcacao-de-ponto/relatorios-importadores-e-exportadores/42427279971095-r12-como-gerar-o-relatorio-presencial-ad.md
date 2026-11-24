@@ -3,7 +3,7 @@ id: "42427279971095"
 titulo: "R12 - Como gerar o Relatório Presencial (aderência ao local de trabalho)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427279971095-R12-Como-gerar-o-Relat%C3%B3rio-Presencial-ader%C3%AAncia-ao-local-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:15Z"
+atualizado_em: "2026-11-11T16:12:19Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_c9c0575575a8", "pontotel_6a3329f56dfc6525557339fd"]
 ---
 
@@ -53,5 +53,3 @@ Após solicitar a geração, a plataforma processará o relatório em segundo pl
 ---
 
 O R12 é uma ferramenta poderosa para a **gestão** de presença e **evolução** dos processos. Com ele, você identifica rapidamente se os colaboradores estão registrando o ponto, garantindo a **transparência** e a conformidade da jornada de trabalho.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://suporte.pontotel.com.br/) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

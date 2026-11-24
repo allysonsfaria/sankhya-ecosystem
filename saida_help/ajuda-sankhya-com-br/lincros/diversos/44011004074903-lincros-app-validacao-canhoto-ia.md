@@ -3,7 +3,7 @@ id: "44011004074903"
 titulo: "[Lincros APP] Validação canhoto IA"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011004074903--Lincros-APP-Valida%C3%A7%C3%A3o-canhoto-IA"
 trilha: "Lincros > Diversos"
-atualizado_em: "2026-10-05T18:52:51Z"
+atualizado_em: "2026-11-11T16:05:12Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_beb130e66291", "lincros_13862246"]
 ---
 
@@ -117,4 +117,4 @@ Após passar pela validação, ao acessar a tela de monitoramento, será possív
 
 A utilização dessa funcionalidade possui custos associados para a empresa.
 
-Caso tenham interesse em conhecer melhor o produto e avaliar a contratação, pedimos que entrem em contato com o time de CS ou com o Farmer, que poderão apresentar a solução, esclarecer dúvidas e compartilhar as informações sobre valores e condições de uso.
+Caso tenham interesse em conhecer melhor o produto e avaliar a contratação, que poderão apresentar a solução, esclarecer dúvidas e compartilhar as informações sobre valores e condições de uso.

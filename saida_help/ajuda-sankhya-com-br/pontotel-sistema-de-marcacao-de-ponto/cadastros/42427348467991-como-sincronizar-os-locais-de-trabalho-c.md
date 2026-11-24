@@ -3,7 +3,7 @@ id: "42427348467991"
 titulo: "Como sincronizar os Locais de Trabalho com o REP-P"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427348467991-Como-sincronizar-os-Locais-de-Trabalho-com-o-REP-P"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:53:50Z"
+atualizado_em: "2026-11-11T16:11:58Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee1ecc5dbe9499f18907", "sync_hash_6f2dbee79c3f"]
 ---
 
@@ -41,5 +41,3 @@ A sincronização funciona como um "botão de atualização" entre o seu cadastr
 ---
 
 Pronto! Ao realizar esta ação, todos os seus locais de trabalho cadastrados e ativos são atualizados e habilitados para uso no REP-P, garantindo a **transparência** e a integridade dos seus registros de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

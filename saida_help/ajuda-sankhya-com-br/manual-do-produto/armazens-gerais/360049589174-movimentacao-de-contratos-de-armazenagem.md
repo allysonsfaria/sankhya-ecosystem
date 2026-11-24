@@ -3,7 +3,7 @@ id: "360049589174"
 titulo: "Movimentação de Contratos de Armazenagem"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360049589174-Movimenta%C3%A7%C3%A3o-de-Contratos-de-Armazenagem"
 trilha: "Manual do Produto > Suprimentos e Estoque > Armazéns Gerais"
-atualizado_em: "2026-08-14T14:09:53Z"
+atualizado_em: "2026-11-17T14:09:54Z"
 rotulos: ["WMS", "Contrato", "Movimentação Financeira", "Estoque", "br.com.sankhya.armazem.cad.movEstoqDis", "Movimentação de Contratos de Armazenagem", "ARMARREDVAL", "Armazenagem"]
 ---
 
@@ -30,7 +30,7 @@ Consulte aqui todas as movimentações realizadas nos contratos. Sendo que, esta
 
 No Painel de Filtros, utilize os campos abaixo para filtrar o contrato de sua preferência:
 
-![Imagem 1: No Painel de Filtros , utilize os campos abaixo para filtrar o contrato de sua preferência:](https://ajuda.sankhya.com.br/hc/article_attachments/20949407780503)
+![Imagem 1: No Painel de Filtros, utilize os campos abaixo para filtrar o contrato de sua preferência:](https://ajuda.sankhya.com.br/hc/article_attachments/20949407780503)
 
 Ao selecionar a **"Empresa"**, **"Safra"**, **"Produto"** ou **"Contrato"**, serão apresentados todos os contratos cadastrados para cada uma destas opções.
 
@@ -40,17 +40,17 @@ Selecione a **"Situação do Contrato"** dentre as opções **"Ativo"**, **"Canc
 
 Escolha o **"Tipo de Armazenador"** conforme as opções **"Comprador"** ou **"Depositante"** do cadastro do contrato.
 
-O campo **"Qtd. Prevista"** trará a quantidade prevista do contrato em conjunto com as movimentações, proporcionando o controle das quantidades recebidas no armazém. O valor a ser exibido nesse campo, terá a sua origem no cadastro da tela [Contratos de Armazéns de Grãos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595254-Contratos-de-Armaz%C3%A9ns-de-Gr%C3%A3os). 
+O campo **"Qtd. Prevista"** trará a quantidade prevista do contrato em conjunto com as movimentações, proporcionando o controle das quantidades recebidas no armazém. O valor a ser exibido nesse campo, terá a sua origem no cadastro da tela [Contratos de Armazéns de Grãos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595254-Contratos-de-Armaz%C3%A9ns-de-Gr%C3%A3os).
 
 Dessa forma serão exibidos nos campos apresentados no Painel Principal, as informações do resultado do(s) filtro(s) aplicados.
 
-![Imagem 2: Pode-se definir que apenas empresas escolhidas sejam visualizadas pelos usuários. Basta realizar a criação de uma regra…](https://ajuda.sankhya.com.br/hc/article_attachments/20945073432343) Pode-se definir que apenas empresas escolhidas sejam visualizadas pelos usuários. Basta realizar a criação de uma regra na tela [Central de Certificações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110053-Central-de-Certifica%C3%A7%C3%B5es) e, em seguida, vinculá-la no(s) cadastro(s) do(s) usuário(s) desejado(s), por meio da aba [Validações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abavalidaes) do [Cadastro de Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874). 
+![Imagem 2: Pode-se definir que apenas empresas escolhidas sejam visualizadas pelos usuários. Basta realizar a criação de uma regra…](https://ajuda.sankhya.com.br/hc/article_attachments/20945073432343)Pode-se definir que apenas empresas escolhidas sejam visualizadas pelos usuários. Basta realizar a criação de uma regra na tela [Central de Certificações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110053-Central-de-Certifica%C3%A7%C3%B5es) e, em seguida, vinculá-la no(s) cadastro(s) do(s) usuário(s) desejado(s), por meio da aba [Validações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#abavalidaes) do [Cadastro de Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874).
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360049589174-Movimenta%C3%A7%C3%A3o-de-Contratos-de-Armazenagem#top)
 
 ### Aba Entradas
 
-Nessa aba, serão relacionadas todas as movimentações do tipo **"N - Entradas"** e **"1 - NF Depósito"** que atualizarão o estoque como entradas. Sendo que, o somatório das quantidades dessas movimentações é refletido no totalizador da tela no campo **"Entradas"** localizado no final da tela. 
+Nessa aba, serão relacionadas todas as movimentações do tipo **"N - Entradas"** e **"1 - NF Depósito"** que atualizarão o estoque como entradas. Sendo que, o somatório das quantidades dessas movimentações é refletido no totalizador da tela no campo **"Entradas"** localizado no final da tela.
 
 ![Imagem 3: Nessa aba, serão relacionadas todas as movimentações do tipo "N - Entradas" e "1 - NF Depósito" que atualizarão o…](https://ajuda.sankhya.com.br/hc/article_attachments/20949555443863)
 
@@ -154,7 +154,7 @@ Esse comportamento pode variar de acordo com o parâmetro **"Vínculo de estoque
 
 Na aba Pedidos, são relacionadas todas as movimentações do tipo **"2 - Pedido de Devolução"**. O somatório das quantidades dessas movimentações é refletido no totalizador da tela localizado no campo **"Pedidos"**.
 
-![Imagem 13: Na aba Pedidos , são relacionadas todas as movimentações do tipo "2 - Pedido de Devolução" . O somatório das…](https://ajuda.sankhya.com.br/hc/article_attachments/4413533570199)
+![Imagem 13: Na aba Pedidos, são relacionadas todas as movimentações do tipo "2 - Pedido de Devolução" . O somatório das quantidades…](https://ajuda.sankhya.com.br/hc/article_attachments/4413533570199)
 
 Através do campo **"Movimento"** você pode visualizar o Tipo de Movimento para armazenagem da respectiva TOP do pedido. Nos campos **"Cód. Parc. Destinatário"** e **"Nome Parc. Destinatário"** serão apresentadas as informações do parceiro destinatário inseridas no pedido de devolução gerados para o contrato. Além disso, no campo **"Quebra"** será exibido o valor de quebras sobre o saldo disponível de pedidos pendentes, conforme percentual e periodicidade definidos no respectivo contrato.
 
@@ -172,7 +172,7 @@ A linha **"Serviços"** também será preenchida de acordo com a apuração rea
 
 ### Aba Impurezas
 
-**Importante:** Essa aba ficará disponível após habilitar o parâmetro **"Emite nota de impureza? - EMITENFIMPUREZA"**. 
+**Importante:** Essa aba ficará disponível após habilitar o parâmetro **"Emite nota de impureza? - EMITENFIMPUREZA"**.
 
 ![Imagem 14: Importante: Essa aba ficará disponível após habilitar o parâmetro "Emite nota de impureza? - EMITENFIMPUREZA" .](https://ajuda.sankhya.com.br/hc/article_attachments/4405936409623)
 
@@ -209,6 +209,8 @@ Desse resultado, são subtraídos os lançamentos cuja TOP esteja configurada si
 - **Estoque com/de Terceiros = Não Controla**
 
 As quatro condições são obrigatórias para que o lançamento de saída seja considerado na subtração. Dessa forma, lançamentos de saída que também movimentem estoque de terceiros, independentemente do sentido dessa movimentação, não são considerados nesse cálculo.
+
+**Observação:** quando o parâmetro **"Controla estoque de terceiros no Armazéns? - CONTESTERCARM"** estiver ligado, serão considerados os lançamentos cuja TOP esteja configurada, na aba **"Estoque de Terceiros"**, com a opção **"Subtrair do estoque de terceiro em poder da empresa"** no campo **"Estoque com/de Terceiros"**.
 
 **Processo padrão esperado:** o saldo físico é registrado pelo romaneio e o saldo fiscal pela nota fiscal de depósito emitida pelo parceiro. O sistema trata essas duas dimensões de forma independente, e a **Diferença Físico x Fiscal** apura a divergência entre elas.
 

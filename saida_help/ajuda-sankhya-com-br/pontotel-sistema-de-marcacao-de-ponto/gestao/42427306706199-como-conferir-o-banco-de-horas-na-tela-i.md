@@ -3,7 +3,7 @@ id: "42427306706199"
 titulo: "Como conferir o banco de horas na tela inicial do site Pontotel Gestão?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427306706199-Como-conferir-o-banco-de-horas-na-tela-inicial-do-site-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-07T16:17:50Z"
+atualizado_em: "2026-11-11T16:13:06Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e267f5a4968480bd83", "sync_hash_f711d62c2b0a"]
 ---
 
@@ -35,5 +35,3 @@ Ao selecionar um saldo nessa tela, você será redirecionado para a tela de **Ge
 Acompanhar o banco de horas de perto permite agir rapidamente diante de desvios, equilibrar a carga de trabalho e evitar surpresas no fechamento da folha. Sempre que houver necessidade de ajustes, entre em contato com o colaborador para alinhar o melhor momento de compensação ou regularização do saldo.
 
 O acompanhamento do banco de horas pela tela inicial é uma prática simples e poderosa para garantir o controle eficiente da jornada dos colaboradores, facilitando a rotina de gestores e RH.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

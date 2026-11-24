@@ -3,7 +3,7 @@ id: "44009468103191"
 titulo: "01. Como utilizar a Gestão de Acessos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009468103191-01-Como-utilizar-a-Gest%C3%A3o-de-Acessos"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:13:44Z"
+atualizado_em: "2026-11-11T16:07:54Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946745758", "sync_hash_6e1157db7704"]
 ---
 
@@ -13,7 +13,7 @@ A gestão de acessos permite que você gerencie as permissões de acesso dos usu
 
 **Cadastro de usuários**
 
-Para cadastrar novos usuários, basta enviar uma planilha com o nome e e-mail dos colaboradores que devem ter acesso ao ATS para o time de suporte da Mindsight: **[Como entrar em contato com o suporte?](https://candidato.mindsight.com.br/pt-br/02.-como-entrar-em-contato-com-o-suporte-da-mindsight)**
+Para cadastrar novos usuários.
 
 **Perfil de acesso**
 

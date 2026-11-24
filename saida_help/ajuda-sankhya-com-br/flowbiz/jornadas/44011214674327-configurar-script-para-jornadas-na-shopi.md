@@ -3,7 +3,7 @@ id: "44011214674327"
 titulo: "Configurar script para Jornadas na Shopify"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011214674327-Configurar-script-para-Jornadas-na-Shopify"
 trilha: "Flowbiz > Jornadas"
-atualizado_em: "2026-10-05T18:58:59Z"
+atualizado_em: "2026-11-11T16:04:33Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_135", "sync_hash_03d2c4fb5fd3"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "flowbiz", "flowbiz_135", "sync_hash_03d2c4fb5fd3"]
 Confira o passo a passo de como **realizar a integração do Tracker de Jornadas da Flowbiz com sua loja Shopify.**
 
 ## Primeira Etapa — Inserção do Script no Google Tag Manager (GTM)
-
-**1.** Entre em contato com a equipe de Suporte Técnico da Flowbiz e solicite o script para inserção.
 
 **1.1** Acesse o Google Tag Manager > **selecione o container utilizado em seu site.**
 
@@ -124,4 +122,4 @@ Mesmo que a loja utilize o Checkout Yampi, a configuração do Pixel na Shopify 
 
 ---
 
-Em caso de dúvidas, chame o nosso time de suporte pelo chat da ferramenta. 😉
+😉

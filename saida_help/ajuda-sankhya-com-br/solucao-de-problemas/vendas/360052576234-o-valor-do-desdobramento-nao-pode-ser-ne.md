@@ -3,7 +3,7 @@ id: "360052576234"
 titulo: "O valor do desdobramento não pode ser negativo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360052576234-O-valor-do-desdobramento-n%C3%A3o-pode-ser-negativo"
 trilha: "Solução de Problemas > Vendas"
-atualizado_em: "2026-07-22T15:29:08Z"
+atualizado_em: "2026-11-11T14:03:08Z"
 rotulos: ["Configuração", "Movimentação Financeira", "Preferências", "Financeiro", "#AGUARDANDOVALIDAÇÃO", "#formatadoroger", "CORE_E02415", "CORE_E02395", "Valor do desdobramento não pode ser negativo", "Verifique fórmula do tipo de negociação", "Ajuste fórmula ou contate o suporte", "Erro", "Artigo atualizado KCS", "Financeiro - KCS"]
 ---
 
@@ -22,6 +22,8 @@ O erro ocorre por diferentes motivos, dependendo do contexto:
 **Baixa de títulos com valor zero:** O parâmetro **"VLRBAIXAZERO"** está desabilitado, impedindo que o sistema aceite baixas com valor igual a zero.
 
 **Descontos:** Utilizar o campo de desconto com valor superior ao valor do desdobramento, de forma que o desdobramento resulte em um valor negativo.
+
+**Fórmula p/ Parcelas Independentes não cadastrada:** Os tipos de título **34**, **35** e **66** dependem de fórmulas cadastradas na tela **"Fórmula p/ Parcelas Independentes"** para a UF da nota. Sem esse cadastro, o sistema trata os títulos como parcelas comuns e aplica 100% do valor da nota a cada um deles, o que gera desdobramentos inconsistentes e o erro no faturamento (por exemplo, em notas para parceiros estrangeiros).
 
 ### SOLUÇÃO
 
@@ -47,5 +49,15 @@ Solicite que o responsável analise a fórmula, pois ela pode conter uma condiç
 **(2)** Localize o parâmetro **"VLRBAIXAZERO - Aceita valor de baixa igual a zero"**, habilite-o, salve a alteração e realize novamente a baixa.
 
 ![Imagem 2: (2) Localize o parâmetro "VLRBAIXAZERO - Aceita valor de baixa igual a zero" , habilite-o, salve a alteração e realize…](https://ajuda.sankhya.com.br/hc/article_attachments/41743994771607)
+
+### Para Faturamento sem Fórmula p/ Parcelas Independentes
+
+**(1)** Acesse a tela **"Fórmula p/ Parcelas Independentes"** (INSERIR CAMINHO DA TELA).
+
+**(2)** Verifique se há cadastro para os tipos de título **34**, **35** e **66** vinculados à **UF da nota** que apresenta o erro.
+
+**(3)** Caso não exista, **crie o cadastro de cada um desses tipos de título**, informando a fórmula correspondente e vinculando-o à UF da nota.
+
+**(4)** Salve as alterações e **realize novamente o faturamento**.
 
 Caso o erro persista após estas verificações, entre em contato com o Service Desk para análise técnica.

@@ -2,29 +2,27 @@
 id: "https://developer.sankhya.com.br/docs/11_controller_advice"
 titulo: "🛡️ Tratamento Global de Exceções (`@ControllerAdvice`)"
 url: "https://developer.sankhya.com.br/docs/11_controller_advice"
-atualizado_em: "2026-09-08T19:13:08.000Z"
+trilha: "Docs > 11_Controller_Advice"
 ---
 
 # 🛡️ Tratamento Global de Exceções (`@ControllerAdvice`)
-
-<br />
 
 # 🛡️ Tratamento Global de Exceções (`@ControllerAdvice`)
 
 O `@ControllerAdvice` é uma anotação que permite criar um **ponto centralizado de tratamento de exceções** para todos os seus serviços (`@Service`). Com ela, você pode interceptar exceções lançadas durante a execução de métodos de serviço e retornar respostas personalizadas, registrar logs detalhados e garantir que erros sejam tratados de forma consistente em toda a aplicação.
 
-***
+---
 
 ## 🤔 Por que usar `@ControllerAdvice`?
 
-* ✅ **Centralização:** Todo o tratamento de exceções fica em um único lugar, evitando código duplicado.
-* ✅ **Respostas Consistentes:** Garante que todas as exceções retornem uma estrutura de resposta padronizada.
-* ✅ **Logging Estruturado:** Facilita a implementação de estratégias de log centralizadas e bem organizadas.
-* ✅ **Separação de Responsabilidades:** Seus serviços ficam focados na lógica de negócio, enquanto o `@ControllerAdvice` cuida dos erros.
-* ✅ **Manutenibilidade:** Mudanças na forma de tratar erros são feitas em um único local.
-* ✅ **Rollback Automático:** Quando uma exceção é capturada e tratada, a transação é automaticamente revertida se houver uma ativa.
+- ✅ **Centralização:** Todo o tratamento de exceções fica em um único lugar, evitando código duplicado.
+- ✅ **Respostas Consistentes:** Garante que todas as exceções retornem uma estrutura de resposta padronizada.
+- ✅ **Logging Estruturado:** Facilita a implementação de estratégias de log centralizadas e bem organizadas.
+- ✅ **Separação de Responsabilidades:** Seus serviços ficam focados na lógica de negócio, enquanto o `@ControllerAdvice` cuida dos erros.
+- ✅ **Manutenibilidade:** Mudanças na forma de tratar erros são feitas em um único local.
+- ✅ **Rollback Automático:** Quando uma exceção é capturada e tratada, a transação é automaticamente revertida se houver uma ativa.
 
-***
+---
 
 ## 📊 Abordagem Antiga vs. Nova
 
@@ -32,7 +30,7 @@ O `@ControllerAdvice` é uma anotação que permite criar um **ponto centralizad
 
 No modelo antigo, cada serviço precisava ter seu próprio bloco `try-catch`, resultando em código repetitivo, difícil de manter e propenso a inconsistências.
 
-```java
+```
 /**
  * @ejb.bean name="PedidoServiceSP"
  * jndi-name="pacote/da/classe/PedidoServiceSP"
@@ -74,17 +72,17 @@ public class PedidoServiceSPBean extends ServiceBean {
 
 **Problemas:**
 
-* ❌ Código duplicado em múltiplos serviços
-* ❌ Inconsistência no formato das respostas de erro
-* ❌ Difícil manutenção: mudanças precisam ser replicadas em vários lugares
-* ❌ Logs desorganizados e difíceis de padronizar
-* ❌ Serviços sobrecarregados com lógica de tratamento de erros
+- ❌ Código duplicado em múltiplos serviços
+- ❌ Inconsistência no formato das respostas de erro
+- ❌ Difícil manutenção: mudanças precisam ser replicadas em vários lugares
+- ❌ Logs desorganizados e difíceis de padronizar
+- ❌ Serviços sobrecarregados com lógica de tratamento de erros
 
 ### ✅ Nova Abordagem com `@ControllerAdvice`
 
 Com o SDK, você cria uma classe anotada com `@ControllerAdvice` que intercepta as exceções automaticamente. Seus serviços ficam limpos e focados na lógica de negócio.
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
     private static final Logger logger = Logger.getLogger(GlobalExceptionHandler.class.getName());
@@ -132,7 +130,7 @@ public class PedidoService {
 }
 ```
 
-***
+---
 
 ## 🚀 Como Funciona?
 
@@ -140,7 +138,7 @@ public class PedidoService {
 
 Uma classe `@ControllerAdvice` contém métodos anotados com `@ExceptionHandler` que definem quais exceções devem ser interceptadas e como tratá-las.
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -154,29 +152,28 @@ public class GlobalExceptionHandler {
 
 ### Características Principais
 
-1. **Anotação&#x20;**`@ControllerAdvice`: Marca a classe como um manipulador global de exceções.
+1. **Anotação** `@ControllerAdvice`: Marca a classe como um manipulador global de exceções.
+2. **Anotação** `@ExceptionHandler`: Define quais exceções o método deve tratar.
 
-2. **Anotação&#x20;**`@ExceptionHandler`: Define quais exceções o método deve tratar.
-   * Aceita um array de classes de exceção: `@ExceptionHandler({ExceptionA.class, ExceptionB.class})`
-   * Cada exceção declarada pode ser tratada pelo mesmo método.
-
+   - Aceita um array de classes de exceção: `@ExceptionHandler({ExceptionA.class, ExceptionB.class})`
+   - Cada exceção declarada pode ser tratada pelo mesmo método.
 3. **Tipo do Parâmetro**: O método recebe como parâmetro a exceção que está sendo tratada.
-   * O tipo do parâmetro pode ser **mais genérico** que as exceções declaradas em `@ExceptionHandler`.
-   * Exemplo: `@ExceptionHandler({IOException.class, SQLException.class})` pode ter um parâmetro `Exception e`.
 
+   - O tipo do parâmetro pode ser **mais genérico** que as exceções declaradas em `@ExceptionHandler`.
+   - Exemplo: `@ExceptionHandler({IOException.class, SQLException.class})` pode ter um parâmetro `Exception e`.
 4. **Tipo de Retorno**: O método deve retornar um objeto ou tipo primitivo que será serializado para JSON e enviado como resposta.
-   * ❌ **Não pode retornar&#x20;**`void` - o método deve sempre retornar um objeto ou tipo primitivo.
-   * O objeto retornado será convertido automaticamente para JSON usando Gson.
 
+   - ❌ **Não pode retornar** `void` - o método deve sempre retornar um objeto ou tipo primitivo.
+   - O objeto retornado será convertido automaticamente para JSON usando Gson.
 5. **Rollback Automático**: Se houver uma transação ativa, ela será automaticamente revertida (`setRollbackOnly()`) quando a exceção for capturada.
 
-***
+---
 
 ## 📖 Exemplos Práticos
 
 ### Exemplo 1: Tratamento de Exceções Específicas
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
     private static final Logger logger = Logger.getLogger(GlobalExceptionHandler.class.getName());
@@ -224,7 +221,7 @@ public class ErrorResponse {
 
 ### Exemplo 2: Tratamento de Múltiplas Exceções no Mesmo Método
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
     private static final Logger logger = Logger.getLogger(GlobalExceptionHandler.class.getName());
@@ -256,7 +253,7 @@ public class GlobalExceptionHandler {
 
 ### Exemplo 3: Respostas Customizadas por Tipo de Exceção
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
     private static final Logger logger = Logger.getLogger(GlobalExceptionHandler.class.getName());
@@ -296,13 +293,13 @@ public class ValidationErrorResponse {
 }
 ```
 
-***
+---
 
 ## 🔍 Integração com `@Service`
 
 O `@ControllerAdvice` funciona automaticamente com todos os seus serviços anotados com `@Service`. Qualquer exceção não capturada que sair de um método de serviço será interceptada pelo handler apropriado.
 
-```java
+```
 @Service(serviceName = "UsuarioServiceSP")
 public class UsuarioService {
     private final UsuarioRepository repository;
@@ -331,13 +328,13 @@ public class UsuarioService {
 }
 ```
 
-***
+---
 
 ## ⚠️ Anti-Patterns (Evitar)
 
 ### ❌ 1. Não Retornar Objeto (`void`)
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -350,7 +347,7 @@ public class GlobalExceptionHandler {
 
 **✅ Correto:**
 
-```java
+```
 @ExceptionHandler({JapeSessionInterruptedError.class})
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     return new ErrorResponse("ERROR", e.getMessage());
@@ -359,7 +356,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 ### ❌ 2. Esquecer de Logar a Exceção
 
-```java
+```
 @ExceptionHandler({JapeSessionInterruptedError.class})
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     // ❌ Nenhum log! Impossível diagnosticar problemas.
@@ -369,7 +366,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 **✅ Correto:**
 
-```java
+```
 @ExceptionHandler({JapeSessionInterruptedError.class})
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     logger.log(Level.SEVERE, "Erro capturado", e);
@@ -379,7 +376,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 ### ❌ 3. Expor Stack Traces ao Usuário
 
-```java
+```
 @ExceptionHandler({JapeSessionInterruptedError.class})
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     // ❌ Stack trace exposto ao cliente
@@ -389,7 +386,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 **✅ Correto:**
 
-```java
+```
 @ExceptionHandler({JapeSessionInterruptedError.class})
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     logger.log(Level.SEVERE, "Erro capturado", e);
@@ -399,7 +396,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 ### ❌ 4. Usar `@ExceptionHandler` sem Especificar Exceções
 
-```java
+```
 @ExceptionHandler({}) // ❌ Array vazio
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     return new ErrorResponse("ERROR", "Erro");
@@ -408,7 +405,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 **✅ Correto:**
 
-```java
+```
 @ExceptionHandler({JapeSessionInterruptedError.class})
 public ErrorResponse handleError(JapeSessionInterruptedError e) {
     return new ErrorResponse("ERROR", "Erro");
@@ -417,7 +414,7 @@ public ErrorResponse handleError(JapeSessionInterruptedError e) {
 
 ### ❌ 5. Duplicar Assinaturas de Handlers
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -437,7 +434,7 @@ public class GlobalExceptionHandler {
 
 ### ❌ 6. Métodos sem `@ExceptionHandler`
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -450,7 +447,7 @@ public class GlobalExceptionHandler {
 
 **✅ Correto:**
 
-```java
+```
 @ControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -461,29 +458,29 @@ public class GlobalExceptionHandler {
 }
 ```
 
-***
+---
 
 ## ⚠️ Atenção sobre Ordenação de Handlers e uso de Handler com Exception
 
-<Callout icon="❗" theme="error">
-  ### **Importante:**
-</Callout>
-
-> **Não existe garantia de ordenação ou prioridade entre métodos&#x20;**`@ExceptionHandler`**&#x20;de classes diferentes que tratam a mesma exceção.**
+> ❗
 >
-> * Se múltiplas classes possuem handlers para a mesma exceção, **não há controle sobre qual será executado**.
-> * Para garantir previsibilidade, **evite duplicidade de handlers para a mesma exceção**
+> ### Importante:
+
+> **Não existe garantia de ordenação ou prioridade entre métodos** `@ExceptionHandler` **de classes diferentes que tratam a mesma exceção.**
+>
+> - Se múltiplas classes possuem handlers para a mesma exceção, **não há controle sobre qual será executado**.
+> - Para garantir previsibilidade, **evite duplicidade de handlers para a mesma exceção**
 >
 > **NÃO utilize a classe Exception como tratador genérico**.
 >
-> * O uso de `@ExceptionHandler({Exception.class})` **NÃO É RECOMENDADO**: esse handler pode capturar exceções filhas e também exceções não mapeadas, impedindo que handlers mais específicos sejam chamados, numa mesma classe ou em classes diferentes.
-> * Caso existam handlers para a classe pai Exception, o framework pode escolher qualquer um deles sem ordem definida, podendo afetar o tratamento esperado.
+> - O uso de `@ExceptionHandler({Exception.class})` **NÃO É RECOMENDADO**: esse handler pode capturar exceções filhas e também exceções não mapeadas, impedindo que handlers mais específicos sejam chamados, numa mesma classe ou em classes diferentes.
+> - Caso existam handlers para a classe pai Exception, o framework pode escolher qualquer um deles sem ordem definida, podendo afetar o tratamento esperado.
 
-***
+---
 
 **Exemplo a evitar:**
 
-```java
+```
 @ExceptionHandler({Exception.class}) // ❌ NÃO RECOMENDADO
 public ErrorResponse handleAll(Exception e) {
     // Este método irá capturar todas as exceções, inclusive as filhas
@@ -493,7 +490,7 @@ public ErrorResponse handleAll(Exception e) {
 
 **Exemplo recomendado:**
 
-```java
+```
 @ExceptionHandler({ObjectNotFoundException.class, ValidationException.class})
 public ErrorResponse handleSpecific(Exception e) {
     // Trate cada exceção de forma adequada
@@ -501,23 +498,29 @@ public ErrorResponse handleSpecific(Exception e) {
 }
 ```
 
-***
+---
 
 ## 🎯 Resumo
 
-* ✅ Use `@ControllerAdvice` para **centralizar** todo o tratamento de exceções.
-* ✅ Anote métodos com `@ExceptionHandler` para definir **quais exceções** cada método trata.
-* ✅ **Sempre retorne um objeto** (nunca `void`) que será serializado para JSON.
-* ❌ **Evite** expor stack traces ou dados sensíveis nas respostas.
-* ❌ **Evite** duplicar handlers para a mesma exceção em classes diferentes.
-* ❌ **Evite** métodos sem `@ExceptionHandler` em classes `@ControllerAdvice`.
-* ❌ **Evite** utilizar `@ExceptionHandler({Exception.class})` para capturar todas as exceções.
+- ✅ Use `@ControllerAdvice` para **centralizar** todo o tratamento de exceções.
+- ✅ Anote métodos com `@ExceptionHandler` para definir **quais exceções** cada método trata.
+- ✅ **Sempre retorne um objeto** (nunca `void`) que será serializado para JSON.
+- ❌ **Evite** expor stack traces ou dados sensíveis nas respostas.
+- ❌ **Evite** duplicar handlers para a mesma exceção em classes diferentes.
+- ❌ **Evite** métodos sem `@ExceptionHandler` em classes `@ControllerAdvice`.
+- ❌ **Evite** utilizar `@ExceptionHandler({Exception.class})` para capturar todas as exceções.
 
-***
+---
 
 ## 📚 Referências
 
-* [Camada de Serviço (`@Service`)](03_service.md)
-* [Bean Validation](05_bean_validation.md)
-* [Injeção de Dependências](06_dependency_injection.md)
-* [Controle Transacional (`@Transactional`)](07_transactional.md)
+- [Camada de Serviço (`@Service`)](https://developer.sankhya.com.br/docs/03_service.md)
+- [Bean Validation](https://developer.sankhya.com.br/docs/05_bean_validation.md)
+- [Injeção de Dependências](https://developer.sankhya.com.br/docs/06_dependency_injection.md)
+- [Controle Transacional (`@Transactional`)](https://developer.sankhya.com.br/docs/07_transactional.md)
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

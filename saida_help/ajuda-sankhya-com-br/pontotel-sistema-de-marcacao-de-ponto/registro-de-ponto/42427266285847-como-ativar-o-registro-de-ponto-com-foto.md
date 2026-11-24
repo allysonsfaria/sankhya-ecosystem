@@ -3,7 +3,7 @@ id: "42427266285847"
 titulo: "Como ativar o registro de ponto com foto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427266285847-Como-ativar-o-registro-de-ponto-com-foto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:50:36Z"
+atualizado_em: "2026-11-11T16:13:45Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e84fc2b2b31f66db1f", "sync_hash_3dca383f6d8e"]
 ---
 
@@ -36,5 +36,3 @@ A ativação é feita individualmente no cadastro do empregado.
 > ⚠️ Atenção: Para que o registro com foto funcione corretamente, é fundamental que o colaborador conceda permissão ao aplicativo ou navegador web para acessar a câmera do dispositivo. Se essa permissão for negada ou revogada, a plataforma não conseguirá capturar o anexo de segurança.
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao site [Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://chat.openai.com/)!

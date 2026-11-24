@@ -3,7 +3,7 @@ id: "42427449566615"
 titulo: "Como integrar o Ploomes com o Google Gemini (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427449566615-Como-integrar-o-Ploomes-com-o-Google-Gemini-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:01:35Z"
+atualizado_em: "2026-11-11T16:10:46Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12414653", "sync_hash_fc74d18049f0"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_12414653", "sync_hash_fc74d18049f0"]
 Observação:
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ---
 
@@ -274,5 +272,3 @@ Clique em **"Finalizar Automatização"**. Prontinho. Agora, sempre que um card 
 Caso queira, você ainda pode adicionar mais ferramentas em seu fluxo de trabalho e criar uma automatização multi action. Para isso, é só clicar em **"Conectar Nova Ferramenta"**;
 
 Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar;
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co) ou acessar <https://pluga.zendesk.com/hc/pt-br/requests/new>.

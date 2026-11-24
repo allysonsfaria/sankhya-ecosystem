@@ -3,7 +3,7 @@ id: "44011115898903"
 titulo: "Template de Utilidade"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011115898903-Template-de-Utilidade"
 trilha: "Flowbiz > Meta"
-atualizado_em: "2026-10-05T18:55:57Z"
+atualizado_em: "2026-11-11T16:04:52Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_305", "sync_hash_b4773f9c3b89"]
 ---
 
@@ -66,5 +66,3 @@ Após o envio, **a análise é feita pela Meta**, que pode:
 ## ⚠️ Pontos importantes
 
 - A Meta pode **reclassificar um template aprovado como Utilidade para Marketing a qualquer momento.** Caso isso aconteça, pode haver **cobrança retroativa** com base na nova categoria
-
-Em caso de dúvidas, entre em contato com nosso time de Suporte técnico pelo chat da ferramenta!

@@ -3,7 +3,7 @@ id: "42427309810071"
 titulo: "Como acompanhar a jornada dos colaboradores em tempo real no Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427309810071-Como-acompanhar-a-jornada-dos-colaboradores-em-tempo-real-no-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T13:29:39Z"
+atualizado_em: "2026-11-11T16:12:39Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329db799b681683226f09", "sync_hash_f38730e8acba"]
 ---
 
@@ -49,5 +49,3 @@ Com o app Pontotel Gestão, é possível acompanhar em tempo real o status de en
 ---
 
 Com o acompanhamento em tempo real pelo app Pontotel Gestão, gestores e líderes ganham agilidade para monitorar entradas, atrasos e presença da equipe. Isso facilita a gestão do time, tomada de decisão e evita surpresas no fechamento da folha.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

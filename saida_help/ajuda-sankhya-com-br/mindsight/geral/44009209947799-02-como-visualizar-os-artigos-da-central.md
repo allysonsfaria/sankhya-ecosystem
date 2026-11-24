@@ -3,7 +3,7 @@ id: "44009209947799"
 titulo: "02. Como visualizar os artigos da Central de Ajuda?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009209947799-02-Como-visualizar-os-artigos-da-Central-de-Ajuda"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:06:45Z"
+atualizado_em: "2026-11-11T16:07:59Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946528583", "sync_hash_7bcfbd22905a"]
 ---
 
@@ -36,5 +36,3 @@ Se desejar, você também pode conversar com o nosso chatbot, que está programa
 ## VOCÊ TAMBÉM PODERÁ SE INTERESSAR PELOS ARTIGOS:
 
 - [Bem-vindo(a) a Central de Ajuda!](https://sankhya.zendesk.com/hc/pt-br/articles/44008867840535)
-- **[Como entrar em contato com o suporte da Mindsight?](https://sankhya.zendesk.com/hc/pt-br/articles/44009209579415)**
-- **[Fale conosco](https://sankhya.zendesk.com/hc/pt-br/articles/44008793841559)**

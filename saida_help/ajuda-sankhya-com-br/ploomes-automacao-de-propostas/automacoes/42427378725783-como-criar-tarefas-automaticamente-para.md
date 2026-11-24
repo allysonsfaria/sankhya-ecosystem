@@ -3,7 +3,7 @@ id: "42427378725783"
 titulo: "Como criar tarefas automaticamente para negócios parados?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427378725783-Como-criar-tarefas-automaticamente-para-neg%C3%B3cios-parados"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:16Z"
+atualizado_em: "2026-11-11T16:11:15Z"
 rotulos: ["sync_hc", "ploomes_5452251", "ploomes", "sync_hash_94333c4f2e50"]
 ---
 
@@ -19,9 +19,7 @@ Para verificar, acesse **Administração** e localize o botão **Automações**,
 
 ![Imagem 1: Para verificar, acesse Administração e localize o botão Automações , conforme apresentado a seguir.](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2221143886/4c6604fcd1a8cc5838cd14ee2d85/image.png?expires=1786536000&signature=23d74ca2e51d249e3d5ae9f3ca73f38526644591ecc9438932baf71c4bd77ac4&req=diIlF8h6nolXX%2FMW3nq%2BgRY5jduRRO1CfQ6K0w23YmQdQJ7TCKYqkIkNmAna%0AMPmf1yPMPwH%2FU3%2FwEPFPPxlhwyw%3D%0A)
 
-Caso o botão não esteja disponível, entre em contato com a equipe de suporte pelo chat, por meio da **Central de suporte**, para obter mais informações.
-
-![Imagem 2: Caso o botão não esteja disponível, entre em contato com a equipe de suporte pelo chat, por meio da Central de suporte…](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2217011345/6abab0b3c2cd30aff211b11346c9/image.png?expires=1786536000&signature=3869ace4156b5b45b9d63cdfd5502040bf6c47ecba7d1010b83a1f285660879a&req=diImEcl%2FnIJbXPMW3nq%2BgW4yH%2FS73dvsVJQb1tPG77r5zGaXxuNT96pVdSo0%0AoC79hbgx68iAQyNyWDlhBr2dj48%3D%0A)
+![Imagem 2: Para verificar, acesse Administração e localize o botão Automações , conforme apresentado a seguir.](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2217011345/6abab0b3c2cd30aff211b11346c9/image.png?expires=1786536000&signature=3869ace4156b5b45b9d63cdfd5502040bf6c47ecba7d1010b83a1f285660879a&req=diImEcl%2FnIJbXPMW3nq%2BgW4yH%2FS73dvsVJQb1tPG77r5zGaXxuNT96pVdSo0%0AoC79hbgx68iAQyNyWDlhBr2dj48%3D%0A)
 
 ## Configuração
 
@@ -87,5 +85,3 @@ Exemplo: para definir o prazo de execução em até **2 dias**, preencha com o v
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

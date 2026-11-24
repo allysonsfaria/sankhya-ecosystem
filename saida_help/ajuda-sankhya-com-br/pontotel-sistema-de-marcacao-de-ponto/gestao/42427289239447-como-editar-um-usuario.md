@@ -3,7 +3,7 @@ id: "42427289239447"
 titulo: "Como editar um usuário"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427289239447-Como-editar-um-usu%C3%A1rio"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:48Z"
+atualizado_em: "2026-11-11T16:13:05Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e2e510347ad59a6e66", "sync_hash_f68dac9c9f09"]
 ---
 
@@ -42,5 +42,3 @@ Editar as informações de um usuário é fundamental para manter os dados sempr
 ---
 
 Manter o cadastro dos usuários atualizado é uma prática importante para garantir segurança e agilidade no uso da plataforma.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

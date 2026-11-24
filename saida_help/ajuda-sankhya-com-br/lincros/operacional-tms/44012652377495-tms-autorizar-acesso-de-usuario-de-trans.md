@@ -3,7 +3,7 @@ id: "44012652377495"
 titulo: "[TMS] - Autorizar acesso de usuário de transportadora"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012652377495--TMS-Autorizar-acesso-de-usu%C3%A1rio-de-transportadora"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T19:34:33Z"
+atualizado_em: "2026-11-11T16:03:51Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433418", "sync_hash_af2f396dd98f"]
 ---
 
@@ -16,7 +16,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13433418", "sync_hash_af2f396dd98f"]
 **Considerações:** - Para autorizar ou rejeitar o acesso dos usuários de transportadora, o usuário da empresa precisa possuir um perfil que contenha a marcação 'Autorizar usuário de transportadora';
 
 - Os perfis padrões da Lincros que possuem essa permissão são: Administrador, Gerencial e Analista;
-- Caso desejar liberar a permissão para um perfil específico da empresa, entrar em contato com a equipe de Help Desk, através do e-mail atendimento@lincros.com[;](mailto:atendimento@lincros.com;)
 
 Para autorizar ou rejeitar o acesso do usuário da transportadora acesse o menu: Sistema > Acesso > Usuário > Autorização de acesso para transportadoras;
 

@@ -3,7 +3,7 @@ id: "42427361336599"
 titulo: "O que são os formulários externos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427361336599-O-que-s%C3%A3o-os-formul%C3%A1rios-externos"
 trilha: "PLOOMES: Automação de propostas  > Formulários externos"
-atualizado_em: "2026-08-11T16:15:01Z"
+atualizado_em: "2026-11-11T16:11:27Z"
 rotulos: ["sync_hc", "ploomes_5452427", "ploomes", "sync_hash_ef01ad578adb"]
 ---
 
@@ -140,7 +140,6 @@ Para contratar o módulo **Formulários externos**, entre em contato com:
 - a pessoa responsável pelo seu relacionamento com o Ploomes (**CS**).
 
   ou
-- nosso time de suporte (para ter direcionamentos).
 
 Veja também:
 
@@ -161,5 +160,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

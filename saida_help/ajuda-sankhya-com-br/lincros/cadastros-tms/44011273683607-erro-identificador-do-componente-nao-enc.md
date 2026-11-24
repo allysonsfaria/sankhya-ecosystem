@@ -3,7 +3,7 @@ id: "44011273683607"
 titulo: "Erro \"Identificador do componente não encontrado em Componentes [null]\" ao Importar Tabela no Sistema"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011273683607-Erro-Identificador-do-componente-n%C3%A3o-encontrado-em-Componentes-null-ao-Importar-Tabela-no-Sistema"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:00:41Z"
+atualizado_em: "2026-11-11T16:04:29Z"
 rotulos: ["sync_hc", "lincros", "lincros_13438797", "sync_hash_d0aa5915113b"]
 ---
 
@@ -33,4 +33,3 @@ O cliente informou que ao importar um arquivo Excel para atualizar a tabela de f
 3. **Reimportar a Planilha**
 
    - Após a inclusão das pessoas e salvar a tabela de frete, volte para a tela de tabelas de fretes através do caminho: Cadastros gerais > Transportadoras > Negociações > Tabelas de frete e clique em "importar" e selecione o arquivo em sua máquina e o importe, com isso, volte para a tela de log de excel pela tela: Operacional > Importação > Excel > Log e acompanhe a importação.
-   - Caso o erro persista, verifique se o Excel de fato está salvo com as últimas alterações e caso ainda assim continuar, entre em contato com o time de suporte.

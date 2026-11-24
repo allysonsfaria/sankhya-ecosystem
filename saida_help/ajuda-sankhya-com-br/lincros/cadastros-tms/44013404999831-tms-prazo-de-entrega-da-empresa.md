@@ -3,7 +3,7 @@ id: "44013404999831"
 titulo: "[TMS] - Prazo de entrega da Empresa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013404999831--TMS-Prazo-de-entrega-da-Empresa"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:57:00Z"
+atualizado_em: "2026-11-11T16:03:33Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432541", "sync_hash_1f6e5cc5c1bf"]
 ---
 
@@ -46,7 +46,5 @@ Nesta aba estão registrados os históricos de alterações realizados pelos usu
 **Calculo da previsão de entrega para o cliente:**Caso o parâmetro de empresa "calcularPrazoPrevisaoCliente" estiver ativo, ao lançar uma pré-nota, uma nota ou uma ocorrência que contemple os dados do cadastro, será calculada a data de previsão de entrega do cliente com base nos dados informados no cadastro, considerando os dias de entrega, se serão computados somente os dias úteis e o prazo de entrega para a nota.
 
 Durante o cálculo, serão considerados também os feriados (do ano corrente ou do ano da data base).
-
-Para ser ativado este parâmetro, favor solicitar ao time de suporte da Lincros por um dos canais de atendimento!
 
 "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos"

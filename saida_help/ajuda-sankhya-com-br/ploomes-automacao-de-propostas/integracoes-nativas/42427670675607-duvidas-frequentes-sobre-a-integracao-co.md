@@ -3,7 +3,7 @@ id: "42427670675607"
 titulo: "Dúvidas frequentes sobre a integração com RD Station"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427670675607-D%C3%BAvidas-frequentes-sobre-a-integra%C3%A7%C3%A3o-com-RD-Station"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:06:45Z"
+atualizado_em: "2026-11-11T16:09:26Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452443", "sync_hash_97521dbfb5d8"]
 ---
 
@@ -29,4 +29,4 @@ Explicação:** como pode ser visto na documentação oficial do RD Station, som
 
 <https://ajuda.rdstation.com.br/hc/pt-br/articles/201867844-Integra%C3%A7%C3%A3o-customiz%C3%A1vel-com-sistema-pr%C3%B3prio-Webhook->
 
-A RD Station é uma empresa em constante evolução e possivelmente num futuro próximo novas possibilidades sejam disponibilizadas. Um e-mail para o time de suporte do RD pode ajudar nesta missão :)
+A RD Station é uma empresa em constante evolução e possivelmente num futuro próximo novas possibilidades sejam disponibilizadas.

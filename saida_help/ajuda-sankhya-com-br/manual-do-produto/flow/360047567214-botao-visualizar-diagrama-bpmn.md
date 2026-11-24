@@ -3,21 +3,21 @@ id: "360047567214"
 titulo: "Botão Visualizar Diagrama  BPMN"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN"
 trilha: "Manual do Produto > Plataforma e Integrações > Flow"
-atualizado_em: "2026-07-29T15:08:28Z"
+atualizado_em: "2026-10-27T20:08:32Z"
 rotulos: ["Configuração", "sankhyaflow", "flow", "botão bpmn", "modelador", "visualizar diagrama bpmn", "Diagrama BPMN 2.0 para processos", "Ferramentas e elementos do processo", "Funcionalidades de eventos e gateways", "BPMN", "Processos de Negócios", "Modelagem de Processos"]
 ---
 
 # Botão Visualizar Diagrama  BPMN
 
 ```
-![Imagem 1](https://ajuda.sankhya.com.br/hc/article_attachments/42313278480151) Módulo: Flow > Processos de Negócios
+ Módulo: Flow > Processos de Negócios
 ```
 
 ---
 
 Os processos inseridos na tela [Processos de Negócios](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045107733-Processos-de-Neg%C3%B3cio), serão representados pelo diagrama em BPMN 2.0, em que, as regras para execução dos processos deverão ser definidas por elementos que compõem o diagrama de processos considerando o fluxo de trabalho.
 
-Este diagrama será exibido por meio do botão configurações necessárias do evento ![Imagem 2: Este diagrama será exibido por meio do botão configurações necessárias do evento "Visualizar Diagrama BPMN" localizado…](https://ajuda.sankhya.com.br/hc/article_attachments/5267755170455) **"Visualizar Diagrama BPMN"** localizado na parte superior da referida tela, teremos uma visão de modelagem de processos. Posto isto, ao considerar o Diagrama BPMN, será necessário que você conheça algumas particularidades e funcionalidades pertinentes à tela:
+Este diagrama será exibido por meio do botão configurações necessárias do evento ![Imagem 1: Este diagrama será exibido por meio do botão configurações necessárias do evento "Visualizar Diagrama BPMN" localizado…](https://ajuda.sankhya.com.br/hc/article_attachments/5267755170455) **"Visualizar Diagrama BPMN"** localizado na parte superior da referida tela, teremos uma visão de modelagem de processos. Posto isto, ao considerar o Diagrama BPMN, será necessário que você conheça algumas particularidades e funcionalidades pertinentes à tela:
 
 | [Paleta de Ferramentas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#abadocumentao) |  | [Especificações dos elementos do processo](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#especificaesdoselementosdoprocesso) |
 | --- | --- | --- |
@@ -28,31 +28,31 @@ Este diagrama será exibido por meio do botão configurações necessárias do e
 
 Na lateral esquerda dessa tela, teremos uma paleta de ferramentas que dispõe dos elementos que deverão ser utilizados para compor o diagrama de processos, a considerar:
 
-**![Imagem 3: Ativar ferramenta de mão: Ao utilizar essa ferramenta, você poderá realizar o deslocamento de elementos no fluxograma.](https://ajuda.sankhya.com.br/hc/article_attachments/5267683839895)Ativar ferramenta de mão:** Ao utilizar essa ferramenta, você poderá realizar o deslocamento de elementos no fluxograma.
+**![Imagem 2: Ativar ferramenta de mão: Ao utilizar essa ferramenta, você poderá realizar o deslocamento de elementos no fluxograma.](https://ajuda.sankhya.com.br/hc/article_attachments/5267683839895)Ativar ferramenta de mão:** Ao utilizar essa ferramenta, você poderá realizar o deslocamento de elementos no fluxograma.
 
-**![Imagem 4: Ativar ferramenta de seleção: Por meio dessa ferramenta, é possível selecionar os elementos que compõem o processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267769319831) Ativar ferramenta de seleção:** Por meio dessa ferramenta, é possível selecionar os elementos que compõem o processo.
+![Imagem 3: Ativar ferramenta de seleção: Por meio dessa ferramenta, é possível selecionar os elementos que compõem o processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267769319831) **Ativar ferramenta de seleção:** Por meio dessa ferramenta, é possível selecionar os elementos que compõem o processo.
 
-**![Imagem 5: Ativar ferramenta de criação/remoção de espaço: Ao clicar nessa, pode-se usar o espaçamento contido no diagrama.](https://ajuda.sankhya.com.br/hc/article_attachments/5267789259031) Ativar ferramenta de criação/remoção de espaço:** Ao clicar nessa, pode-se usar o espaçamento contido no diagrama.
+**![Imagem 4: Ativar ferramenta de criação/remoção de espaço: Ao clicar nessa, pode-se usar o espaçamento contido no diagrama.](https://ajuda.sankhya.com.br/hc/article_attachments/5267789259031) Ativar ferramenta de criação/remoção de espaço:** Ao clicar nessa, pode-se usar o espaçamento contido no diagrama.
 
-**![Imagem 6: Ativar ferramenta de conexão global: Por meio dessa, é possível conectar os elementos do processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267770813207)Ativar ferramenta de conexão global:** Por meio dessa, é possível conectar os elementos do processo.
+**![Imagem 5: Ativar ferramenta de conexão global: Por meio dessa, é possível conectar os elementos do processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267770813207)Ativar ferramenta de conexão global:** Por meio dessa, é possível conectar os elementos do processo.
 
-**![Imagem 7: Criar Evento de Início: Utilizando esse, insira um elemento para representar a inicialização do processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267759200023)Criar Evento de Início:** Utilizando esse, insira um elemento para representar a inicialização do processo.
+**![Imagem 6: Criar Evento de Início: Utilizando esse, insira um elemento para representar a inicialização do processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267759200023)Criar Evento de Início:** Utilizando esse, insira um elemento para representar a inicialização do processo.
 
-**![Imagem 8: Criar Evento Intermediário: Por Evento Intermediário, teremos que a representação de elementos utilizados no decorrer…](https://ajuda.sankhya.com.br/hc/article_attachments/5267790425367)Criar Evento Intermediário:** Por Evento Intermediário, teremos que a representação de elementos utilizados no decorrer das atividades.
+**![Imagem 7: Criar Evento Intermediário: Por Evento Intermediário, teremos que a representação de elementos utilizados no decorrer…](https://ajuda.sankhya.com.br/hc/article_attachments/5267790425367)Criar Evento Intermediário:** Por Evento Intermediário, teremos que a representação de elementos utilizados no decorrer das atividades.
 
-**![Imagem 9: Criar Evento de Fim: Ao acionar esse, insira um elemento para representar a finalização do processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267759833879)Criar Evento de Fim:** Ao acionar esse, insira um elemento para representar a finalização do processo.
+**![Imagem 8: Criar Evento de Fim: Ao acionar esse, insira um elemento para representar a finalização do processo.](https://ajuda.sankhya.com.br/hc/article_attachments/5267759833879)Criar Evento de Fim:** Ao acionar esse, insira um elemento para representar a finalização do processo.
 
   **Criar Evento de Fim (Término):** Quando este evento for utilizado, o sistema irá cancelar as eventuais tarefas do fluxo que estejam em andamento e encerrar o processo.
 
-**![Imagem 10: Criar Gateway: Através desse, tem-se uma ponte de ligação entre os elementos.](https://ajuda.sankhya.com.br/hc/article_attachments/5267782557079)Criar Gateway:** Através desse, tem-se uma ponte de ligação entre os elementos.
+**![Imagem 9: Criar Gateway: Através desse, tem-se uma ponte de ligação entre os elementos.](https://ajuda.sankhya.com.br/hc/article_attachments/5267782557079)Criar Gateway:** Através desse, tem-se uma ponte de ligação entre os elementos.
 
-**![Imagem 11: Criar Tarefa de Usuário: Por meio dessa, pode-se representar uma atividade/tarefa a ser executada por um determinado…](https://ajuda.sankhya.com.br/hc/article_attachments/5267761924503)Criar Tarefa de Usuário:** Por meio dessa, pode-se representar uma atividade/tarefa a ser executada por um determinado usuário.
+**![Imagem 10: Criar Tarefa de Usuário: Por meio dessa, pode-se representar uma atividade/tarefa a ser executada por um determinado…](https://ajuda.sankhya.com.br/hc/article_attachments/5267761924503)Criar Tarefa de Usuário:** Por meio dessa, pode-se representar uma atividade/tarefa a ser executada por um determinado usuário.
 
 **Observação:** para inserir um novo elemento, selecione-o na Paleta de Ferramentas, arraste e posteriormente solte-o.
 
 Nesse cenário, tem-se que necessariamente ao selecionar um elemento da folha de desenho, o sistema disponibilizará o **"Assistente de elemento"** conforme representado abaixo:
 
-![Imagem 12: Nesse cenário, tem-se que necessariamente ao selecionar um elemento da folha de desenho, o sistema disponibilizará o…](https://ajuda.sankhya.com.br/hc/article_attachments/5267811332759)
+![Imagem 11: Nesse cenário, tem-se que necessariamente ao selecionar um elemento da folha de desenho, o sistema disponibilizará o…](https://ajuda.sankhya.com.br/hc/article_attachments/5267811332759)
 
 Mediante isso, por meio desse recurso poderemos realizar os seguintes procedimentos:
 
@@ -77,7 +77,7 @@ Mediante isso, por meio desse recurso poderemos realizar os seguintes procedimen
 - Zoom padrão;
 - Ajuda.
 
-**Importante:** ao acionar o botão ![Imagem 13: Importante: ao acionar o botão "Ajuda" será disponibilizado o pop-up "Ajuda com o modeler" . Desse modo, o modeler…](https://ajuda.sankhya.com.br/hc/article_attachments/5267765471511) **"Ajuda"** será disponibilizado o pop-up **"Ajuda com o modeler"**. Desse modo, o modeler trata-se de um ambiente que permite que você conheça diversos elementos e utilizar recursos para compor a representação dos processos de negócios.
+**Importante:** ao acionar o botão ![Imagem 12: Importante: ao acionar o botão "Ajuda" será disponibilizado o pop-up "Ajuda com o modeler" . Desse modo, o modeler…](https://ajuda.sankhya.com.br/hc/article_attachments/5267765471511) **"Ajuda"** será disponibilizado o pop-up **"Ajuda com o modeler"**. Desse modo, o modeler trata-se de um ambiente que permite que você conheça diversos elementos e utilizar recursos para compor a representação dos processos de negócios.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#top)
 
@@ -87,7 +87,7 @@ Considerando o processo de negócio, será necessário detalhar as funcionalidad
 
 **Observação:** é relevante mencionar que as configurações relacionadas aos elementos ocorrem no [Painel de Propriedades](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#paineldepropriedades).
 
-![Imagem 14: Observação: é relevante mencionar que as configurações relacionadas aos elementos ocorrem no Painel de Propriedades .](https://ajuda.sankhya.com.br/hc/article_attachments/4411688966807)
+![Imagem 13: Observação: é relevante mencionar que as configurações relacionadas aos elementos ocorrem no Painel de Propriedades .](https://ajuda.sankhya.com.br/hc/article_attachments/4411688966807)
 
 [Piscina](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#piscina)                                                           [Raia](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#raia)
 
@@ -127,7 +127,7 @@ Por meio do campo **"Expressão de execução"** (Painel de Propriedades, aba G
 
 **Nota:** esta notação determina qual a frequência de inicialização do processo permitindo agendar tarefas a serem realizadas periodicamente considerando horários, datas ou intervalos fixos. Por meio dessa, poderemos definir um intervalo com repetições periódicas, assim como, apenas um agendamento para uma determinada data.
 
-Ao clicar no botão ![Imagem 15: Ao clicar no botão "Construtor de expressão" localizado ao lado direito do campo Expressão de execução , pode-se…](https://ajuda.sankhya.com.br/hc/article_attachments/5267846061719) **"Construtor de expressão"**  localizado ao lado direito do campo Expressão de execução, pode-se selecionar um dos facilitadores abaixo e proceder com as devidas marcações:
+Ao clicar no botão ![Imagem 14: Ao clicar no botão "Construtor de expressão" localizado ao lado direito do campo Expressão de execução , pode-se…](https://ajuda.sankhya.com.br/hc/article_attachments/5267846061719) **"Construtor de expressão"** localizado ao lado direito do campo Expressão de execução, pode-se selecionar um dos facilitadores abaixo e proceder com as devidas marcações:
 
 - Minutos;
 - Horas;
@@ -137,9 +137,9 @@ Ao clicar no botão ![Imagem 15: Ao clicar no botão "Construtor de expressão" 
 
 Além disso, também teremos a opção de inserir a expressão mencionada digitando-a no campo Expressão de execução.
 
-![Imagem 16: Além disso, também teremos a opção de inserir a expressão mencionada digitando-a no campo Expressão de execução .](https://ajuda.sankhya.com.br/hc/article_attachments/4411688833303)
+![Imagem 15: Além disso, também teremos a opção de inserir a expressão mencionada digitando-a no campo Expressão de execução .](https://ajuda.sankhya.com.br/hc/article_attachments/4411688833303)
 
-Após esse procedimento, clique no botão ![Imagem 17: Após esse procedimento, clique no botão "Validar Expressão" para que o sistema realize as autenticações necessárias.](https://ajuda.sankhya.com.br/hc/article_attachments/4411688853399) **"Validar Expressão"** para que o sistema realize as autenticações necessárias.
+Após esse procedimento, clique no botão ![Imagem 16: Após esse procedimento, clique no botão "Validar Expressão" para que o sistema realize as autenticações necessárias.](https://ajuda.sankhya.com.br/hc/article_attachments/4411688853399) **"Validar Expressão"** para que o sistema realize as autenticações necessárias.
 
 - **Evento Intermediário**
 
@@ -213,7 +213,7 @@ a.Para a primeira condição que retorna verdadeiro (true) o fluxo terá sequên
 
 b.Se todas as condições dos fluxos retornarem falso (false) então o fluxo padrão terá sequência. Desse modo, é necessário que sempre um dos fluxos de saídas do gateway seja o fluxo padrão.
 
-**Observação:** a ordem de teste do fluxo fundamenta-se na ordem do fluxo (transição) correspondendo as configurações realizadas na aba "Transições de Saída" (Painel de Propriedades). Posto isso, o fluxo da primeira linha é executado antes do fluxo da segunda, que é executado antes da terceira e assim sucessivamente.
+**Observação:** a ordem de teste do fluxo fundamenta-se na ordem do fluxo (transição) correspondendo as configurações realizadas na aba **"Transições de Saída"** (Painel de Propriedades). Posto isso, o fluxo da primeira linha é executado antes do fluxo da segunda, que é executado antes da terceira e assim sucessivamente.
 
 - **Gateway Inclusivo**
 
@@ -237,35 +237,39 @@ Pode-se mencionar que o fluxo detém como funcionalidade principal interligar el
 
 Inicialmente considere que o fluxo de sequência representa a ligação entre os vários elementos que compõem o processo.
 
-Diante desse contexto, tem-se que o fluxo a ser utilizado no processo pode ser alterado ao acionar o botão ![Imagem 18: Diante desse contexto, tem-se que o fluxo a ser utilizado no processo pode ser alterado ao acionar o botão "Alterar…](https://ajuda.sankhya.com.br/hc/article_attachments/5267847344791) **"Alterar tipo"** dispondo assim das opções **"Fluxo Padrão"** e/ou **"Fluxo Condicional"**.
+Diante desse contexto, tem-se que o fluxo a ser utilizado no processo pode ser alterado ao acionar o botão ![Imagem 17: Diante desse contexto, tem-se que o fluxo a ser utilizado no processo pode ser alterado ao acionar o botão "Alterar…](https://ajuda.sankhya.com.br/hc/article_attachments/5267847344791) **"Alterar tipo"** dispondo assim das opções **"Fluxo Padrão"** e/ou **"Fluxo Condicional"**.
 
 **Observação:** pode-se definir uma condição para o fluxo quando este estiver relacionado ao fluxo de saída de um gateway exclusivo ou inclusivo, desde que sejam consideradas, neste caso, as linguagens **"Groovy"** e **"JavaScript"**.
 
 (4)** Botão** **Abrir configurador de condições**
 
-Ao acionar o botão **"Abrir configurador de condições"** será apresentado o pop-up **"Condições de Gateway"** onde você poderá definir as condições de construção de um Gateway.
+Ao acionar o botão **"Abrir configurador de condições"**, será apresentado o pop-up **"Condições de Gateway"**, onde você poderá definir a condição de cada transição do gateway.
 
-Assim, inicialmente defina se o **"Modo de construção"**, será **"Avançado"** ou **"Assistente"**.
+Assim, inicialmente defina se o **"Modo de construção"** será **"Avançado"** ou **"Assistente"**.
 
-**Observação:** Caso já exista um script criado, por padrão o pop-up será aberto com a opção Avançado selecionada. Do contrário, não existindo script, o pop-up será aberto com a opção Assistente.
+**Observação:** se a condição foi escrita no modo Avançado, o pop-up será aberto com essa opção selecionada. Se a condição foi montada no modo Assistente, ou se ainda não existe condição, o pop-up será aberto com a opção Assistente. Ao trocar o modo de construção, a condição definida no modo anterior será apagada.
 
-No modo Avançado, você deve definir um script como condição.
+No modo Avançado, você deve definir um script como condição. O script deve terminar com **return**, retornando verdadeiro (true) para que o fluxo seja seguido ou falso (false) para que não seja. Sem o **return**, a condição nunca será atendida. Para ler o valor de um campo do formulário, utilize **getCampo('NOME\_DO\_CAMPO')**.
 
-Já no modo Assistente, por meio do construtor de condição, você pode definir a condição do gateway sem a necessidade de desenvolver um script de forma manual. Deste modo, do lado esquerdo da tela tem-se as opções **"Formulários"** e **"Variáveis"** com os campos dos formulários que fazem parte do processo que podem ser utilizados na construção da condição de uma transição dos gateways.
+Já no modo Assistente, por meio do construtor de condição, você pode definir a condição do gateway sem a necessidade de desenvolver um script de forma manual. Deste modo, do lado esquerdo da tela tem-se as opções **"Formulários"** e **"Variáveis"** com os campos dos formulários que fazem parte do processo que podem ser utilizados na construção da condição de uma transição dos gateways. Para incluir um campo na condição, dê um duplo clique sobre ele e, em seguida, escolha o operador e informe o valor.
 
-Sendo que, se no painel de [Propriedades do Processo](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#paineldepropriedades), aba [Formulários/Telas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#nesta), sub-aba [Formatado](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#sub-abaformatado), o campo **"Escopo"** for configurado com a opção **"Atividade"**, você deverá informar nas **"Definições do formulário"**, no campo **"Atividade"**, qual atividade do registro deverá ser analisado.
+**Importante:** no modo Assistente, os campos do formulário **Embarcado** são comparados como texto. Por isso, condições que comparam valores numéricos com os operadores maior, maior ou igual, menor e menor ou igual podem não funcionar como esperado. Por exemplo, na condição **"VALOR menor ou igual a 100"**, o valor 45 não atende à condição, pois, como texto, "45" vem depois de "100". Para comparar valores numéricos do formulário **Embarcado**, utilize o modo Avançado. Condições de igualdade em campos do tipo lista, funcionam normalmente no Assistente.
 
-Caso a **"Política de reentrância"** do formulário esteja definida com a opção **"Criar sempre um novo registro"**, você deverá selecionar no campo **"Execução da Atividade"** qual registro será analisado, de acordo com as opções abaixo:
+Se, no painel de [Propriedades do Processo](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#paineldepropriedades), aba [Formulários/Telas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#nesta), sub-aba [Formatado](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#sub-abaformatado), o campo **"Escopo"** estiver configurado com a opção **"Atividade"**, você deverá informar nas **"Definições do formulário"**, no campo **"Atividade"**, de qual atividade o registro deverá ser analisado.
 
-- **Todas as execuções:** por meio desta opção será verificado se o valor do campo do formulário em todas as execuções correspondem ao valor da condição;
-- **Pelo menos uma:** através desta opção o sistema analisará se o valor do campo do formulário em pelo menos uma execução corresponde ao valor da condição;
-- **Última execução:** esta opção é padrão; quando ela for selecionada o sistema investigará se o valor do campo do formulário na última execução corresponde ao valor da condição.
+Caso a **"Política de reentrância"** do formulário esteja definida com a opção **"Criar sempre um novo registro"**, você deverá selecionar no campo **"Execução da atividade"** qual execução será analisada, de acordo com as opções abaixo:
 
-Se a **"Quantidade de registros"** do formulário estiver definida com a opção **"Vários"**, você terá que indicar no campo **"Registros"**, qual execução da atividade o registro deverá ser analisado, de acordo com opções a seguir:
+- **Todas as execuções:** por meio desta opção será verificado se o valor do campo do formulário corresponde ao valor da condição em todas as execuções;
+- **Pelo menos uma execução:** através desta opção o sistema analisará se o valor do campo do formulário corresponde ao valor da condição em pelo menos uma execução;
+- **Última execução:** esta opção é padrão; quando ela for selecionada, o sistema verificará se o valor do campo do formulário na última execução corresponde ao valor da condição.
 
-- **Todos os registros:** esta opção é padrão; e por meio dela será verificado se o valor do campo em todos os registros do formulário corresponde ao valor da condição;
-- **Pelo menos um:** através desta opção o sistema analisará se o valor do campo em pelo menos um registro do formulário corresponde ao valor da condição;
-- **Último registro:** quando esta opção for selecionada o sistema irá averiguar se o valor do campo no último registro do formulário corresponde ao valor da condição.
+Se a **"Quantidade de registros"** do formulário estiver definida com a opção **"Vários"**, você deverá selecionar no campo **"Registros"** quais registros do formulário serão analisados, de acordo com as opções abaixo:
+
+- **Todos os registros:** esta opção é padrão; por meio dela será verificado se o valor do campo corresponde ao valor da condição em todos os registros do formulário;
+- **Pelo menos um registro:** através desta opção o sistema analisará se o valor do campo corresponde ao valor da condição em pelo menos um registro do formulário;
+- **Último registro:** quando esta opção for selecionada, o sistema verificará se o valor do campo no último registro do formulário corresponde ao valor da condição.
+
+**Observação:** ao alterar as condições de um processo que já possui solicitações, o sistema solicitará a criação de uma nova versão e manterá a versão atual publicada. A alteração passará a valer somente após a publicação da nova versão e apenas para as solicitações abertas a partir dela. As solicitações em andamento continuam seguindo a versão em que foram abertas.
 
 **Instâncias**
 
@@ -297,7 +301,7 @@ Para acessar o Painel de Propriedades e realizar suas devidas configurações, 
 
 ## Aba Geral
 
-![Imagem 19: Aba Geral](https://ajuda.sankhya.com.br/hc/article_attachments/4411689176471)
+![Imagem 18: Aba Geral](https://ajuda.sankhya.com.br/hc/article_attachments/4411689176471)
 
 Ao considerar essa aba, deve-se registrar no campo **"Nome"** a nomenclatura que corresponde ao processo, para que, posteriormente, seja possível identificá-lo pelos usuários.
 
@@ -311,7 +315,7 @@ Nessa aba é possível vincular um formulário e/ou telas a um determinado proce
 
 Durante a modelagem do processo, é possível pré-visualizar todos os formulários (embarcado/formatado/nativo) configurados no processo, possibilitando que o modelador visualize como as informações serão entregues ao executante da tarefa. Para isso, você deve selecionar o processo e, na aba Formulários, clicar no ícone **"Pré-visualizar"** :
 
-![Imagem 20: Durante a modelagem do processo, é possível pré-visualizar todos os formulários (embarcado/formatado/nativo)…](https://ajuda.sankhya.com.br/hc/article_attachments/4411683426327)
+![Imagem 19: Durante a modelagem do processo, é possível pré-visualizar todos os formulários (embarcado/formatado/nativo)…](https://ajuda.sankhya.com.br/hc/article_attachments/4411683426327)
 
 Destacamos ainda que, não será possível realizar qualquer tipo de inserção nos formulários na pré-visualização, dessa forma, quando você tentar inserir registros, o sistema exibirá a seguinte mensagem:
 
@@ -327,9 +331,9 @@ Assim, para saber mais sobre as sub-abas da aba Formulários, clique nos links a
 
 ## Sub-aba Embarcado
 
-Esta sub-aba serão criados os formulários no formato Embarcado. Ao acionar o botão ![Imagem 21: Esta sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , o sistema permitirá…](https://ajuda.sankhya.com.br/hc/article_attachments/5267831347479) **"Adicionar"**, o sistema permitirá adicionar/editar os campos pertinentes ao formulário.
+Esta sub-aba serão criados os formulários no formato Embarcado. Ao acionar o botão ![Imagem 20: Esta sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , o sistema permitirá…](https://ajuda.sankhya.com.br/hc/article_attachments/5267831347479) **"Adicionar"**, o sistema permitirá adicionar/editar os campos pertinentes ao formulário.
 
-![Imagem 22: Esta sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , o sistema permitirá…](https://ajuda.sankhya.com.br/hc/article_attachments/4411683403287)
+![Imagem 21: Esta sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , o sistema permitirá…](https://ajuda.sankhya.com.br/hc/article_attachments/4411683403287)
 
 Por meio do campo **"Nome"** tem-se a nomenclatura considerada pela aplicação para identificação do campo.
 
@@ -351,7 +355,7 @@ Através do campo **"Tipo"**, realiza-se a especificação do tipo de campo que 
 - Texto longo;
 - Texto HTML.
 
-![Imagem 23: Informações adicionais:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089681175) Informações adicionais:
+![Imagem 22: Informações adicionais:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089681175) Informações adicionais:
 
 - A opção Ligado/Desligado não permite configurar os campos como obrigatórios.
 - Ao selecionar a opção Lista de opções, será apresentado o campo **"Opções"**. Em campos do tipo lista, pode-se especificar a chave correspondente a uma opção, utilizando o critério **"CHAVE=OPCAO"**. Caso esta chave não seja especificada, o sistema irá gerá-la automaticamente. Vejamos um exemplo:
@@ -373,7 +377,7 @@ Ao acionar a marcação **"Inicialização"** determine que o campo será aprese
 
 **Nota:** os campos de Inicialização serão apresentados na coloração **Preta**, os outros campos serão apresentados na coloração **Azul**.
 
-Ao acionar o botão ![Imagem 24: Ao acionar o botão "Propriedades do campo" , é possível configurar as propriedades do campo selecionado. Vejamos sobre…](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Propriedades do campo"**, é possível configurar as propriedades do campo selecionado. Vejamos sobre essas configurações:
+Ao acionar o botão ![Imagem 23: Ao acionar o botão "Propriedades do campo" , é possível configurar as propriedades do campo selecionado. Vejamos sobre…](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Propriedades do campo"**, é possível configurar as propriedades do campo selecionado. Vejamos sobre essas configurações:
 
 - Por meio do campo **"Valor Padrão"** tem-se o valor padrão que o campo irá receber quando o processo for iniciado.
 - Ao habilitar a marcação **"Obrigatório"** somente os campos de inicialização de processos serão considerados obrigatórios.
@@ -397,17 +401,17 @@ Para a definição de Configurações Avançadas de Campo do Embarcado, depois 
 
 Nesta última, você poderá configurar as condições para apresentação de campos na Lista de Tarefas, sendo que pode-se configurar esta aba nos formulários Embarcado, Formatado e Nativo. Destacamos ainda que, o campo que estiver com essa condição deverá estar marcado como visível:
 
-[GIF animado: Imagem 25: Nesta última, você poderá configurar as condições para apresentação de campos na Lista de Tarefas , sendo que pode-se…](https://ajuda.sankhya.com.br/hc/article_attachments/1500000146102)
+[GIF animado: Imagem 24: Nesta última, você poderá configurar as condições para apresentação de campos na Lista de Tarefas , sendo que pode-se…](https://ajuda.sankhya.com.br/hc/article_attachments/1500000146102)
 
-Como exibido acima, por meio do botão ![Imagem 26: Como exibido acima, por meio do botão você, como modelador, poderá consultar quais métodos de consulta (funções)…](https://ajuda.sankhya.com.br/hc/article_attachments/360099018334) você, como modelador, poderá consultar quais métodos de consulta (funções) poderão ser utilizados para criar scripts para condicionar a apresentação de campos em um formulário.
+Como exibido acima, por meio do botão ![Imagem 25: Como exibido acima, por meio do botão você, como modelador, poderá consultar quais métodos de consulta (funções)…](https://ajuda.sankhya.com.br/hc/article_attachments/360099018334) você, como modelador, poderá consultar quais métodos de consulta (funções) poderão ser utilizados para criar scripts para condicionar a apresentação de campos em um formulário.
 
-Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o ![Imagem 27: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o será exibido neste:](https://ajuda.sankhya.com.br/hc/article_attachments/360099018354) será exibido neste:
+Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o ![Imagem 26: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o será exibido neste:](https://ajuda.sankhya.com.br/hc/article_attachments/360099018354) será exibido neste:
 
-![Imagem 28: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o será exibido neste:](https://ajuda.sankhya.com.br/hc/article_attachments/1500000142281)
+![Imagem 27: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o será exibido neste:](https://ajuda.sankhya.com.br/hc/article_attachments/1500000142281)
 
 Desta forma, conforme as Condições de Apresentação configuradas pelo moderador do processo no campo de exemplo **"Inscrição Estadual"**, este será apresentado na Lista de Tarefas somente se a opção **"Pessoa Jurídica"** for selecionada. Assim, teremos:
 
-[GIF animado: Imagem 29: Desta forma, conforme as Condições de Apresentação configuradas pelo moderador do processo no campo de exemplo…](https://ajuda.sankhya.com.br/hc/article_attachments/360101236993)
+[GIF animado: Imagem 28: Desta forma, conforme as Condições de Apresentação configuradas pelo moderador do processo no campo de exemplo…](https://ajuda.sankhya.com.br/hc/article_attachments/360101236993)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#nesta)
 
@@ -415,9 +419,9 @@ Desta forma, conforme as Condições de Apresentação configuradas pelo moderad
 
 Tem-se nesta aba, a criação dos formulários no formato Formatado, sendo possível reutiliza-los. Para tanto, é necessário previamente criá-lo na tela de [Relatórios Formatados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597694-Relat%C3%B3rios-Formatados).
 
-Ao acionar o botão ![Imagem 30: Ao acionar o botão "Configurações avançadas" , será aberto um pop-up:](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Configurações avançadas"**, será aberto um pop-up:
+Ao acionar o botão ![Imagem 29: Ao acionar o botão "Configurações avançadas" , será aberto um pop-up:](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Configurações avançadas"**, será aberto um pop-up:
 
-![Imagem 31: Ao acionar o botão "Configurações avançadas" , será aberto um pop-up:](https://ajuda.sankhya.com.br/hc/article_attachments/4411681295767)
+![Imagem 30: Ao acionar o botão "Configurações avançadas" , será aberto um pop-up:](https://ajuda.sankhya.com.br/hc/article_attachments/4411681295767)
 
 Quando a marcação **"Salvar sem criar nova versão"** estiver habilitada, fará com que todas as alterações realizadas no formulário sejam salvas, sem que o processo seja versionado, ou seja, caso uma instância da tarefa esteja aberta, todas as alterações refletirão no mesmo momento.
 
@@ -434,7 +438,7 @@ O campo **"Valor Padrão"** terá o valor padrão que o campo receberá quando o
 - Texto curto;
 - Lista de opções.
 
-![Imagem 32: Informações adicionais:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089681175) **Informações adicionais:**
+![Imagem 31: Informações adicionais:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089681175) **Informações adicionais:**
 
 1. Para o tipo de campo **"Lista de opções"**, o Valor Padrão será o conteúdo da coluna **"Valor"** ou **"Chave"** do campo **"Opções"** da Lista de opções.
 2. A opção Ligado/Desligado não permite configurar os campos como obrigatórios.
@@ -459,7 +463,7 @@ As Configurações Avançadas de Campos configurados serão executados na tela [
 
 **Observação:** no contexto Eventos de Campos do tipo Alteração também encontram-se disponíveis as variáveis **"oldValue"** (valor do campo antes da alteração) e **"newValue"** (Valor do campo após a alteração), tem-se que quando a alteração acrescentando a variável newValue na aba de Evento de Alteração, o campo referente à alteração será visível na tela de Lista de Tarefas.
 
-![Imagem 33: Mesmo que você marque campos como visíveis em uma ligação de entidades, eles só vão aparecer no formulário se estiverem…](https://ajuda.sankhya.com.br/hc/article_attachments/32154206470551) Mesmo que você marque campos como visíveis em uma ligação de entidades, eles só vão aparecer no formulário se estiverem configurados corretamente na aba Campos do [Formulário Formatado](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595834) ou do [Dicionário de Dados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294).
+![Imagem 32: Mesmo que você marque campos como visíveis em uma ligação de entidades, eles só vão aparecer no formulário se estiverem…](https://ajuda.sankhya.com.br/hc/article_attachments/32154206470551) Mesmo que você marque campos como visíveis em uma ligação de entidades, eles só vão aparecer no formulário se estiverem configurados corretamente na aba Campos do [Formulário Formatado](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595834) ou do [Dicionário de Dados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294).
 
 Exemplo prático:
 
@@ -477,17 +481,17 @@ Por meio dessa aba, efetua-se a criação dos formulários diretamente da tabela
 
 Tem-se ainda que neste, serão armazenados os formulários de entidades nativas do sistema.
 
-A configuração da entidade escolhida poderá ser feita por meio do botão ![Imagem 34: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/15498586450967), em que pode-se alterar algumas propriedades dos formulários selecionados.
+A configuração da entidade escolhida poderá ser feita por meio do botão ![Imagem 33: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/15498586450967), em que pode-se alterar algumas propriedades dos formulários selecionados.
 
-[GIF animado: Imagem 35: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681344023)
+[GIF animado: Imagem 34: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681344023)
 
 Quando a marcação **"Salvar sem criar nova versão"** estiver habilitada, fará com que todas as alterações realizadas no formulário sejam salvas, sem que o processo seja versionado, ou seja, caso uma instância da tarefa esteja aberta, todas as alterações refletirão no mesmo momento.
 
-Por meio do botão ![Imagem 36: Por meio do botão pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas…](https://ajuda.sankhya.com.br/hc/article_attachments/15498602052375) pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas configurações.
+Por meio do botão ![Imagem 35: Por meio do botão pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas…](https://ajuda.sankhya.com.br/hc/article_attachments/15498602052375) pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas configurações.
 
 Ao clicar no botão **"Configurar instância"** o pop-up será redirecionado para as Configurações avançadas.
 
-[GIF animado: Imagem 37: Ao clicar no botão "Configurar instância" o pop-up será redirecionado para as Configurações avançadas .](https://ajuda.sankhya.com.br/hc/article_attachments/4403906601623)
+[GIF animado: Imagem 36: Ao clicar no botão "Configurar instância" o pop-up será redirecionado para as Configurações avançadas .](https://ajuda.sankhya.com.br/hc/article_attachments/4403906601623)
 
 **Observação:** as configurações de ligações, só poderão ser efetuadas caso a entidade selecionada tenha ligações.
 
@@ -501,7 +505,7 @@ No contexto de processo, quando a marcação **"Salvar no destino ao inicializar
 
 No contexto da tarefa do usuário, temos a marcação **"Salvar no destino ao finalizar tarefa"**, que permite ao modelador definir qual(is) tarefa(s) do processo que salvarão os dados do formulário no destino.
 
-![Imagem 38: No contexto da tarefa do usuário, temos a marcação "Salvar no destino ao finalizar tarefa" , que permite ao modelador…](https://ajuda.sankhya.com.br/hc/article_attachments/4411687437335)
+![Imagem 37: No contexto da tarefa do usuário, temos a marcação "Salvar no destino ao finalizar tarefa" , que permite ao modelador…](https://ajuda.sankhya.com.br/hc/article_attachments/4411687437335)
 
 Com a marcação **"Salvar no destino ao finalizar processo?"** habilitada, ao finalizar o processo os dados sempre serão salvos no destino. Se estiver desligada, você deverá definir pelo menos uma Tarefa de Usuário ou inicialização para salvar os dados desse formulário no destino.
 
@@ -513,7 +517,7 @@ Essa é uma configuração global, sendo assim, quando o formulário está sendo
 
 Na sub-aba Telas, você, como usuário modelador, poderá configurar uma mesma tela para realizar diferentes comportamentos no Processo, como multiplicidade de registros e a visualização destes na tela de Processos de Negócios.
 
-![Imagem 39: Na sub-aba Telas , você, como usuário modelador, poderá configurar uma mesma tela para realizar diferentes…](https://ajuda.sankhya.com.br/hc/article_attachments/4411623102615)
+![Imagem 38: Na sub-aba Telas , você, como usuário modelador, poderá configurar uma mesma tela para realizar diferentes…](https://ajuda.sankhya.com.br/hc/article_attachments/4411623102615)
 
 Dessa forma, quando uma tela for inserida nessa aba, você terá os seguintes campos:
 
@@ -562,15 +566,15 @@ Você, como modelador, poderá ainda, inserir as telas das Centrais de Notas no 
 - **Devoluções de requisição:** L-Devolução de Requisição;
 - **Transferências:** T-Transferência.
 
-[GIF animado: Imagem 40: Transferências: T-Transferência.](https://ajuda.sankhya.com.br/hc/article_attachments/4411768041367)
+[GIF animado: Imagem 39: Transferências: T-Transferência.](https://ajuda.sankhya.com.br/hc/article_attachments/4411768041367)
 
 Dessa forma, ao selecionar o Tipo de Movimento requerido, defina o **"Tipo de Operação"** que será utilizado.
 
-Teremos também o botão ![Imagem 41: Teremos também o botão "Filtro de tela" , que ficará disponível quando você realizar a inserção de uma tela nessa…](https://ajuda.sankhya.com.br/hc/article_attachments/4412275550743) **"Filtro de tela"**, que ficará disponível quando você realizar a inserção de uma tela nessa sub-aba. Assim, ao clicá-lo, será possível incluir uma expressão SQL, ao utilizar a variável **"Id temporário de Inicialização"**.
+Teremos também o botão ![Imagem 40: Teremos também o botão "Filtro de tela" , que ficará disponível quando você realizar a inserção de uma tela nessa…](https://ajuda.sankhya.com.br/hc/article_attachments/4412275550743) **"Filtro de tela"**, que ficará disponível quando você realizar a inserção de uma tela nessa sub-aba. Assim, ao clicá-lo, será possível incluir uma expressão SQL, ao utilizar a variável **"Id temporário de Inicialização"**.
 
 Após configurar uma expressão, o botão Filtro de tela irá mudar para a cor **vermelha**, que indica que existe um filtro para aquela tela.
 
-[GIF animado: Imagem 42: Após configurar uma expressão, o botão Filtro de tela irá mudar para a cor vermelha , que indica que existe um filtro…](https://ajuda.sankhya.com.br/hc/article_attachments/4412246967191)
+[GIF animado: Imagem 41: Após configurar uma expressão, o botão Filtro de tela irá mudar para a cor vermelha , que indica que existe um filtro…](https://ajuda.sankhya.com.br/hc/article_attachments/4412246967191)
 
 **Nota:** caso você utilize uma variável que não seja do contexto em que esteja inserida, o processo não será publicado.
 
@@ -590,7 +594,7 @@ Os eventos podem ser de Processo ou de Tarefas,  podendo ser configurados em um
 - Procedure;
 - Script (JavaScript ou Groovy).
 
-![Imagem 43: Script (JavaScript ou Groovy).](https://ajuda.sankhya.com.br/hc/article_attachments/4411681541143)
+![Imagem 42: Script (JavaScript ou Groovy).](https://ajuda.sankhya.com.br/hc/article_attachments/4411681541143)
 
 É possível configurar eventos de processo para:
 
@@ -600,7 +604,7 @@ Os eventos podem ser de Processo ou de Tarefas,  podendo ser configurados em um
 
 O botão para configuração de eventos também será apresentado no contexto do processo nas sub-abas Embarcado, Formulário e Nativo (acima da lista dos formulários embarcado e formatado) da aba Formulários, neste local, o pop up já será posicionado no contexto em que se encontra, assim, você fará apenas as configurações necessárias do evento.
 
-![Imagem 44: O botão para configuração de eventos também será apresentado no contexto do processo nas sub-abas Embarcado ,…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681586455)
+![Imagem 43: O botão para configuração de eventos também será apresentado no contexto do processo nas sub-abas Embarcado ,…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681586455)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN##paineldepropriedades)
 
@@ -610,7 +614,7 @@ Por meio dessa aba, você poderá realizar as configurações necessárias para 
 
 Ao abrir a aba, caso já houver regras cadastradas, essas serão exibidas em ordem de relevância, em que a(s) primeira(s) regra(s) possuirão prioridade e devem ser analisadas de imediato.
 
-![Imagem 45: Ao abrir a aba, caso já houver regras cadastradas, essas serão exibidas em ordem de relevância, em que a(s) primeira(s)…](https://ajuda.sankhya.com.br/hc/article_attachments/4411687563287)
+![Imagem 44: Ao abrir a aba, caso já houver regras cadastradas, essas serão exibidas em ordem de relevância, em que a(s) primeira(s)…](https://ajuda.sankhya.com.br/hc/article_attachments/4411687563287)
 
 Caso você queira adicionar regra(s), basta clicar no botão , o pop-up **"SLA do Processo"** será exibido para as configurações das regras de início, suspensão, alertas e prazos do SLA sejam configuradas. No referido pop-up teremos as seguintes abas:
 
@@ -620,7 +624,7 @@ Caso você queira adicionar regra(s), basta clicar no botão , o pop-up **"SLA d
 
                          
 
-![Imagem 46: Aba Alertas](https://ajuda.sankhya.com.br/hc/article_attachments/4411681651095)
+![Imagem 45: Aba Alertas](https://ajuda.sankhya.com.br/hc/article_attachments/4411681651095)
 
 No campo **"Nome"** descreva a regra SLA que está sendo criada.
 
@@ -638,9 +642,9 @@ As regras disponíveis nessa aba, determinarão que, quando verdadeiras irão in
 
 A opção **"Alteração de formulário"**, que será marcada quando qualquer formulário do processo for alterado, sendo estes os formulários Embarcado, Formatado ou Nativo.
 
-A configuração **"Contexto de Tarefas"** exigirá o preenchimento dos campos **"Selecione a Tarefa"** e **"Quando"**, sendo que estes estarão disponíveis nessa aba por meio do botão ![Imagem 47: A configuração "Contexto de Tarefas" exigirá o preenchimento dos campos "Selecione a Tarefa" e "Quando" , sendo que…](https://ajuda.sankhya.com.br/hc/article_attachments/360098201253):
+A configuração **"Contexto de Tarefas"** exigirá o preenchimento dos campos **"Selecione a Tarefa"** e **"Quando"**, sendo que estes estarão disponíveis nessa aba por meio do botão ![Imagem 46: A configuração "Contexto de Tarefas" exigirá o preenchimento dos campos "Selecione a Tarefa" e "Quando" , sendo que…](https://ajuda.sankhya.com.br/hc/article_attachments/360098201253):
 
-![Imagem 48: A configuração "Contexto de Tarefas" exigirá o preenchimento dos campos "Selecione a Tarefa" e "Quando" , sendo que…](https://ajuda.sankhya.com.br/hc/article_attachments/4406652590359)
+![Imagem 47: A configuração "Contexto de Tarefas" exigirá o preenchimento dos campos "Selecione a Tarefa" e "Quando" , sendo que…](https://ajuda.sankhya.com.br/hc/article_attachments/4406652590359)
 
 O campo **"Selecione a Tarefa"** trata-se de qual tarefa será analisada e o **"Quando"** definirá em qual momento esta será analisada e dispõe das opções **"Ao atribuir dono"**, **"Ao desatribuir dono"**, **"Ao criar tarefa"** e **"Ao finalizar tarefa"**, baseado nessa teremos o exemplo:
 
@@ -674,7 +678,7 @@ Os procedures serão validados conforme o resultado imputado na variável P\_RES
 
 As configurações realizadas nessa aba são semelhantes à anterior, diferindo-se apenas ao Contexto de Processos, que torna-se ausente e referente ao Contexto de Tarefas, em que você deverá vincular uma condição à ela.
 
-![Imagem 49: As configurações realizadas nessa aba são semelhantes à anterior, diferindo-se apenas ao Contexto de Processos , que…](https://ajuda.sankhya.com.br/hc/article_attachments/4406652626071)
+![Imagem 48: As configurações realizadas nessa aba são semelhantes à anterior, diferindo-se apenas ao Contexto de Processos , que…](https://ajuda.sankhya.com.br/hc/article_attachments/4406652626071)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#abasla) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#top)
 
@@ -682,7 +686,7 @@ As configurações realizadas nessa aba são semelhantes à anterior, diferindo-
 
 Os alertas são e-mails ou alertas do sistema que serão enviados aos usuários das tarefas em aberto do processo e/ou usuários determinados pelo script SQL de acordo com o tempo percorrido do SLA.
 
-![Imagem 50: Os alertas são e-mails ou alertas do sistema que serão enviados aos usuários das tarefas em aberto do processo e/ou…](https://ajuda.sankhya.com.br/hc/article_attachments/4406670752919)
+![Imagem 49: Os alertas são e-mails ou alertas do sistema que serão enviados aos usuários das tarefas em aberto do processo e/ou…](https://ajuda.sankhya.com.br/hc/article_attachments/4406670752919)
 
 Nessa aba, você poderá configurar cinco estados diferentes, sendo que o estado definido não poderá ser menor que o anterior nem menor que o posterior, ou seja, se no **"Início do Prazo"** for definido 10% do tempo no campo **"Decorrido"** e o prazo **"A vencer"** for 20%, o valor informado **"No Prazo"** não poderá ser maior que 20% e nem menor que 10%, caso isso ocorra o sistema o alertará sobre. Dessa forma, teremos o campos:
 
@@ -745,7 +749,7 @@ Tem-se ainda que, ao criar uma tarefa, o usuário atribuído a ela poderá ser n
 
 Caso você receba as notificações da tarefa por meio das notificações do sistema, estas serão apresentadas da seguinte forma:
 
-![Imagem 51: Caso você receba as notificações da tarefa por meio das notificações do sistema, estas serão apresentadas da seguinte…](https://ajuda.sankhya.com.br/hc/article_attachments/15498602053527)
+![Imagem 50: Caso você receba as notificações da tarefa por meio das notificações do sistema, estas serão apresentadas da seguinte…](https://ajuda.sankhya.com.br/hc/article_attachments/15498602053527)
 
 As notificações enviadas por e-mail serão analisadas pelo registro em uma tabela uma vez que terá a impossibilidade do envio no ambiente de desenvolvimento. O registro nesta tabela significará que há uma rotina que irá registrar os e-mails vinculados a ele será utilizado como evidência para o envio.
 
@@ -783,13 +787,13 @@ Em relação a esta aba, pode-se mencionar que existem duas sub-abas vinculadas 
 
 #### Sub-aba Lista
 
-O botão ![Imagem 52: O botão "Adicionar Usuário Candidato" apresenta uma lista de opções em que você poderá selecionar um "Usuário" , "Grupo…](https://ajuda.sankhya.com.br/hc/article_attachments/360100604633) **"Adicionar Usuário Candidato"** apresenta uma lista de opções em que você poderá selecionar um **"Usuário"**, **"Grupo de Usuário"**, **"Equipe"** ou **"Variáveis"**, onde você irá indicar qual destes estão aptos para executar as tarefas.
+O botão ![Imagem 51: O botão "Adicionar Usuário Candidato" apresenta uma lista de opções em que você poderá selecionar um "Usuário" , "Grupo…](https://ajuda.sankhya.com.br/hc/article_attachments/360100604633) **"Adicionar Usuário Candidato"** apresenta uma lista de opções em que você poderá selecionar um **"Usuário"**, **"Grupo de Usuário"**, **"Equipe"** ou **"Variáveis"**, onde você irá indicar qual destes estão aptos para executar as tarefas.
 
 **Observação:** o tipo Grupo de usuário, definido nesta aba, também considera os grupos adicionais dos usuários, ou seja, se o usuário possuir o grupo em seu cadastro de grupos adicionais ele também será candidato da tarefa. Ressaltamos ainda que, os usuários que pertencem a grupos adicionais serão considerados, somente quando a Data Inicial e a Data Limite de acesso estiverem vigentes.
 
 Referente às opções disponíveis no botão, teremos que ao clicar na opção Variáveis, o sistema exibirá o seguinte pop-up:
 
-[GIF animado: Imagem 53: Referente às opções disponíveis no botão, teremos que ao clicar na opção Variáveis , o sistema exibirá o seguinte…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681745687)
+[GIF animado: Imagem 52: Referente às opções disponíveis no botão, teremos que ao clicar na opção Variáveis , o sistema exibirá o seguinte…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681745687)
 
 Por meio da marcação **"Gestores"** você definirá que o(s) usuário(s) cadastrado(s) na aba [Gestores](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045107733-Processos-de-Neg%C3%B3cio#abagestores) do Processos de Negócio, serão responsáveis pela tarefa. 
 
@@ -803,7 +807,7 @@ O modelador definiu que a Tarefa 01, possui dois usuários candidatos, sendo ele
 E na Tarefa 02, ele configurou que o usuário candidato será definido pela variável dono da Tarefa 01.
 Dessa forma, se Maria se tornar dona (executora) da Tarefa 01, ela será definida como candidata da Tarefa 02.
 
-![Imagem 54: Para maiores informações sobre a opção Equipe , verifique as orientações contidas na tela Equipe .](https://ajuda.sankhya.com.br/hc/article_attachments/16091089683095) Para maiores informações sobre a opção Equipe, verifique as orientações contidas na tela [Equipe](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044604874-Equipe).
+![Imagem 53: Para maiores informações sobre a opção Equipe , verifique as orientações contidas na tela Equipe .](https://ajuda.sankhya.com.br/hc/article_attachments/16091089683095) Para maiores informações sobre a opção Equipe, verifique as orientações contidas na tela [Equipe](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044604874-Equipe).
 
 ---
 
@@ -831,9 +835,9 @@ Na subaba referida, deve-se selecionar no campo **"Linguagem"**, uma das opçõe
 
 Após esse procedimento, deve-se inserir uma expressão (script) que defina os usuários candidatos dinâmicos, conforme exemplo abaixo:
 
-![Imagem 56: Após esse procedimento, deve-se inserir uma expressão (script) que defina os usuários candidatos dinâmicos, conforme…](https://ajuda.sankhya.com.br/hc/article_attachments/4403913593239)
+![Imagem 55: Após esse procedimento, deve-se inserir uma expressão (script) que defina os usuários candidatos dinâmicos, conforme…](https://ajuda.sankhya.com.br/hc/article_attachments/4403913593239)
 
-Exemplo de Expressão
+**Exemplo de Expressão**
 
 Ao considerar esse cenário, teremos que o sistema permitirá que você utilize algumas funções para compor o conteúdo do script a ser inserido na subaba **"Expressão"**. Desse modo, em relação ao exemplo especificado na imagem acima, faz-se necessário considerar os seguintes pontos:
 
@@ -845,7 +849,7 @@ c) Para esse caso, o resultado da expressão será o código do usuário que ins
 
 No exemplo citado, foi utilizada a função getLista, porém, a construção de uma String (cadeia de caracteres) fica a critério do modelador do processo de negócios.
 
-**Importante:** tem-se que a estrutura da String, necessariamente, seguirá o padrão "TIPO=VALOR".
+**Importante:** tem-se que a estrutura da String, necessariamente, seguirá o padrão **"TIPO=VALOR"**.
 
 Para contextualização, podem ser configurados na expressão alguns tipos disponibilizados nesta tela, tais como:
 
@@ -875,7 +879,7 @@ Para que seja configurada manualmente uma expressão pelo modelador do processo 
 - getUsuarioLogado;
 - dentre outros.
 
-**Importante:** ainda neste contexto, tem-se que ao utilizar uma função, os dados resultantes serão advindos do modeler. Posto isto, para obter maiores informações sobre este, deve-se acessar a documentação técnica contida no botão ![Imagem 57: Importante: ainda neste contexto, tem-se que ao utilizar uma função, os dados resultantes serão advindos do modeler .…](https://ajuda.sankhya.com.br/hc/article_attachments/5267765471511) **"Ajuda"** localizado nesta tela, no Diagrama do Processo (botões localizados no rodapé).
+**Importante:** ainda neste contexto, tem-se que ao utilizar uma função, os dados resultantes serão advindos do modeler. Posto isto, para obter maiores informações sobre este, deve-se acessar a documentação técnica contida no botão ![Imagem 56: Importante: ainda neste contexto, tem-se que ao utilizar uma função, os dados resultantes serão advindos do modeler .…](https://ajuda.sankhya.com.br/hc/article_attachments/5267765471511) **"Ajuda"** localizado nesta tela, no Diagrama do Processo (botões localizados no rodapé).
 
 Ao acioná-lo, tem-se que será disponibilizado o pop-up **"Ajuda com o modeler"** dispondo assim de suas respectivas funcionalidades.
 
@@ -888,14 +892,14 @@ Para que seja exibida a aba Multiplicidade no [Painel de Propriedades](https://a
 - Inicialmente, acesse o [Diagrama do Processo](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#diagramadoprocesso);
 - Desse modo, considerando especificamente uma tarefa, deve-se clicar uma vez sobre a mesma;
 - Após este procedimento, o sistema disponibilizará o **"Assistente de elemento"**;
-- Na sequência, deve-se acionar o botão ![Imagem 58: Na sequência, deve-se acionar o botão "Alterar tipo" ;](https://ajuda.sankhya.com.br/hc/article_attachments/5267847344791) **"Alterar tipo"**;
+- Na sequência, deve-se acionar o botão ![Imagem 57: Na sequência, deve-se acionar o botão "Alterar tipo" ;](https://ajuda.sankhya.com.br/hc/article_attachments/5267847344791) **"Alterar tipo"**;
 - E por fim, deve-se selecionar uma das opções de instâncias que serão apresentadas pelo sistema.
 
 **Observação:** em relação a estas, faz-se necessário atentar-se as seguintes especificações:
 
-Considerando a opção ![Imagem 59: Considerando a opção "Instância Múltipla Paralela" tem-se a geração de várias instâncias da tarefa simultaneamente.](https://ajuda.sankhya.com.br/hc/article_attachments/5267912152727) **"Instância Múltipla Paralela"** tem-se a geração de várias instâncias da tarefa simultaneamente.
+Considerando a opção ![Imagem 58: Considerando a opção "Instância Múltipla Paralela" tem-se a geração de várias instâncias da tarefa simultaneamente.](https://ajuda.sankhya.com.br/hc/article_attachments/5267912152727) **"Instância Múltipla Paralela"** tem-se a geração de várias instâncias da tarefa simultaneamente.
 
-Por meio da opção ![Imagem 60: Por meio da opção "Instância Múltipla Sequencial" , define-se a geração de várias instâncias considerando uma sequência…](https://ajuda.sankhya.com.br/hc/article_attachments/5267930631191) **"Instância Múltipla Sequencial"**, define-se a geração de várias instâncias considerando uma sequência pré-estabelecida.
+Por meio da opção ![Imagem 59: Por meio da opção "Instância Múltipla Sequencial" , define-se a geração de várias instâncias considerando uma sequência…](https://ajuda.sankhya.com.br/hc/article_attachments/5267930631191) **"Instância Múltipla Sequencial"**, define-se a geração de várias instâncias considerando uma sequência pré-estabelecida.
 
 A partir do procedimento acima, tem-se que a aba em referência será disponibilizada. Posto isto, é pertinente mencionar que:
 
@@ -919,7 +923,7 @@ Assim, se a tarefa definida for do tipo Paralela, após a finalização de uma d
 
 Caso você configure uma tarefa Sequencial, quando o processo for iniciado, o sistema vai avaliar a Quantidade de Tarefas nesta aba e criá-las em seguida, ou seja, após uma tarefa ser finalizada, outra será criada. Se uma dessas tarefas retornar o valor True, a criação do restante delas será cancelada e o sistema irá executar a próxima etapa. Porém, se o valor retornado for False, o sistema continuará a criação das tarefas até que a quantidades delas seja excedida ou o valor True seja retornado.
 
-[GIF animado: Imagem 61: Caso você configure uma tarefa Sequencial, quando o processo for iniciado, o sistema vai avaliar a Quantidade de…](https://ajuda.sankhya.com.br/hc/article_attachments/4411687724567)
+[GIF animado: Imagem 60: Caso você configure uma tarefa Sequencial, quando o processo for iniciado, o sistema vai avaliar a Quantidade de…](https://ajuda.sankhya.com.br/hc/article_attachments/4411687724567)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#tarefadeusurio)
 
@@ -939,17 +943,17 @@ Dessa forma, teremos nessa aba:                
 
 ## Sub-aba Embarcado
 
-Nessa sub-aba serão criados os formulários no formato Embarcado. Ao acionar o botão ![Imagem 62: Nessa sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , por meio de um…](https://ajuda.sankhya.com.br/hc/article_attachments/5267831347479) **"Adicionar"**, por meio de um pop-up você poderá criar um novo campo, bem como, reutilizar um campo já existente no formulário.
+Nessa sub-aba serão criados os formulários no formato Embarcado. Ao acionar o botão ![Imagem 61: Nessa sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , por meio de um…](https://ajuda.sankhya.com.br/hc/article_attachments/5267831347479) **"Adicionar"**, por meio de um pop-up você poderá criar um novo campo, bem como, reutilizar um campo já existente no formulário.
 
-![Imagem 63: Nessa sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , por meio de um…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681822615)
+![Imagem 62: Nessa sub-aba serão criados os formulários no formato Embarcado . Ao acionar o botão "Adicionar" , por meio de um…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681822615)
 
 Optando-se por reutilizar um dos campos já existentes, será necessário selecioná-lo dentre aqueles que ainda não foram vinculados à tarefa:
 
-![Imagem 64: Optando-se por reutilizar um dos campos já existentes, será necessário selecioná-lo dentre aqueles que ainda não foram…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681866903)
+![Imagem 63: Optando-se por reutilizar um dos campos já existentes, será necessário selecioná-lo dentre aqueles que ainda não foram…](https://ajuda.sankhya.com.br/hc/article_attachments/4411681866903)
 
 No caso da criação de um novo campo, as seguintes configurações deverão ser realizadas:
 
-![Imagem 65: No caso da criação de um novo campo, as seguintes configurações deverão ser realizadas:](https://ajuda.sankhya.com.br/hc/article_attachments/4411681892119)
+![Imagem 64: No caso da criação de um novo campo, as seguintes configurações deverão ser realizadas:](https://ajuda.sankhya.com.br/hc/article_attachments/4411681892119)
 
 Por meio do campo **"Nome"** tem-se a nomenclatura considerada pela aplicação para identificação do campo.
 
@@ -979,7 +983,7 @@ Dessa forma, ao iniciar uma tarefa que possua valores padrões na inicializaçã
 
 Ao alterar um campo que tenha valor padrão por exemplo tentando inserir um valor nulo ele recebe o valor padrão.
 
-![Imagem 66: Informações adicionais:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089681175) **Informações adicionais:**
+![Imagem 65: Informações adicionais:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089681175) **Informações adicionais:**
 
 1.A opção Ligado/Desligado não permite configurar os campos como obrigatórios.
 
@@ -1020,17 +1024,17 @@ Para a definição das Configurações Avançadas de Campo do Embarcado, depois
 
 Nesta última, você poderá configurar as condições para apresentação de campos na Lista de Tarefas, sendo que, pode-se configurar esta aba nos formulários Embarcado, Formatado e Nativo. Destacamos ainda que, o campo que estiver com essa condição deverá estar marcado como visível.
 
-[GIF animado: Imagem 67: Nesta última, você poderá configurar as condições para apresentação de campos na Lista de Tarefas , sendo que, pode-se…](https://ajuda.sankhya.com.br/hc/article_attachments/4406687706775)
+[GIF animado: Imagem 66: Nesta última, você poderá configurar as condições para apresentação de campos na Lista de Tarefas , sendo que, pode-se…](https://ajuda.sankhya.com.br/hc/article_attachments/4406687706775)
 
-Como exibido acima, por meio do botão ![Imagem 68: Como exibido acima, por meio do botão você, como modelador, poderá consultar quais métodos de consulta (funções)…](https://ajuda.sankhya.com.br/hc/article_attachments/360099018334) você, como modelador, poderá consultar quais métodos de consulta (funções) poderão ser utilizados para criar scripts para condicionar a apresentação de campos em um formulário.
+Como exibido acima, por meio do botão ![Imagem 67: Como exibido acima, por meio do botão você, como modelador, poderá consultar quais métodos de consulta (funções)…](https://ajuda.sankhya.com.br/hc/article_attachments/360099018334) você, como modelador, poderá consultar quais métodos de consulta (funções) poderão ser utilizados para criar scripts para condicionar a apresentação de campos em um formulário.
 
-Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o ![Imagem 69: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação , o será exibido…](https://ajuda.sankhya.com.br/hc/article_attachments/360099018354) será exibido neste:
+Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação, o ![Imagem 68: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação , o será exibido…](https://ajuda.sankhya.com.br/hc/article_attachments/360099018354) será exibido neste:
 
-![Imagem 70: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação , o será exibido…](https://ajuda.sankhya.com.br/hc/article_attachments/4406674437783)
+![Imagem 69: Teremos ainda que, quando nos campos do formulário o campo em que há uma Condição de Apresentação , o será exibido…](https://ajuda.sankhya.com.br/hc/article_attachments/4406674437783)
 
 Desta forma, conforme as Condições de Apresentação configuradas pelo moderador do processo no campo de exemplo **"Inscrição Estadual"**, este será apresentado na Lista de Tarefas somente se a opção **"Pessoa Jurídica"** for selecionada.
 
-[GIF animado: Imagem 71: Desta forma, conforme as Condições de Apresentação configuradas pelo moderador do processo no campo de exemplo…](https://ajuda.sankhya.com.br/hc/article_attachments/360101236993)
+[GIF animado: Imagem 70: Desta forma, conforme as Condições de Apresentação configuradas pelo moderador do processo no campo de exemplo…](https://ajuda.sankhya.com.br/hc/article_attachments/360101236993)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#formul%C3%A1rios/telastarefas)
 
@@ -1062,7 +1066,7 @@ Relacionando um formulário formatado à um processo, deve-se definir a quantida
 
 2. Considerando a opção **"Vários"** tem-se inúmeros registros que podem ser inseridos no formulário formatado, sendo estes apresentados em forma de grade.
 
-**Importante:** é relevante mencionar que ao acionar o botão ![Imagem 72: Importante: é relevante mencionar que ao acionar o botão "Configurações avançadas" localizado no topo da sub-aba em…](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247)**"Configurações avançadas"** localizado no topo da sub-aba em referência, será disponibilizado seu respectivo pop-up. Por meio deste, os usuários poderão proceder com as definições de atributos por tarefa, a considerar configurações que abrangem:
+**Importante:** é relevante mencionar que ao acionar o botão ![Imagem 71: Importante: é relevante mencionar que ao acionar o botão "Configurações avançadas" localizado no topo da sub-aba em…](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Configurações avançadas"** localizado no topo da sub-aba em referência, será disponibilizado seu respectivo pop-up. Por meio deste, os usuários poderão proceder com as definições de atributos por tarefa, a considerar configurações que abrangem:
 
 - Campo;
 - Nome da aba;
@@ -1071,9 +1075,9 @@ Relacionando um formulário formatado à um processo, deve-se definir a quantida
 - Campos caracterizados como somente leitura; e
 - Campos Obrigatórios.
 
-**Observação:** o botão ![Imagem 73: Observação: o botão permite que o modelador defina a ordem das abas e campos, de acordo com a melhor visualização das…](https://ajuda.sankhya.com.br/hc/article_attachments/5267934144279) permite que o modelador defina a ordem das abas e campos, de acordo com a melhor visualização das informações aos executantes da tarefa.
+**Observação:** o botão ![Imagem 72: Observação: o botão permite que o modelador defina a ordem das abas e campos, de acordo com a melhor visualização das…](https://ajuda.sankhya.com.br/hc/article_attachments/5267934144279) permite que o modelador defina a ordem das abas e campos, de acordo com a melhor visualização das informações aos executantes da tarefa.
 
-Além disso, caso necessário, você poderá proceder com a reversão dos dados anteriormente armazenados, para isso, basta clicar no botão ![Imagem 74: Além disso, caso necessário, você poderá proceder com a reversão dos dados anteriormente armazenados, para isso, basta…](https://ajuda.sankhya.com.br/hc/article_attachments/5267935586967).
+Além disso, caso necessário, você poderá proceder com a reversão dos dados anteriormente armazenados, para isso, basta clicar no botão ![Imagem 73: Além disso, caso necessário, você poderá proceder com a reversão dos dados anteriormente armazenados, para isso, basta…](https://ajuda.sankhya.com.br/hc/article_attachments/5267935586967).
 
 Tem-se ainda que nessa aba, a criação dos formulários no formato Formatado, sendo possível reutilizá-los. Para tanto, é necessário previamente criá-lo na tela de [Relatórios Formatados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597694-Relat%C3%B3rios-Formatados).
 
@@ -1098,11 +1102,11 @@ Através dessa aba, efetue a criação dos formulários diretamente da tabela Na
 
 Tem-se ainda que neste, serão armazenados os formulários de entidades nativas do sistema.
 
-A configuração da entidade escolhida poderá ser feita por meio do botão ![Imagem 75: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/15498586450967), em que pode-se alterar algumas propriedades dos formulários selecionados.
+A configuração da entidade escolhida poderá ser feita por meio do botão ![Imagem 74: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/15498586450967), em que pode-se alterar algumas propriedades dos formulários selecionados.
 
-[GIF animado: Imagem 76: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/4411682379287)
+[GIF animado: Imagem 75: A configuração da entidade escolhida poderá ser feita por meio do botão , em que pode-se alterar algumas propriedades…](https://ajuda.sankhya.com.br/hc/article_attachments/4411682379287)
 
-Por meio do botão ![Imagem 77: Por meio do botão pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas…](https://ajuda.sankhya.com.br/hc/article_attachments/15498602052375) pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas configurações. Sendo que, ao clicar no botão **"Configurar instância"** o pop up será redirecionado para as Configurações avançadas.
+Por meio do botão ![Imagem 76: Por meio do botão pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas…](https://ajuda.sankhya.com.br/hc/article_attachments/15498602052375) pode-se alterar, editar as abas de ligações com a entidade escolhida, ocultar ou definir novas configurações. Sendo que, ao clicar no botão **"Configurar instância"** o pop up será redirecionado para as Configurações avançadas.
 
 **Observação:** as configurações de ligações, só poderão ser efetuadas caso a entidade selecionada tenha ligações.
 
@@ -1114,15 +1118,15 @@ No flow, ao executar a tarefa temos a possibilidade de acrescentar arquivos na r
 
 Dessa forma, no Processo de Negócio faça a criação do formulário na tela, e insira o campo de arquivos acrescentando neste, o formulário que foi criado habilitando-o como visível.
 
-Posteriormente na tela Lista de Tarefas, ao selecionar a atividade em que você realizou a inserção do formulário terá disposto o campo com o ícone ![Imagem 78: Posteriormente na tela Lista de Tarefas , ao selecionar a atividade em que você realizou a inserção do formulário terá…](https://ajuda.sankhya.com.br/hc/article_attachments/360098442993) para que sejam introduzidos os arquivos na tarefa. No pop-up, teremos disposto os campos **"Subir arquivos"**, **"Baixar todos"** e **"Excluir todos"** onde você poderá inserir ou Excluir os documentos caso já tenha os anexado:
+Posteriormente na tela Lista de Tarefas, ao selecionar a atividade em que você realizou a inserção do formulário terá disposto o campo com o ícone ![Imagem 77: Posteriormente na tela Lista de Tarefas , ao selecionar a atividade em que você realizou a inserção do formulário terá…](https://ajuda.sankhya.com.br/hc/article_attachments/360098442993) para que sejam introduzidos os arquivos na tarefa. No pop-up, teremos disposto os campos **"Subir arquivos"**, **"Baixar todos"** e **"Excluir todos"** onde você poderá inserir ou Excluir os documentos caso já tenha os anexado:
 
-[GIF animado: Imagem 79: Posteriormente na tela Lista de Tarefas , ao selecionar a atividade em que você realizou a inserção do formulário terá…](https://ajuda.sankhya.com.br/hc/article_attachments/360098443393)
+[GIF animado: Imagem 78: Posteriormente na tela Lista de Tarefas , ao selecionar a atividade em que você realizou a inserção do formulário terá…](https://ajuda.sankhya.com.br/hc/article_attachments/360098443393)
 
 **Observação:** esse processo poderá ser realizado na Formatado e Nativo.
 
 Na opção **"Salvar no destino ao finalizar tarefa?"**, o sistema permitirá ao modelador defina quais tarefas do processo que salvarão os dados do fomulário no destino. Assim, ao publicar o processo é necessário que você selecione uma das opções de [inicialização](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#sub-abanativo) ou tarefa, sendo estas, Salvar no destino ao inicializar? ou Salvar no destino ao finalizar tarefa? que utilizem o formulário nativo.
 
-![Imagem 80: Na opção "Salvar no destino ao finalizar tarefa?" , o sistema permitirá ao modelador defina quais tarefas do processo…](https://ajuda.sankhya.com.br/hc/article_attachments/4411688295191)
+![Imagem 79: Na opção "Salvar no destino ao finalizar tarefa?" , o sistema permitirá ao modelador defina quais tarefas do processo…](https://ajuda.sankhya.com.br/hc/article_attachments/4411688295191)
 
 Com a opção **"Salvar no destino ao finalizar processo?"** habilitada, ao finalizar o processo os dados sempre serão salvos no destino. Se estiver desligada, você deverá definir pelo menos uma Tarefa de Usuário ou inicialização para salvar os dados desse formulário no destino.
 
@@ -1134,7 +1138,7 @@ Com a opção **"Salvar no destino ao finalizar processo?"** habilitada, ao fina
 
 Na sub-aba Telas, você, como usuário modelador poderá configurar uma mesma tela para realizar diferentes comportamentos na tarefa, como multiplicidade de registros e a visualização destes na tela de Processos de Negócios.
 
-![Imagem 81: Na sub-aba Telas , você, como usuário modelador poderá configurar uma mesma tela para realizar diferentes…](https://ajuda.sankhya.com.br/hc/article_attachments/4411623168407)
+![Imagem 80: Na sub-aba Telas , você, como usuário modelador poderá configurar uma mesma tela para realizar diferentes…](https://ajuda.sankhya.com.br/hc/article_attachments/4411623168407)
 
 Dessa forma, quando uma tela for inserida nessa aba, você terá os seguintes campos:
 
@@ -1189,15 +1193,15 @@ Você, como modelador, poderá ainda, inserir as telas das Centrais de Notas no 
 - **Devoluções de requisição:** L-Devolução de Requisição;
 - **Transferências:** T-Transferência.
 
-[GIF animado: Imagem 82: Transferências: T-Transferência.](https://ajuda.sankhya.com.br/hc/article_attachments/4411774584855)
+[GIF animado: Imagem 81: Transferências: T-Transferência.](https://ajuda.sankhya.com.br/hc/article_attachments/4411774584855)
 
 Dessa forma, ao selecionar o Tipo de Movimento requerido, defina o **"Tipo de Operação"** que será utilizado.
 
-Teremos também o botão ![Imagem 83: Teremos também o botão "Filtro de tela" , que ficará disponível quando você realizar a inserção de uma tela nessa…](https://ajuda.sankhya.com.br/hc/article_attachments/4412275550743) **"Filtro de tela"**, que ficará disponível quando você realizar a inserção de uma tela nessa sub-aba. Assim, ao clicá-lo, será possível incluir uma expressão SQL, sendo que, pode-se escolher dentre as variáveis **"Id Instância do Processo"**, **"Id Instância da Tarefa"** e **"Id Tarefa"**.
+Teremos também o botão ![Imagem 82: Teremos também o botão "Filtro de tela" , que ficará disponível quando você realizar a inserção de uma tela nessa…](https://ajuda.sankhya.com.br/hc/article_attachments/4412275550743) **"Filtro de tela"**, que ficará disponível quando você realizar a inserção de uma tela nessa sub-aba. Assim, ao clicá-lo, será possível incluir uma expressão SQL, sendo que, pode-se escolher dentre as variáveis **"Id Instância do Processo"**, **"Id Instância da Tarefa"** e **"Id Tarefa"**.
 
 Após configurar uma expressão, o botão Filtro de tela irá mudar para a cor vermelha, que indica que existe um filtro para aquela tela.
 
-[GIF animado: Imagem 84: Após configurar uma expressão, o botão Filtro de tela irá mudar para a cor vermelha , que indica que existe um filtro…](https://ajuda.sankhya.com.br/hc/article_attachments/4412276737303)
+[GIF animado: Imagem 83: Após configurar uma expressão, o botão Filtro de tela irá mudar para a cor vermelha , que indica que existe um filtro…](https://ajuda.sankhya.com.br/hc/article_attachments/4412276737303)
 
 **Nota:** caso você utilize uma variável que não seja do contexto em que esteja inserida, o processo não será publicado.
 
@@ -1219,7 +1223,7 @@ No script em questão, o modelador poderá utilizar nesse script o método (getD
 
 Temos ainda, a aba **"Status"**, você, como modelador irá configurar os status que serão utilizados, sendo que, aqueles que forem definidos serão apresentados na Lista de Tarefas quando esse Status for atingido. O modelador também poderá configurar as notificações que serão enviadas por meio de e-mail e/ou sistema para os donos/candidatos ou qualquer outro candidato por meio de script SQL. Assim, temos os status **"No prazo"**, **"A vencer"**, **"Vencido"** e **"Muito vencido"**.
 
-[GIF animado: Imagem 85: Temos ainda, a aba "Status" , você, como modelador irá configurar os status que serão utilizados, sendo que, aqueles…](https://ajuda.sankhya.com.br/hc/article_attachments/4411688343831)
+[GIF animado: Imagem 84: Temos ainda, a aba "Status" , você, como modelador irá configurar os status que serão utilizados, sendo que, aqueles…](https://ajuda.sankhya.com.br/hc/article_attachments/4411688343831)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#tarefadeusurio)
 
@@ -1247,7 +1251,7 @@ Através da tela de edição, você poderá montar o resumo do histórico e exis
 
 **Nota:** as 4 variáveis acima, poderão compor o template que é apresentado na tela de histórico da tarefa ([Lista de Tarefas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595434-Lista-de-Tarefas)):
 
-[GIF animado: Imagem 86: Nota: as 4 variáveis acima, poderão compor o template que é apresentado na tela de histórico da tarefa ( Lista de…](https://ajuda.sankhya.com.br/hc/article_attachments/360079027933)
+[GIF animado: Imagem 85: Nota: as 4 variáveis acima, poderão compor o template que é apresentado na tela de histórico da tarefa ( Lista de…](https://ajuda.sankhya.com.br/hc/article_attachments/360079027933)
 
 Conforme demonstramos acima, a primeira interface do histórico da tarefa é a time line vertical, onde serão exibidas as tarefas executadas e, ao clicar em qualquer card, uma tela se abrirá, apresentando o histórico formatado conforme o template criado inicialmente, caso não haja nenhum template previamente salvo, todos os formulários e respectivos campos serão exibidos na tela.
 
@@ -1273,7 +1277,7 @@ Os eventos podem ser de Processo ou de Tarefas,  podendo ser configurados em um
 - Procedure;
 - Script (JavaScript ou Groovy).
 
-[GIF animado: Imagem 87: Script (JavaScript ou Groovy).](https://ajuda.sankhya.com.br/hc/article_attachments/4411688526231)
+[GIF animado: Imagem 86: Script (JavaScript ou Groovy).](https://ajuda.sankhya.com.br/hc/article_attachments/4411688526231)
 
 Nas Tarefas do processo de negócio, o usuário poderá configurar Eventos, para:
 
@@ -1286,7 +1290,7 @@ Nas Tarefas do processo de negócio, o usuário poderá configurar Eventos, para
 
 O botão para configuração de Eventos também será apresentado no contexto de Tarefa na aba Formulários (acima da lista dos formulários embarcado e formatado). Nesse local, o pop up já será aberto no contexto em que este se encontra, assim, você precisará apenas realizar as configurações necessárias do Evento.
 
-[GIF animado: Imagem 88: O botão para configuração de Eventos também será apresentado no contexto de Tarefa na aba Formulários (acima da lista…](https://ajuda.sankhya.com.br/hc/article_attachments/4411682780951)
+[GIF animado: Imagem 87: O botão para configuração de Eventos também será apresentado no contexto de Tarefa na aba Formulários (acima da lista…](https://ajuda.sankhya.com.br/hc/article_attachments/4411682780951)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#tarefadeusurio)
 
@@ -1296,7 +1300,7 @@ Por meio desta aba, você poderá adicionar Componentes de BI que serão apresen
 
 Assim, para adicionar o(s) Dashboard(s) na tarefa, clique no botão **"Adicionar"** disponível na aba e posteriormente salve o processo para que dessa forma, este possa ser iniciado na [Lista de Tarefas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595434-Lista-de-Tarefas).
 
-Você poderá visualizar os Dashboards por meio do botão ![Imagem 89: Você poderá visualizar os Dashboards por meio do botão na Lista de Tarefas .](https://ajuda.sankhya.com.br/hc/article_attachments/360094995034) na Lista de Tarefas.
+Você poderá visualizar os Dashboards por meio do botão ![Imagem 88: Você poderá visualizar os Dashboards por meio do botão na Lista de Tarefas .](https://ajuda.sankhya.com.br/hc/article_attachments/360094995034) na Lista de Tarefas.
 
 **Importante:** para que os dados do Dashboard seja vinculado com a solicitação é preciso que o Componente de BI utilizado possua obrigatoriamente os parâmetros **"IDINSTPRN"** e **"IDINSTTAR"** que serão alimentados automaticamente durante a abertura do Dashboard.
 
@@ -1318,7 +1322,7 @@ Para envio de notificação ao usuário solicitante da tarefa, você também pod
 
 Informe no campo **"Assunto"** o conteúdo principal relacionado a mensagem.
 
-O campo **"Mensagem"** torna-se disponível para preenchimento ao clicar no botão ![Imagem 90: O campo "Mensagem" torna-se disponível para preenchimento ao clicar no botão . Desse modo, pode-se descrever neste as…](https://ajuda.sankhya.com.br/hc/article_attachments/5267846061719). Desse modo, pode-se descrever neste as informações pertinentes a tarefa, para que posteriormente a mensagem seja encaminhada aos destinatários.
+O campo **"Mensagem"** torna-se disponível para preenchimento ao clicar no botão ![Imagem 89: O campo "Mensagem" torna-se disponível para preenchimento ao clicar no botão . Desse modo, pode-se descrever neste as…](https://ajuda.sankhya.com.br/hc/article_attachments/5267846061719). Desse modo, pode-se descrever neste as informações pertinentes a tarefa, para que posteriormente a mensagem seja encaminhada aos destinatários.
 
 **Importante:** ainda nesse cenário, considerando o [Painel de Propriedades](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#paineldepropriedades) relacionado à essa tarefa, pode-se configurar a aba **"Multiplicidade"**.
 
@@ -1369,9 +1373,9 @@ Por meio do campo **"Nome"** registra-se a nomenclatura da Tarefa de Serviço.
 
 Faz-se necessário inserir o usuário que será utilizado pela aplicação na execução da rotina por meio do campo **"Usuário Executante"**.
 
-No campo **"Tipo de serviço"** teremos as configurações das rotinas a serem utilizadas. Deste modo, teremos as opção **"Ação Programada"**, **"Plataforma de Serviço"**, **"Web Service Interno"** e **"WebService Externo"**, e dentre estes temos o botão ![Imagem 91: No campo "Tipo de serviço" teremos as configurações das rotinas a serem utilizadas. Deste modo, teremos as opção "Ação…](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Configurações"** em que ao clicar neste, dependendo da opção do Tipo de Serviço que você selecionar, o pop up de Configurações exibirá àquelas pertinentes à opção selecionada:
+No campo **"Tipo de serviço"** teremos as configurações das rotinas a serem utilizadas. Deste modo, teremos as opção **"Ação Programada"**, **"Plataforma de Serviço"**, **"Web Service Interno"** e **"WebService Externo"**, e dentre estes temos o botão ![Imagem 90: No campo "Tipo de serviço" teremos as configurações das rotinas a serem utilizadas. Deste modo, teremos as opção "Ação…](https://ajuda.sankhya.com.br/hc/article_attachments/5267870292247) **"Configurações"** em que ao clicar neste, dependendo da opção do Tipo de Serviço que você selecionar, o pop up de Configurações exibirá àquelas pertinentes à opção selecionada:
 
-[GIF animado: Imagem 92: No campo "Tipo de serviço" teremos as configurações das rotinas a serem utilizadas. Deste modo, teremos as opção "Ação…](https://ajuda.sankhya.com.br/hc/article_attachments/4411688650263)
+[GIF animado: Imagem 91: No campo "Tipo de serviço" teremos as configurações das rotinas a serem utilizadas. Deste modo, teremos as opção "Ação…](https://ajuda.sankhya.com.br/hc/article_attachments/4411688650263)
 
 - **Ação programada**
 
@@ -1404,7 +1408,7 @@ Ainda nesse cenário, para alterar o template criado anteriormente, deve-se acio
 
 - Nas configurações do parâmetro **"Quantidade máxima de execuções de uma tarefa (loop) - MAXINSTTASK"** pode-se estabelecer a quantidade máxima de ocorrências de instâncias de uma mesma tarefa por transação.
 
-Nota: posto isso, tem-se que será definido por padrão no campo **"Inteiro"** (tela [Preferências](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601834-Prefer%C3%AAncias)) o valor 100.
+**Nota:** posto isso, tem-se que será definido por padrão no campo **"Inteiro"** (tela [Preferências](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601834-Prefer%C3%AAncias)) o valor 100.
 
 - Nos casos em que excederem a quantidade de execuções de uma tarefa, o sistema apresentará a seguinte mensagem:
 
@@ -1472,7 +1476,7 @@ Tem-se ainda que se houver certa inconsistência em algum dos parâmetros inseri
 
 Por meio do SubProcesso Reutilizável, você poderá realizar a execução de subprocessos a partir de uma nova tarefa. Para que tal ação seja possível, é preciso selecionar um processo que esteja publicado.
 
-[GIF animado: Imagem 93: Por meio do SubProcesso Reutilizável , você poderá realizar a execução de subprocessos a partir de uma nova tarefa.…](https://ajuda.sankhya.com.br/hc/article_attachments/360095270594)
+[GIF animado: Imagem 92: Por meio do SubProcesso Reutilizável , você poderá realizar a execução de subprocessos a partir de uma nova tarefa.…](https://ajuda.sankhya.com.br/hc/article_attachments/360095270594)
 
 Tem-se que, caso a aba **"Dados de Entrada"** esteja preenchida com scripts das informações do processo mestre, estas serão levadas ao subprocesso que conterá os formulários deste. Sendo que, este fluxo também ocorrerá na aba **"Dados de Retorno"**, ou seja, quando preenchido levará as informações do subprocesso para o processo mestre.
 
@@ -1488,15 +1492,15 @@ Posto isso, a publicação consiste em realizar uma série de validações em re
 
 **Nota:** você poderá iniciar apenas os processos publicados, sendo assim, tem-se que os processos não publicados, não tornam-se disponíveis para a visualização na lista de processos para inicialização.
 
-No topo dessa tela, tem-se o botão ![Imagem 94: No topo dessa tela, tem-se o botão "Publicar Processo" que permite a execução da publicação do processo mencionado.](https://ajuda.sankhya.com.br/hc/article_attachments/5267953519895) **"Publicar Processo"** que permite a execução da publicação do processo mencionado.
+No topo dessa tela, tem-se o botão ![Imagem 93: No topo dessa tela, tem-se o botão "Publicar Processo" que permite a execução da publicação do processo mencionado.](https://ajuda.sankhya.com.br/hc/article_attachments/5267953519895) **"Publicar Processo"** que permite a execução da publicação do processo mencionado.
 
-Ainda nesse contexto, quando um processo já estiver publicado, será disponibilizado o botão ![Imagem 95: Ainda nesse contexto, quando um processo já estiver publicado, será disponibilizado o botão "Despublicar Processo"…](https://ajuda.sankhya.com.br/hc/article_attachments/5268004136855) **"Despublicar Processo"** permitindo que seja revertido o processo de publicação de todas as versões do processo, de modo que essas não fiquem mais disponíveis para a inicialização por parte dos usuários.
+Ainda nesse contexto, quando um processo já estiver publicado, será disponibilizado o botão ![Imagem 94: Ainda nesse contexto, quando um processo já estiver publicado, será disponibilizado o botão "Despublicar Processo"…](https://ajuda.sankhya.com.br/hc/article_attachments/5268004136855) **"Despublicar Processo"** permitindo que seja revertido o processo de publicação de todas as versões do processo, de modo que essas não fiquem mais disponíveis para a inicialização por parte dos usuários.
 
 **Observação:** quando alguma alteração for realizada no Fluxo de um Processo já publicado, porém, não houver sido instanciado, faz-se necessário despublicá-lo, ou seja, alterar o campo **"Dh. publicação"** (aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#abageral)).
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#paineldepropriedadesdetarefas) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360047567214-Bot%C3%A3o-Visualizar-Diagrama-BPMN#top)
 
-![Imagem 96: Acesse também:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089683095) Acesse também:
+![Imagem 95: Acesse também:](https://ajuda.sankhya.com.br/hc/article_attachments/16091089683095) Acesse também:
 
 [Processos de Negócios](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045107733-Processos-de-Neg%C3%B3cio)
 

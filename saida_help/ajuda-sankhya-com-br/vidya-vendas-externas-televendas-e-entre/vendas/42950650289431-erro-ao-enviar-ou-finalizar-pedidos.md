@@ -3,7 +3,7 @@ id: "42950650289431"
 titulo: "Erro ao Enviar ou Finalizar Pedidos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950650289431-Erro-ao-Enviar-ou-Finalizar-Pedidos"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendas"
-atualizado_em: "2026-08-24T16:08:09Z"
+atualizado_em: "2026-11-11T16:08:59Z"
 rotulos: ["sync_hc", "vidya", "sync_hash_fec414cc8106", "vidya_593585"]
 ---
 
@@ -30,8 +30,6 @@ Ao tentar fechar uma venda ou orçamento no carrinho de compras, o aplicativo ex
 2. **Ajustar Mínimos de Estoque:** Avalie se o erro detalha restrições de quantidade (ex: "produto X precisa ser >= 5"). Oriente o vendedor a adequar a quantidade ou remover o item.
 3. **Higienizar Observações:** Delete quaisquer emojis, caracteres especiais ou acentuações complexas inseridas nas caixas de texto de observação do pedido e tente transmitir.
 4. **Refazer em Contingência:** Como último recurso em casos de rascunhos corrompidos localmente, delete o pedido travado e lance a venda do zero (não tente editar o rascunho antigo).
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o erro de transmissão persistir após fechar e reabrir o aplicativo por 3 vezes consecutivas.
 - Se o alerta trouxer termos puramente sistêmicos como "null", "timeout" ou "Erro 500".

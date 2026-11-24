@@ -3,7 +3,7 @@ id: "42951215089943"
 titulo: "Cadastro de Empresas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951215089943-Cadastro-de-Empresas"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:57:40Z"
+atualizado_em: "2026-11-11T16:08:37Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266912050", "sync_hash_dc862d4b414f"]
 ---
 
@@ -31,8 +31,6 @@ Na tela de **Empresas**, você encontrará a lista de empresas afiliadas à sua 
 
 **O qe acontece se eu não ativar a empresa após o cadastro?**
 A empresa ficará cadastrada no sistema, mas não estará disponível para uso — ela não aparecerá nas listagens de seleção de parceiros ou regras comerciais até ser ativada.
-
-Para obter mais informações sobre o uso da tela de cadastro de empresas ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

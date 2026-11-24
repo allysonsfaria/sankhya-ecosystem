@@ -3,7 +3,7 @@ id: "44011152655383"
 titulo: "Como atualizar Token Expirado no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011152655383-Como-atualizar-Token-Expirado-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:56:47Z"
+atualizado_em: "2026-11-11T16:04:44Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048108327", "sync_hash_d825777cae74"]
 ---
 
@@ -41,5 +41,3 @@ Após selecionar o marketplace no qual deseja atualizar o token, clique em **"SI
 Se você estiver logado na conta correta, conforme instruído no início do passo a passo, a **atualização do token será realizada automaticamente.**
 
 Caso contrário, você será redirecionado para a página de login do marketplace para prosseguir com a reativação.
-
-Se, mesmo seguindo o processo indicado, você ainda não conseguir reativar o token expirado, [entre em contato com nosso suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)

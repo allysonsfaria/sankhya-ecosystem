@@ -3,7 +3,7 @@ id: "42427233340567"
 titulo: "Entenda sobre o arquivo E02 (Arquivo para importação de apontamentos)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427233340567-Entenda-sobre-o-arquivo-E02-Arquivo-para-importa%C3%A7%C3%A3o-de-apontamentos"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:50:46Z"
+atualizado_em: "2026-11-11T16:13:42Z"
 rotulos: ["sync_hc", "pontotel_6a3329eb51a9caf6893ac3c9", "sync_hash_56e966b161f7", "pontotel"]
 ---
 
@@ -28,7 +28,6 @@ Isso torna o processo de **gestão** mais ágil, **simples** e reduz drasticamen
 ## Como é feita a configuração (parametrização) do E02?
 
 Para que a plataforma Pontotel possa gerar o arquivo no formato exato que o seu sistema de folha de pagamento espera, é necessário um processo chamado **Parametrização**.
-Essa parametrização (ou configuração do layout) é um serviço especializado realizado exclusivamente pela nossa equipe de Suporte.
 
 ### O que precisamos para configurar o E02?
 
@@ -47,11 +46,10 @@ Para que nossa equipe possa realizar a parametrização, é essencial que você 
        - "Faltas" na Pontotel = Código "201" no seu sistema.
    - Solicite a planilha modelo ao Analista da Pontotel para preenchê-la conforme as instruções fornecidas.
 
-   ⚠️ **Importante:** A parametrização do exportador E02 é um serviço personalizado e possui **custos adicionais**. Para sua configuração, é necessário informar o layout da folha de pagamento e os códigos/verbas que deverão ser utilizados na integração. Entre em contato com nossa equipe para consultar valores e solicitar a parametrização.
+   ⚠️ **Importante:** A parametrização do exportador E02 é um serviço personalizado e possui **custos adicionais**. Para sua configuração, é necessário informar o layout da folha de pagamento e os códigos/verbas que deverão ser utilizados na integração.
 
 ---
 
 ## Como solicitar a configuração do E02?
 
-A configuração do arquivo E02 é um serviço personalizado que exige análise técnica, validação do layout da folha de pagamento e horas de desenvolvimento para adequação do arquivo às necessidades da empresa, portanto, possui custos adicionais.
-Para consultar os valores, verificar a viabilidade do seu layout e dar os próximos passos para a integração com sua folha de pagamento, entre em contato conosco pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)
+A configuração do arquivo E02 é um serviço personalizado que exige análise técnica, validação do layout da folha de pagamento e horas de desenvolvimento para adequação do arquivo às necessidades da empresa, portanto, possui custos adicionais. Para consultar os valores, verificar a viabilidade do seu layout e dar os próximos passos para a integração com sua folha de pagamento.

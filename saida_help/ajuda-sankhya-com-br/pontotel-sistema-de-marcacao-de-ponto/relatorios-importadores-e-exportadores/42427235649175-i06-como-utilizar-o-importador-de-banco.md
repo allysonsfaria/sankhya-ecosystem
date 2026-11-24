@@ -3,7 +3,7 @@ id: "42427235649175"
 titulo: "I06 - Como utilizar o Importador de Banco de Horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427235649175-I06-Como-utilizar-o-Importador-de-Banco-de-Horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:51:14Z"
+atualizado_em: "2026-11-11T16:13:24Z"
 rotulos: ["sync_hc", "pontotel_6a332859bdb29e2882d990bb", "sync_hash_ac800906bcb4", "pontotel"]
 ---
 
@@ -74,5 +74,3 @@ Neste artigo, você aprenderá como fazer a importação de banco de horas atrav
 ---
 
 O Importador de Banco de Horas (I06) oferece mais agilidade e eficiência na gestão de horas, permitindo que ajustes sejam feitos em lote de forma simples e segura. Seguindo corretamente o preenchimento da planilha modelo e os passos acima, você garante que as informações sejam importadas sem erros.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

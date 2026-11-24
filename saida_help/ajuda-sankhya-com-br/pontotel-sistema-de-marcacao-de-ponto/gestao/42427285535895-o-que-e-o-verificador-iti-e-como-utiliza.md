@@ -3,7 +3,7 @@ id: "42427285535895"
 titulo: "O que é o Verificador ITI e como utilizar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427285535895-O-que-%C3%A9-o-Verificador-ITI-e-como-utilizar"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:52:03Z"
+atualizado_em: "2026-11-11T16:13:03Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_58d2dc27b146", "pontotel_6a3328e59104165545211c56"]
 ---
 
@@ -28,4 +28,4 @@ O **Instituto Nacional de Tecnologia da Informação (ITI)** disponibiliza verif
 3. Clique em **validar**para validar o arquivo.
 4. O sistema exibirá o resultado, confirmando a validade jurídica do documento.
 
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

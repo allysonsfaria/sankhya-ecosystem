@@ -3,8 +3,8 @@ id: "43546216270487"
 titulo: "Divergência na Base de FGTS em relação ao valor apresentado no Totalizador do FGTS no Resumo de Folha"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43546216270487-Diverg%C3%AAncia-na-Base-de-FGTS-em-rela%C3%A7%C3%A3o-ao-valor-apresentado-no-Totalizador-do-FGTS-no-Resumo-de-Folha"
 trilha: "Melhores Práticas > Pessoal+"
-atualizado_em: "2026-10-06T13:29:54Z"
-rotulos: ["Artigo criado KCS", "Sankhya RH - KCS"]
+atualizado_em: "2026-11-09T20:21:14Z"
+rotulos: ["Artigo criado KCS", "Artigo atualizado KCS", "Sankhya RH - KCS", "KCS OUT_26"]
 ---
 
 # Divergência na Base de FGTS em relação ao valor apresentado no Totalizador do FGTS no Resumo de Folha
@@ -41,7 +41,7 @@ Nesse caso, o FGTS referente à folha mensal de 08/2026 será recolhido juntamen
 
 Ao emitir o **Resumo da Folha de 09/2026**, referência em que ocorreu o desligamento, o valor da folha mensal de 08/2026 será apresentado juntamente com os valores da rescisão.
 
-Nos **Dados GRRF**, a remuneração da competência anterior deverá ser apresentada no campo **“Remuneração mês Ant.”**.
+Nos **Dados GRRF**, a remuneração da competência anterior deverá ser apresentada no campo **"Remuneração mês Ant."**.
 
 Assim, a diferença identificada no Resumo da Folha de 08/2026 pode ser justificada pelo desligamento realizado na referência seguinte.
 
@@ -53,10 +53,23 @@ Esse comportamento deve ocorrer **somente nos desligamentos que geram direito ao
 
 Caso o sistema esteja levando a remuneração da competência anterior para a rescisão de um funcionário cujo desligamento **não gera direito ao saque do FGTS**, será necessário **recalcular a folha de rescisão**.
 
-Ao realizar o cálculo, na aba **Info. Tipo Rescisão o FGTS** e **campo “Calcula Mês Anterior” deve estar desmarcado.**
+Ao realizar o cálculo, na aba **"Info. Tipo Rescisão"**, no grupo **"FGTS"**, o campo **"Calcula Mês Anterior"** deve estar **desmarcado**.
 
 Com essa opção desmarcada, o sistema não irá considerar a remuneração da competência anterior no cálculo rescisório para esse tipo de desligamento, evitando que o valor seja levado indevidamente para os **Dados GRRF** e garantindo que o **Resumo da Folha seja apresentado corretamente**.
 
 ![Imagem 3: Com essa opção desmarcada, o sistema não irá considerar a remuneração da competência anterior no cálculo rescisório…](https://ajuda.sankhya.com.br/hc/article_attachments/44012494781719)
 
-###
+Quando o campo **"Calcula Mês Anterior"** está marcado indevidamente, a remuneração da competência anterior sai do **totalizador do FGTS** do **Resumo da Folha**, mas **permanece no recolhimento mensal do FGTS Digital**. Isso gera divergência entre os dois valores. Por exemplo, uma rescisão calculada em 10/2026 com a opção marcada retira a remuneração de 09/2026 do totalizador do Resumo da Folha de 09/2026, e a base fica menor que a do FGTS Digital.
+
+Após recalcular a rescisão com o campo desmarcado, a remuneração **retorna ao totalizador do Resumo da Folha** da competência anterior, e a base e o valor de FGTS passam a **coincidir com os do FGTS Digital**.
+
+### Como o campo "Calcula Mês Anterior" altera o Resumo da Folha
+
+O estado do campo **"Calcula Mês Anterior"** define onde o FGTS da competência anterior é apresentado:
+
+- **Campo desmarcado:** o valor do FGTS é gerado na **folha mensal** e aparece no Resumo da Folha da competência anterior.
+- **Campo marcado:** o Resumo da Folha mensal sai **sem o valor de FGTS mensal**. O valor é apresentado na **referência seguinte**, no resumo da rescisão, no campo de GRRF **"Valor de FGTS de mês anterior"**.
+
+**A partir da versão 5.136.0 do módulo Pessoal**, no cálculo da rescisão, o sistema marca o campo **"Calcula Mês Anterior"** automaticamente quando o dia da data de rescisão é **menor que 10**, seguindo a regra do FGTS Digital. O campo **não é bloqueado**, então o usuário pode desmarcá-lo.
+
+Se o desligamento não gerar direito ao saque do FGTS, como ocorre em um desligamento a pedido (motivo **quebra de contrato a pedido**), desmarque o campo e recalcule a rescisão. Assim, o valor do FGTS da competência anterior permanece na folha mensal e o Resumo da Folha fica de acordo com o FGTS Digital.

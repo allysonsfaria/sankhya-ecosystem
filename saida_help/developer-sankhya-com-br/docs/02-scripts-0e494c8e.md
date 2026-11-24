@@ -2,7 +2,7 @@
 id: "https://developer.sankhya.com.br/docs/02_scripts"
 titulo: "📜 Schema de Banco de Dados (DBScripts)"
 url: "https://developer.sankhya.com.br/docs/02_scripts"
-atualizado_em: "2026-09-28T16:22:38.000Z"
+trilha: "Docs > 02_Scripts"
 ---
 
 # 📜 Schema de Banco de Dados (DBScripts)
@@ -21,14 +21,14 @@ Para que o Add-on Studio reconheça e execute seus scripts, eles devem ser criad
 
 A nomenclatura dos arquivos é crucial para garantir a ordem de execução correta. O padrão é o seguinte:
 
-* O nome do arquivo deve começar com a letra `V` (de "versão"), seguida por um número que indica a sequência de execução.
-* A extensão do arquivo deve ser `.xml`.
+- O nome do arquivo deve começar com a letra `V` (de "versão"), seguida por um número que indica a sequência de execução.
+- A extensão do arquivo deve ser `.xml`.
 
 **Exemplos:** `V1.xml`, `V2.xml`, `V3.xml`, e assim por diante.
 
-<Callout icon="✅" theme="okay">
-  ### **Dica:** Seguir essa nomenclatura de versionamento é fundamental para a atomicidade dos scripts e para minimizar o risco de erros durante o deploy.
-</Callout>
+> ✅
+>
+> ### Dica: Seguir essa nomenclatura de versionamento é fundamental para a atomicidade dos scripts e para minimizar o risco de erros durante o deploy.
 
 ### Organizando Scripts em Subpastas
 
@@ -51,7 +51,7 @@ O sistema irá percorrer as subpastas e executar os scripts respeitando a numera
 
 Cada arquivo `.xml` contém um ou mais scripts a serem executados. A estrutura segue o schema `scripts.xsd`, que pode ser referenciado para validação na sua IDE.
 
-```xml
+```
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <scripts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="../.gradle/scripts.xsd">
@@ -79,36 +79,39 @@ Cada arquivo `.xml` contém um ou mais scripts a serem executados. A estrutura s
 
 A tag `<sql>` é o coração do `dbscript`. Seus atributos controlam como e quando o script será executado.
 
-| Atributo     | Obrigatório | Descrição                                                                                                                                                                                                                    |
-| :----------- | :---------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `nomeTabela` | Sim         | Nome da tabela principal à qual o script se aplica. Usado para referência e logs.                                                                                                                                            |
-| `ordem`      | Sim         | **Valor numérico que define a sequência de execução** dentro do arquivo. Não pode haver ordens duplicadas no mesmo arquivo. A ordem correta é vital para evitar erros de dependência (ex: criar uma coluna antes da tabela). |
-| `executar`   | Sim         | Define a condição de execução. Valores possíveis: `SE_NAO_EXISTIR`, `SE_EXISTIR`, `SEMPRE`.                                                                                                                                  |
-| `tipoObjeto` | Sim         | Tipo do objeto de banco de dados que está sendo manipulado. Ex: `TABLE`, `COLUMN`, `VIEW`, `INDEX`, `TRIGGER`, etc.                                                                                                          |
-| `nomeObjeto` | Sim         | **Nome único do objeto** que está sendo criado ou modificado. É usado para controle de versão e para verificar se o objeto já existe.                                                                                        |
-| `descricao`  | Não         | Uma breve descrição do que o script faz. Altamente recomendado para fins de documentação.                                                                                                                                    |
+| Atributo | Obrigatório | Descrição |
+| --- | --- | --- |
+| `nomeTabela` | Sim | Nome da tabela principal à qual o script se aplica. Usado para referência e logs. |
+| `ordem` | Sim | **Valor numérico que define a sequência de execução** dentro do arquivo. Não pode haver ordens duplicadas no mesmo arquivo. A ordem correta é vital para evitar erros de dependência (ex: criar uma coluna antes da tabela). |
+| `executar` | Sim | Define a condição de execução. Valores possíveis: `SE_NAO_EXISTIR`, `SE_EXISTIR`, `SEMPRE`. |
+| `tipoObjeto` | Sim | Tipo do objeto de banco de dados que está sendo manipulado. Ex: `TABLE`, `COLUMN`, `VIEW`, `INDEX`, `TRIGGER`, etc. |
+| `nomeObjeto` | Sim | **Nome único do objeto** que está sendo criado ou modificado. É usado para controle de versão e para verificar se o objeto já existe. |
+| `descricao` | Não | Uma breve descrição do que o script faz. Altamente recomendado para fins de documentação. |
 
-<Callout icon="👍" theme="okay">
-  ### **Dica!**
-
-  Na sua IDE, posicione o cursor sobre qualquer atributo ou tag para ver a documentação completa diretamente do arquivo `xsd`.
-</Callout>
+> 👍
+>
+> ### Dica!
+>
+> Na sua IDE, posicione o cursor sobre qualquer atributo ou tag para ver a documentação completa diretamente do arquivo `xsd`.
 
 ### Scripts para Múltiplos Bancos
 
 Utilize as tags `<mssql>` e `<oracle>` para fornecer o código SQL específico para cada banco de dados. Se o seu add-on suporta apenas um tipo de banco, inclua apenas a tag correspondente.
 
-***
+---
 
 ## ✨ Boas Práticas
 
 Ao trabalhar com `dbscripts`, seguir estas diretrizes garantirá que seu add-on seja robusto, seguro e de fácil manutenção.
 
-✅ **Use Prefixos Únicos**<br />Sempre utilize um prefixo exclusivo para suas tabelas, views e outros objetos (ex: `SGT_`, `MEUADDON_`). Isso evita conflitos com tabelas nativas do Sankhya ou de outros add-ons e deixa claro quais objetos pertencem à sua aplicação.
+✅ **Use Prefixos Únicos**
+Sempre utilize um prefixo exclusivo para suas tabelas, views e outros objetos (ex: `SGT_`, `MEUADDON_`). Isso evita conflitos com tabelas nativas do Sankhya ou de outros add-ons e deixa claro quais objetos pertencem à sua aplicação.
 
-✅ **Versionamento Imutável**<br />Trate seus scripts como migrações imutáveis. Uma vez que um script de versão (ex: `V1.xml`) é aplicado em um ambiente, ele não deve ser alterado. Para realizar novas modificações na estrutura do banco, crie um novo arquivo de versão (ex: `V2.xml`, `V3.xml`). Isso garante a previsibilidade e a segurança das atualizações.
+✅ **Versionamento Imutável**
+Trate seus scripts como migrações imutáveis. Uma vez que um script de versão (ex: `V1.xml`) é aplicado em um ambiente, ele não deve ser alterado. Para realizar novas modificações na estrutura do banco, crie um novo arquivo de versão (ex: `V2.xml`, `V3.xml`). Isso garante a previsibilidade e a segurança das atualizações.
 
-✅ **Organize em Subpastas**<br />Para projetos complexos, organize seus scripts em subpastas dentro de `resources/dbscripts`. Isso melhora a legibilidade e a manutenção.
+✅ **Organize em Subpastas**
+Para projetos complexos, organize seus scripts em subpastas dentro de `resources/dbscripts`. Isso melhora a legibilidade e a manutenção.
 
 ```
 dbscripts/
@@ -119,48 +122,62 @@ dbscripts/
     └── V3_view_relatorio.xml
 ```
 
-✅ **Testes Rigorosos**<br />Antes de publicar, teste exaustivamente seus scripts em um ambiente de desenvolvimento que espelhe o ambiente de produção. Verifique se as migrações ocorrem sem erros e se não há efeitos colaterais inesperados.
+✅ **Testes Rigorosos**
+Antes de publicar, teste exaustivamente seus scripts em um ambiente de desenvolvimento que espelhe o ambiente de produção. Verifique se as migrações ocorrem sem erros e se não há efeitos colaterais inesperados.
 
-✅ **Compatibilidade de Banco de Dados**<br />Se o seu add-on precisa ser compatível com múltiplos bancos de dados (Oracle e SQL Server), sempre forneça o código SQL específico para cada um dentro das tags `<oracle>` e `<mssql>`.
+✅ **Compatibilidade de Banco de Dados**
+Se o seu add-on precisa ser compatível com múltiplos bancos de dados (Oracle e SQL Server), sempre forneça o código SQL específico para cada um dentro das tags `<oracle>` e `<mssql>`.
 
-✅ **Mantenha a Simplicidade**<br />Crie scripts pequenos e focados em uma única tarefa (ex: um script para criar uma tabela, outro para adicionar uma coluna). Isso facilita a depuração e o gerenciamento.
+✅ **Mantenha a Simplicidade**
+Crie scripts pequenos e focados em uma única tarefa (ex: um script para criar uma tabela, outro para adicionar uma coluna). Isso facilita a depuração e o gerenciamento.
 
 ## 🚫 Antipadrões (O que Evitar)
 
 Evitar práticas inadequadas é tão importante quanto seguir as boas. Aqui estão os principais antipadrões a serem evitados:
 
-❌ **Modificar Tabelas Nativas Diretamente**<br />**Nunca, em nenhuma circunstância, adicione, modifique ou remova colunas de tabelas nativas do sistema Sankhya (ex:**`TGFPRO`**,&#x20;**`TGFCAB`**,&#x20;**`TSIUSU`**).**
+❌ **Modificar Tabelas Nativas Diretamente**
+**Nunca, em nenhuma circunstância, adicione, modifique ou remova colunas de tabelas nativas do sistema Sankhya (ex:**`TGFPRO`**,** `TGFCAB`**,** `TSIUSU`**).**
 
-* **Por quê?**
-  * **Perda de Dados:** Suas alterações podem ser sobrescritas ou removidas sem aviso durante uma atualização do sistema Sankhya.
-  * **Instabilidade:** Pode causar comportamento inesperado em funcionalidades padrão do ERP.
-  * **Perda de Suporte:** Modificações diretas em tabelas nativas invalidam o suporte técnico da Sankhya para problemas relacionados.
+- **Por quê?**
 
-* **Qual a solução correta?**<br />Se você precisa armazenar informações adicionais relacionadas a uma entidade nativa (como um produto ou um parceiro), crie uma **tabela auxiliar** com seu prefixo exclusivo. Relacione-a com a tabela nativa usando uma chave estrangeira. Para os campos aparecerem em tela nativa, use [merge-on-root](../11_sdk_sankhya/16_merge_on_root.md).
+  - **Perda de Dados:** Suas alterações podem ser sobrescritas ou removidas sem aviso durante uma atualização do sistema Sankhya.
+  - **Instabilidade:** Pode causar comportamento inesperado em funcionalidades padrão do ERP.
+  - **Perda de Suporte:** Modificações diretas em tabelas nativas invalidam o suporte técnico da Sankhya para problemas relacionados.
+- **Qual a solução correta?**
+  Se você precisa armazenar informações adicionais relacionadas a uma entidade nativa (como um produto ou um parceiro), crie uma **tabela auxiliar** com seu prefixo exclusivo. Relacione-a com a tabela nativa usando uma chave estrangeira. Para os campos aparecerem em tela nativa, use [merge-on-root](https://developer.sankhya.com.br/11_sdk_sankhya/16_merge_on_root.md).
 
   **Exemplo:** Para adicionar um campo de "SELO DE GARANTIA" ao produto:
 
   1. Crie uma tabela `SGT_INFOPRODUTO` com as colunas `CODPROD` (chave estrangeira para `TGFPRO.CODPROD`) e `SELOGARANTIA`.
   2. Use essa tabela para armazenar seus dados.
 
-❌ **Usar o Prefixo Genérico**`AD_`<br />Este prefixo significa "Add-on" e é muito genérico. Se múltiplos desenvolvedores o utilizarem, haverá conflitos de nomes de tabelas. Crie um prefixo que identifique unicamente seu projeto ou empresa.
+❌ **Usar o Prefixo Genérico**`AD_`
+Este prefixo significa "Add-on" e é muito genérico. Se múltiplos desenvolvedores o utilizarem, haverá conflitos de nomes de tabelas. Crie um prefixo que identifique unicamente seu projeto ou empresa.
 
-❌ **Scripts Desordenados**<br />Tentar criar uma `VIEW` que consulta uma tabela que ainda não existe irá falhar. Garanta que o atributo `ordem` e a numeração dos seus arquivos (`V1`, `V2`, etc.) sigam uma sequência lógica de dependências.
+❌ **Scripts Desordenados**
+Tentar criar uma `VIEW` que consulta uma tabela que ainda não existe irá falhar. Garanta que o atributo `ordem` e a numeração dos seus arquivos (`V1`, `V2`, etc.) sigam uma sequência lógica de dependências.
 
-❌ **Remover Ponto e Vírgula (**`;`**)**<br />Evite usar ponto e vírgula no final de suas declarações SQL. A plataforma que processa os `dbscripts` pode interpretar isso de forma incorreta e causar falhas no deploy.
+❌ **Remover Ponto e Vírgula (**`;`**)**
+Evite usar ponto e vírgula no final de suas declarações SQL. A plataforma que processa os `dbscripts` pode interpretar isso de forma incorreta e causar falhas no deploy.
 
-***
+---
 
 ## 🚀 Deploy e Verificação
 
 Após criar seus arquivos de script, execute o comando de deploy:
 
-```shell
+```
 ./gradlew clean deployAddon
 ```
 
 Durante a execução, o log no terminal e no servidor Sankhya exibirá mensagens indicando o sucesso ou a falha de cada script executado, como na imagem abaixo:
 
-<Image src="https://files.readme.io/2c466ff43b781ee306feaa8626b771f32278ad2d97421ed19ab668665ff611f3-Screenshot_5.png" align="center" />
+![Imagem 1: Durante a execução, o log no terminal e no servidor Sankhya exibirá mensagens indicando o sucesso ou a falha de cada…](https://files.readme.io/2c466ff43b781ee306feaa8626b771f32278ad2d97421ed19ab668665ff611f3-Screenshot_5.png)
 
 Isso identifica que seus scripts foram processados sem nenhum erro. Acesse o banco de dados e confirme que seus objetos foram criados conforme o esperado.
+
+Updated about 2 months ago
+
+---
+
+Did this page help you?

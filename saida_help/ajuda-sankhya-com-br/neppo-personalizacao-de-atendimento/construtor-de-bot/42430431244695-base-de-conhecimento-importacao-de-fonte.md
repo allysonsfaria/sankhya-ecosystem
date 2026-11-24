@@ -3,7 +3,7 @@ id: "42430431244695"
 titulo: "Base de Conhecimento - Importação de Fontes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42430431244695-Base-de-Conhecimento-Importa%C3%A7%C3%A3o-de-Fontes"
 trilha: "NEPPO: Personalização de atendimento > Construtor de bot"
-atualizado_em: "2026-08-11T17:08:49Z"
+atualizado_em: "2026-11-11T16:09:05Z"
 rotulos: ["sync_hc", "neppo", "neppo_857999936", "sync_hash_ee4f901778ae"]
 ---
 
@@ -40,7 +40,7 @@ CORRETO: Nome: base\_de\_teste
   **Exemplo:**
   Nome: erros\_criação\_de\_grupos
 
-  Descrição: Esta base deve ser utilizada em situações relacionadas a erros na criação de grupos de atendimento. Ela contém orientações sobre como identificar e resolver problemas, incluindo passo a passo para os erros X e Y, além dos contatos do time de suporte.
+  Descrição: Esta base deve ser utilizada em situações relacionadas a erros na criação de grupos de atendimento.
 - **Importação de Arquivo:** O limite crítico é de **50MB por arquivo**, formatos aceitos: `.pdf`, `.xls`, `.xlsx`, `.docx`, `.txt`, `.xml`, `.tsv`, `.ods`, `.json` e `.csv`.
 - **Importação de URL:** Insira o link e clique em "+". As URLs precisam ser públicas, acessíveis pelo sistema e retornar um conteúdo válido. Para Google Docs ou Drive, a URL deve ter permissão pública ("Qualquer pessoa com o link").
 - **Lista de Fontes Adicionadas:** Visualize tudo o que já foi submetido. É possível remover um item facilmente clicando no ícone de "x". Ao adicionar novos arquivos a uma base existente, você pode validá-los e reprocessar a base sem precisar recriá-la.
@@ -320,8 +320,6 @@ Solicitar segunda via de boleto Pré-requisitos: CPF do cliente e número do con
 Por que funciona melhor: o processo está completo, com contexto, etapas e exceção próximas.
 
 **Exemplo ruim**
-
-Financeiro Aqui é possível consultar boletos, atualizar cadastro, emitir nota, ver atraso, contestar cobrança, alterar e-mail e falar com suporte.
 
 Por que funciona pior: vários assuntos foram misturados no mesmo trecho.
 

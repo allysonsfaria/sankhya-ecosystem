@@ -3,7 +3,7 @@ id: "44012686737047"
 titulo: "[TMS] - Integração de pedágio no embarque (Routing X TMS)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012686737047--TMS-Integra%C3%A7%C3%A3o-de-ped%C3%A1gio-no-embarque-Routing-X-TMS"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T19:35:44Z"
+atualizado_em: "2026-11-11T16:03:50Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433387", "sync_hash_4da4337fa34e"]
 ---
 
@@ -22,8 +22,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13433387", "sync_hash_4da4337fa34e"]
 ## Configurando o Routing
 
        1. Informar o componente 'TaxaRouter' no cadastro da empresa no menu: Cadastro > Empresa;
-
-**Obs**.: Essa tela somente o Helpdesk possui acesso, portanto é necessário que seja aberto um chamado junto ao HelpDesk solicitando essa inclusão no cadastro.
 
        2. Possuir cadastro de pedágio no Routing para o seu depósito, acessar o menu: Cadastros > Pedágio;
 

@@ -3,7 +3,7 @@ id: "42427660389271"
 titulo: "Aprenda tudo sobre a tela de produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427660389271-Aprenda-tudo-sobre-a-tela-de-produtos"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:07:25Z"
+atualizado_em: "2026-11-11T16:09:22Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452261", "sync_hash_200d50b16259"]
 ---
 
@@ -92,7 +92,7 @@ Ao clicarmos nessa opção, uma tela como essa irá aparecer:
 
 ![Imagem 13: Ao clicarmos nessa opção, uma tela como essa irá aparecer:](https://ploomes-52ceb6b026db.intercom-attachments-1.com/i/o/369325475/8291941e056fad60c77caab9/mceclip2.png?expires=1786536000&signature=a14a4bba4ecfb79cb9491186fce3236d83d55c2f0586c21b8cd5b1e0e6580b53&req=dyYuFct7mYZaFb4V1XW4gX5c7vaRpGgFJ5qZPchSmLih2tg%2F2j1ZaV%2FmhHQZ%0AelLH2Vr8z%2BsSsaCJsJD8CrT8hg%3D%3D%0A)
 
-Nela, podemos observar exatamente o formulário preenchido ao cadastrar um novo produto. Ao clicarmos em "Novo campo", podemos criar campos que ainda não existem, isto é, campos que se adequem às necessidades do seu negócio! Vamos exemplificar criando um campo chamado "Troca de Bateria", do tipo "Opções pré-cadastradas", sendo elas "de 2 em 2 anos", "de 3 em 3 anos" e "de 4 em 4 anos".
+Nela, podemos observar exatamente o formulário preenchido ao cadastrar um novo produto. Ao clicarmos em "Novo campo", podemos criar campos que ainda não existem, isto é, campos que se adequem às necessidades do seu negócio!
 
 ![Imagem 14: Nela, podemos observar exatamente o formulário preenchido ao cadastrar um novo produto. Ao clicarmos em "Novo campo",…](https://ploomes-52ceb6b026db.intercom-attachments-1.com/i/o/369325485/275ebc066a10ccd795d43704/mceclip3.png?expires=1786536000&signature=4dc2a642b40b357b1e1b1146225f7c08138833a075b7848942e622c226b222d3&req=dyYuFct7mYlaFb4V1XW4gcROZTQDSCh7lH9mZ2n3UPRLk4ZKifeZYXVdvbOw%0AXNQTvlKqPSJ4CIL1r7miHlos5A%3D%3D%0A)
 

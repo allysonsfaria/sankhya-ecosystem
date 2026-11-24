@@ -3,7 +3,7 @@ id: "42427489816599"
 titulo: "Boas práticas antes de realizar exclusões, edições em massa, importações e automações"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427489816599-Boas-pr%C3%A1ticas-antes-de-realizar-exclus%C3%B5es-edi%C3%A7%C3%B5es-em-massa-importa%C3%A7%C3%B5es-e-automa%C3%A7%C3%B5es"
 trilha: "PLOOMES: Automação de propostas  > Conceitos e dicas"
-atualizado_em: "2026-08-11T16:14:38Z"
+atualizado_em: "2026-11-11T16:09:58Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12116708", "sync_hash_31709b38b3f9"]
 ---
 
@@ -50,9 +50,7 @@ Além disso, outras entidades podem ser **editadas em massa**, seja manualmente 
 - Em caso de erro, o **rollback é simples**: basta reimportar o arquivo exportado.
 - Você também pode aplicar os **mesmos filtros usados em automações** nas abas, para verificar previamente quais dados serão atingidos.
 
-  ⚠️ **Atenção**: não é possível realizar importação de dados de **propostas, documentos e vendas**. Caso precise aplicar alguma ação nessas entidades, entre em contato com nosso time de suporte.
-
-  [Confira aqui como utilizar abas](https://sankhya.zendesk.com/hc/pt-br/articles/42427636649879)
+  ⚠️ **Atenção**: não é possível realizar importação de dados de **propostas, documentos e vendas**.
 
 ## 👀 Monitoramento pós-ação
 
@@ -75,6 +73,6 @@ Veja mais no artigo de [Registros de modificação e de navegação](https://san
 
 ## 🤝 Precisa de ajuda?
 
-Se tiver **qualquer dúvida** ou não se sentir totalmente seguro em relação às ações no Ploomes, procure nosso time de suporte. Estamos à disposição para orientar e garantir que tudo seja feito da forma mais segura possível.
+Estamos à disposição para orientar e garantir que tudo seja feito da forma mais segura possível.
 
 Nosso atendimento é de segunda a sexta, das 9h00 às 18h00.

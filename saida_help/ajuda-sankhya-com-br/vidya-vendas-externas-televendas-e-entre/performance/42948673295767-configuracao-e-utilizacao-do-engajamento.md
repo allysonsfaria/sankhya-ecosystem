@@ -3,7 +3,7 @@ id: "42948673295767"
 titulo: "Configuração e Utilização do Engajamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42948673295767-Configura%C3%A7%C3%A3o-e-Utiliza%C3%A7%C3%A3o-do-Engajamento"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Performance"
-atualizado_em: "2026-08-24T16:48:02Z"
+atualizado_em: "2026-11-11T16:09:04Z"
 rotulos: ["sync_hc", "vidya", "sync_hash_cbe669a1e674", "vidya_522885"]
 ---
 
@@ -109,5 +109,3 @@ Os clientes são classificados em:
 ## Conclusão
 
 O engajamento é uma ferramenta essencial para empresas que desejam otimizar a relação com seus clientes e aumentar a performance de vendas. A correta configuração e o monitoramento constante garantem resultados alinhados às metas estratégicas.
-
-Em caso de dúvidas adicionais, entre em contato com o suporte técnico.

@@ -3,7 +3,7 @@ id: "44011171162775"
 titulo: "Como criar Jornadas de Envio em Massa via WhatsApp"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011171162775-Como-criar-Jornadas-de-Envio-em-Massa-via-WhatsApp"
 trilha: "Flowbiz > Jornadas"
-atualizado_em: "2026-10-05T18:58:01Z"
+atualizado_em: "2026-11-11T16:04:38Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_154", "sync_hash_6b3a93f22e64"]
 ---
 
@@ -119,4 +119,4 @@ Essa tela exibe um resumo completo de cada jornada criada, com as seguintes colu
 - **Visualizar mensagem:** exibe o template de WhatsApp utilizado na jornada.
 - **Remover:** exclui a jornada definitivamente.
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para te ajudar pelo chat. Entre em contato!
+Entre em contato!

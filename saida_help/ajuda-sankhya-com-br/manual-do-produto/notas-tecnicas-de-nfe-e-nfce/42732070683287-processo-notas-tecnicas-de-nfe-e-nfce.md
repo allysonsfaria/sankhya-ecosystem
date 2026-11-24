@@ -3,7 +3,7 @@ id: "42732070683287"
 titulo: "Processo Notas Técnicas de NFe e NFCe"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42732070683287-Processo-Notas-T%C3%A9cnicas-de-NFe-e-NFCe"
 trilha: "Manual do Produto > Fiscal e Contábil > Fiscal > Notas Técnicas  > Notas Técnicas de NFe e NFCe"
-atualizado_em: "2026-10-14T12:36:07Z"
+atualizado_em: "2026-11-24T14:30:00Z"
 ---
 
 # Processo Notas Técnicas de NFe e NFCe
@@ -19,20 +19,26 @@ O **Processo Notas Técnicas de NFe e NFCe** centraliza as Notas Técnicas (NTs)
 
 | **Nota Técnica** | **Homologação** | **Produção** | **Versão mínima** |
 | --- | --- | --- | --- |
+| [Nota Técnica 2023.002 · v1.02](https://ajuda.sankhya.com.br/hc/pt-br/articles/44663377531799) | 11/11/2026 01/02/2027 | 11/11/2026 05/04/2027 | (em análise) |
+| [Nota Técnica 2025.002-RTC · v1.53](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902827321751#v153) | 09/11/2026 | 16/11/2026 | Módulo ERP Core 5.28.0 · Módulo Livros Fiscais 5.53.0 · Sankhya Om 4.35 e 4.36 |
+| [Nota Técnica 2026.005-RTC · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/44663377663639) | 26/10/2026 | 14/12/2026 | (em análise) |
+| [Nota Técnica 2026.006-RTC · v1.01](https://ajuda.sankhya.com.br/hc/pt-br/articles/44663352831511) | 26/10/2026 | 14/12/2026 | (em análise) |
+| [Nota Técnica 2026.007 · v1.11](https://ajuda.sankhya.com.br/hc/pt-br/articles/44663367544727) | 26/10/2026 | 16/11/2026 | Módulo ERP Core 5.28.0 · Módulo Livros Fiscais 5.54.0 · Sankhya Om 4.35 e 4.36 |
+| [Nota Técnica 2026.008-RTC · v1.01](https://ajuda.sankhya.com.br/hc/pt-br/articles/43941509585815#v101) | 26/10/2026 01/02/2027 | 14/12/2026 01/03/2027 | sem alteração no Sankhya Om |
 | [Nota Técnica 2026.002 · v1.11](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902781859607#v111) | 01/09/2026 | 14/12/2026 | sem alteração no Sankhya Om |
 | [Nota Técnica 2026.010 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/43941854197527-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2026-010-v1-00-em-an%C3%A1lise) | - | 01/12/2026 | (em análise) |
-| [Nota Técnica 2026.008 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/43941509585815-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2026-008-v1-00-em-an%C3%A1lise) | 26/10/2026 | 16/11/2026 | (em análise) |
-| [Nota Técnica 2026.007 · v1.10](https://ajuda.sankhya.com.br/hc/pt-br/articles/43941376550551-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2026-007-v1-10-em-an%C3%A1lise) | 26/10/2026 | 16/11/2026 | (em análise) |
+| [Nota Técnica 2026.008 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/43941509585815) | 26/10/2026 | 14/12/2026 | Módulo ERP Core 5.28.0 · Módulo Livros Fiscais 5.54.0 · Sankhya Om 4.35 e 4.36 |
+| [Nota Técnica 2026.007 · v1.10](https://ajuda.sankhya.com.br/hc/pt-br/articles/44663367544727) | 26/10/2026 | 16/11/2026 | Módulo ERP Core 5.28.0 · Módulo Livros Fiscais 5.54.0 · Sankhya Om 4.35 e 4.36 |
 | [Nota Técnica 2025.002-RTC · v1.52](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902827321751#v152) | 26/10/2026 | 16/11/2026 | sem alteração no Sankhya Om |
-| [Nota Técnica 2026.007 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/43941266613911-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2026-007-v1-00-em-an%C3%A1lise) | 01/09/2026 | 03/11/2026 | (em análise) |
-| [Nota Técnica 2025.002 · v1.50](https://ajuda.sankhya.com.br/hc/pt-br/articles/43940813048343-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2025-002-v1-50-em-an%C3%A1lise) | 01/09/2026 | 03/11/2026 | (em análise) |
+| [Nota Técnica 2026.007 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/44663367544727) | 01/09/2026 | 03/11/2026 | Módulo ERP Core 5.28.0 · Módulo Livros Fiscais 5.54.0 · Sankhya Om 4.35 e 4.36 |
+| [Nota Técnica 2025.002 · v1.50](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902827321751#v150151) | 01/09/2026 | 03/11/2026 | Módulo ERP Core 5.22.0 · Módulo Livros Fiscais 5.47.0 · Sankhya Om 4.35 e 4.36 |
 | [Nota Técnica 2026.002 · v1.10](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902781859607#v110) | 01/09/2026 | 05/10/2026 | Módulo ERP Core 5.22.0 · Sankhya Om 4.36 |
 | [Nota Técnica 2026.002 · v1.10a](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902781859607#v110) | 01/09/2026 | 05/10/2026 | Módulo ERP Core 5.22.0 · Sankhya Om 4.36 |
-| [Nota Técnica 2025.002 v1.51](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902827321751#v151) | 01/09/2026 | 05/10/2026 | Módulo ERP Core 5.22.0 · Módulo Livros Fiscais 5.47.0 · Sankhya Om 4.35 e 4.36 |
+| [Nota Técnica 2025.002 v1.51](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902827321751#v150151) | 01/09/2026 | 05/10/2026 | Módulo ERP Core 5.22.0 · Módulo Livros Fiscais 5.47.0 · Sankhya Om 4.35 e 4.36 |
 | [Nota Técnica 2026.006 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/44059777034903-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2026-006-v1-00-em-an%C3%A1lise) | 03/08/2026 | 05/10/2026 | (em análise) |
 | [Nota Técnica 2025.002 - v1.40 - (2)](https://ajuda.sankhya.com.br/hc/pt-br/articles/42661261578647-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2025-002-v1-40-RTC-IBS-CBS-IS#h_01M00WXWG1ZA6DTAA5R9TKDKQB) | 01/07/2026 | 05/10/2026 | Módulo Livros Fiscais 5.39.0 · Módulo ERP Core 5.13.0 · Sankhya Om 4.36b110 / 4.35b810 |
 | [Nota Técnica 2025.002 - v1.40 - (1)](https://ajuda.sankhya.com.br/hc/pt-br/articles/42661261578647-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2025-002-v1-40-RTC-IBS-CBS-IS#oquefoialterado) | 01/07/2026 | 03/08/2026 | Módulo Livros Fiscais 5.39.0 · Módulo ERP Core 5.13.0 · Sankhya Om 4.36b110 / 4.35b810 |
-| [Nota Técnica 2026.002 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902781859607#v100) | 01/07/2026 | 03/08/2026 | — |
+| [Nota Técnica 2026.002 · v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/43902781859607#v100) | 01/07/2026 01/09/2026 | 03/08/2026 05/10/2026 | Módulo Livros Fiscais 5.53.0 · Sankhya Om 4.35 e 4.36 |
 | [Nota Técnica 2025.002 - v1.10](https://ajuda.sankhya.com.br/hc/pt-br/articles/42732623417367-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2025-002-v1-10-RTC-IBS-CBS-IS) | 07/07/2025 | 06/10/2025 | Módulo Livros Fiscais 5.16.4 · Sankhya Om 4.35b220 |
 | [Nota Técnica 2025.001 - v1.00](https://ajuda.sankhya.com.br/hc/pt-br/articles/42732788421271-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-e-NFC-e-%C3%A0-NT-2025-001-v-1-00) | 01/07/2025 | 06/10/2025 | Módulo Livros Fiscais 5.16.4 · Sankhya Om 4.35b220 |
 | [Nota Técnica 2024.003 - v1.03](https://ajuda.sankhya.com.br/hc/pt-br/articles/42732990867479-Processo-Adequa%C3%A7%C3%A3o-da-NF-e-%C3%A0-NT-2024-003-Defensivos-Agr%C3%ADcolas#h_01M00ZB3T3FA7BGP5X76M86SC7) | 01/08/2025 | 06/10/2025 | — |

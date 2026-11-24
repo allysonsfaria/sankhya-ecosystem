@@ -3,7 +3,7 @@ id: "42950652943639"
 titulo: "Divergência de Casas Decimais (Quantidade, Desconto ou Preço)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950652943639-Diverg%C3%AAncia-de-Casas-Decimais-Quantidade-Desconto-ou-Pre%C3%A7o"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Produtos"
-atualizado_em: "2026-08-24T16:08:46Z"
+atualizado_em: "2026-11-11T16:08:55Z"
 rotulos: ["sync_hc", "vidya", "vidya_593598", "sync_hash_4dfe2044fe33"]
 ---
 
@@ -30,8 +30,6 @@ Durante a digitação ou fechamento de um pedido, os campos numéricos de **quan
 2. **Reinicialização Forçada:** Peça para o vendedor fechar completamente o aplicativo (remover da lista de apps suspensos) e abri-lo novamente **com internet ativa** para forçar a sincronização da nova regra.
 3. **Expurgar Cache Local:** Se persistir, acesse o menu interno do app, vá em **Configurações → Limpar dados locais**, refaça o login e aguarde o download completo da base.
 4. **Update de Aplicativo:** Acesse a Google Play Store ou App Store e certifique-se de atualizar o Vidya Force para a última versão disponível.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o parâmetro web estiver correto, o aplicativo atualizado e limpo, mas os campos continuarem ignorando as travas de casas decimais.
 - Caso a correção funcione normalmente em alguns smartphones da equipe, mas falhe em modelos específicos.

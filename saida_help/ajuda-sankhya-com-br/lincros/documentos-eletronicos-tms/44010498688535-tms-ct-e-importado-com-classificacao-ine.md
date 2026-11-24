@@ -3,7 +3,7 @@ id: "44010498688535"
 titulo: "[TMS] - CT-e importado com classificação inesperada (documento fiscal e/ou pré-conhecimento)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010498688535--TMS-CT-e-importado-com-classifica%C3%A7%C3%A3o-inesperada-documento-fiscal-e-ou-pr%C3%A9-conhecimento"
 trilha: "Lincros > TMS > Documentos Eletrônicos - TMS"
-atualizado_em: "2026-10-05T18:39:04Z"
+atualizado_em: "2026-11-11T16:06:38Z"
 rotulos: ["sync_hc", "lincros", "lincros_16961645", "sync_hash_54287db0a152"]
 ---
 
@@ -24,9 +24,9 @@ Ao importar um CT-e, dois campos diferentes podem receber uma classificação qu
    - Se a transportadora responsável está cadastrada (configuração geral, ou uma configuração específica por transportadora + cliente) com a opção de emitir documento de serviço para frete municipal habilitada.
 
    Se as duas condições acima se confirmarem, o documento também é classificado como **Serviço** — mesmo sem ISS destacado no XML. Caso contrário, o documento permanece como **Frete/Eletrônico** (CT-e padrão).
-3. **Outros fatores de validação:** essas duas rotas não esgotam a lógica. Já identificamos casos em que o sistema considera também a **presença de chave de acesso vinculada** e outras validações do documento para decidir a classificação — inclusive casos de CT-e **intermunicipal** (origem e destino diferentes) importado como Nfs-e mesmo sem ISS destacado ou configuração de transportadora que expliquem o resultado. Se o seu caso não se encaixa nas rotas 1 e 2, entre em contato com o suporte Lincros informando o CT-e, o XML e o trajeto da operação, para que possamos avaliar o caso específico.
+3. **Outros fatores de validação:** essas duas rotas não esgotam a lógica. Já identificamos casos em que o sistema considera também a **presença de chave de acesso vinculada** e outras validações do documento para decidir a classificação — inclusive casos de CT-e **intermunicipal** (origem e destino diferentes) importado como Nfs-e mesmo sem ISS destacado ou configuração de transportadora que expliquem o resultado.
 
-**Ponto de atenção para diagnóstico:** um CT-e sem ISS e com chave de acesso de transporte pode legitimamente aparecer como "Serviço" — isso não é, por si só, indício de erro no XML de origem. Antes de solicitar reemissão à transportadora, verifique se a operação tem origem e destino na mesma localização e se a transportadora está com essa configuração habilitada para o cliente em questão. Se a classificação não se explica por nenhuma dessas rotas conhecidas — por exemplo, uma operação claramente intermunicipal que ainda assim saiu como Serviço/Nfs-e — não assuma automaticamente que há erro de ISS no XML: pode ser um dos "outros fatores" do item 3. Nesse caso, antes de solicitar reemissão à transportadora, reúna o CT-e, o XML e o trajeto da operação e abra um chamado com o suporte Lincros para avaliação.
+**Ponto de atenção para diagnóstico:** um CT-e sem ISS e com chave de acesso de transporte pode legitimamente aparecer como "Serviço" — isso não é, por si só, indício de erro no XML de origem. Antes de solicitar reemissão à transportadora, verifique se a operação tem origem e destino na mesma localização e se a transportadora está com essa configuração habilitada para o cliente em questão. Se a classificação não se explica por nenhuma dessas rotas conhecidas — por exemplo, uma operação claramente intermunicipal que ainda assim saiu como Serviço/Nfs-e — não assuma automaticamente que há erro de ISS no XML: pode ser um dos "outros fatores" do item 3.
 
 **Editável?** Não. Esse campo (do documento CT-e/NFS-e em si) não tem opção de ajuste manual na tela — é sempre resultado direto da importação, seja pela rota do ISS, seja pela rota de município + cadastro da transportadora.
 
@@ -34,7 +34,7 @@ Ao importar um CT-e, dois campos diferentes podem receber uma classificação qu
 
 1. **Se a causa for o cadastro da transportadora** (mesma localização + opção habilitada indevidamente): revisar essa configuração no cadastro da transportadora corrige a classificação de **novos** CT-es importados a partir daí. Não corrige retroativamente os documentos já importados.
 2. **Se a causa for um valor de ISS incorreto no XML:** a transportadora precisa corrigir e reemitir o documento fiscal; o Lincros reimporta e a classificação sai certa automaticamente, aplicando a mesma regra sobre o dado correto.
-3. **Se a transportadora não puder reemitir** (documento já autorizado na SEFAZ, com o valor fiscal real sendo esse mesmo que gerou a classificação): abra um chamado com o suporte Lincros para avaliação de reprocessamento manual — não é um ajuste de tela.
+3. **Se a transportadora não puder reemitir** (documento já autorizado na SEFAZ.
 
 ## Como localizar um CT-e classificado como Serviço
 

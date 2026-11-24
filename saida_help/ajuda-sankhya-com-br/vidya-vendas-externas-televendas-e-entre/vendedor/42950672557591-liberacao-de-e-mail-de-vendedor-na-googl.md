@@ -3,7 +3,7 @@ id: "42950672557591"
 titulo: "Liberação de E-mail de Vendedor na Google Play Store"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950672557591-Libera%C3%A7%C3%A3o-de-E-mail-de-Vendedor-na-Google-Play-Store"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendedor"
-atualizado_em: "2026-08-24T16:07:45Z"
+atualizado_em: "2026-11-11T16:09:02Z"
 rotulos: ["sync_hc", "vidya", "sync_hash_0bb14889b106", "vidya_593581"]
 ---
 
@@ -26,11 +26,8 @@ Ao tentar integrar um novo vendedor ou configurar um novo smartphone Android, o 
 🛠️ **Como Corrigir o Problema**
 
 1. **Captura da Conta Google:** Peça ao vendedor para abrir a Play Store no celular, tocar na foto de perfil dele e passar o e-mail exato que está logado no aparelho.
-2. **Abertura de Chamado:** Abra um chamado técnico com a VidyaCode solicitando a liberação do e-mail na loja.
-3. **Envio de Dados:** Escreva o endereço de e-mail completo no chamado (ex: `vendedor@gmail.com`).
-4. **Download:** Aguarde a confirmação do suporte e oriente o vendedor a pesquisar por "Vidya Force" na Play Store para baixar o app.
-
-💡 **Quando abrir chamado para a VidyaCode**
+2. **Envio de Dados:** Escreva o endereço de e-mail completo no chamado (ex: `vendedor@gmail.com`).
+3. **Download:** Aguarde a confirmação do suporte e oriente o vendedor a pesquisar por "Vidya Force" na Play Store para baixar o app.
 
 - Sempre que um novo colaborador precisar de acesso e sua organização utilize o modelo de nuvem restrita por e-mail.
 - Se mesmo após a liberação e o decurso de algumas horas o aplicativo insistir em não aparecer nos resultados de busca do Android.

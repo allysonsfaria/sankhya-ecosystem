@@ -3,7 +3,7 @@ id: "44011651508119"
 titulo: "Como conferir se a sincronização do meu estoque entre o Bling e o Magis5 Hub está ativa ?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011651508119-Como-conferir-se-a-sincroniza%C3%A7%C3%A3o-do-meu-estoque-entre-o-Bling-e-o-Magis5-Hub-est%C3%A1-ativa"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:08:09Z"
+atualizado_em: "2026-11-11T16:04:16Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055206968", "sync_hash_fe1510e83ee7"]
 ---
 
@@ -70,5 +70,3 @@ Agora, siga os seguintes passos:
 A configuração deve ser mostrada conforme a imagem abaixo. **Quando tudo estiver pronto**, clique em **"Salvar"**.
 
 ![Imagem 11: A configuração deve ser mostrada conforme a imagem abaixo. Quando tudo estiver pronto , clique em "Salvar" .](https://ajuda.magis5.com.br/hs-fs/hubfs/image-png-Jan-18-2024-01-12-09-0407-PM.png?width=685&height=464&name=image-png-Jan-18-2024-01-12-09-0407-PM.png)
-
-Caso você encontrar quaisquer problemas com integrações ou sincronia de estoque com o Bling!, não hesite em [entrar em contato com nosso suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)

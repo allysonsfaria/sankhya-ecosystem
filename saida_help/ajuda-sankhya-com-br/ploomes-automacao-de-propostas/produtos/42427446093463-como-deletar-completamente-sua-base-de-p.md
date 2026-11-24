@@ -3,7 +3,7 @@ id: "42427446093463"
 titulo: "Como deletar completamente sua base de produtos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427446093463-Como-deletar-completamente-sua-base-de-produtos"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:04:00Z"
+atualizado_em: "2026-11-11T16:10:04Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452254", "sync_hash_53aa6297cf07"]
 ---
 
@@ -36,5 +36,3 @@ Caso deseje excluir todos os grupos, basta alterar o modo de visualização para
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

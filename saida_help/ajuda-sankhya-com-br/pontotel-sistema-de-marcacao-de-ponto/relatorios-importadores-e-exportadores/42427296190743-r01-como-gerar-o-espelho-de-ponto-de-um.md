@@ -3,7 +3,7 @@ id: "42427296190743"
 titulo: "R01 - Como gerar o espelho de ponto de um colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427296190743-R01-Como-gerar-o-espelho-de-ponto-de-um-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:33Z"
+atualizado_em: "2026-11-11T16:12:11Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_cd352b474545", "pontotel_6a33ede65d35b88ba24c04e9"]
 ---
 
@@ -58,5 +58,3 @@ Ao finalizar o processo de geração do relatório, será disponibilizado um rel
 ---
 
 Gerar o espelho de ponto individual garante conferência detalhada e fácil acesso ao histórico de registros de cada colaborador.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

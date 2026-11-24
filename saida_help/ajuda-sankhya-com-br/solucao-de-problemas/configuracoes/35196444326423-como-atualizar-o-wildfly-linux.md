@@ -3,23 +3,25 @@ id: "35196444326423"
 titulo: "Como atualizar o Wildfly - Linux?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/35196444326423-Como-atualizar-o-Wildfly-Linux"
 trilha: "Solução de Problemas > Configurações"
-atualizado_em: "2026-07-22T14:25:47Z"
+atualizado_em: "2026-10-30T13:01:01Z"
 rotulos: ["Configuração", "Atualização", "Linux", "Wildfly", "Sankhya ID", "atualizar o Wildfly - Linux", "DBA com conhecimento em Linux", "JDK", "Wildfly 23 é compatível com o JDK 8u421", "JDK 11", "falhas de deploy", "instabilidade em alta carga", "funcionamento do sistema", "compatibilidade do ambiente Sankhya com as últimas versões do JDK", "quedas repentinas durante o uso do sistema", "incompatibilidade com novos recursos", "indisponibilidade de correções de segurança", "segurança e a manutenção futura do ambiente", "Artigo atualizado KCS", "Plataforma - KCS"]
 ---
 
 # Como atualizar o Wildfly - Linux?
 
-##### É fundamental manter o Wildfly sempre atualizado para a versão mais recente (versão 23 mod\_03). Essa prática garante a compatibilidade do ambiente Sankhya com as últimas versões do JDK e demais componentes de infraestrutura. Além disso, a atualização traz ganhos de desempenho e estabilidade, reduzindo o risco de falhas em produção e fortalecendo a segurança da aplicação.
+##### É fundamental manter o Wildfly sempre atualizado para a versão mais recente disponível no nosso site (https://downloads.sankhya.com.br/). Essa prática garante a compatibilidade do ambiente Sankhya com as últimas versões do JDK e demais componentes de infraestrutura. Além disso, a atualização traz ganhos de desempenho e estabilidade, reduzindo o risco de falhas em produção e fortalecendo a segurança da aplicação.
 
 #####
 
-##### IMPORTANTE: O procedimento de atualização deve ser executado exclusivamente por um DBA com conhecimento em Linux, ou pela equipe da Cloud caso o ambiente esteja hospedado em nuvem. Antes de iniciar o processo, é obrigatório validar a versão do JDK em uso. O Wildfly 23 é compatível com o JDK 8u421(preferencialmente deve-se utilizar essa) até o JDK 11, portanto, essa versão deve estar instalada e ativada no servidor para que o ambiente funcione corretamente.
+##### IMPORTANTE: O procedimento de atualização deve ser executado exclusivamente por um SysAdmin com conhecimento em Linux, ou pela equipe da Cloud caso o ambiente esteja hospedado em nuvem. Antes de iniciar o processo, é obrigatório validar a versão do JDK em uso. O Wildfly 23 é compatível com o JDK 8u421 até o JDK 11, portanto, essa versão deve estar instalada e ativada no servidor para que o ambiente funcione corretamente.
+
+Para atualização de JDK acesse o artigo: Como efetuar a atualização da JDK em servidor LINUX? 
 
 #### Instalação
 
-##### **(1)** Acesse o servidor onde o Wildfly está instalado e pare o serviço da aplicação Sankhya.
+##### **(1)** Logue-se como `root` e acesse o usuário `mgeweb`.
 
-##### **(2)** Logue-se como `root` e acesse o usuário `mgeweb`.
+##### **(2)** Acesse o servidor onde o Wildfly está instalado e pare o serviço da aplicação Sankhya.
 
 **(3)** Crie um backup do diretório atual do Wildfly:
 
@@ -31,11 +33,11 @@ mv wildfly_producao wildfly_producao_OLD
 
 **(4)**  Acesse o portal de **Downloads Sankhya Wildfly** com seu Sankhya ID;
 
-![Imagem 2: (4) Acesse o portal de Downloads Sankhya Wildfly com seu Sankhya ID;](https://ajuda.sankhya.com.br/hc/article_attachments/38524464800535)
+![Imagem 2: (4) Acesse o portal de Downloads Sankhya Wildfly com seu Sankhya ID;](https://ajuda.sankhya.com.br/hc/article_attachments/44649402760599)
 
 **(5)** Faça o download do pacote correspondente ao seu banco de dados. Copie o link do arquivo e baixe via `wget` e o servidor de aplicação no caminho `/home/mgewe`:
 
-![Imagem 3: (5) Faça o download do pacote correspondente ao seu banco de dados. Copie o link do arquivo e baixe via wget e o…](https://ajuda.sankhya.com.br/hc/article_attachments/38524491978519)
+![Imagem 3: (5) Faça o download do pacote correspondente ao seu banco de dados. Copie o link do arquivo e baixe via wget e o…](https://ajuda.sankhya.com.br/hc/article_attachments/44649402761495)
 
 ```
 wget <link_copiado>
@@ -46,7 +48,7 @@ wget <link_copiado>
 **(6)**  Descompacte o pacote:
 
 ```
-unzip Wildfly_23.0_Sankhya_mod_03_oracle.zip
+unzip Wildfly_23.0_Sankhya_mod_04.zip
 ```
 
 > Caso o `unzip` não esteja disponível:
@@ -136,3 +138,5 @@ Ambientes que permanecem em versões antigas podem apresentar:
 - indisponibilidade de correções de segurança.
 
 A não atualização compromete tanto o funcionamento do sistema quanto a segurança e a manutenção futura do ambiente.
+
+**IMPORTANTE: O processo descrito acima precisa ser realizado por um DBA com conhecimento, caso precise de apoio deve buscar a unidade de atendimento para auxiliar.**

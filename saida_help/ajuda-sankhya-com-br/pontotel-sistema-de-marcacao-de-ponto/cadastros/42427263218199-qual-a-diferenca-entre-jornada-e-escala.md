@@ -3,7 +3,7 @@ id: "42427263218199"
 titulo: "Qual a diferença entre jornada e escala"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427263218199-Qual-a-diferen%C3%A7a-entre-jornada-e-escala"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:32Z"
+atualizado_em: "2026-11-11T16:12:08Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_451db62f3f30", "pontotel_6a33edf2b0e45bfa0d2f6bb9"]
 ---
 
@@ -57,5 +57,3 @@ Confira os artigos que ensinar como cadastrar jornadas e escalas:
 ---
 
 Em resumo, a jornada define os horários de trabalho dentro de cada dia e a escala organiza a distribuição desses dias ao longo da semana ou do mês.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

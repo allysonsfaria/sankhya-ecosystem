@@ -3,15 +3,15 @@ id: "38268572935319"
 titulo: "Como lançar movimento por funcionário"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/38268572935319-Como-lan%C3%A7ar-movimento-por-funcion%C3%A1rio"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Lançamentos da Folha"
-atualizado_em: "2026-10-02T15:33:44Z"
+atualizado_em: "2026-11-09T13:34:09Z"
 rotulos: ["Configuração", "Eventos", "Importação", "Folha de Pagamento", "Rescisão complementar", "Configuração de Eventos", "Plano de Saúde", "Pessoal+", "ID: br.com.sankhya.rh.MovimentacoesFolha", "200 – Outros Eventos Suplementares", "folhas suplementares", "Evento 9253 – Empréstimo eConsignado"]
 ---
 
 # Como lançar movimento por funcionário
 
 **Módulo:** Pessoal+
-**Caminho de acesso:** Pessoal+ > Rotinas Folha
-**ID da Tela:**br.com.sankhya.rh.MovimentacoesFolha
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
+**ID da Tela:** br.com.sankhya.rh.MovimentacoesFolha
 
 ---
 
@@ -56,59 +56,63 @@ Para utilizar a rotina, é necessário:
 1. Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha) e selecione **Por funcionário**.
 2. Informe:
 
-   - **Empresa**
-   - **Referência**
+- **Empresa**
+- **Referência**
 
-   Utilize o campo **Tipo de Filtro** para agilizar a busca por:
+Utilize o campo **Tipo de Filtro** para agilizar a busca por:
 
-   - Empresa
-   - Departamento
-   - Funcionário
-   - Sindicato
-   - Situação do Funcionário
+- Empresa
+- Departamento
+- Funcionário
+- Sindicato
+- Situação do Funcionário
+
 3. Clique em **Pesquisar**.
 4. Acione o botão [**Importar Movimentos por Planilha**](https://ajuda.sankhya.com.br/hc/pt-br/articles/38268572935319-Como-lan%C3%A7ar-movimento-por-funcion%C3%A1rio#h_01KH1TT5904ZSV2391B1SZXJ1G), ou selecione o(s) funcionário(s) desejado(s) clicando no(s) respectivo(s) card(s).
 5. Após escolher o(s) funcionário(s), clique na aba **Lançamento**.
 6. Defina no campo **Tipo de Movimento** como o evento será aplicado:
 
-   - **Mensal:** somente na referência atual;
-   - **Fixo:** permanece nas próximas referências.
+- **Mensal:** somente na referência atual;
+- **Fixo:** permanece nas próximas referências. A cópia para a referência seguinte é feita no fechamento da competência. Consulte as regras em [Pontos de Atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/38268572935319-Como-lan%C3%A7ar-movimento-por-funcion%C3%A1rio#h_movimento_fixo).
 
-   Ou selecione a folha que receberá o lançamento:
+Ou selecione a folha que receberá o lançamento:
 
-   - Adiantamento;
-   - 13º salário;
-   - Dissídio;
-   - Férias;
-   - Verbas de Meses Anteriores;
-   - Participação nos Lucros;
-   - Produção;
-   - Rescisão;
-   - Avulso;
-   - Rescisão Complementar.
+- Adiantamento;
+- 13º salário;
+- Dissídio;
+- Férias;
+- Verbas de Meses Anteriores;
+- Participação nos Lucros;
+- Produção;
+- Rescisão;
+- Avulso;
+- Rescisão Complementar.
+
 7. Informe o **Evento** desejado e a **Unidade** do evento:
 
-   - Unidade **Valor** → informar valor;
-   - Unidade **Hora/Dia** → informar índice.
+- Unidade **Valor** → informar valor;
+- Unidade **Hora/Dia** → informar índice.
 
-   | **🔎 Evento Plano de Saúde**  A partir da **versão 5.85**, ao lançar evento de **plano de saúde**, o sistema sugere automaticamente no campo **Optante**, o próximo **optante ainda não utilizado na referência**, evitando indicação repetida do titular e reduzindo erros de lançamento.  A ordenação considera:  - a **próxima sequência disponível**; ou - a **menor sequência ainda não utilizada**. Se todas as sequências já tiverem sido utilizadas, o sistema sugere a **menor sequência cadastrada**.  Caso o usuário selecione um **optante** que já possua lançamento na mesma referência, será exibida a mensagem de confirmação abaixo para concluir a inclusão.  “Já existe um lançamento de plano de saúde para o optante XXX nesta referência. Deseja lançar novamente?” |
-   | --- |
+| **🔎 Evento Plano de Saúde**  A partir da **versão 5.85**, ao lançar evento de **plano de saúde**, o sistema sugere automaticamente no campo **Optante**, o próximo **optante ainda não utilizado na referência**, evitando indicação repetida do titular e reduzindo erros de lançamento.  A ordenação considera:   - a **próxima sequência disponível**; ou - a **menor sequência ainda não utilizada**.   Se todas as sequências já tiverem sido utilizadas, o sistema sugere a **menor sequência cadastrada**.  Caso o usuário selecione um **optante** que já possua lançamento na mesma referência, será exibida a mensagem de confirmação abaixo para concluir a inclusão.  “Já existe um lançamento de plano de saúde para o optante XXX nesta referência. Deseja lançar novamente?” |
+| --- |
+
 8. Opções disponíveis:
 
-   - **Sequência personalizada**: quando desmarcada, a sequência do evento será gerada automaticamente para cada colaborador selecionado. Se marcada, o campo **Próxima sequência** será exibido para informar o número de sequência desejado.
-   - **Considerar o valor informado para cada parcela**: quando marcada, o campo de unidade **Valor** será usado como o valor de **cada** parcela.
-   - **Rateio**: quando marcada, exibirá na tela os campos de rateio do movimento.
-   - **Parcelamento (opcional)**: se não desejar parcelar esse movimento, mantenha o campo **número de parcelas** preenchido com (**0**) zero ou **1**. Caso queira parcelar o valor, informe o número de parcelas e a conta bancária para pagamento.
+- **Sequência personalizada**: quando desmarcada, a sequência do evento será gerada automaticamente para cada colaborador selecionado. Se marcada, o campo **Próxima sequência** será exibido para informar o número de sequência desejado.
+- **Considerar o valor informado para cada parcela**: quando marcada, o campo de unidade **Valor** será usado como o valor de **cada** parcela.
+- **Rateio**: quando marcada, exibirá na tela os campos de rateio do movimento.
+- **Parcelamento (opcional)**: se não desejar parcelar esse movimento, mantenha o campo **número de parcelas** preenchido com (**0**) zero ou **1**. Caso queira parcelar o valor, informe o número de parcelas e a conta bancária para pagamento.
 
-     O sistema apresenta as referências e o valor de cada parcela.
+  O sistema apresenta as referências e o valor de cada parcela.
 
-     [GIF animado: Imagem 2: O sistema apresenta as referências e o valor de cada parcela.](https://ajuda.sankhya.com.br/hc/article_attachments/38298569181335)
+  [GIF animado: Imagem 2: O sistema apresenta as referências e o valor de cada parcela.](https://ajuda.sankhya.com.br/hc/article_attachments/38298569181335)
 
-     ⚠️ É importante ressaltar que, quando houver parcelamento para um colaborador e for gerada a rescisão de contrato, o sistema puxa, automaticamente, todos os saldos ainda devidos para realizar o pagamento ou desconto.
+  ⚠️ É importante ressaltar que, quando houver parcelamento para um colaborador e for gerada a rescisão de contrato, o sistema puxa, automaticamente, todos os saldos ainda devidos para realizar o pagamento ou desconto.
+
 9. Após configurar, clique em **Finalizar Adição** no canto superior direito da tela.
 10. E, depois, clique em **Lançar Movimentos** e confirme a ação.
 
-Após o lançamento dos movimentos, já é possível **realizar o cálculo da folha dos funcionários** normalmente.
+![Imagem 3: Após o lançamento dos movimentos, já é possível realizar o cálculo da folha dos funcionários normalmente.](https://ajuda.sankhya.com.br/hc/article_attachments/38327904148759)Após o lançamento dos movimentos, já é possível **realizar o cálculo da folha dos funcionários** normalmente.
 
 #### Importar movimentos por planilha
 
@@ -116,7 +120,7 @@ Após o lançamento dos movimentos, já é possível **realizar o cálculo da fo
 
 2. Após informar os filtros, clique em **Importar Movimentos por Planilha.**
 
-[GIF animado: Imagem 3: 2. Após informar os filtros, clique em Importar Movimentos por Planilha.](https://ajuda.sankhya.com.br/hc/article_attachments/38298650790039)
+[GIF animado: Imagem 4: 2. Após informar os filtros, clique em Importar Movimentos por Planilha.](https://ajuda.sankhya.com.br/hc/article_attachments/38298650790039)
 
 3. Clique sobre o tipo de movimento:
 
@@ -132,17 +136,17 @@ Agora, na aba **Visualização,** é possível:
 - **Visualizar** e conferir os eventos lançados;
 - **Editar valor ou índice** do evento lançado: para isso, estenda o card do evento e passe o mouse sobre a linha do mesmo, clique em **Editar evento** (lápis) e salve a alteração.
 
-  [GIF animado: Imagem 4: Editar valor ou índice do evento lançado: para isso, estenda o card do evento e passe o mouse sobre a linha do mesmo,…](https://ajuda.sankhya.com.br/hc/article_attachments/38297883625367)
+  [GIF animado: Imagem 5: Editar valor ou índice do evento lançado: para isso, estenda o card do evento e passe o mouse sobre a linha do mesmo,…](https://ajuda.sankhya.com.br/hc/article_attachments/38297883625367)
 - **Adicionar evento**: caso necessite lançar um novo evento para o colaborador, acione o botão **Adicionar movimento** e faça o lançamento.
 
-  [GIF animado: Imagem 5: Adicionar evento : caso necessite lançar um novo evento para o colaborador, acione o botão Adicionar movimento e faça o…](https://ajuda.sankhya.com.br/hc/article_attachments/38299138664343)
+  [GIF animado: Imagem 6: Adicionar evento : caso necessite lançar um novo evento para o colaborador, acione o botão Adicionar movimento e faça o…](https://ajuda.sankhya.com.br/hc/article_attachments/38299138664343)
 - **Excluir eventos**: para excluir, estenda o card do evento e passe o mouse sobre a linha do mesmo, clique em **Excluir evento** (lixeira) e confirme a exclusão.
 
-  [GIF animado: Imagem 6: Excluir eventos : para excluir, estenda o card do evento e passe o mouse sobre a linha do mesmo, clique em Excluir…](https://ajuda.sankhya.com.br/hc/article_attachments/38297947597719)
+  [GIF animado: Imagem 7: Excluir eventos : para excluir, estenda o card do evento e passe o mouse sobre a linha do mesmo, clique em Excluir…](https://ajuda.sankhya.com.br/hc/article_attachments/38297947597719)
 
   Caso queira excluir o lançamento em lote, clique em **Ver movimentações**, selecione os colaboradores, clicando em seus respectivos cards, e, depois, em **Excluir movimentos** (lixeira).
 
-  [GIF animado: Imagem 7: Caso queira excluir o lançamento em lote, clique em Ver movimentações , selecione os colaboradores, clicando em seus…](https://ajuda.sankhya.com.br/hc/article_attachments/38298190577047)
+  [GIF animado: Imagem 8: Caso queira excluir o lançamento em lote, clique em Ver movimentações , selecione os colaboradores, clicando em seus…](https://ajuda.sankhya.com.br/hc/article_attachments/38298190577047)
 
   ⚠️ Se a folha estiver calculada, o evento não poderá ser excluído. Nesse caso, exclua primeiro o cálculo da folha.
 
@@ -151,6 +155,23 @@ Agora, na aba **Visualização,** é possível:
 - **Folha já calculada**
 
   Se a folha já estiver calculada para o colaborador, não será possível lançar novos movimentos para ele. Acesse o [**Gerenciador de Folhas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247), exclua o cálculo da folha desse(s) funcionário(s), realize o lançamento do movimento e, em seguida, calcule a folha novamente.
+- **Movimento fixo: fechamento, exclusão e reabertura da competência**
+
+  O movimento fixo é copiado para a referência seguinte no **fechamento** da competência, feito pelo [**Gerenciador de Folhas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247). No fechamento, o sistema lança o movimento na referência seguinte somente quando:
+
+  - o movimento é do tipo **Fixo**;
+  - o movimento ainda não está lançado na referência seguinte;
+  - o movimento não foi excluído na referência seguinte.
+
+  Ao **excluir** um movimento fixo em uma referência, ele deixa de ser copiado para essa referência e para as seguintes. As referências anteriores à exclusão não são alteradas: o movimento continua lançado nelas.
+
+  A **reabertura** da competência não lança novos movimentos nem altera os movimentos fixos já existentes. Assim, se uma competência anterior for reaberta e fechada novamente, o movimento excluído em uma referência posterior não volta a ser lançado.
+
+  Se um evento que deixou de ser fixo para o colaborador aparecer em uma competência reaberta, é porque ele já estava lançado nessa competência antes da exclusão. Para retirá-lo, exclua o movimento na própria competência reaberta.
+
+  Essa regra não se aplica a movimentos **parcelados** cujas parcelas ainda não foram todas quitadas.
+
+  🔧 **Observação técnica:** o controle é feito pelo campo **MANTEMPROXIMAREF** da tabela **TFPMOV**. Ao excluir um movimento fixo em uma referência, o sistema grava **N** nesse campo no registro da referência anterior. No fechamento, o movimento só é copiado para a referência seguinte quando o campo está com **S**.
 - **Eventos personalizados**
 
   Lançamento de eventos personalizados, sejam proventos que não incidem INSS, por exemplo, ou descontos, devem possuir identificação: **200 – Outros Eventos Suplementares**, para que assim, sejam corretamente calculados tanto **nas folhas suplementares de Autônomos ou Intermitentes** e posteriormente na unificação do cálculo Mensal.
@@ -158,7 +179,7 @@ Agora, na aba **Visualização,** é possível:
   Neste caso, é necessário:
 
   1. Duplicar o evento, utilizando as mesmas configurações já existentes.
-  2. Alterar apenas a identificação do evento, vinculando-o ao **código 200 – Outros Eventos Suplementares**.
+  2. Alterar apenas a identificação do evento, vinculando-o ao **código** **200 – Outros Eventos Suplementares**.
   3. Lembrar que este evento deve ser utilizado **exclusivamente para funcionários autônomos ou intermitentes**.
 
   Após criar o evento com a identificação 200, a verba poderá ser lançada normalmente através da **folha Suplementar (aba Honorários)**.
@@ -192,6 +213,8 @@ Agora, na aba **Visualização,** é possível:
       Caso contrário, a seguinte mensagem será exibida:
 
       **"O cálculo de Rescisão Complementar só é possível para funcionários que tenham o evento de desligamento (S-2299 / S-2399) finalizado com sucesso no eSocial."**
+
+    📚 Consulte [Como informar a remuneração após o desligamento (quarentena ou decisão judicial)](https://ajuda.sankhya.com.br/hc/pt-br/articles/42460627769879).
 - **Dissídio**
 
   Para lançar diferenças de dissídio:
@@ -220,6 +243,12 @@ Agora, na aba **Visualização,** é possível:
   As colunas da planilha devem corresponder à tabela **TFPMOV**.
 
   Em caso de erro, será necessário excluir os lançamentos e importar novamente.
+
+  As linhas com o tipo de movimento **C (Rescisão Complementar)** seguem as mesmas regras do lançamento pela tela, descritas no item **Rescisão Complementar** acima. A linha que não atender a essas regras é rejeitada, e as demais linhas válidas da planilha são importadas normalmente.
+
+  Ao final, o sistema exibe a janela **Importação concluída com linhas rejeitadas**, com a quantidade de linhas importadas e, para cada linha rejeitada, o número da linha seguido da mensagem:
+
+  **"Contém o tipo de movimento 'C' (Rescisão Complementar). Este tipo de movimento só pode ser utilizado no mês da Rescisão."**
 - **Bloqueio para eventos de Plano de Saúde**
 
   O sistema impedirá o lançamento quando o evento possuir simultaneamente:

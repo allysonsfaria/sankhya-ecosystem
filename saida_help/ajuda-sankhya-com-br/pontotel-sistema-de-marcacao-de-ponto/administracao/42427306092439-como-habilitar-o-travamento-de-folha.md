@@ -3,7 +3,7 @@ id: "42427306092439"
 titulo: "Como habilitar o travamento de folha"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427306092439-Como-habilitar-o-travamento-de-folha"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:51:47Z"
+atualizado_em: "2026-11-11T16:13:12Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_f8e3b9b00994", "pontotel_6a3328dd499e20b2b6a7f6a6"]
 ---
 
@@ -29,5 +29,3 @@ Veja como habilitar o travamento de folha no site Pontotel Gestão.
 ---
 
 Ativar o travamento de folha no Pontotel Gestão é uma etapa essencial para garantir a segurança dos registros e evitar alterações indevidas após o fechamento.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

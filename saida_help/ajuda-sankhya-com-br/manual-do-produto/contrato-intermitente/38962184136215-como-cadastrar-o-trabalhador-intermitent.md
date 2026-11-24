@@ -3,7 +3,7 @@ id: "38962184136215"
 titulo: "Como cadastrar o trabalhador intermitente"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/38962184136215-Como-cadastrar-o-trabalhador-intermitente"
 trilha: "Manual do Produto > Pessoas+ > Contratos Especiais > Contrato Intermitente"
-atualizado_em: "2026-10-02T15:24:26Z"
+atualizado_em: "2026-10-30T12:26:44Z"
 rotulos: ["Contrato", "ID: br.com.sankhya.cadastro.funcionarios", "eSocial", "FPRELATFUNC", "Configuração Funcionários", "Cadastro", "FGTS", "Pessoal+", "Contrato de trabalho Intermitente", "111 - Empregado - Contrato de trabalho intermitente", "Parceiro Intermitente", "FPRELCONTINTERMI"]
 ---
 
@@ -69,13 +69,14 @@ Para cadastrar um colaborador com contrato intermitente, siga os passos abaixo:
 2. Indique a **Empresa** e clique em ![Imagem 1: Indique a Empresa e clique em Cadastrar Funcionários .](https://ajuda.sankhya.com.br/hc/article_attachments/38962119789719) **Cadastrar Funcionários**.
 3. Selecione o **Padrão de novo cadastro Intermitente** ou clique na opção **Sem padrão** para iniciar um novo cadastro.
 
-   [GIF animado: Imagem 2: Selecione o Padrão de novo cadastro Intermitente ou clique na opção Sem padrão para iniciar um novo cadastro.](https://ajuda.sankhya.com.br/hc/article_attachments/38963212205591)
+[GIF animado: Imagem 2: Selecione o Padrão de novo cadastro Intermitente ou clique na opção Sem padrão para iniciar um novo cadastro.](https://ajuda.sankhya.com.br/hc/article_attachments/38963212205591)
+
 4. Preencha as abas com os dados obrigatórios pessoais e contratuais do trabalhador.
 5. Configure os campos específicos para o contrato intermitente.
 
-   (3)**Aba Admissão**
+(3)**Aba Admissão**
 
-   Nesta aba, preencha as seguintes informações:
+Nesta aba, preencha as seguintes informações:
 
 - **Código de Categoria para o eSocial**: informe **111 - Empregado - Contrato de trabalho intermitente**.
 - **Vínculo**: a legislação não define um vínculo específico para esse tipo de contratação. Por isso, é necessário **verificar com o cliente qual vínculo deve ser utilizado**, conforme a política adotada pela empresa.
@@ -110,44 +111,45 @@ Para gerar o relatório:
 1. Acesse o **Painel de Configurações** (Pessoal+ > Configurações), clique em **Download de Relatórios Padrão** e faça o download do modelo de **Contrato de Trabalho Intermitente**.
 2. Acesse a rotina **Relatórios Formatados** (Configurações > Avançado), importe o arquivo do modelo baixado anteriormente e salve o relatório formatado.
 3. Na tela **Preferências** (Configurações > Avançado), configure os seguintes parâmetros informando, no campo **Texto**, o código do relatório formatado:
-   - **Contrato de trabalho intermitente -** **FPRELCONTINTERMI**;
-   - **Relatórios de Funcionários - FPRELATFUNC**.
+
+- **Contrato de trabalho intermitente -** **FPRELCONTINTERMI**;
+- **Relatórios de Funcionários - FPRELATFUNC**.
+
 4. Após configurar o modelo nos parâmetros, acesse a tela **Configuração Funcionários** (Pessoal+ > Cadastros), localize o trabalhador intermitente cadastrado.
 5. Clique no botão **Outras Opções > Relatórios Admissionais**, selecione **Contrato de Trabalho Intermitente** e clique em **Exportar**.
 
-   O contrato é disponibilizado para download e poderá ser utilizado para conferência, assinatura e arquivamento.
+O contrato é disponibilizado para download e poderá ser utilizado para conferência, assinatura e arquivamento.
 
-   [GIF animado: Imagem 6: O contrato é disponibilizado para download e poderá ser utilizado para conferência, assinatura e arquivamento.](https://ajuda.sankhya.com.br/hc/article_attachments/42320356572567)
+[GIF animado: Imagem 6: O contrato é disponibilizado para download e poderá ser utilizado para conferência, assinatura e arquivamento.](https://ajuda.sankhya.com.br/hc/article_attachments/42320356572567)
 
-   O sistema utiliza, preferencialmente, as informações vigentes na data de admissão do colaborador para preencher automaticamente o contrato. Caso não existam dados históricos para algum campo, serão utilizadas as informações atuais do cadastro.
+O sistema utiliza, preferencialmente, as informações vigentes na data de admissão do colaborador para preencher automaticamente o contrato. Caso não existam dados históricos para algum campo, serão utilizadas as informações atuais do cadastro.
 
-   O sistema preenche automaticamente, entre outras informações:
+O sistema preenche automaticamente, entre outras informações:
 
-   - nome do colaborador;
-   - CPF;
-   - data de admissão;
-   - salário-base;
-   - cargo;
-   - departamento;
-   - razão social da empresa;
-   - CNPJ;
-   - endereço da empresa;
-   - data de emissão do documento.
+- nome do colaborador;
+- CPF;
+- data de admissão;
+- salário-base;
+- cargo;
+- departamento;
+- razão social da empresa;
+- CNPJ;
+- endereço da empresa;
+- data de emissão do documento.
 
-   | ⚠️️ **Atenção**  O relatório **Contrato de Trabalho Intermitente** foi desenvolvido para trabalhadores classificados na categoria eSocial **111 – Empregado – Contrato de Trabalho Intermitente**. Caso o colaborador esteja enquadrado em outra categoria, o sistema exibirá um aviso durante a geração do documento. |
-   | --- |
+| ⚠️️ **Atenção**  O relatório **Contrato de Trabalho Intermitente** foi desenvolvido para trabalhadores classificados na categoria eSocial **111 – Empregado – Contrato de Trabalho Intermitente**. Caso o colaborador esteja enquadrado em outra categoria, o sistema exibirá um aviso durante a geração do documento. |
+| --- |
 
 #### 3.3 Envio do evento S-2200 ou S-2205 (eSocial)
 
 1. Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e enviar o evento ao eSocial.
-   - S-2200: admissão do colaborador;
-   - S-2205: alterações após a admissão.
+
+- S-2200: admissão do colaborador;
+- S-2205: alterações após a admissão.
 
 ![Imagem 7: S-2205: alterações após a admissão.](https://ajuda.sankhya.com.br/hc/article_attachments/38963212214679)
 
 2. Após o envio, verifique o retorno de sucesso no sistema. Além disso, é importante acessar o Portal do eSocial e confirmar se o colaborador foi efetivamente registrado no ambiente do eSocial.
-
-####
 
 ### 4. Pontos de Atenção
 

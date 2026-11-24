@@ -3,7 +3,7 @@ id: "44008841814039"
 titulo: "08. Painel de Metas concluídas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008841814039-08-Painel-de-Metas-conclu%C3%ADdas"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:58:07Z"
+atualizado_em: "2026-11-11T16:08:09Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200941445741", "sync_hash_f91f4256064c"]
 ---
 
@@ -35,6 +35,6 @@ Para que todas as metas sejam contabilizadas corretamente e o painel exiba "3/3"
 
 Revisando esses pontos, você garante um acompanhamento preciso e evita qualquer inconsistência no seu painel de metas. 🚀
 
-Caso após essa verificação, ainda haja divergências, entre em contato com o nosso time de suporte para uma análise mais detalhada: **[Como entrar em contato com o suporte da Mindsight?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**
+Caso após essa verificação, ainda haja divergências.
 
 Para mais informações sobre o funcionamento do módulo de Metas, você pode consultar nossa sessão de artigos da categoria **[Metas](https://suporte.mindsight.com.br/metas)**.

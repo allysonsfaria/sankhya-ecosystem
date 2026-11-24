@@ -3,7 +3,7 @@ id: "42427232869911"
 titulo: "Saiba tudo sobre jornadas de sobreaviso (plantão)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427232869911-Saiba-tudo-sobre-jornadas-de-sobreaviso-plant%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:30:00Z"
+atualizado_em: "2026-11-11T16:13:44Z"
 rotulos: ["sync_hc", "pontotel_6a33284f666f637a24282c1c", "sync_hash_a6ea50761728", "pontotel"]
 ---
 
@@ -21,7 +21,6 @@ Vamos lá?
 1. **Habilitar a funcionalidade com time da Pontotel**
 
    - Antes de começar, verifique se as funcionalidades listadas abaixo estão disponíveis para configuração. Caso não estejam, isso indica que a funcionalidade ainda não foi ativada em seu ambiente.
-   - Para solicitar a ativação, entre em contato com nossa equipe por meio da Central de Atendimento, chat integrado ao site Gestão ou WhatsApp.
 
 > ⚠️ Atenção: o sobreaviso faz parte do módulo **Cálculos e Tratamento**. Caso sua empresa ainda não tenha contratado esse módulo, preencha o [Formulário de Solicitação](https://forms.ploomes.com/form/70de62ee610b42bd82e4c0f9b6d2e195) para que nosso time responsável entre em contato em breve com a cotação e a melhor solução para a sua necessidade.
 
@@ -206,10 +205,7 @@ Não. Apenas os tipos de horas incluídos na configuração participam do contro
 
 ## ✨ Novidade: Sobreaviso sobreposto à jornada
 
-Até agora, um período de sobreaviso só podia ser lançado na folha fora do horário da jornada esperada do colaborador. Isso mudou.
-Passa a ser possível registrar períodos de sobreaviso que coincidem com a jornada de trabalho do colaborador. Para isso, a regra de cálculo aplicada ao dia precisa ser do tipo Flexível.
-Na prática: se o colaborador está de sobreaviso no mesmo intervalo em que cumpre a jornada, e o dia usa uma regra de cálculo Flexível, o lançamento é aceito sem bloqueio.
-Essa funcionalidade precisa ser habilitada pelo nosso time. Fale com o suporte para ativar na sua conta.
+Até agora, um período de sobreaviso só podia ser lançado na folha fora do horário da jornada esperada do colaborador. Isso mudou. Passa a ser possível registrar períodos de sobreaviso que coincidem com a jornada de trabalho do colaborador. Para isso, a regra de cálculo aplicada ao dia precisa ser do tipo Flexível. Na prática: se o colaborador está de sobreaviso no mesmo intervalo em que cumpre a jornada, e o dia usa uma regra de cálculo Flexível, o lançamento é aceito sem bloqueio. Essa funcionalidade precisa ser habilitada pelo nosso time.
 
 > ⚠️ Atenção: a sobreposição funciona apenas quando a regra de cálculo vigente para o dia é do tipo Flexível. Em dias com outras regras de cálculo, o sobreaviso continua sendo lançado fora do horário da jornada esperada.
 
@@ -220,5 +216,3 @@ Essa funcionalidade precisa ser habilitada pelo nosso time. Fale com o suporte p
 ---
 
 Com o sobreaviso configurado e lançado corretamente, sua plataforma fará a gestão automática dos plantões, garantindo o cálculo exato das horas de disponibilidade e das horas trabalhadas durante os acionamentos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

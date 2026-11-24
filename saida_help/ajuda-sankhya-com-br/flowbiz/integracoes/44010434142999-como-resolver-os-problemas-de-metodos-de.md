@@ -3,7 +3,7 @@ id: "44010434142999"
 titulo: "Como resolver os problemas de métodos de pagamento na Meta."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010434142999-Como-resolver-os-problemas-de-m%C3%A9todos-de-pagamento-na-Meta"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:37:32Z"
+atualizado_em: "2026-11-11T16:06:53Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_99", "sync_hash_467bef1666ce"]
 ---
 
@@ -86,4 +86,4 @@ Confira nesse artigo como resolver problemas relacionado ao método de pagamento
 ![Imagem 7: No campo “Como você pagará”, deverá constar o cartão de crédito definido como padrão.](https://ajuda.sankhya.com.br/hc/article_attachments/44010421642135)
 
 Com estes passos, você já consegue resolver os problemas de métodos de pagamentos na Meta!
-Quaisquer dúvidas adicionais ou se ocorrerem problemas no processo, acione nosso time de suporte técnico no chat da plataforma, iremos lhe auxiliar rapidamente!
+Quaisquer dúvidas adicionais ou se ocorrerem problemas no processo, iremos lhe auxiliar rapidamente!

@@ -3,7 +3,7 @@ id: "42427270248215"
 titulo: "Como visualizar um resumo consolidado dos eventos de jornada dos colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427270248215-Como-visualizar-um-resumo-consolidado-dos-eventos-de-jornada-dos-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:51:17Z"
+atualizado_em: "2026-11-11T16:13:22Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33285bd5dc32c733bbd82f", "sync_hash_b2b7e56dc150"]
 ---
 
@@ -44,5 +44,3 @@ Essas informações são exibidas de maneira consolidada para cada local de trab
 ---
 
 Visualizar a soma dos dias realizados na tela de Planejamento de Escalas ajuda no acompanhamento da jornada dos colaboradores e no controle de carga horária da equipe.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

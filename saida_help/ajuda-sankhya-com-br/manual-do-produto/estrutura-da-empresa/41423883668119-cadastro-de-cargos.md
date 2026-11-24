@@ -3,311 +3,183 @@ id: "41423883668119"
 titulo: "Cadastro de Cargos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Estrutura da Empresa"
-atualizado_em: "2026-07-29T16:04:40Z"
+atualizado_em: "2026-10-30T12:26:30Z"
 rotulos: ["Configuração", "Função", "br.com.sankhya.rh.Cargo", "Cargo", "Cargos", "eSocial", "Cadastro", "Pessoal+", "CBOs", "Cadastro de Cargos"]
 ---
 
 # Cadastro de Cargos
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:** Pessoal+ > Cadastros
-**ID da Tela:** br.com.sankhya.rh.Cargo
+**Caminho de acesso:** Pessoal+ > Cadastros > Cargos
+**ID da tela:** br.com.sankhya.rh.Cargo
 
 ---
 
 ### Sumário
 
-[Descrição e Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6FPFFGWMCRF0SWP1GDVGB)
-
-[1. Descrição da Funcionalidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT67856AYR44HWN7ZKP553V)
-[2. Pré-requisitos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6785AC1MSAYV1Z5W98BQC)
-[3. Jornada de Uso](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6785E6ZKXQW5PBF98AQCV)
-[4. Ponto de Atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6786HCF5YWHNC8KR728S5)
-[5. Dicas de Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6786JGW2ACXJTW6HSGNWD)
-
-[Perguntas Frequentes (FAQ)](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6786M86NQVQYZ8J7JX027)
-[Artigos Relacionados](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#h_01KVT6786QVPQG90X9AK9SY656)
+- [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#o-que-e)
+- [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#antes-de-comecar)
+- [Jornada de uso](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#jornada)
+  1. [Cadastrar o cargo](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa1)
+  2. [Informar a CBO do cargo](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa2)
+  3. [Configurar a aba Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa3)
+  4. [Vincular as funções](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa4)
+  5. [Configurar carreira e níveis](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa5)
+  6. [Registrar a descrição, a missão e as características](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa6)
+  7. [Configurar a rede de avaliadores](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa7)
+- [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#pontos-de-atencao)
+- [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#faq)
 
 ---
 
-## Descrição e Usabilidade
+### O que é e para que serve
 
-O cadastro de Cargos é utilizado para estruturar os cargos existentes na organização e definir informações que serão utilizadas em processos de Departamento Pessoal, Gestão de Pessoas e eSocial.
+O **cargo** representa a posição ocupada pelo colaborador na estrutura da empresa. A **função** detalha as atividades executadas dentro desse cargo.
 
-Além de identificar a posição ocupada pelo colaborador na empresa, o cargo permite organizar planos de carreira, vincular funções, controlar níveis hierárquicos, associar competências e registrar informações utilizadas em avaliações de desempenho.
+Na tela **Cargos** são cadastrados os cargos da empresa e as informações utilizadas pelo Departamento Pessoal, pelo eSocial e pelos processos de Gestão de Pessoas, como:
 
-Uma estrutura de cargos bem definida facilita a gestão organizacional, padroniza informações cadastrais e contribui para a qualidade dos dados enviados ao eSocial.
+- a **Classificação Brasileira de Ocupações (CBO)**, quando a empresa informa a CBO por cargo;
+- as funções que podem ser exercidas no cargo;
+- a escala de trabalho;
+- o plano de carreira e os níveis do cargo;
+- a descrição, a missão e as características exigidas para o cargo;
+- a rede de avaliadores utilizada nas avaliações de desempenho.
 
-### 1. Descrição da Funcionalidade
+Depois de cadastrado, o cargo é informado no cadastro do colaborador.
 
-A rotina de cadastro de Cargos permite:
+### Antes de começar
 
-- cadastrar os cargos existentes na empresa;
-- definir níveis hierárquicos;
-- vincular funções e CBOs;
-- estruturar planos de carreira;
-- controlar escalas;
-- configurar informações para o eSocial;
-- registrar competências e requisitos do cargo;
-- apoiar processos de recrutamento, seleção e avaliação de desempenho.
+- Tenha acesso liberado à tela **Cargos**. A liberação é feita pelo administrador do sistema na tela **Acessos** (Configurações > Controle de Acesso).
+- Defina se a CBO será informada no cargo ou na função, no parâmetro **Onde Utiliza o CBO?** - **FPUTILIZACBO** (Configurações > Avançado > Preferências).
+- Cadastre previamente, quando utilizados: CBOs, funções, escalas, grupos de cargos e planos de carreira.
 
-Após o cadastro, o cargo poderá ser utilizado nos cadastros dos colaboradores e demais processos do sistema.
+📚 Configure isso em: [Cadastro de CBO (Classificação Brasileira de Ocupações)](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999) e [Cadastro de Funções](https://ajuda.sankhya.com.br/hc/pt-br/articles/41401796198679).
 
-### 2. Pré-requisitos
+### Jornada de uso
 
-Antes de realizar o cadastro, verifique:
+#### 1. Cadastrar o cargo
 
-- Acesso liberado à rotina Cargos. (Pessoal+ > Cadastros;
+[GIF animado: Imagem 1: 1. Cadastrar o cargo](https://ajuda.sankhya.com.br/hc/article_attachments/41427011874839)
 
-  Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
-- [Cadastro prévio das Funções](https://ajuda.sankhya.com.br/hc/pt-br/articles/41401796198679) (quando utilizadas);
-- [Cadastro prévio das CBOs](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999);
-- Cadastro prévio das Escalas (quando aplicável);
-- Cadastro de Planos de Carreira, caso a empresa utilize esse recurso;
-- Também é importante validar a configuração do parâmetro **Onde Utiliza o CBO? - FPUTILIZACBO**.
+Registre o cargo e suas informações principais.
 
-  Esse parâmetro define se a CBO será informada no cadastro de Cargo ou no cadastro de Função.
+1. Acessea tela **Cargo** (Pessoal+ > Cadastros).
+2. Clique em + **Cadastrar Cargos**.
+3. Preencha os campos principais:
 
-### 3. Jornada de Uso
+| Campo | Descrição |
+| --- | --- |
+| Cargo | Código do cargo. Pode ser informado manualmente ou gerado automaticamente, conforme a configuração de numeração da tela. |
+| Descrição | Nome do cargo. Utilize nomes claros e padronizados, como Assistente Administrativo, Analista Fiscal, Supervisor Comercial ou Gerente Financeiro. |
+| Ativo | Quando desmarcado, o cargo continua cadastrado e no histórico dos colaboradores, mas deixa de estar disponível para novas vinculações. |
+| Possui nivelamento | Marque quando o cargo possui níveis de evolução, como Júnior, Pleno e Sênior. Habilita o cadastro na aba **Níveis por Cargo**. |
+| CBO | Classificação Brasileira de Ocupações do cargo. Veja a [etapa 2](https://ajuda.sankhya.com.br/hc/pt-br/articles/41423883668119-Cadastro-de-Cargos#etapa2). |
+| Origem das Atividades p/ E-Social | Campo obrigatório. Define se as atividades do cargo são compostas a partir das **Tarefas** ou dos **Procedimentos**. |
+| Tempo Val. ASO | Período de validade do Atestado de Saúde Ocupacional (ASO) para o cargo. |
 
-[GIF animado: Imagem 1: 3. Jornada de Uso](https://ajuda.sankhya.com.br/hc/article_attachments/41427011874839)
+Clique em **Salvar** (F7). O sistema registra automaticamente a **Data de Alteração** sempre que o cargo é incluído ou alterado.
 
-1. Acesse a tela **Cargo** (Pessoal+ > Cadastros);
-2. Clique em (+) **Cadastrar Cargos**.
-3. No Painel Principal, preencha os campos:
-   - **Cargo**: código identificador do cargo.
+📚 Para saber mais, acesse [Como definir a numeração dos códigos nos cadastros](https://ajuda.sankhya.com.br/hc/pt-br/articles/41317860396823).
 
-     Você pode preencher esse campo de duas maneiras: automaticamente ou manualmente, dependendo da configuração da tela.
+#### 2. Informar a CBO do cargo
 
-     📚 Para saber mais, dá uma olhada em [Definição da Numeração dos Cadastros no Pessoal+](https://ajuda.sankhya.com.br/hc/pt-br/articles/41317860396823).
-   - **Descrição**: nome do cargo.
+Defina a ocupação oficial dos colaboradores do cargo.
 
-     Tente usar uma nomenclatura clara e padronizada para facilitar as pesquisas e os relatórios.
+O uso da CBO do cargo depende do parâmetro **Onde Utiliza o CBO? - FPUTILIZACBO**:
 
-     Alguns exemplos:
+| Configuração do FPUTILIZACBO | De onde o sistema busca a CBO |
+| --- | --- |
+| Cargo (padrão) | Do campo **CBO** do cadastro de cargos. Informe a CBO em todos os cargos utilizados. |
+| Função | Do campo **CBO** do cadastro de funções. A CBO do cargo não é considerada. |
 
-     - Assistente Administrativo
-     - Analista Fiscal
-     - Supervisor Comercial
-     - Gerente Financeiro
-   - **Ativo**: define se o cargo estará disponível para utilização nos demais processos do sistema.
+**Regra aplicada:** no envio ao eSocial, o sistema utiliza a CBO do cargo registrado no histórico do colaborador para o período.
 
-     Quando desmarcado, o cargo permanece cadastrado, mas deixa de ficar disponível para novas vinculações.
-   - **Possui Nivelamento**: utilize essa opção quando o cargo possuir níveis de evolução profissional.
+| **⚠️ Atenção**  Com a CBO por cargo, um cargo sem CBO deixa os colaboradores sem ocupação nas informações enviadas ao eSocial. Confira a CBO de todos os cargos em uso. |
+| --- |
 
-     Ao habilitar essa marcação, será possível configurar os níveis permitidos na aba **Níveis por Cargo**.
+#### 3. Configurar a aba Geral
 
-     Exemplo:
+| Campo | Descrição |
+| --- | --- |
+| Cód. Grupo Cargo | Grupo de cargos ao qual o cargo pertence, quando a empresa classifica os cargos por grupos. |
+| Cód. Escala | Escala de trabalho vinculada ao cargo, como escala administrativa, 12x36 ou de revezamento. |
+| Compõe E-Social | Indica se o cargo compõe as informações do eSocial. |
 
-     - Analista Júnior
-     - Analista Pleno
-     - Analista Sênior
-   - **CBO**: informe a Classificação Brasileira de Ocupações quando o parâmetro **Onde Utiliza o CBO? - FPUTILIZACBO** estiver configurado para utilização por Cargo na tela **Preferências** (Configurações > Avançado).
-   - **Origem das Atividades para eSocial**: define qual origem será utilizada para composição das atividades relacionadas ao cargo no eSocial.
+#### 4. Vincular as funções
 
-     As opções disponíveis são:
+Detalhe as atividades que podem ser exercidas no cargo.
 
-     - Procedimentos;
-     - Tarefas.
-   - **Tempo de Validade do ASO**: informe o período de validade do Atestado de Saúde Ocupacional (ASO).
+Na aba **Funções**, inclua uma ou mais funções previamente cadastradas. Uma mesma função pode ser vinculada a vários cargos.
 
-     Essa informação auxilia nos controles ocupacionais da empresa.
-4. Após preencher as informações necessárias, clique em **Salvar [F7]**.
-5. Configure as abas abaixo conforme as necessidades da sua empresa:
+**Exemplo:** para o cargo Analista de Recursos Humanos, as funções Recrutamento e Seleção, Treinamento e Administração de Benefícios.
 
-   #### **(3)**Aba Geral
+#### 5. Configurar carreira e níveis
 
-   Nesta aba são registradas informações complementares do cargo.
+Estruture a evolução profissional dentro do cargo.
 
-   - **Cód. Grupo Cargo**: permite vincular o cargo a um agrupamento organizacional.
+- **Aba Carreira:** no campo **Cód. Carreira**, vincule o plano de carreira ao qual o cargo pertence.
+- **Aba Configurações Especiais:** informe o **Nível Inicial** (menor nível possível) e o **Nível Final** (maior nível permitido) do cargo.
+- **Aba Níveis por Cargo:** cadastre os níveis permitidos para o cargo. Utilize a marcação **Possui Representatividade** quando o nível tiver representação específica na estrutura da empresa.
 
-     Utilize esse recurso quando a empresa possuir classificação por grupos de cargos.
-   - **Cód. Escala**: informe a escala vinculada ao cargo quando existirem jornadas específicas.
+**Regra aplicada:** os campos da aba **Níveis por Cargo** só ficam habilitados quando a opção **Possui nivelamento** está marcada no cargo.
 
-     Exemplos:
+#### 6. Registrar a descrição, a missão e as características
 
-     - Escala administrativa
-     - Escala 12x36
-     - Escala de revezamento
-   - **Compõe eSocial**: marque esta opção para indicar que o cargo deve compor as informações enviadas ao eSocial.
+Documente o cargo para os processos de recrutamento, seleção e avaliação.
 
-     ⚠️ Recomenda-se manter a configuração alinhada às orientações da área de Departamento Pessoal.
+- **Aba Descrição Analítica do Cargo:** no campo **Descrição do Cargo**, registre atribuições, atividades, conhecimentos necessários e requisitos comportamentais.
+- **Aba Missão:** registre as responsabilidades do cargo e sua contribuição para os objetivos da empresa. Exemplo: "Garantir a correta execução dos processos financeiros da organização, assegurando conformidade e eficiência operacional."
+- **Aba Características:** registre as características desejáveis ou obrigatórias para o cargo, como treinamentos, certificações, competências técnicas e comportamentais e requisitos.
+- **Aba Cargos Pretendidos:** utilizada pelo Recrutamento e Seleção para relacionar o cargo aos currículos e candidatos que demonstraram interesse por ele.
 
-   #### **(3)** Aba Descrição Analítica do Cargo
+#### 7. Configurar a rede de avaliadores
 
-   Utilize esta aba para registrar detalhadamente as atividades executadas pelo ocupante do cargo.
+Definir quem avalia os ocupantes do cargo nas avaliações de desempenho.
 
-   No campo **Descrição do Cargo**, é possível documentar:
+Na aba **Rede Avaliadores**, informe:
 
-   - atribuições;
-   - atividades operacionais;
-   - conhecimentos necessários;
-   - requisitos comportamentais.
+- **Tipo de Relação:** Superiores, Pares, Subordinados ou Outros.
+- **Tipo:** **Funcionário** ou **Parceiro**.
 
-   Essas informações podem ser utilizadas em processos de recrutamento, seleção e avaliação de desempenho.
+**Regra aplicada:** quando o tipo é **Funcionário**, o sistema habilita os campos de empresa e funcionário e limpa o parceiro. Quando o tipo é **Parceiro**, o sistema habilita o campo de parceiro e limpa a empresa e o funcionário.
 
-   #### **(3)**Aba Missão
+Clique em **Salvar** (F7).
 
-   Nesta aba é possível registrar a missão do cargo.
+### Pontos de atenção
 
-   A missão representa as **Responsabilidades** da posição dentro da organização e deve descrever sua contribuição para os objetivos da empresa.
+- **CBO:** o parâmetro FPUTILIZACBO define se a CBO considerada é a do cargo ou a da função.
+- **Origem das Atividades p/ E-Social:** é obrigatória no cadastro do cargo.
+- **Nivelamento:** os níveis só podem ser cadastrados quando a opção Possui nivelamento está marcada.
+- **Cadastros prévios:** funções, escalas, grupos de cargos e carreiras precisam existir antes de serem vinculados ao cargo.
+- **Alterações:** alterações em cargos utilizados valem para os processamentos seguintes e podem impactar as informações enviadas ao eSocial e os processos de Gestão de Pessoas.
+- **Inativação:** prefira inativar cargos que não são mais utilizados, mantendo o histórico dos colaboradores.
 
-   Exemplo: "Garantir a correta execução dos processos financeiros da organização, assegurando conformidade e eficiência operacional."
+### Perguntas frequentes
 
-   #### **(3)** Aba Carreira
+**1. Qual a diferença entre cargo e função?**
 
-   Permite vincular o cargo a um plano de carreira previamente cadastrado.
-
-   No campo **Cód. Carreira**, selecione a carreira correspondente.
-
-   Essa configuração possibilita controlar a evolução profissional dos colaboradores dentro da organização.
-
-   #### **(3)**Aba Configurações Especiais
-
-   Utilize esta aba para definir os níveis permitidos para o cargo.
-
-   - **Nível Inicial**: representa o menor nível possível para o cargo;
-   - **Nível Final**: representa o maior nível permitido para o cargo.
-
-   Essas informações normalmente são utilizadas em empresas que possuem estrutura de progressão de carreira.
-
-   #### **(3)**Aba Cargos Pretendidos
-
-   Esta aba é utilizada pelos processos de Recrutamento e Seleção.
-
-   Nela podem ser registradas informações sobre:
-
-   - currículos;
-   - candidatos;
-   - processos de triagem;
-   - interesses profissionais.
-
-   ⚠️ Essa funcionalidade é utilizada principalmente por empresas que adotam os recursos de Gestão de Pessoas.
-
-   #### **(3)**Aba Funções
-
-   Permite vincular uma ou mais funções ao cargo.
-
-   As funções devem estar previamente cadastradas na rotina [**Funções**](https://ajuda.sankhya.com.br/hc/pt-br/articles/41401796198679).
-
-   Exemplo:
-
-   Cargo: Analista de Recursos Humanos
-
-   Funções:
-
-   - Recrutamento e Seleção
-   - Treinamento
-   - Administração de Benefícios
-
-   Essa vinculação ajuda a detalhar as atividades exercidas dentro do cargo.
-
-   #### **(3)**Aba Níveis por Cargo
-
-   É habilitada para edição quando o cargo estiver configurado com a opção **Possui Nivelamento**.
-
-   Nesta aba podem ser cadastrados os níveis permitidos para o cargo.
-
-   Também é possível utilizar a marcação **Possui Representatividade**, que é utilizada quando determinado nível possuir representação específica dentro da estrutura organizacional.
-
-   #### **(3)**Aba Rede Avaliadores
-
-   Esta aba é utilizada nos processos de avaliação de desempenho.
-
-   - **Tipo de Relação**: define o relacionamento entre avaliador e avaliado.
-
-     As opções disponíveis são:
-
-     - Outros
-     - Pares
-     - Superiores
-     - Subordinados
-   - **Tipo**: define quem realizará a avaliação.
-
-     As opções disponíveis são:
-
-     - Funcionário;
-     - Parceiro.
-
-       Essa configuração permite estruturar avaliações em diferentes perspectivas.
-
-   #### **(3)**Aba Características
-
-   Nesta aba são cadastradas as características desejáveis ou obrigatórias para ocupação do cargo.
-
-   Podem ser registrados:
-
-   - treinamentos;
-   - certificações;
-   - competências técnicas;
-   - competências comportamentais;
-   - requisitos obrigatórios;
-   - requisitos desejáveis.
-
-     Essas informações auxiliam processos de seleção, desenvolvimento e gestão de desempenho.
-
-### 4. Pontos de Atenção
-
-- A configuração do parâmetro **FPUTILIZACBO** define onde a CBO será informada.
-- A marcação **Compõe eSocial** deve ser revisada conforme as políticas da empresa.
-- O nivelamento somente será utilizado quando a opção **Possui Nivelamento** estiver habilitada.
-- Funções, escalas e carreiras precisam estar previamente cadastradas para serem vinculadas ao cargo.
-- Alterações em cargos já utilizados podem impactar processos de Gestão de Pessoas e integrações com o eSocial.
-
-### 5. Dicas de Usabilidade
-
-- Utilize descrições padronizadas para os cargos.
-- Mantenha atualizadas as descrições analíticas e missões dos cargos.
-- Estruture corretamente os níveis quando houver plano de carreira.
-- Utilize a aba Características para apoiar processos de recrutamento e avaliação.
-- Revise periodicamente os cargos inativos para manter a base organizada.
-
-## Perguntas Frequentes (FAQ)
-
-**1. Qual a diferença entre Cargo e Função?**
-
-O cargo representa a posição ocupada na estrutura organizacional.
-
-A função representa as atividades executadas dentro desse cargo.
+O cargo representa a posição ocupada na estrutura da empresa. A função representa as atividades executadas dentro do cargo.
 
 **2. Quando devo informar a CBO no cargo?**
 
-Quando o parâmetro **Onde Utiliza o CBO? (FPUTILIZACBO)** estiver configurado para utilização por Cargo.
+Quando o parâmetro FPUTILIZACBO está configurado como Cargo, que é a configuração padrão.
 
 **3. Posso vincular mais de uma função ao mesmo cargo?**
 
-Sim.
+Sim. Um cargo pode ter várias funções vinculadas.
 
-Um cargo pode possuir diversas funções associadas.
+**4. Por que não consigo cadastrar níveis na aba Níveis por Cargo?**
 
-**4. Quando devo utilizar o nivelamento?**
-
-Quando a empresa possuir progressão de carreira dentro do mesmo cargo, como níveis Júnior, Pleno e Sênior.
+Porque a opção Possui nivelamento não está marcada no cargo.
 
 **5. Posso inativar um cargo já utilizado?**
 
-Sim.
+Sim. O cargo permanece no histórico dos colaboradores, mas deixa de estar disponível para novas vinculações.
 
-O cargo permanecerá no histórico dos colaboradores, mas deixará de ficar disponível para novos vínculos.
+**6. As abas Rede Avaliadores, Características, Missão e Descrição Analítica são obrigatórias?**
 
-**6. O que acontece se eu não marcar Compõe eSocial?**
+Não. Elas são utilizadas pelos processos de recrutamento, seleção e avaliação de desempenho.
 
-O cargo poderá não ser considerado nos processos relacionados ao eSocial, conforme as configurações adotadas pela empresa.
+**7. Como altero o cargo de um colaborador?**
 
-**7. A aba Rede de Avaliadores é obrigatória?**
-
-Não.
-
-Ela é utilizada apenas por empresas que adotam processos de avaliação de desempenho.
-
-**8. As abas Características, Missão e Descrição Analítica são obrigatórias?**
-
-Não.
-
-Porém, seu preenchimento é altamente recomendado para empresas que utilizam Gestão de Pessoas, recrutamento e avaliação de desempenho.
-
-## Artigos Relacionados
-
-- [Cadastro de Funções](https://ajuda.sankhya.com.br/hc/pt-br/articles/41401796198679)
-- [Cadastro de CBO](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999)
-- [Configuração Funcionários](https://ajuda.sankhya.com.br/hc/pt-br/articles/21069685487639)
+Consulte o artigo [Alteração de Cargos e Salários: como solicitar para um ou vários colaboradores](https://ajuda.sankhya.com.br/hc/pt-br/articles/44211092450967).

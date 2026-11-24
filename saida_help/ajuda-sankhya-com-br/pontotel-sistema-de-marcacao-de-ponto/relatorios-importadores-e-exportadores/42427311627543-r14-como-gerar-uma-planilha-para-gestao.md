@@ -3,7 +3,7 @@ id: "42427311627543"
 titulo: "R14 - Como gerar uma planilha para gestão de marcações nos locais de trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427311627543-R14-Como-gerar-uma-planilha-para-gest%C3%A3o-de-marca%C3%A7%C3%B5es-nos-locais-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:06Z"
+atualizado_em: "2026-11-11T16:12:21Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329eee24168b2410f476d", "sync_hash_0ffcfba7514a"]
 ---
 
@@ -35,5 +35,3 @@ O relatório R14 é uma planilha que mostra por empregado: Número de outros loc
 ![Imagem 2: O relatório R14 é uma planilha que mostra por empregado: Número de outros locais de trabalhos com pontos registrados,…](https://storage.crisp.chat/users/helpdesk/website/-/c/e/8/7/ce87d16ae4000000/image_fppto3.png)
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

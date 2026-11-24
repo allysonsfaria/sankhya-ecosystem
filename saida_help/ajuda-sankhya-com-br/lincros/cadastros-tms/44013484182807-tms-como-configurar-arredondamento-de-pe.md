@@ -3,7 +3,7 @@ id: "44013484182807"
 titulo: "[TMS] - Como Configurar Arredondamento de Peso em Tabelas de Frete"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013484182807--TMS-Como-Configurar-Arredondamento-de-Peso-em-Tabelas-de-Frete"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:58:53Z"
+atualizado_em: "2026-11-11T16:03:28Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432380", "sync_hash_f2667c2b0288"]
 ---
 
@@ -44,4 +44,4 @@ Para configurar o arredondamento do peso de forma que ele sempre seja arredondad
    - ![Imagem 4: Exemplo de um arredondamento para cima, em uma tabela de frete:](https://ajuda.sankhya.com.br/hc/article_attachments/44013484624919)
 
 **3 - Resumo do Artigo:**
-Este artigo orienta como configurar o sistema para que o peso de uma Nota Fiscal, Pré-conhecimento ou CT-e seja sempre arredondado para cima no cálculo do frete. A configuração é feita por meio dos componentes `formatoPeso`, `formatoArredondamento` e `mascaraArredondamento`. Caso os componentes não estejam visíveis, deve ser aberto um chamado com o time de Suporte da Lincros para habilitá-los.
+Este artigo orienta como configurar o sistema para que o peso de uma Nota Fiscal, Pré-conhecimento ou CT-e seja sempre arredondado para cima no cálculo do frete. A configuração é feita por meio dos componentes `formatoPeso`, `formatoArredondamento` e `mascaraArredondamento`.

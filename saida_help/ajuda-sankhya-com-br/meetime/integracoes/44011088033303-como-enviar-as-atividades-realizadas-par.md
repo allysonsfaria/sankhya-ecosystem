@@ -3,7 +3,7 @@ id: "44011088033303"
 titulo: "Como enviar as atividades realizadas para seu CRM via Zapier"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011088033303-Como-enviar-as-atividades-realizadas-para-seu-CRM-via-Zapier"
 trilha: "Meetime > Integrações"
-atualizado_em: "2026-10-05T18:54:54Z"
+atualizado_em: "2026-11-11T16:04:58Z"
 rotulos: ["sync_hc", "meetime", "meetime_358", "sync_hash_fcdbccf90bea"]
 ---
 
@@ -15,7 +15,7 @@ Já no sistema, você deverá clicar para criar um “Zap”, nome dado para as 
 1. Na etapa inicial, chamada de “Trigger”, você deverá selecionar a Meetime e “Activity Finished” (feita) ou “Activity Ignored” (ignorada)
 2. Na sequência, será necessário integrar a conta da Meetime que você desejará utilizar (menu “Account”) através da API Key. O próprio Zapier redirecionará para a tela do nosso sistema (basta clicar em “detalhes da API” conforme print abaixo) para que você possa pegar essa chave.
 
-   Obs.: lembrando que apenas usuários com perfil de Administrador ou Gestor na Meetime conseguem acessá-la. Caso a chave/token não apareça na sua tela, basta solicitar a habilitação ao nosso Suporte através do e-mail [suporte@meetime.com.br](mailto:suporte@meetime.com.br)
+   Obs.: lembrando que apenas usuários com perfil de Administrador ou Gestor na Meetime conseguem acessá-la.
 3. Na etapa seguinte, “Test”, importante seguir o procedimento abaixo antes de clicar para testar:
 
    - Na sua conta da Meetime, com um usuário de Administrador ou Gestor, acesse este menu e clique no botão verde de “+” para adicionar um Webhook.

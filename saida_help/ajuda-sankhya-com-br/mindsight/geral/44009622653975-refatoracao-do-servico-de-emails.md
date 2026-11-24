@@ -3,7 +3,7 @@ id: "44009622653975"
 titulo: "Refatoração do serviço de emails"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009622653975-Refatora%C3%A7%C3%A3o-do-servi%C3%A7o-de-emails"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:17:09Z"
+atualizado_em: "2026-11-11T16:07:51Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_f104e7de8083", "mindsight_200949274005"]
 ---
 
@@ -51,4 +51,4 @@ Também ocorreram algumas pequenas atualizações na experiência de envio nos m
 
 ![Imagem 4: Também ocorreram algumas pequenas atualizações na experiência de envio nos modais de email. Tendo agora os campos de…](https://ajuda.sankhya.com.br/hc/article_attachments/44009609389207)
 
-As novas funcionalidades do serviço de email já estão disponíveis no seu ambiente. Em caso de dúvidas e sugestões de melhorias, entre em contato com o(a) Customer Partner responsável pelo seu atendimento.
+As novas funcionalidades do serviço de email já estão disponíveis no seu ambiente.

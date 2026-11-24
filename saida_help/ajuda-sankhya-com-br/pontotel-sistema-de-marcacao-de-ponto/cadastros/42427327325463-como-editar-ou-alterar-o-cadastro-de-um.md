@@ -3,7 +3,7 @@ id: "42427327325463"
 titulo: "Como editar ou alterar o cadastro de um empregado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427327325463-Como-editar-ou-alterar-o-cadastro-de-um-empregado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:27Z"
+atualizado_em: "2026-11-11T16:11:59Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee1aab7fcd881bd5fc12", "sync_hash_68d0008b4997"]
 ---
 
@@ -31,5 +31,3 @@ Manter os dados dos colaboradores atualizados é essencial para uma **gestão** 
 ---
 
 Pronto! O cadastro do colaborador foi atualizado. Lembre-se que algumas alterações, como a troca de **regra de cálculo** ou **escala**, podem impactar os cálculos futuros da folha.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

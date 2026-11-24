@@ -3,7 +3,7 @@ id: "44012162656919"
 titulo: "[TMS] - Liberação de Acesso para Usuário de Transportadora"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012162656919--TMS-Libera%C3%A7%C3%A3o-de-Acesso-para-Usu%C3%A1rio-de-Transportadora"
 trilha: "Lincros > TMS > Sistema - TMS"
-atualizado_em: "2026-10-05T19:21:31Z"
+atualizado_em: "2026-11-11T16:03:59Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_391f55e4ac6b", "lincros_13434289"]
 ---
 
@@ -17,7 +17,7 @@ O cliente solicitou a verificação e liberação de acesso para um novo usuári
 
 Passo 1: **Vinculação da Transportadora à Empresa**
 
-Responsabilidade da equipe de Suporte do TMS, verificar se a transportadora mencionada está vinculada à empresa correta no sistema. Para isto o usuário do Suporte deve seguir para a tela Cadastros gerais > Transportadoras > Transportadora (empresa) > Cadastro em seguida verificar se a transportadora consta nas Transportadoras apresentadas.
+Para isto o usuário do Suporte deve seguir para a tela Cadastros gerais > Transportadoras > Transportadora (empresa) > Cadastro em seguida verificar se a transportadora consta nas Transportadoras apresentadas.
 
 Caso a transportadora não esteja vinculada, na tela de Cadastros gerais > Transportadoras > Transportadora (empresa) > Selecione a opção 'Vincular' no canto superior direito da tela > em seguida localizei a transportadora, selecione a transportadora e utilize a opção OK para vincular.
 

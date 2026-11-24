@@ -3,7 +3,7 @@ id: "42427365968663"
 titulo: "Como adicionar ou retirar saldo do banco de horas (criar crédito ou débito)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427365968663-Como-adicionar-ou-retirar-saldo-do-banco-de-horas-criar-cr%C3%A9dito-ou-d%C3%A9bito"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:23Z"
+atualizado_em: "2026-11-11T16:11:51Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2e9aebf219c5bfeadec", "sync_hash_b18dc1fb47c8"]
 ---
 
@@ -49,5 +49,3 @@ Neste artigo, vamos explicar como realizar esses ajustes, criando créditos ou d
 ---
 
 Ajustar o saldo do banco de horas é uma prática importante para manter o controle operacional do ponto. Lembre-se sempre de revisar os apontamentos e as datas para garantir que os ajustes sejam feitos corretamente, evitando inconsistências no histórico de horas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

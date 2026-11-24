@@ -3,14 +3,14 @@ id: "39318926935191"
 titulo: "Como conferir o cálculo individual"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39318926935191-Como-conferir-o-c%C3%A1lculo-individual"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Conferência e Auditoria da Folha"
-atualizado_em: "2026-10-07T18:30:12Z"
+atualizado_em: "2026-10-30T12:26:24Z"
 rotulos: ["Conferência", "Configuração", "Impostos", "eSocial", "Folha de Pagamento", "Pessoal+"]
 ---
 
 # Como conferir o cálculo individual
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
 **ID da Tela:** br.com.sankhya.rh.CalculoIndFolha
 
 ---
@@ -69,9 +69,9 @@ Antes de conferir a folha:
 
 ## 3. Jornada de Uso
 
-**(1)** A conferência deve ser feita analisando as abas disponíveis:
+![Imagem 1: A conferência deve ser feita analisando as abas disponíveis:](https://ajuda.sankhya.com.br/hc/article_attachments/39343912016023) A conferência deve ser feita analisando as abas disponíveis:
 
-[GIF animado: Imagem 1: (1) A conferência deve ser feita analisando as abas disponíveis:](https://ajuda.sankhya.com.br/hc/article_attachments/39334663862423)
+[GIF animado: Imagem 2: A conferência deve ser feita analisando as abas disponíveis:](https://ajuda.sankhya.com.br/hc/article_attachments/39334663862423)
 
 #### **(3)**Aba Folha
 
@@ -112,7 +112,7 @@ Nesta seção estão todos os valores deduzidos do salário base do colaborador,
 
 **✔️ eSocial (encargos)**
 
-[GIF animado: Imagem 2: ✔️ eSocial (encargos)](https://ajuda.sankhya.com.br/hc/article_attachments/39338261850391)
+[GIF animado: Imagem 3: ✔️ eSocial (encargos)](https://ajuda.sankhya.com.br/hc/article_attachments/39338261850391)
 
 Esta seção é destinada à [Conferência de Encargos](https://ajuda.sankhya.com.br/hc/pt-br/articles/25506992271255).
 
@@ -168,13 +168,13 @@ Caso existam divergências, é importante verificar as configurações do evento
 
 O pop-up **Eventos que compõem a base** mostra os eventos excluídos por estarem ligados a processos que suspendem a incidência, indicando que a ausência é por medida judicial.
 
-[GIF animado: Imagem 3: O pop-up Eventos que compõem a base mostra os eventos excluídos por estarem ligados a processos que suspendem a…](https://ajuda.sankhya.com.br/hc/article_attachments/39338491904023)
+[GIF animado: Imagem 4: O pop-up Eventos que compõem a base mostra os eventos excluídos por estarem ligados a processos que suspendem a…](https://ajuda.sankhya.com.br/hc/article_attachments/39338491904023)
 
 **✔️ Bases de cálculo**
 
 Utilize o botão **Eventos que compõem** para identificar quais eventos formaram a base apresentada e validar a origem dos valores.
 
-Se precisar fazer algum ajuste no Evento, é só clicar no botão **Ir para cadastro da base...** que vai levar você para a tela de cadastro da base correspondente.
+Se precisar fazer algum ajuste no Evento, é só clicar no botão ![Imagem 5: Se precisar fazer algum ajuste no Evento, é só clicar no botão Ir para cadastro da base... que vai levar você para a…](https://ajuda.sankhya.com.br/hc/article_attachments/39338622961559) **Ir para cadastro da base...** que vai levar você para a tela de cadastro da base correspondente.
 
 **Observação:** quando um trabalhador tem vínculos com mais de uma empresa no mesmo período, é necessário considerar o IRRF já retido em outra fonte para que a retenção na empresa atual seja correta.
 
@@ -205,7 +205,7 @@ Nos Demonstrativos constarão os tipos e valores das rubricas pagas ao colabor
 
 #### **(3)**Aba Movimentações
 
-![Imagem 4: (3) Aba Movimentações](https://ajuda.sankhya.com.br/hc/article_attachments/39339266852119)
+![Imagem 6: (3) Aba Movimentações](https://ajuda.sankhya.com.br/hc/article_attachments/39339266852119)
 
 Verifique se todos os lançamentos de movimento estão corretos.
 
@@ -220,17 +220,17 @@ Clique no botão **Adicionar Movimento**, selecionar o **Evento** e preencha o
 
 Para lançar um movimento complementar, ative a opção **Verba de Meses Anteriores**. Então, informe no campo **Referência de Origem** uma referência anterior ao cálculo atual.
 
-[GIF animado: Imagem 5: Para lançar um movimento complementar, ative a opção Verba de Meses Anteriores . Então, informe no campo Referência de…](https://ajuda.sankhya.com.br/hc/article_attachments/39341763978007)
+[GIF animado: Imagem 7: Para lançar um movimento complementar, ative a opção Verba de Meses Anteriores . Então, informe no campo Referência de…](https://ajuda.sankhya.com.br/hc/article_attachments/39341763978007)
 
 #### **(3)**Aba Avisos
 
-[GIF animado: Imagem 6: (3) Aba Avisos](https://ajuda.sankhya.com.br/hc/article_attachments/39342913902999)
+[GIF animado: Imagem 8: (3) Aba Avisos](https://ajuda.sankhya.com.br/hc/article_attachments/39342913902999)
 
 Analise as mensagens de inconsistências ou alertas clicando na linha para visualizar os detalhes.
 
 Depois de confirmar a folha, você pode arquivar os avisos usando o botão **Arquivar** para seguir com a integração contábil e financeira. Se precisar fazer algum ajuste, basta acessar a rotina e recalcular a folha.
 
-⚠️ A partir da**versão 5.53**, se houver eventos calculados na folha para o eSocial ainda não enviados no S-1010, aparecerá a mensagem:
+⚠️ A partir da **versão 5.53**, se houver eventos calculados na folha para o eSocial ainda não enviados no S-1010, aparecerá a mensagem:
 
 **"Existem eventos calculados na folha que devem ser enviados no evento S-1010 antes do envio do evento S-1200/S-2299."**
 
@@ -238,13 +238,13 @@ Clicando no aviso, o sistema mostra os eventos pendentes de envio no S-1010 para
 
 #### **(3)**Aba Regras
 
-![Imagem 7: (3) Aba Regras](https://ajuda.sankhya.com.br/hc/article_attachments/39343055930135)
+![Imagem 9: (3) Aba Regras](https://ajuda.sankhya.com.br/hc/article_attachments/39343055930135)
 
 Apresenta as configurações do **Registro Fiscal**, **Sindicato** e **Regras de Cálculo** utilizadas no cálculo.
 
 #### **(3)**Aba LOG
 
-[GIF animado: Imagem 8: (3) Aba LOG](https://ajuda.sankhya.com.br/hc/article_attachments/39343571620759)
+[GIF animado: Imagem 10: (3) Aba LOG](https://ajuda.sankhya.com.br/hc/article_attachments/39343571620759)
 
 Exibe como o cálculo foi realizado. Ao clicar em cada linha do LOG, é apresentado os dados das fórmulas principais e suas auxiliares, as variáveis usadas no cálculo e, logo abaixo, os valores das funções presentes em cada uma delas.
 
@@ -252,9 +252,9 @@ Exibe como o cálculo foi realizado. Ao clicar em cada linha do LOG, é apresent
 
 **Observação:** se a fórmula incluir a chamada de algum Evento por meio das variáveis &E ou &F, ele será exibido como um link para visualização dentro do próprio LOG. Caso o Evento não tenha fórmula associada, aparecerá uma mensagem informando que a fórmula está vazia. Você pode acessar quantos LOGs forem necessários e voltar ao LOG inicial da consulta.
 
-[GIF animado: Imagem 9: Observação: se a fórmula incluir a chamada de algum Evento por meio das variáveis &E ou &F, ele será exibido como um…](https://ajuda.sankhya.com.br/hc/article_attachments/39343571621911)
+[GIF animado: Imagem 11: Observação: se a fórmula incluir a chamada de algum Evento por meio das variáveis &E ou &F, ele será exibido como um…](https://ajuda.sankhya.com.br/hc/article_attachments/39343571621911)
 
-Para facilitar a conferência dos valores, também é possível exportar o LOG de cálculo das fórmulas para um arquivo TXT usando o botão **Download do log**. Esse arquivo será salvo com o nome **LOGCALC\_MESEANOREF\_TIPO DE FOLHA.txt**.
+Para facilitar a conferência dos valores, também é possível exportar o LOG de cálculo das fórmulas para um arquivo TXT usando o botão ![Imagem 12: Para facilitar a conferência dos valores, também é possível exportar o LOG de cálculo das fórmulas para um arquivo TXT…](https://ajuda.sankhya.com.br/hc/article_attachments/39343571623063) **Download do log**. Esse arquivo será salvo com o nome **LOGCALC\_MESEANOREF\_TIPO DE FOLHA.txt**.
 
 Exemplo: LOGCALC\_112025\_N.txt
 
@@ -262,7 +262,7 @@ No caso de **Folha Complementar**, o arquivo será compactado em um zip contendo
 
 #### **(3)**Aba Provisões
 
-![Imagem 10: (3) Aba Provisões](https://ajuda.sankhya.com.br/hc/article_attachments/39343623152791)
+![Imagem 13: (3) Aba Provisões](https://ajuda.sankhya.com.br/hc/article_attachments/39343623152791)
 
 Apresenta os os valores provisionados para:
 
@@ -275,7 +275,7 @@ Para saber mais sobre como o sistema calcula essa aba, acesse o artigo: [Como o 
 
 #### **(3)**Aba Médias
 
-[GIF animado: Imagem 11: (3) Aba Médias](https://ajuda.sankhya.com.br/hc/article_attachments/39343758733719)
+[GIF animado: Imagem 14: (3) Aba Médias](https://ajuda.sankhya.com.br/hc/article_attachments/39343758733719)
 
 Esta aba apresenta os eventos que formam as médias segundo as Regras de Cálculo definidas. Essas médias aparecem também em férias, rescisão e 13º salário. Clique na linha para ver o detalhamento do cálculo.
 
@@ -285,24 +285,27 @@ Esta aba apresenta os eventos que formam as médias especiais, calculadas confor
 
 A aba **Médias Especiais** só aparece quando o parâmetro Usa médias especiais - FPMEDIAESPEVE está habilitado.
 
-![Imagem 12: A aba Médias Especiais só aparece quando o parâmetro Usa médias especiais - FPMEDIAESPEVE está habilitado.](https://ajuda.sankhya.com.br/hc/article_attachments/44072947996055)
+![Imagem 15: A aba Médias Especiais só aparece quando o parâmetro Usa médias especiais - FPMEDIAESPEVE está habilitado.](https://ajuda.sankhya.com.br/hc/article_attachments/44072947996055)
 
 Veja o passo a passo completo de configuração em [Como configurar e consultar as Médias Especiais](https://ajuda.sankhya.com.br/hc/pt-br/articles/44066991330455).
 
-**(2)**Após a conferência, se estiver tudo correto:
+![Imagem 16: Após a conferência, se estiver tudo correto:](https://ajuda.sankhya.com.br/hc/article_attachments/39343955687703)Após a conferência, se estiver tudo correto:
 
-[GIF animado: Imagem 13: (2) Após a conferência, se estiver tudo correto:](https://ajuda.sankhya.com.br/hc/article_attachments/39344172725911)
+[GIF animado: Imagem 17: Após a conferência, se estiver tudo correto:](https://ajuda.sankhya.com.br/hc/article_attachments/39344172725911)
 
 1. Clique em **Confirmar Folha**.
 2. Você pode emitir os relatórios do cálculo (holerite, relatórios) no menu **Documentos** à esquerda da tela.
 3. Siga para:
-   - Integração contábil;
-   - Integração financeira;
-   - Envio ao eSocial.
+
+- Integração contábil;
+- Integração financeira;
+- Envio ao eSocial.
+
 4. Se houver erro:
-   - Ajuste o cadastro ou movimentação
-   - Clique em **Recalcular.**
-   - Ou ![Imagem 14: Ou Excluir e refazer o cálculo.](https://ajuda.sankhya.com.br/hc/article_attachments/39344172728343)**Excluir** e refazer o cálculo.
+
+- Ajuste o cadastro ou movimentação
+- Clique em ![Imagem 18: Clique em Recalcular.](https://ajuda.sankhya.com.br/hc/article_attachments/39344196155799) **Recalcular.**
+- Ou ![Imagem 19: Ou Excluir e refazer o cálculo.](https://ajuda.sankhya.com.br/hc/article_attachments/39344172728343)**Excluir** e refazer o cálculo.
 
 ### 4. Pontos de Atenção
 

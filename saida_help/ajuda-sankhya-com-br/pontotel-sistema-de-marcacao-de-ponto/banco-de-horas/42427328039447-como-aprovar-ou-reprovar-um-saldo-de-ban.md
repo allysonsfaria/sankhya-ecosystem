@@ -3,7 +3,7 @@ id: "42427328039447"
 titulo: "Como aprovar ou reprovar um saldo de banco de horas na folha do colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427328039447-Como-aprovar-ou-reprovar-um-saldo-de-banco-de-horas-na-folha-do-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:24Z"
+atualizado_em: "2026-11-11T16:11:53Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee4194a48b716a54b25c", "sync_hash_0ae65546421f"]
 ---
 
@@ -49,4 +49,3 @@ Outro caminho para fazer a aprovação e reprovação dos saldos de banco de hor
 ---
 
 Com a aprovação ou reprovação dos saldos, você garante que a gestão do banco de horas dos colaboradores seja realizada de forma clara e organizada.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "42427725781783"
 titulo: "Propostas - Como inserir e formatar uma tabela de produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427725781783-Propostas-Como-inserir-e-formatar-uma-tabela-de-produtos"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:08:22Z"
+atualizado_em: "2026-11-11T16:09:19Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452279", "sync_hash_685c41365c54"]
 ---
 
@@ -12,7 +12,7 @@ rotulos: ["sync_hc", "ploomes", "ploomes_5452279", "sync_hash_685c41365c54"]
 Nesse artigo ensino a criar uma tabela de produtos e editar campos de bloco da proposta.
 
 Antes de você começar a ler, um aviso:
-A configuração de propostas é complexa e leva tempo para aprender. Para quem não tem tempo, aptidão ou vontade, nosso time de propostas pode criar um modelo para você. Se for sua preferência, contate o suporte e peça um orçamento!
+A configuração de propostas é complexa e leva tempo para aprender. Para quem não tem tempo, aptidão ou vontade, nosso time de propostas pode criar um modelo para você.
 
 No modelo de propostas, você pode adicionar blocos (listas) pré definidos na aba "Blocos":
 

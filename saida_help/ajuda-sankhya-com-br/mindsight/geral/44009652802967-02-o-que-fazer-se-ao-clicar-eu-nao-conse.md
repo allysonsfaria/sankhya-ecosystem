@@ -3,7 +3,7 @@ id: "44009652802967"
 titulo: "02. O que fazer se ao clicar eu não conseguir acessar o módulo escolhido?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009652802967-02-O-que-fazer-se-ao-clicar-eu-n%C3%A3o-conseguir-acessar-o-m%C3%B3dulo-escolhido"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:18:57Z"
+atualizado_em: "2026-11-11T16:07:51Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200949274643", "sync_hash_f6bde936e796"]
 ---
 
@@ -23,4 +23,3 @@ Ao acessar a tela inicial do login único e clicar em um módulo (caso não saib
   Em ambas possibilidades, você deverá seguir os seguintes passos:
 
   - Certifique-se que você está elegível para acessar o módulo desejado, junto ao seu RH;
-  - Caso esteja elegível para acessar, entre em contato com o nosso time de atendimento, conforme os contatos informados no artigo: [Como entrar em contato com o suporte?.](https://sankhya.zendesk.com/hc/pt-br/articles/44009209579415)

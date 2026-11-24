@@ -3,7 +3,7 @@ id: "44011578650903"
 titulo: "[TMS] - Como Criar um Novo Usuário na Plataforma de BI (Analytics)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011578650903--TMS-Como-Criar-um-Novo-Usu%C3%A1rio-na-Plataforma-de-BI-Analytics"
 trilha: "Lincros > TMS > BI - TMS"
-atualizado_em: "2026-10-05T19:06:04Z"
+atualizado_em: "2026-11-11T16:04:20Z"
 rotulos: ["sync_hc", "lincros", "lincros_13438181", "sync_hash_bdf8399fcde7"]
 ---
 
@@ -19,7 +19,6 @@ O cliente solicitou a criação de um novo usuário na plataforma de BI (Busines
 1. ## Solicite o e-mail do novo usuário:
 
    - Para criar o usuário, é necessário um endereço de e-mail válido.
-   - Abra um chamado com o suporte técnico da Lincros e informe o e-mail.
 2. ## Oriente o novo usuário sobre o primeiro acesso:
 
    - O suporte entrará em contato com o setor responsável para dar continuidade à criação do usuário solicitado.
@@ -29,7 +28,6 @@ O cliente solicitou a criação de um novo usuário na plataforma de BI (Busines
 3. ## Valide o acesso:
 
    - Após a criação da senha, o usuário poderá acessar normalmente a plataforma.
-   - Caso ocorra qualquer erro no acesso inicial, revise o e-mail cadastrado ou entre em contato com o suporte técnico.
 
 **3 - Título do Artigo:**
 Como Criar um Novo Usuário na Plataforma de BI (Analytics)

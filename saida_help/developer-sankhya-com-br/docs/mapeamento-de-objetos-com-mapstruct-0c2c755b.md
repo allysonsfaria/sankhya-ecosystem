@@ -2,12 +2,10 @@
 id: "https://developer.sankhya.com.br/docs/️mapeamento-de-objetos-com-mapstruct"
 titulo: "🗺️ Mapeamento de Objetos com MapStruct"
 url: "https://developer.sankhya.com.br/docs/️mapeamento-de-objetos-com-mapstruct"
-atualizado_em: "2026-09-08T19:13:40.000Z"
+trilha: "Docs > ️Mapeamento De Objetos Com Mapstruct"
 ---
 
 # 🗺️ Mapeamento de Objetos com MapStruct
-
-<br />
 
 # 🗺️ Mapeamento de Objetos com MapStruct
 
@@ -17,19 +15,19 @@ Com o MapStruct, você define uma interface de mapeamento e a biblioteca gera a 
 
 ## 🤔 Por que usar MapStruct?
 
-* ✅ **Produtividade Máxima:** Automatiza a criação de código de mapeamento.
-* ✅ **Performance:** O código gerado é tão rápido quanto o mapeamento manual, sem usar reflection.
-* ✅ **Segurança de Tipos:** Erros de mapeamento são detectados em tempo de compilação.
-* ✅ **Código Limpo:** Suas classes de negócio ficam livres da lógica de conversão.
+- ✅ **Produtividade Máxima:** Automatiza a criação de código de mapeamento.
+- ✅ **Performance:** O código gerado é tão rápido quanto o mapeamento manual, sem usar reflection.
+- ✅ **Segurança de Tipos:** Erros de mapeamento são detectados em tempo de compilação.
+- ✅ **Código Limpo:** Suas classes de negócio ficam livres da lógica de conversão.
 
-***
+---
 
 ## ⚙️ Como Funciona: Detecção Automática
 
 O processador de anotações do Sankhya Studio é inteligente. Ele **detecta automaticamente** se o MapStruct está presente no classpath do seu projeto.
 
-* **Se o MapStruct for encontrado**, o SDK ativa a integração, processa suas interfaces anotadas com `@Mapper` e as registra no contêiner de injeção de dependências.
-* **Se não for encontrado**, a funcionalidade é simplesmente ignorada, sem causar erros.
+- **Se o MapStruct for encontrado**, o SDK ativa a integração, processa suas interfaces anotadas com `@Mapper` e as registra no contêiner de injeção de dependências.
+- **Se não for encontrado**, a funcionalidade é simplesmente ignorada, sem causar erros.
 
 Durante a compilação, você verá uma das seguintes mensagens no log:
 
@@ -43,7 +41,7 @@ ou
 ℹ️ MapStruct não detectado no classpath. MapperProcessor será ignorado.
 ```
 
-***
+---
 
 ## 🛠️ Configuração do Projeto
 
@@ -53,7 +51,7 @@ Para usar o MapStruct, você precisa adicionar as dependências ao `build.gradle
 
 Se seu projeto é 100% Java, adicione as seguintes dependências:
 
-```groovy
+```
 // build.gradle
 
 dependencies {
@@ -77,7 +75,7 @@ tasks.withType(JavaCompile) {
 
 Se seu projeto utiliza Kotlin, atualmente não temos suporte, pois o Mapstruct não possuí compatibilidade com o KSP.
 
-***
+---
 
 ## ✨ Exemplo Prático de Uso
 
@@ -87,7 +85,7 @@ Vamos ver como criar, injetar e usar um mapper em um serviço.
 
 Defina uma interface e anote-a com `@Mapper`. O SDK recomenda o uso do `componentModel = "cdi"` para melhor integração com o ecossistema de injeção de dependências.
 
-```java
+```
 // br/com/fabricante/addon/mapper/UserMapper.java
 
 import org.mapstruct.Mapper;
@@ -116,7 +114,7 @@ public interface UserMapper {
 
 Graças à integração automática, você pode injetar seu mapper diretamente em qualquer classe gerenciada pelo SDK (`@Component`, `@Service`, etc.).
 
-```java
+```
 // br/com/fabricante/addon/service/UserService.java
 
 @Component
@@ -135,11 +133,11 @@ public class UserService {
     public UserDTO findUserById(Long userId) {
         UserJapeEntity userEntity = userRepository.findByPK(userId)
             .orElseThrow(() -> new NotFoundException("Usuário não encontrado"));
-        
+
         // Use o mapper para converter a entidade em DTO
         return userMapper.toDTO(userEntity);
     }
-    
+
     public void createUser(UserDTO userDTO) {
         // Use o mapper para converter o DTO em entidade antes de salvar
         UserJapeEntity userEntity = userMapper.toEntity(userDTO);
@@ -150,7 +148,7 @@ public class UserService {
 
 O código gerado pelo MapStruct será automaticamente registrado no contêiner de DI, e o `UserService` receberá a instância correta sem nenhuma configuração adicional.
 
-***
+---
 
 ## 🚨 Troubleshooting (Solução de Problemas)
 
@@ -159,14 +157,16 @@ O código gerado pelo MapStruct será automaticamente registrado no contêiner d
 **Causas e Soluções:**
 
 1. **Dependências Incorretas:**
-   * Verifique se `mapstruct-processor` está na configuração `annotationProcessor` (para Java). A dependência `mapstruct` (API) deve estar em `implementation`.
 
-2. `componentModel`**&#x20;Incorreto:**
-   * Certifique-se de que sua anotação `@Mapper` tenha `componentModel = "cdi"` ou `componentModel = "default"`. Isso instrui o MapStruct a gerar um bean que o SDK pode detectar.
+   - Verifique se `mapstruct-processor` está na configuração `annotationProcessor` (para Java). A dependência `mapstruct` (API) deve estar em `implementation`.
+2. `componentModel` **Incorreto:**
 
+   - Certifique-se de que sua anotação `@Mapper` tenha `componentModel = "cdi"` ou `componentModel = "default"`. Isso instrui o MapStruct a gerar um bean que o SDK pode detectar.
 3. **Projeto Não Recompilado:**
-   * Às vezes, o ambiente de desenvolvimento pode não acionar o processador de anotações. Force uma recompilação limpa:
-     ```bash
+
+   - Às vezes, o ambiente de desenvolvimento pode não acionar o processador de anotações. Force uma recompilação limpa:
+
+     ```
      ./gradlew clean build
      ```
 
@@ -175,18 +175,26 @@ O código gerado pelo MapStruct será automaticamente registrado no contêiner d
 **Causas e Soluções:**
 
 1. **Conflito de Processadores:**
-   * Em projetos complexos, a ordem dos processadores de anotação pode importar. Verifique se não há configurações conflitantes no seu `build.gradle`.
 
+   - Em projetos complexos, a ordem dos processadores de anotação pode importar. Verifique se não há configurações conflitantes no seu `build.gradle`.
 2. **Cache do Gradle:**
-   * Limpe o cache do Gradle para garantir que nenhuma dependência antiga esteja sendo usada:
-     ```bash
+
+   - Limpe o cache do Gradle para garantir que nenhuma dependência antiga esteja sendo usada:
+
+     ```
      ./gradlew clean --refresh-dependencies
      ```
 
-***
+---
 
 ## 🔗 Referências
 
-* **Documentação Oficial do MapStruct:** [mapstruct.org](https://mapstruct.org/)
-* **Guia de Injeção de Dependências do SDK:** [06\_dependency\_injection.md](./06_dependency_injection.md)
-* **Repositório do MapStruct no GitHub:** [github.com/mapstruct/mapstruct](https://github.com/mapstruct/mapstruct)
+- **Documentação Oficial do MapStruct:** [mapstruct.org](https://mapstruct.org/)
+- **Guia de Injeção de Dependências do SDK:** [06\_dependency\_injection.md](https://developer.sankhya.com.br/docs/06_dependency_injection.md)
+- **Repositório do MapStruct no GitHub:** [github.com/mapstruct/mapstruct](https://github.com/mapstruct/mapstruct)
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

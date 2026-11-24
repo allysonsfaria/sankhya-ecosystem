@@ -3,7 +3,7 @@ id: "42427259436439"
 titulo: "Como visualizar dados, foto e localização dos pontos pelo app Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427259436439-Como-visualizar-dados-foto-e-localiza%C3%A7%C3%A3o-dos-pontos-pelo-app-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:40Z"
+atualizado_em: "2026-11-11T16:12:40Z"
 rotulos: ["sync_hc", "pontotel_6a3329d9e737a1d49a93fc87", "sync_hash_23a5d6c45217", "pontotel"]
 ---
 
@@ -51,5 +51,3 @@ O aplicativo Pontotel Gestão oferece uma visão completa dos registros de ponto
 ---
 
 Acompanhar os dados completos dos registros de ponto pelo aplicativo Pontotel Gestão facilita a análise da jornada dos colaboradores e garante mais segurança e transparência para todos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

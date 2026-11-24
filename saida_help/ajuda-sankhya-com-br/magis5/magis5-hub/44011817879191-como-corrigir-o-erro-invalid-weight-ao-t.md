@@ -3,7 +3,7 @@ id: "44011817879191"
 titulo: "Como corrigir o erro \"Invalid Weight\" ao tentar publicar um anúncio pelo Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011817879191-Como-corrigir-o-erro-Invalid-Weight-ao-tentar-publicar-um-an%C3%BAncio-pelo-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:12:15Z"
+atualizado_em: "2026-11-11T16:04:06Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051670444", "sync_hash_f2f43c0a60c6"]
 ---
 
@@ -28,5 +28,3 @@ Após isso, clique na aba **"Dimensões"**. Nesta aba você deverá cadastrar as
 Após isso, clique em **"Atualizar"**e tente [publicar](https://ajuda.magis5.com.br/an%C3%BAncios/como-publicar-an%C3%BAncios?hsLang=pt-br) o anúncio novamente.
 
 ![Imagem 4: Após isso, clique em "Atualizar" e tente publicar o anúncio novamente.](https://ajuda.sankhya.com.br/hc/article_attachments/44011849716503)
-
-**Se você está encontrando algum erro diferente do informado nesta página, [nos informe através do nosso chat de suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)**

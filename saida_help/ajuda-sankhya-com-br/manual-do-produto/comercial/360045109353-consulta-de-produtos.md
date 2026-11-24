@@ -3,7 +3,7 @@ id: "360045109353"
 titulo: "Consulta de Produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109353-Consulta-de-Produtos"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-07-29T14:29:11Z"
+atualizado_em: "2026-11-16T13:55:07Z"
 rotulos: ["Produtos", "manual", "Configuração", "Consulta", "Consulta de Produtos", "Alternativo", "DTPREVENTPEND", "Estoque disponível WMS", "IGNPRECARMOVIN", "LOTECARCOMP", "MOSTIMPCONSPROD", "PERCADPRODSUBST", "RESTACESSVENDRG", "Substituto", "br.com.sankhya.com.cons.consultaprodutos", "Consulta de Produtos manual", "Estoque", "USAPRECTOPPDV", "USAPRECPELATOP", "PREINDEXATERM", "EXPORDINDEX", "TIPDIRPROALT", "Consulta de produtos", "Preço e estoque", "Layout personalizado", "Comercial"]
 ---
 
@@ -46,15 +46,11 @@ Nesse modo, os produtos serão listados na grade conforme a imagem abaixo:
 
 ![Imagem 1: Nesse modo, os produtos serão listados na grade conforme a imagem abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/4404799674007)
 
-####
-
 #### Modo Coluna
 
 Para exibição no modo coluna, configure a quantidade de colunas que serão exibidas na aba [Layout da célula](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109353-Consulta-de-Produtos#abalayoutdaclula), botão ![Imagem 2: Para exibição no modo coluna, configure a quantidade de colunas que serão exibidas na aba Layout da célula , botão…](https://ajuda.sankhya.com.br/hc/article_attachments/16105903395351) **"Configurar a quantidade de colunas"**. Tanto nesse modo quanto no Modo lista descrito no tópico acima,para expandir a imagem basta clicar sobre a miniatura.
 
 ![Imagem 3: Para exibição no modo coluna, configure a quantidade de colunas que serão exibidas na aba Layout da célula , botão…](https://ajuda.sankhya.com.br/hc/article_attachments/4404799812503)
-
-####
 
 #### Modo Grade
 
@@ -113,7 +109,9 @@ Se você efetuar a marcação **"Mostrar promoção na grade principal?"**, far�
 
 Trabalhando com Carrinho de Compras e efetuando a marcação Mostrar promoção na grade principal?, ao realizar a venda, elaa será feita considerando os descontos promocionais configurados; na [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360025237294-Central-de-Vendas), os campos Vlr. Unitário, Vlr. Unit. Liq. e % de Desconto, serão alimentados de acordo com esse comportamento.
 
-#### Impacto do Preço Dinâmico na Consulta
+####
+
+Impacto do Preço Dinâmico na Consulta
 
 Caso o parâmetro '**Procedure para cálculo de preço dinâmico - NOMPROCCALCPRE**' esteja configurado, os preços apresentados na grade de resultados e nos detalhes de preço serão calculados em tempo real pela procedure definida. Se a consulta for aberta diretamente pelo menu, o sistema utilizará as definições do parâmetro '**Nota modelo para cálculo de preço dinâmico - MODCALCPRECDIN**' para simular os impostos necessários para o cálculo do preço. Você pode impedir que empresas específicas utilizem este cálculo através do parâmetro 'LISEMPSEMPREDIN'.
 
@@ -178,7 +176,7 @@ Você também pode alterar a forma de visualização dos preços promocionais; s
 - Nas Configurações do painel de resultados, aba Preços, a marcação "Mostrar promoção na grade principal" necessita estar selecionada;
 - Ainda nas Configurações do painel de resultados, aba Layout da célula, ao selecionar no quadrante Colunas escolhidas para a linha "Padrão" a linha relacionada ao **"Preço"** temos a aba Detalhes da coluna "Promoção" que permitirá as alterações de visualização:
 
-![Imagem 13: Ainda nas Configurações do painel de resultados , aba Layout da célula , ao selecionar no quadrante Colunas escolhidas…](https://ajuda.sankhya.com.br/hc/article_attachments/1500006186182)
+![Imagem 13: Ainda nas Configurações do painel de resultados, aba Layout da célula, ao selecionar no quadrante Colunas escolhidas…](https://ajuda.sankhya.com.br/hc/article_attachments/1500006186182)
 
 Na imagem abaixo, observe como a coluna será apresentada após as devidas configurações:
 
@@ -357,9 +355,9 @@ Os campos contidos na coluna **"Campos selecionados"** estarão visíveis no pai
 
 Ao visualizar as características do produto, os campos selecionados serão alimentados e apresentados na aba Detalhes, conforme imagem abaixo:
 
-![Imagem 26: Ao visualizar as características do produto, os campos selecionados serão alimentados e apresentados na aba Detalhes ,…](https://ajuda.sankhya.com.br/hc/article_attachments/4404842367127)
+![Imagem 26: Ao visualizar as características do produto, os campos selecionados serão alimentados e apresentados na aba Detalhes,…](https://ajuda.sankhya.com.br/hc/article_attachments/4404842367127)
 
-![Imagem 27: Ao consultar um produto com uma ou mais imagens cadastradas, é possível visualizá-las e ampliá-las. Para isso, basta…](https://ajuda.sankhya.com.br/hc/article_attachments/21484221964823) Ao consultar um produto com uma ou mais imagens cadastradas, é possível visualizá-las e ampliá-las. Para isso, basta clicar na imagem no painel Características e um pop-up será exibido com a qualidade correspondente, garantindo a visualização em sua resolução máxima. Se preferir, ao pressionar o botão **"Abrir original"**, a imagem será carregada em seu tamanho original em uma nova aba no navegador padrão.
+![Imagem 27: Ao consultar um produto com uma ou mais imagens cadastradas, é possível visualizá-las e ampliá-las. Para isso, basta…](https://ajuda.sankhya.com.br/hc/article_attachments/21484221964823)Ao consultar um produto com uma ou mais imagens cadastradas, é possível visualizá-las e ampliá-las. Para isso, basta clicar na imagem no painel Características e um pop-up será exibido com a qualidade correspondente, garantindo a visualização em sua resolução máxima. Se preferir, ao pressionar o botão **"Abrir original"**, a imagem será carregada em seu tamanho original em uma nova aba no navegador padrão.
 
 [GIF animado: Imagem 28: Ao consultar um produto com uma ou mais imagens cadastradas, é possível visualizá-las e ampliá-las. Para isso, basta…](https://ajuda.sankhya.com.br/hc/article_attachments/18948960328343)
 
@@ -395,7 +393,7 @@ Se for marcado **"Não exibir"**, você não visualizará o painel.
 
 A imagem a seguir mostra a configuração para criar na tela de Consulta de Produtos, os painéis **"Detalhes de estoque"** e **"Detalhes de preço"**. Serão criados links para acessar os painéis **"Entradas Pendentes"**, **"Características"**, **"Extensões de Garantia"**, **"Produtos alternativos"**, **"Produtos sugeridos na venda"**, **"Reservas"** e **"Série"** no painel **"Outras informações"**, enquanto os demais itens não serão exibidos na tela.
 
-![Imagem 29: A imagem a seguir mostra a configuração para criar na tela de Consulta de Produtos , os painéis "Detalhes de estoque" e…](https://ajuda.sankhya.com.br/hc/article_attachments/11003801839383)
+![Imagem 29: A imagem a seguir mostra a configuração para criar na tela de Consulta de Produtos, os painéis "Detalhes de estoque" e…](https://ajuda.sankhya.com.br/hc/article_attachments/11003801839383)
 
 **Observação:** as informações do painel Extensões de Garantia estão atreladas ao painel Detalhes de preço; portanto, serão exibidas de acordo com as configurações abaixo:
 
@@ -447,17 +445,17 @@ Desse modo, quando você pesquisar pelo produto desejado por meio da tela de Con
 
 ### Painéis Personalizados
 
-É possível incluir painéis personalizados na Consulta de Produtos. Na borda direita da aba, temos o botão **![Imagem 30: É possível incluir painéis personalizados na Consulta de Produtos . Na borda direita da aba, temos o botão "Adicionar…](https://ajuda.sankhya.com.br/hc/article_attachments/16105918247575) "Adicionar Painel Personalizado"** que, ao ser acionado, exibe um pop-up que permite adicionar esses painéis:
+É possível incluir painéis personalizados na Consulta de Produtos. Na borda direita da aba, temos o botão **![Imagem 30: É possível incluir painéis personalizados na Consulta de Produtos. Na borda direita da aba, temos o botão "Adicionar…](https://ajuda.sankhya.com.br/hc/article_attachments/16105918247575) "Adicionar Painel Personalizado"** que, ao ser acionado, exibe um pop-up que permite adicionar esses painéis:
 
-![Imagem 31: É possível incluir painéis personalizados na Consulta de Produtos . Na borda direita da aba, temos o botão "Adicionar…](https://ajuda.sankhya.com.br/hc/article_attachments/1500006310081)
+![Imagem 31: É possível incluir painéis personalizados na Consulta de Produtos. Na borda direita da aba, temos o botão "Adicionar…](https://ajuda.sankhya.com.br/hc/article_attachments/1500006310081)
 
 Inicialmente, é necessário informar um **"Título"** para o painel que está sendo criado. Logo após, indique qual será o **"Tipo de Entrada"** que será aplicada. Temos as seguintes opções:
 
 **Rotina de Banco de Dados:** Nessa rotina, a **"Expressão SQL"** trará os dados a serem exibidos. Você pode utilizar alguns parâmetros que serão injetados no momento da execução da consulta, como CODPROD, CODEMP, CODPARC, NUTAB. Esses parâmetros deverão ser inseridos com dois pontos antes dos seus nomes. O parâmetro CODPROD sempre estará disponível, os demais precisam estar contextualizados a partir de um filtro, de acordo com o tipo de tabela de preço ou se a Consulta de Produtos for aberta a partir das Centrais.
 
-**Detalhes da Implementação do Módulo Java (Interface** `CustomPanel`**)**
+**Detalhes da Implementação do Módulo Java (Interface `CustomPanel`)**
 
-A `Rotina Java` utiliza um `Módulo Java` (`.JAR`) que deve implementar a interface `CustomPanel` do sistema para interagir corretamente com a Consulta de Produtos. Esta interface define os métodos que o painel personalizado deve expor para que o sistema possa carregar, exibir e interagir com os dados retornados.
+A **`Rotina Java`** utiliza um `Módulo Java` (`.JAR`) que deve implementar a interface `CustomPanel` do sistema para interagir corretamente com a Consulta de Produtos. Esta interface define os métodos que o painel personalizado deve expor para que o sistema possa carregar, exibir e interagir com os dados retornados.
 
 A `Classe Java` apontada deve ser a classe principal que implementa esta interface. É possível personalizar a consulta ou criar novos arquivos `.JAR`, desde que atendam às especificações necessárias da interface.
 
@@ -541,7 +539,7 @@ Onde Y é o valor mínimo de agrupamento configurado.
 
 Quando a marcação **"Redirecionar foco para o campo de busca após inclusão do produto no carrinho"** estiver acionada, ao final da inclusão de um produto no carrinho de compras, o sistema automaticamente se posicionará no campo **"Busca"** localizado no topo da tela; viabilizando assim o processo de inclusão dos produtos.
 
-![Imagem 38: Ao utilizar a marcação Redirecionar foco para o campo de busca após inclusão do produto no carrinho , o…](https://ajuda.sankhya.com.br/hc/article_attachments/23027952819351) Ao utilizar a marcação Redirecionar foco para o campo de busca após inclusão do produto no carrinho, o redirecionamento do foco só ocorrerá quando a tecla de seta para baixo é pressionada no teclado após a inclusão dos itens no carrinho. A tecla enter não ativa o redirecionamento do foco nesse cenário.
+![Imagem 38: Ao utilizar a marcação Redirecionar foco para o campo de busca após inclusão do produto no carrinho, o redirecionamento…](https://ajuda.sankhya.com.br/hc/article_attachments/23027952819351) Ao utilizar a marcação Redirecionar foco para o campo de busca após inclusão do produto no carrinho, o redirecionamento do foco só ocorrerá quando a tecla de seta para baixo é pressionada no teclado após a inclusão dos itens no carrinho. A tecla enter não ativa o redirecionamento do foco nesse cenário.
 
 Para que seja apresentado o recurso de faróis no carrinho de compras, é necessário que sejam realizadas algumas configurações:
 
@@ -625,7 +623,7 @@ Com a marcação **"Alertar sobre item semelhante no documento de origem"** habi
 
 **"O documento nro único 999999 já contêm um item semelhante. Deseja continuar e adicionar o item?."**
 
-Se responder **"Sim"**, o produto será adicionado ao carrinho. Caso contrário, mesmo que o carrinho esteja vazio, esse produto não será incluído nele. 
+Se responder **"Sim"**, o produto será adicionado ao carrinho. Caso contrário, mesmo que o carrinho esteja vazio, esse produto não será incluído nele.
 
 Para adicionar produtos no carrinho pressionando a tecla **"Enter"**, ative a marcação **"Incluir produto no carrinho usando tecla Enter"**. Após a inclusão do produto, o cursor será automaticamente direcionado para o primeiro campo editável no painel **"Produtos no carrinho"**, onde é possível modificar as informações conforme necessário. Se desejar editar o próximo campo, utilize a tecla **"Tab"** do seu teclado. Para retornar ao campo anterior, basta pressionar **"Shift+Tab"**. Após concluir a inclusão/edição, para retornar a Central, clique no botão **"Terminar Seleção"** ou pressione as teclas **"Alt+T"**.
 
@@ -637,8 +635,6 @@ Para adicionar produtos no carrinho pressionando a tecla **"Enter"**, ative a ma
 **Seção Filtro Para Buscar Última Negociação**
 
 Ao criar um filtro nessa seção, o sistema irá utilizá-lo no momento da busca, pesquisando a última negociação realizada com o cliente. Notemos que o botão **"Adicionar filtro"** é um filtro personalizado do cabeçalho e nele estará a condição para buscar a última nota. Por exemplo, se no filtro não for informado o tipo do movimento, a consulta ficará limitada à ordenação interna que é por data de negociação descendente e número único da nota, ou seja, se estiver na central com um pedido de venda aberto e solicitar na consulta a busca pela última negociação e esta for uma nota de compra, serão apresentados os itens da nota de compra; porém, se nesse filtro for solicitado para trazer somente o cabeçalho da nota, cujo tipo de movimento é **"Venda"**, então aparecerão os itens da última negociação do tipo de movimento Venda.
-
-####
 
 **Seção Filtro para buscar histórico de consumo**
 
@@ -786,7 +782,7 @@ Com a marcação **"Utiliza na Consulta de Produtos"** realizada no [Cadastro de
 
 ---
 
-**(1)** **Parâmetros que influenciam na consulta indexada por termos:**
+(1)**Parâmetros que influenciam na consulta indexada por termos:**
 
 **Expressão para Ordenação na consulta Indexada - EXPORDINDEX:** quando este parâmetro estiver preenchido, ao acessar a caixa de busca, poderá ser selecionada a opção **"Termos digitados"** no campo **"Ordenação"**. Assim, ao realizar a busca com essa opção, o sistema realizará uma busca por todos os termos digitados e irá ordenar conforme a definição configurada no parâmetro.
 
@@ -867,7 +863,7 @@ Ressaltamos ainda que, ao acionar a marcação **"Filtrar promoção"** o sistem
 
 ## Botão Salvar em PDF
 
-Quando você clicar no botão ![Imagem 46: Quando você clicar no botão Salvar em PDF , terá as opções " Salvar em PDF" , "Imprimir" e "Salvar modelo" .](https://ajuda.sankhya.com.br/hc/article_attachments/16105918251799)  Salvar em PDF, terá as opções "**Salvar em PDF"**, **"Imprimir"** e **"Salvar modelo"**.
+Quando você clicar no botão ![Imagem 46: Quando você clicar no botão Salvar em PDF, terá as opções " Salvar em PDF" , "Imprimir" e "Salvar modelo" .](https://ajuda.sankhya.com.br/hc/article_attachments/16105918251799)  Salvar em PDF, terá as opções "**Salvar em PDF"**, **"Imprimir"** e **"Salvar modelo"**.
 
 Assim:
 
@@ -974,11 +970,18 @@ Caso você não possua vínculo com nenhum vendedor ([Cadastro de Usuários](htt
 
 ## Painel Classificadores
 
-Este painel exibe os produtos de acordo com a classificação indicada no [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-), aba [Classificação por Produto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-#abaclassificaoporproduto). Essa classificação deve ser previamente cadastrada na tela [Classificadores de produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598434).
+Este painel exibe os produtos de acordo com a classificação informada no [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-), aba [Classificação por Produto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-#abaclassificaoporproduto). A classificação precisa ter sido cadastrada antes na tela [Classificadores de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044598434).
 
-Ao clicar sobre um dos itens do painel **"Classificadores"**, serão exibidos na grade da **"Consulta de Produtos"** todos os produtos daquela classificação.
+Ao clicar em uma classificação do painel **Classificadores**, a grade da **Consulta de Produtos** mostra:
 
-Ao realizar uma pesquisa pelo campo **"Busca"**, o sistema considerará a classificação como um critério, ou seja, a busca vai trazer produtos que estejam dentro da classificação selecionada.
+- Os produtos vinculados diretamente a essa classificação
+- Os produtos vinculados às classificações abaixo dela na estrutura (Filhos, Netos e assim por diante)
+
+Ao pesquisar pelo campo **Busca**, o resultado considera só os produtos da classificação selecionada.
+
+**⚠️ Atenção**
+
+A classificação informada no Cadastro de Produtos não depende da estrutura de classificadores. Se você remover uma classificação do painel **Estrutura dos classificadores**, na tela **Classificadores de Produtos**, o vínculo com os produtos continua no cadastro. Porém, ela deixa de aparecer no painel **Classificadores**, e você não consegue filtrar esses produtos por ela na **Consulta de Produtos**.
 
 #### Busca através do Código de Barras
 
@@ -1069,14 +1072,14 @@ Quando a marcação **"Usar este tipo de preço nos próximos itens"** for habi
 Uma vez que os comportamentos acima são alterados, o objeto padrão exibido abaixo deve ser inserido na tabela TSISNK, pois ela controla os objetos para que não sofram atualizações:
 
 **/\*    SELECT NVL (MAX (M.NUTAB), -999999)**
-**INTO TROCA**
-**FROM TGFTAB M, TGFEXC E**
-**WHERE M.DTVIGOR <= P\_DTVIGORAUX**
-**AND M.CODTAB = P\_CODTAB**
-**AND E.CODPROD = P\_CODPROD**
-**AND E.CODLOCAL = P\_CODLOCAL**
-**AND E.CONTROLE = P\_CONTROLEAUX**
-**AND E.NUTAB = M.NUTAB;**
+                  **INTO TROCA**
+                  **FROM TGFTAB M, TGFEXC E**
+               **WHERE M.DTVIGOR <= P\_DTVIGORAUX**
+                     **AND M.CODTAB = P\_CODTAB**
+                     **AND E.CODPROD = P\_CODPROD**
+                     **AND E.CODLOCAL = P\_CODLOCAL**
+                     **AND E.CONTROLE = P\_CONTROLEAUX**
+                     **AND E.NUTAB = M.NUTAB;**
 
 **IF TROCA = -999999 THEN \*/**
 
@@ -1156,7 +1159,7 @@ Em seguida, na Consulta de produtos se o parâmetro **"Tabela de Preços por - T
 
 O parâmetro **'Mostrar impostos na Consulta de Produtos? - MOSTIMPCONSPROD'** é apresentado desativado por padrão. Quando ativado, ele habilita a exibição das colunas **'Vlr. IPI'**, **'Vlr. ICMS-ST'** e **'Vlr. c/ impostos'** em diversas grades da consulta.
 
-Impacto importante**:** O funcionamento deste parâmetro é restrito exclusivamente às situações em que a **Consulta de Produtos é aberta através da Central de Vendas**. Ele influencia a visualização na grade de resultados, nos Detalhes de Preço, nos Detalhes de Venda e no Carrinho de Compras, onde também habilita totalizadores de impostos no canto superior direito.
+**Impacto importante:** O funcionamento deste parâmetro é restrito exclusivamente às situações em que a **Consulta de Produtos é aberta através da Central de Vendas**. Ele influencia a visualização na grade de resultados, nos Detalhes de Preço, nos Detalhes de Venda e no Carrinho de Compras, onde também habilita totalizadores de impostos no canto superior direito.
 
 - Grade de Desconto Promocional por quantidade, a qual é visualizada na seleção de uma linha na grade de Detalhes de Preço, é apresentada a coluna Preço c/ impostos;
 - Detalhes de Venda, tem-se a coluna Preço c/ impostos;

@@ -3,7 +3,7 @@ id: "42951279351575"
 titulo: "Como selecionar as aplicações de desconto?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951279351575-Como-selecionar-as-aplica%C3%A7%C3%B5es-de-desconto"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:59:41Z"
+atualizado_em: "2026-11-11T16:08:32Z"
 rotulos: ["zydon", "sync_hc", "sync_hash_ae214556a717", "zydon_213268989995"]
 ---
 
@@ -50,7 +50,7 @@ O desconto é aplicado diretamente no valor dos produtos: o preço dos itens já
 **A configuração vale para Parceiro e Vendedor ao mesmo tempo?**
 Não — a configuração é feita por perfil (Parceiro ou Vendedor). Ajuste em cada um conforme a necessidade.
 
-Se restar qualquer dúvida ou precisar de mais informações, entre em contato com nosso time de suporte. Estamos à disposição para ajudar!
+Estamos à disposição para ajudar!
 
 ## Artigos relacionados
 

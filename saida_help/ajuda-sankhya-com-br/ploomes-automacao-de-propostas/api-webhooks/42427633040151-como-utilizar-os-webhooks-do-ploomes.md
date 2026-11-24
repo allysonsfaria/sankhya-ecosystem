@@ -3,7 +3,7 @@ id: "42427633040151"
 titulo: "Como utilizar os Webhooks do Ploomes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427633040151-Como-utilizar-os-Webhooks-do-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > API & Webhooks"
-atualizado_em: "2026-08-11T16:14:08Z"
+atualizado_em: "2026-11-11T16:09:24Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452439", "sync_hash_705621d62a77"]
 ---
 
@@ -131,5 +131,3 @@ Para utilizar a API do Ploomes de forma segura e eficiente, é importante atende
 - **Boas práticas de desenvolvimento:** recomenda-se implementar tratamento de erros, controle de fluxo (rate limiting) e lógica de retentativa em caso de falhas temporárias.
 
 ⚠️ Importante: não é recomendado que usuários sem experiência técnica ou sem acompanhamento de uma pessoa desenvolvedora tentem realizar integrações diretamente pela API.
-
-Caso tenha dúvidas sobre a utilização dos Webhooks ou precisar de informações adicionais, nossa equipe de suporte estará sempre à disposição para ajudar.

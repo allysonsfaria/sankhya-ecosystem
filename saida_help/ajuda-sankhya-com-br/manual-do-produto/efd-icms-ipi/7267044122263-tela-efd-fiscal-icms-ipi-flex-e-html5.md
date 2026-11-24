@@ -3,7 +3,7 @@ id: "7267044122263"
 titulo: "Tela EFD - Fiscal ICMS/IPI (Flex e HTML5)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5"
 trilha: "Manual do Produto > Fiscal e Contábil > Fiscal > Escriturações e Declarações   > EFD ICMS/IPI"
-atualizado_em: "2026-09-30T11:14:44Z"
+atualizado_em: "2026-11-16T12:55:35Z"
 rotulos: ["Configuração", "Fiscal", "IPI", "SEFAZ", "ICMS", "Impostos", "EFD", "br.com.sankhya.mgeliv.mov.efdfiscal.icmsipi", "UFEFDVLMERC", "Processamento EFD 017 - Versão 116", "Layouts a partir de 2021", "Configurações do EFD - Sub-abas", "LIVCODCONTAMAT"]
 ---
 
@@ -32,9 +32,8 @@ Este artigo cobre as duas versões da tela:
 
 A tela produz o arquivo TXT para submissão ao Programa Validador e Assinador (PVA) do fisco; ela **não** valida, assina nem transmite a escrituração — essas etapas continuam sendo feitas no PVA. Para o detalhamento campo a campo de cada registro, consulte o [Guia Prático da EFD ICMS/IPI](http://sped.rfb.gov.br/pasta/show/1573) vigente.
 
-**ℹ️ Nota**
-
-Na tela HTML5 é possível gerar apenas os layouts a partir do exercício de **2021 (Layout 015 / Versão 1.14)**. Ao tentar gerar um layout anterior, o sistema exibe a mensagem: "Prezado usuário, para geração de arquivos em layout's anteriores ao exercício 2021 (Layout 015/Versão114), acessar a rotina: EFD - Escrituração Fiscal Digital ICMS/IPI em (Livros Fiscais » Conexão » EFD - Escrituração Fiscal Digital - ICMS/IPI)."
+| **ℹ️ Nota**  Na tela HTML5 é possível gerar apenas os layouts a partir do exercício de **2021 (Layout 015 / Versão 1.14)**. Ao tentar gerar um layout anterior, o sistema exibe a mensagem: "Prezado usuário, para geração de arquivos em layout's anteriores ao exercício 2021 (Layout 015/Versão114), acessar a rotina: EFD - Escrituração Fiscal Digital ICMS/IPI em (Livros Fiscais » Conexão » EFD - Escrituração Fiscal Digital - ICMS/IPI)." |
+| --- |
 
 ---
 
@@ -119,9 +118,8 @@ A versão do layout é determinada pelo período informado — na HTML5, pelo pe
 
 O sistema seleciona a versão automaticamente, conforme o período: qualquer escrituração com data-base **igual ou posterior a 01/01/2026**, por exemplo, usa a **Versão 1.19 (Código 020)**, do novo leiaute 3.1.9/3.2.0 da Reforma Tributária do Consumo — ver o tópico [Adequação do ERP ao SPED Fiscal (EFD-ICMS/IPI) 3.1.9 e 3.2.0](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#adequacaodoerpaospedfiscalefdicmsipi319e320).
 
-**ℹ️ Nota**
-
-Na HTML5, o campo **Versão do Layout** é apresentado sem possibilidade de edição e exibe a versão utilizada na geração da escrituração. Na Flex, o campo equivalente é **Versão do Layout do Arquivo**, também sem edição.
+| **ℹ️ Nota**  Na HTML5, o campo **Versão do Layout** é apresentado sem possibilidade de edição e exibe a versão utilizada na geração da escrituração. Na Flex, o campo equivalente é **Versão do Layout do Arquivo**, também sem edição. |
+| --- |
 
 ### Inclusão e exclusão de referência (HTML5)
 
@@ -185,9 +183,8 @@ Este tópico reúne as parametrizações necessárias para a geração do arquiv
 | **Gerar registro 1601 pelo Resumo de Operações com Cartão?** | Idem, para o **Registro 1601**. |
 | **Gerar registro C191 mesmo que o ICMS/ST esteja majorando com o FCP?** | Mesmo que o FCP esteja junto ao ICMS/ST no registro C190, os valores do FCP são gerados no C191. |
 
-**⚠️ Atenção**
-
-As marcações **Conversão CST 090 Para CST 00 na geração do registro H020** e **Gerar registro H020 do CST anterior a mudança de tributação** **não podem ser habilitadas conjuntamente**.
+| **⚠️ Atenção**  As marcações **Conversão CST 090 Para CST 00 na geração do registro H020** e **Gerar registro H020 do CST anterior a mudança de tributação** **não podem ser habilitadas conjuntamente**. |
+| --- |
 
 **Procedimento da conversão CST 090 → CST 00:**
 
@@ -266,9 +263,8 @@ Permite **vincular os arquivos** que as empresas enquadradas no **Convênio ICMS
 - **Processar** — executa a geração e o preenchimento das abas de registros conforme as abas Parâmetros e Opções. Após processar um período, é necessário **reprocessar** para salvar modificações em registros ou alterações de configuração.
 - **Gerar** — realiza a geração do arquivo de escrituração conforme as abas Parâmetros e Opções.
 
-  **ℹ️ Nota**
-
-  Ao gerar os registros **C100, C460, C500, C800, D100 e D500** com Data de Referência **igual ou superior a 01/01/2023**, as movimentações com situação de documento **04 - NF-e, NFC-e ou CT-e Denegado** e **05 - NF-e, NFC-e ou CT-e Numeração inutilizada** **não são apresentadas no arquivo TXT**.
+  | **ℹ️ Nota**  Ao gerar os registros **C100, C460, C500, C800, D100 e D500** com Data de Referência **igual ou superior a 01/01/2023**, as movimentações com situação de documento **04 - NF-e, NFC-e ou CT-e Denegado** e **05 - NF-e, NFC-e ou CT-e Numeração inutilizada** **não são apresentadas no arquivo TXT**. |
+  | --- |
 - **Histórico de Gerações** — permite visualizar o histórico das gerações de arquivo realizadas; ao acioná-lo, o modal **Processos** é exibido na tela.
 - **Excluir** — remove **um registro por vez**; não permite a exclusão múltipla de registros.
 
@@ -284,9 +280,8 @@ As alterações feitas pelo painel são salvas ao acionar o **Processar** novame
 
 - **Gerar Arquivo** — realiza a geração do arquivo de escrituração de acordo com as condições estabelecidas nas abas **Parâmetros** e **Opções**. Exibe um modal ao ser acionado.
 
-  **ℹ️ Nota**
-
-  Durante a geração, as movimentações com situações de documento **04** (NF-e, NFC-e ou CT-e Denegado) e **05** (NF-e, NFC-e ou CT-e Numeração inutilizada) **não são apresentadas no arquivo TXT**.
+  | **ℹ️ Nota**  Durante a geração, as movimentações com situações de documento **04** (NF-e, NFC-e ou CT-e Denegado) e **05** (NF-e, NFC-e ou CT-e Numeração inutilizada) **não são apresentadas no arquivo TXT**. |
+  | --- |
 - **Histórico de gerações** — visualiza o histórico das gerações de arquivo realizadas anteriormente, em tela dedicada.
 - **Consultar Nota Não Gerada** — permite consultar alguma nota que não tenha sido gerada no livro. Após informar os dados da nota e clicar em **Consultar**, a consulta pode retornar quatro situações:
 
@@ -296,9 +291,8 @@ As alterações feitas pelo painel são salvas ao acionar o **Processar** novame
 
 ## Demais abas da tela — Blocos 0 a 9 (exclusivo HTML5)
 
-**ℹ️ Nota**
-
-As abas por bloco existem **apenas na versão HTML5**. Na Flex, o arquivo é gerado diretamente pelo botão **Gerar Arquivo**, sem grade de conferência por registro. As regras de geração descritas neste tópico, porém, valem para as **duas versões**.
+| **ℹ️ Nota**  As abas por bloco existem **apenas na versão HTML5**. Na Flex, o arquivo é gerado diretamente pelo botão **Gerar Arquivo**, sem grade de conferência por registro. As regras de geração descritas neste tópico, porém, valem para as **duas versões**. |
+| --- |
 
 Na versão HTML5, após o **Processar**, a tela organiza o resultado em abas por bloco de registro, conforme o layout da Receita Federal: **0000, 0001, B001, C001, D001, E001, G001, H001, K001, 1001, 9001 e 9999**.
 
@@ -320,7 +314,7 @@ Na versão HTML5, após o **Processar**, a tela organiza o resultado em abas por
 
 - [**Bloco 0**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#bloco0) — [Unidades de medida](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#unidadesdemedida) · [Registro 0205](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registro0205) · [Registro 0221](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registro0221) · [Registro 0300](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registro0300) · [Registro 0450](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registro0450) · [Registro 0500](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registro0500)
 - [**Bloco B**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#blocob)
-- [**Bloco C**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#blococ) — [Registro C100](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc100) · [Registros 0450, C110 e C113](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registros0450c110ec113) · [Registros C170, C173 e C176](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc170c173ec176) · [Registro C177](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc177) · [Registro C180](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc180) · [Registros C190 e C191](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc190ec191) · [Registros C800, C855/C857 e C895/C897](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc800c855c857ec895c897)
+- [**Bloco C**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#blococ) — [Registro C100](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc100) · [Registros 0450, C110 e C113](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registros0450c110ec113) · [Registros C170, C173 e C176](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc170c173ec176) · [Registro C177](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc177) · [Registro C180](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc180) · [Registros C181 e C185](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc181ec185) · [Registros C190 e C191](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc190ec191) · [Registros C800, C855/C857 e C895/C897](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosc800c855c857ec895c897)
 - [**Bloco D**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#blocod) — [Registro D100](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrod100) · [Registro D190](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrod190) · [Registros D695 e D696](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrosd695ed696) · [Consolidação da NFCom](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#consolidacaodanfcom)
 - [**Bloco E**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#blocoe) — [Apuração do ICMS (E100 a E316)](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#apuracaodoicmse100ae316) · [Número do processo](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#numerodoprocesso) · [Ajuste automático do IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#ajusteautomaticodoipi) · [Diferencial de Alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#diferencialdealiquota)
 - [**Bloco G**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#blocog) — [Registros 0300 e G125](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registros0300eg125) · [Devoluções de venda no CIAP](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#devolucoesdevendanociap) · [Composição da Receita Bruta para o Bloco G (CIAP)](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#composicaodareceitabrutaparaoblocogciap)
@@ -430,8 +424,8 @@ O Bloco C concentra os documentos fiscais de mercadorias (NF-e, NFC-e e afins). 
 
 - **Situações 04 e 05:** com Data de Referência **igual ou superior a 01/01/2023**, as movimentações com situação **04 (NF-e, NFC-e ou CT-e Denegado)** e **05 (NF-e, NFC-e ou CT-e Numeração inutilizada)** não aparecem no arquivo TXT — vale também para **C460, C500, C800, D100 e D500**. Na Flex, a regra vale para toda a geração.
 - **Modelos de conhecimento de transporte desativados** desde 01/01/2019 — ver o tópico do [Registro D100](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registrod100), no Bloco D.
-- **Parâmetro** `GERARREGSPED` ("Gerar os reg. C100 e C190 no SPED com os valores de ST?"): quando ligado, os campos de ST (base e valor — campos 23 e 24 do C100 e 08 e 09 do C190) **não são considerados na somatória do registro E210** quando houver a utilização dos **CFOPs 1949 e 2949**. Se o parâmetro estiver **desligado** e o CFOP for de outro estado, é necessário que a **Inscrição Estadual** do Substituto Tributário esteja cadastrada nas Preferências da Empresa, aba **Insc. Estadual Contribuinte ST no Estado Dest.**
-- **Parâmetro** `UFEFDVLMERC` ("UFs que soma valor não apropriado ao VLRMERC (EFD)"): insira a UF da empresa para que o sistema some IPI e ICMS-ST ao valor da mercadoria.
+- **Parâmetro** **`GERARREGSPED`** ("Gerar os reg. C100 e C190 no SPED com os valores de ST?"): quando ligado, os campos de ST (base e valor — campos 23 e 24 do C100 e 08 e 09 do C190) **não são considerados na somatória do registro E210** quando houver a utilização dos **CFOPs 1949 e 2949**. Se o parâmetro estiver **desligado** e o CFOP for de outro estado, é necessário que a **Inscrição Estadual** do Substituto Tributário esteja cadastrada nas Preferências da Empresa, aba **Insc. Estadual Contribuinte ST no Estado Dest.**
+- **Parâmetro** **`UFEFDVLMERC`** ("UFs que soma valor não apropriado ao VLRMERC (EFD)"): insira a UF da empresa para que o sistema some IPI e ICMS-ST ao valor da mercadoria.
 - **Documentos extemporâneos (NF-e de emissão própria):** habilite o parâmetro `DOCEXTEMP` ("Permite informar data extemporâneos na CAF?") e informe a data extemporânea na tela **CAF**.
 
 #### Registros 0450, C110 e C113
@@ -540,6 +534,22 @@ As configurações de enquadramento ficam na sub-aba **Prodepe** da aba Configur
 2. O item deve estar no inventário, **inclusive com quantidade zero** — exige o parâmetro **Gerar H030 para estoque zerado?** (`GERH30EST0`) ativado.
 3. Opcionalmente, use as marcações **Ignorar filtro padrão** e **Recalcula Inventario** (aba Configurações, sub-aba Restituição/Complementação de ST).
 
+#### Registros C181 e C185 — devolução com os valores da saída (parâmetro LIVFC181USAC185)
+
+**Finalidade:** preencher os campos 13, 14 e 15 do Registro C181 (devolução de saídas com substituição tributária) com os valores unitários já calculados no Registro C185 (saídas com substituição tributária), em vez de calculá-los pelas fórmulas.
+
+**Quando usar:** quando a devolução precisar repetir os valores unitários de ICMS da operação, ICMS-ST e FCP-ST informados na saída.
+
+**Como funciona:** com o parâmetro `LIVFC181USAC185` ligado, o Sankhya Om copia para o C181 os valores do C185 correspondente:
+
+| **Campo do C181** | **Valor copiado do C185** |
+| --- | --- |
+| 13 – `VL_UNIT_ICMS_OP_ESTOQUE_CONV_SAIDA` | `VL_UNIT_ICMS_OP_ESTOQUE_CONV` |
+| 14 – `VL_UNIT_ICMS_ST_ESTOQUE_CONV_SAIDA` | `VL_UNIT_ICMS_ST_ESTOQUE_CONV` |
+| 15 – `VL_UNIT_FCP_ICMS_ST_ESTOQUE_CONV_SAIDA` | `VL_UNIT_FCP_ICMS_ST_ESTOQUE_CONV` |
+
+**Padrão:** desligado. Com o parâmetro desligado, os campos 13, 14 e 15 do C181 seguem as fórmulas da seção C181/C185, nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa), aba **Geração C180/C181/C185/C186**, sub-aba **Fórmulas**.
+
 #### Registros C190 e C191
 
 Quando a marcação **Gerar registro C191 mesmo que o ICMS/ST esteja majorando com o FCP?** está acionada, os valores do FCP são gerados no **C191** mesmo estando junto ao ICMS/ST no **C190**. A relação entre o C190, o parâmetro `GERARREGSPED` e o registro E210 está descrita no tópico do [Registro C100](https://ajuda.sankhya.com.br/hc/pt-br/articles/7267044122263-Tela-EFD-Fiscal-ICMS-IPI-Flex-e-HTML5#registroc100).
@@ -564,9 +574,8 @@ O Bloco D concentra os documentos fiscais de serviços e transporte (CT-e, BP-e,
 - **Portal de Compras** — mesmo comportamento: tomador = empresa e valor > 0 → **Por conta do destinatário/remetente**.
 - **Portal de Vendas:**
 
-**ℹ️ Nota**
-
-Não é necessária configuração manual: o sistema preenche automaticamente após a geração do Livro ICMS/IPI e do EFD.
+| **ℹ️ Nota**  Não é necessária configuração manual: o sistema preenche automaticamente após a geração do Livro ICMS/IPI e do EFD. |
+| --- |
 
 **Municípios — COD\_MUN\_ORIG (campo 24) e COD\_MUN\_DEST (campo 25):**
 
@@ -664,15 +673,14 @@ O Bloco G registra o controle do crédito de ICMS do ativo permanente (CIAP), pe
 
 **Registro 0300 (Tabela de Identificação do Item).** Quando a marcação **Gerar CIAP de componentes para SPED** estiver realizada nas **Preferências da Empresa**, aba **Bens**, o sistema gera o Registro 0300 considerando o preenchimento do **campo 05 (COD\_PRNC)**, vinculando-o a um bem principal, gerando um Registro 0300 **para o bem principal** e preenchendo o **campo 03 (IDENT\_MERC)** com a opção **2 - componente**.
 
-**ℹ️ Nota**
-
-Para o Registro **G125**, o parâmetro **Utiliza TIPOENTCIAP para geração do SPED** (`TIPOENTCIAPSPED`) já leva ao EFD **todos os produtos**, independentemente de serem bens ou componentes, conforme a opção marcada no campo **Tipo de Movimentação do Bem ou Componente** da aba **Bens** do **Cadastro de Produtos**.
+| **ℹ️ Nota**  Para o Registro **G125**, o parâmetro **Utiliza TIPOENTCIAP para geração do SPED** (`TIPOENTCIAPSPED`) já leva ao EFD **todos os produtos**, independentemente de serem bens ou componentes, conforme a opção marcada no campo **Tipo de Movimentação do Bem ou Componente** da aba **Bens** do **Cadastro de Produtos**. |
+| --- |
 
 Ao fazer o cadastro de um componente ou bem marcando a opção **IA - Imobilização em Andamento - Componente**, o sistema leva esse código para o EFD. Assim, após processar o EFD na tela **EFD - Fiscal ICMS/IPI**, é possível validar que o **campo 05 (COD\_PRNC)** está vinculado a um bem principal e demonstrado nele, bem como verificar a marcação correta do **campo 03 (IDENT\_MERC)** como sendo um componente, uma vez que está vinculado a um bem principal.
 
 #### Devoluções de venda no CIAP
 
-**Configuração do parâmetro** `UFCONSDEVCIAP` ("UFs que consideram devoluções de venda no CIAP"): configure em **Preferências** e insira as UFs separadas por vírgula (exemplo: **RS, MG, RJ**). Quando a empresa está em UF configurada, as devoluções de venda são consideradas no índice de crédito de ICMS.
+**Configuração do parâmetro** **`UFCONSDEVCIAP`** ("UFs que consideram devoluções de venda no CIAP"): configure em **Preferências** e insira as UFs separadas por vírgula (exemplo: **RS, MG, RJ**). Quando a empresa está em UF configurada, as devoluções de venda são consideradas no índice de crédito de ICMS.
 
 **Regras de aplicação:** os valores das devoluções são **subtraídos automaticamente** das colunas **Tributadas** e **Exportação** e do **Total de Saídas**, ajustando os registros do Bloco G.
 
@@ -685,9 +693,8 @@ Configuração no [Cadastro de CFOP](https://ajuda.sankhya.com.br/hc/pt-br/artic
 1. Campo **Receita Bruta p/ CIAP** (prioridade máxima) — define os valores que compõem o Bloco G sem afetar outras obrigações.
 2. Campo **Receita Bruta p/ EFD Contribuições** — usado como alternativa quando o campo anterior está vazio.
 
-**⚠️ Atenção**
-
-O campo **Receita Bruta p/ CIAP não impacta o evento R-2060 da EFD-Reinf**, permitindo configurar o CFOP como **Somar** no CIAP e **Não Afetar** na CPRB simultaneamente, eliminando conflitos de apuração.
+| **⚠️ Atenção**  O campo **Receita Bruta p/ CIAP não impacta o evento R-2060 da EFD-Reinf**, permitindo configurar o CFOP como **Somar** no CIAP e **Não Afetar** na CPRB simultaneamente, eliminando conflitos de apuração. |
+| --- |
 
 **Para saber mais:** [Melhores Práticas - Configuração e Cálculo do CIAP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044580254).
 
@@ -735,23 +742,18 @@ Tem o objetivo de escriturar a desmontagem de mercadorias dos tipos:
 
 A quantidade deve ser expressa, **obrigatoriamente, na unidade de medida de controle de estoque** constante no **campo 06 do registro 0200 - UNID\_INV**.
 
-**ℹ️ Nota**
-
-Quando houver identificação da ordem de serviço, a chave desse registro será os campos **COD\_DOC\_OS** e **COD\_ITEM\_ORI**. Nos casos em que a ordem de serviço não for identificada, o campo chave passa a ser **COD\_ITEM\_ORI**.
+| **ℹ️ Nota**  Quando houver identificação da ordem de serviço, a chave desse registro será os campos **COD\_DOC\_OS** e **COD\_ITEM\_ORI**. Nos casos em que a ordem de serviço não for identificada, o campo chave passa a ser **COD\_ITEM\_ORI**. |
+| --- |
 
 #### K215 — Desmontagem de mercadorias (Item de Destino)
 
 Tem a finalidade de escriturar a desmontagem (com ou sem ordem de serviço) de mercadorias dos mesmos tipos do K210: **00** – Mercadoria para revenda; **01** – Matéria-Prima; **02** – Embalagem; **03** – Produtos em Processo; **04** – Produto Acabado; **05** – Subproduto; **10** – Outros Insumos.
 
-**⚠️ Atenção**
+| **⚠️ Atenção**  O K215 é **obrigatório** caso exista o registro-pai **K210** e o controle da desmontagem **não** seja por ordem de serviço (campos **DT\_INI\_OS**, **DT\_FIN\_OS** e **COD\_DOC\_OS** do K210 em branco). Nesse caso, a saída do estoque do item de origem e a entrada em estoque do item de destino **têm que ocorrer no período de apuração do Registro K100**. Quando o controle da desmontagem for por ordem de serviço, deverá existir o K215 até o encerramento da ordem de serviço, que poderá ocorrer em outro período de apuração.  A quantidade deve ser expressa, obrigatoriamente, na unidade de medida de controle de estoque constante no campo 06 do registro 0200 - UNID\_INV. |
+| --- |
 
-O K215 é **obrigatório** caso exista o registro-pai **K210** e o controle da desmontagem **não** seja por ordem de serviço (campos **DT\_INI\_OS**, **DT\_FIN\_OS** e **COD\_DOC\_OS** do K210 em branco). Nesse caso, a saída do estoque do item de origem e a entrada em estoque do item de destino **têm que ocorrer no período de apuração do Registro K100**. Quando o controle da desmontagem for por ordem de serviço, deverá existir o K215 até o encerramento da ordem de serviço, que poderá ocorrer em outro período de apuração.
-
-A quantidade deve ser expressa, obrigatoriamente, na unidade de medida de controle de estoque constante no campo 06 do registro 0200 - UNID\_INV.
-
-**ℹ️ Nota**
-
-A chave do Registro K215 é o campo **COD\_ITEM\_DES**.
+| **ℹ️ Nota**  A chave do Registro K215 é o campo **COD\_ITEM\_DES**. |
+| --- |
 
 #### K220 — Outras movimentações internas entre mercadorias
 
@@ -765,9 +767,8 @@ Tem o objetivo de informar a movimentação interna entre mercadorias dos tipos 
 - **05** - Subprodutos
 - **10** - Outros insumos
 
-**ℹ️ Nota**
-
-As informações para a geração do Registro K220 são buscadas da tela **Reclassificação do Produto**.
+| **ℹ️ Nota**  As informações para a geração do Registro K220 são buscadas da tela **Reclassificação do Produto**. |
+| --- |
 
 #### K230 — Itens produzidos (produção própria)
 
@@ -777,9 +778,8 @@ Informa a **produção acabada** de produtos em processo (tipo 03) e produtos ac
 - **Data da produção** — data de baixa da matéria-prima e do produto acabado.
 - **Número da OP** — `nunota`.
 
-**ℹ️ Nota**
-
-As **perdas** são escrituradas conforme as notas fiscais nos registros **C100**, conforme orientação da RFB.
+| **ℹ️ Nota**  As **perdas** são escrituradas conforme as notas fiscais nos registros **C100**, conforme orientação da RFB. |
+| --- |
 
 #### K235 — Itens consumidos (produção própria)
 
@@ -838,9 +838,8 @@ O K280 ajusta o que foi enviado no **Registro K200**. Ou seja: depois de entrega
 
 **Exemplo:** foi enviado o Registro K200 no mês de **dezembro/2019**, porém, em **janeiro/2019** constatou-se a diferença no estoque. Assim, será preciso emitir a Nota de Ajuste de Estoque corrigindo essa diferença e, quando for encaminhado o SPED em **fevereiro/2019**, será enviado o K280 com a quantidade ajustada, assim como o K200, que será enviado normalmente com o valor do período.
 
-**⚠️ Atenção**
-
-Quando a Nota de Ajuste for emitida, deve-se inserir a **data de ajuste do estoque**; ou seja, conforme o exemplo acima, a data de **dezembro** deverá ser informada para que o Registro K280 seja gerado.
+| **⚠️ Atenção**  Quando a Nota de Ajuste for emitida, deve-se inserir a **data de ajuste do estoque**; ou seja, conforme o exemplo acima, a data de **dezembro** deverá ser informada para que o Registro K280 seja gerado. |
+| --- |
 
 **Resumo das configurações por cenário** — em todos eles, a marcação **Gerar Correção de Apontamento (K280)** deve estar acionada na aba **Livro Fiscal** da TOP:
 
@@ -897,9 +896,8 @@ Informam as **ordens de produção conjunta** do período: a ordem de produção
 - Os itens produzidos e os insumos consumidos precisam ter o **Tipo do Item** compatível com o registro 0200.
 - Os registros **K290**, **K291** e **K292** precisam estar com **Gerar Registro** = **Sim** nas **Preferências da Empresa › aba EFD - Escrituração Fiscal Digital › sub-aba Blocos e Registros**, com o **Bloco K** marcado para gerar e o campo **Indicador de tipo de Layout (Registro K010)** preenchido.
 
-**⚠️ Atenção**
-
-O sistema valida o **Tipo do Item** (campo 07 do registro 0200) dos itens informados. No **K291**, o item produzido precisa ser **03 - Produto em Processo** ou **04 - Produto Acabado**. No **K292**, o insumo consumido precisa ser **00 - Mercadoria para Revenda**, **01 - Matéria-prima**, **02 - Embalagem**, **03 - Produto em Processo**, **04 - Produto Acabado**, **05 - Subproduto** ou **10 - Outros insumos**.
+| **⚠️ Atenção**  O sistema valida o **Tipo do Item** (campo 07 do registro 0200) dos itens informados. No **K291**, o item produzido precisa ser **03 - Produto em Processo** ou **04 - Produto Acabado**. No **K292**, o insumo consumido precisa ser **00 - Mercadoria para Revenda**, **01 - Matéria-prima**, **02 - Embalagem**, **03 - Produto em Processo**, **04 - Produto Acabado**, **05 - Subproduto** ou **10 - Outros insumos**. |
+| --- |
 
 **Quais ordens entram na escrituração.** O sistema considera as ordens de produção conjunta da empresa que tenham notas de produção confirmadas de itens de fabricação própria e que atendam a **pelo menos uma** destas condições:
 
@@ -964,9 +962,9 @@ O Bloco 1 traz o complemento da escrituração e as obrigações específicas.
 
 **Regra do município:** quando o documento é um **CT-e**, o município considerado é o de **origem do CT-e**. O registro só é gerado quando o município fizer parte do **estado da empresa geradora do EFD**. Exemplo: empresa em **Minas Gerais** prestando serviço de transporte iniciado no próprio estado **gera** o registro; iniciando em **São Paulo**, **não gera**.
 
-**Parâmetro** `IBGEPARC1400` ("UFs com cód. IBGE parceiro fornecedor p/ reg.1400"): insira as UFs (separadas por vírgula) para que, na geração do 1400, seja considerado o **código do município do Parceiro** — ampara a regra **DIPAM** do estado de **SP** e outras UFs.
+**Parâmetro** **`IBGEPARC1400`** ("UFs com cód. IBGE parceiro fornecedor p/ reg.1400"): insira as UFs (separadas por vírgula) para que, na geração do 1400, seja considerado o **código do município do Parceiro** — ampara a regra **DIPAM** do estado de **SP** e outras UFs.
 
-**Parâmetro** `UFSCTEOUTUF1400` ("UFs que geram CT-e Iniciados em Outro Estado no registro 1400"): insira a UF no campo **Texto**. A UF informada influencia **apenas registros de saída**.
+**Parâmetro** **`UFSCTEOUTUF1400`** ("UFs que geram CT-e Iniciados em Outro Estado no registro 1400"): insira a UF no campo **Texto**. A UF informada influencia **apenas registros de saída**.
 
 **Modelo 04 (NF Produtor Rural):** ao incluí-lo na geração do 1400, o município do parceiro também será gerado, assim como nos modelos **01, 1A, 1B, 55 e 65**.
 

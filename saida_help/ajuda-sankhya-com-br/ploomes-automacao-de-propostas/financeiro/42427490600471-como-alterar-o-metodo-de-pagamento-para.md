@@ -3,7 +3,7 @@ id: "42427490600471"
 titulo: "Como alterar o método de pagamento para Cartão de Crédito"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427490600471-Como-alterar-o-m%C3%A9todo-de-pagamento-para-Cart%C3%A3o-de-Cr%C3%A9dito"
 trilha: "PLOOMES: Automação de propostas  > Gestão da conta e financeiro > Financeiro"
-atualizado_em: "2026-08-03T13:00:09Z"
+atualizado_em: "2026-11-11T16:10:13Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_13917365", "sync_hash_cbf0d39b72a9"]
 ---
 
@@ -33,5 +33,3 @@ Após a confirmação, o novo método será utilizado a partir da próxima cobra
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Entre em contato com o time financeiro pelo e-mail [contasareceber@ploomes.com](mailto:contasareceber@ploomes.com).

@@ -3,7 +3,7 @@ id: "42427670947991"
 titulo: "Como enviar e receber e-mails pelo Ploomes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427670947991-Como-enviar-e-receber-e-mails-pelo-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-11T16:14:09Z"
+atualizado_em: "2026-11-11T16:09:25Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452324", "sync_hash_a09c92b461df"]
 ---
 
@@ -229,4 +229,4 @@ Insira sua assinatura e clique em "Atualizar assinatura"
 
 ---
 
-Dúvidas, comentários ou sugestões? Entre em contato com nosso time de suporte! Nos vemos online.
+Dúvidas, comentários ou sugestões? Nos vemos online.

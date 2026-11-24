@@ -3,7 +3,7 @@ id: "42427413919511"
 titulo: "Como integrar o Ploomes com o Omie?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427413919511-Como-integrar-o-Ploomes-com-o-Omie"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:10Z"
+atualizado_em: "2026-11-11T16:10:55Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452455", "sync_hash_0bdace860f32"]
 ---
 
@@ -91,5 +91,3 @@ Os limites e recomendações de uso estão presentes na documentação oficial: 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

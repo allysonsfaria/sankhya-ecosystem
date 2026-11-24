@@ -3,7 +3,7 @@ id: "42427316362263"
 titulo: "Como desligar um empregado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427316362263-Como-desligar-um-empregado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:26Z"
+atualizado_em: "2026-11-11T16:11:56Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee255f303cbc3d24cdee", "sync_hash_1cb2ba18c223"]
 ---
 
@@ -45,5 +45,3 @@ Esse processo pode ser feito diretamente no site Pontotel Gestão, dentro do cad
 ---
 
 Registrar o desligamento no sistema garante maior controle e evita inconsistências nas folhas de ponto. Sempre confirme a data informada antes de salvar.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

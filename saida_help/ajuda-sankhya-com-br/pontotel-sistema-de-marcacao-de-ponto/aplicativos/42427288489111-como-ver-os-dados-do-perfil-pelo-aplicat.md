@@ -3,7 +3,7 @@ id: "42427288489111"
 titulo: "Como ver os dados do perfil pelo Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427288489111-Como-ver-os-dados-do-perfil-pelo-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:45Z"
+atualizado_em: "2026-11-11T16:12:38Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329dc206228b3ab9d7aa1", "sync_hash_a899f8eaa398"]
 ---
 
@@ -50,5 +50,3 @@ Manter os dados do seu perfil sempre acessíveis é importante para garantir a s
 ---
 
 Consultar seus dados de perfil pelo app Pontotel Gestão é fácil e ajuda a garantir um acesso seguro à plataforma. Sempre que precisar atualizar informações pessoais, procure o RH ou o administrador do sistema na sua empresa.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

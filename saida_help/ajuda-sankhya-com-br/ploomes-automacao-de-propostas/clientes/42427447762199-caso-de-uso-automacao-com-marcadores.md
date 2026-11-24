@@ -3,7 +3,7 @@ id: "42427447762199"
 titulo: "Caso de uso: Automação com marcadores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427447762199-Caso-de-uso-Automa%C3%A7%C3%A3o-com-marcadores"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:04:19Z"
+atualizado_em: "2026-11-11T16:09:57Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7925201", "sync_hash_588156314c2e"]
 ---
 
@@ -94,5 +94,3 @@ Após a criação da aba, siga os passos abaixo para realizar a limpeza dos marc
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

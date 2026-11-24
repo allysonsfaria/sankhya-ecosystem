@@ -3,7 +3,7 @@ id: "44011311374231"
 titulo: "[Routing] - Integração do Valor do Pedágio ao TMS como Taxa Adicional"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011311374231--Routing-Integra%C3%A7%C3%A3o-do-Valor-do-Ped%C3%A1gio-ao-TMS-como-Taxa-Adicional"
 trilha: "Lincros > Roteirizador > Cadastros - Roteirizador"
-atualizado_em: "2026-10-05T19:01:13Z"
+atualizado_em: "2026-11-11T16:04:28Z"
 rotulos: ["sync_hc", "lincros", "lincros_13438599", "sync_hash_ffe67a71022c"]
 ---
 
@@ -20,7 +20,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13438599", "sync_hash_ffe67a71022c"]
 ## Considerações:
 
 - Para realizar a integração do valor do pedágio entre o Router com o TMS, primeiramente deve ser cadastrado um novo componente;
-- O vínculo do componente no cadastro de empresa deve ser feito pela equipe do suporte após abertura de um chamado;
 
 Abaixo segue o passo a passo:
 

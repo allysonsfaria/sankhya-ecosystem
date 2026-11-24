@@ -3,7 +3,7 @@ id: "44008739172631"
 titulo: "13. Quais são os grupos de uma Avaliação de Desempenho?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008739172631-13-Quais-s%C3%A3o-os-grupos-de-uma-Avalia%C3%A7%C3%A3o-de-Desempenho"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:54:47Z"
+atualizado_em: "2026-11-11T16:08:22Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200940754536", "sync_hash_3802dcf0d053"]
 ---
 
@@ -44,4 +44,4 @@ São as pessoas que você irá **avaliar no ciclo**.
   Profissionais externos aos grupos de **Pares**, **Time** ou **Gestor**, com quem você teve interação profissional relevante no período. Colegas de outras áreas podem indicá-lo como avaliador nesse grupo.
 
 💡 **Importante:**
-A sua empresa pode personalizar os grupos de avaliadores e avaliados, de acordo com o modelo de avaliação adotado. Caso tenha dúvidas sobre como foram configurados os grupos no seu ciclo, recomendamos que entre em contato com o time de RH responsável pela gestão da plataforma.
+A sua empresa pode personalizar os grupos de avaliadores e avaliados, de acordo com o modelo de avaliação adotado.

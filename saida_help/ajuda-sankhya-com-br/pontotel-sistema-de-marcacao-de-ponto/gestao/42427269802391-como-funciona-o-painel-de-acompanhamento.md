@@ -3,7 +3,7 @@ id: "42427269802391"
 titulo: "Como funciona o Painel de Acompanhamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427269802391-Como-funciona-o-Painel-de-Acompanhamento"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:51:12Z"
+atualizado_em: "2026-11-11T16:13:26Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33285943a6335ce453c1ad", "sync_hash_aa249cadd63d"]
 ---
 
@@ -101,5 +101,3 @@ Assim como o gráfico em barras, o gráfico de pizza é interativo e permite exp
 ---
 
 Essa navegação em camadas facilita a identificação de padrões, picos ou irregularidades e ajuda o gestor a agir rapidamente com base nas informações mais detalhadas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

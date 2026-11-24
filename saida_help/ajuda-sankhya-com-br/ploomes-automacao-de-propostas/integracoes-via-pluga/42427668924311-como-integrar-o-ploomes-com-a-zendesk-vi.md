@@ -3,7 +3,7 @@ id: "42427668924311"
 titulo: "Como integrar o Ploomes com a Zendesk (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427668924311-Como-integrar-o-Ploomes-com-a-Zendesk-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:30Z"
+atualizado_em: "2026-11-11T16:09:34Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9011086", "sync_hash_c80eb3f9d38d"]
 ---
 
@@ -13,17 +13,11 @@ rotulos: ["sync_hc", "ploomes", "ploomes_9011086", "sync_hash_c80eb3f9d38d"]
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
 
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
-
 ## Pluga | Como integrar o Ploomes com a Zendesk
 
 ## O que esta integração faz?
 
-Quando um **novo cliente for criado** no Ploomes, criar um ticket no Zendesk.
-
 **OU**
-
-A cada proposta ou card **ganho**, **perdido**, **criado** **ou quando um card alcançar determinada etapa** no Ploomes, criar um ticket no Zendesk.
 
 **OU**
 
@@ -79,4 +73,4 @@ Através do botão “**+ inserir infos do Zendesk**” você consegue seleciona
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.co](mailto:suporte@pluga.co)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.

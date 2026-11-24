@@ -3,7 +3,7 @@ id: "42427443404311"
 titulo: "Como criar um campo de opções pré-cadastradas em um documento?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427443404311-Como-criar-um-campo-de-op%C3%A7%C3%B5es-pr%C3%A9-cadastradas-em-um-documento"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:27Z"
+atualizado_em: "2026-11-11T16:10:15Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452288", "sync_hash_b514dddbe121"]
 ---
 
@@ -26,5 +26,3 @@ Dentro do modelo de documento desejado, seja de **Proposta**, **Venda**, **Docum
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

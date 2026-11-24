@@ -3,7 +3,7 @@ id: "44009692101143"
 titulo: "Testes Customizados - Como funciona?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009692101143-Testes-Customizados-Como-funciona"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:19:38Z"
+atualizado_em: "2026-11-11T16:07:50Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200949274668", "sync_hash_d9d6bd587788"]
 ---
 
@@ -49,8 +49,6 @@ Importante frisar que a Mindsight **não** oferece a construção e desenvolvim
 
 Essa solução já está disponível para todos os clientes e **não exige nenhum acréscimo de valor ao plano já contratado.**
 
-Para utilizar essa solução, entre em contato diretamente com o(a) Customer Partner responsável pelo seu atendimento, eles te indicarão os próximos passos.
-
 **Informações necessárias para o teste customizado:**
 Precisaremos entender o que precisa ser espelhado no sistema para realização do teste:
 
@@ -62,7 +60,6 @@ Precisaremos entender o que precisa ser espelhado no sistema para realização d
 Além de responder as perguntas acima, peço que nos envie um modelo de como o teste é realizado atualmente!
 A nível de alinhamento:
 
-- Temos um prazo de 10 dias úteis para o teste estar disponível na plataforma após a solicitação com o time de suporte.
 - A parametrização será feita pela Mindsight e o cliente só terá acesso ao teste já configurado diretamente no sistema.
 - As informações de como utilizar o teste customizado serão enviadas junto com a confirmação da parametrização do teste.
 

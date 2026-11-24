@@ -3,7 +3,7 @@ id: "44010336439447"
 titulo: "Como criar uma jornada para carrinho abandonado por e-mail"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010336439447-Como-criar-uma-jornada-para-carrinho-abandonado-por-e-mail"
 trilha: "Flowbiz > Jornadas"
-atualizado_em: "2026-10-05T18:36:01Z"
+atualizado_em: "2026-11-11T16:07:04Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_8", "sync_hash_cc86fa55573e"]
 ---
 
@@ -111,4 +111,4 @@ Para o usuário conseguir definir a regra, ele precisa:
 
 Ao seguir estes passos, você criará sua automação de carrinho abandonado com o **Jornadas da Flowbiz**, que vai impulsionar suas vendas e melhorar a experiência de seus clientes.
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para ajudar você pelo Chat. Entre em contato!
+Entre em contato!

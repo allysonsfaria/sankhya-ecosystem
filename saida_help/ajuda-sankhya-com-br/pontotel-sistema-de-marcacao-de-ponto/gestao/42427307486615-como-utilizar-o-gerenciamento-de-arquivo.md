@@ -3,7 +3,7 @@ id: "42427307486615"
 titulo: "Como utilizar o Gerenciamento de Arquivos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427307486615-Como-utilizar-o-Gerenciamento-de-Arquivos"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:46Z"
+atualizado_em: "2026-11-11T16:12:59Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e84a1d5a613e7bb478", "sync_hash_81bc0f233bdf"]
 ---
 
@@ -36,7 +36,7 @@ Antes de começar, certifique-se de que o seu perfil de usuário possui a permis
 
   ![Imagem 1: Excluir : Pode arquivar um pedido](https://storage.crisp.chat/users/helpdesk/website/-/c/e/8/7/ce87d16ae4000000/image_rxtkwe.png)
 
-> ⚠️ Atenção: Se a funcionalidade não estiver visível no menu 'Gestão', é porque ela ainda não está habilitada no seu sistema. Para ativá-la, basta entrar em [contato](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0) com nosso time de Suporte e solicitar a liberação.
+> ⚠️ Atenção: Se a funcionalidade não estiver visível no menu 'Gestão', é porque ela ainda não está habilitada no seu sistema.
 
 ---
 
@@ -101,5 +101,3 @@ Para enviar um documento para aprovação, siga o passo a passo:
 ---
 
 O módulo de **Gerenciamento de Arquivos** é mais do que um repositório digital; é uma ferramenta estratégica para modernizar o seu RH. Ao centralizar documentos e digitalizar assinaturas, você elimina a burocracia do papel, ganha velocidade nos processos e garante a segurança jurídica que a sua empresa precisa.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

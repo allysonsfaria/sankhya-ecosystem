@@ -3,7 +3,7 @@ id: "42427306327575"
 titulo: "O que é perfil de usuário e como cadastrar novos perfis de permissões"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427306327575-O-que-%C3%A9-perfil-de-usu%C3%A1rio-e-como-cadastrar-novos-perfis-de-permiss%C3%B5es"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:51:51Z"
+atualizado_em: "2026-11-11T16:13:10Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328de7426eb7e2d9cdaca", "sync_hash_b45f2d38b36d"]
 ---
 
@@ -64,5 +64,3 @@ Configure cada funcionalidade conforme a necessidade de acesso e autonomia para 
 ---
 
 As permissões garantem que os colaboradores tenham acesso apenas às funcionalidades e informações pertinentes às suas atribuições, promovendo uma gestão mais segura, eficiente e personalizada. Com uma configuração bem planejada, é possível garantir que cada usuário desempenhe suas funções de forma produtiva, evitando acessos indevidos e fortalecendo a proteção dos dados da empresa. Lembre-se de revisar regularmente as permissões para garantir que estejam sempre alinhadas com as necessidades e mudanças no fluxo de trabalho.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

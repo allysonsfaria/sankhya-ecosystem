@@ -3,7 +3,7 @@ id: "5719927112215"
 titulo: "Como fazer a rescisão do trabalhador intermitente"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/5719927112215-Como-fazer-a-rescis%C3%A3o-do-trabalhador-intermitente"
 trilha: "Manual do Produto > Pessoas+ > Contratos Especiais > Contrato Intermitente"
-atualizado_em: "2026-10-02T15:23:56Z"
+atualizado_em: "2026-10-30T12:26:45Z"
 rotulos: ["eSocial", "ID: br.com.sankhya.rh.CalculoIndFolha", "Folha de Pagamento", "Aviso Prévio", "Rescisão", "Contrato Intermitente", "Pessoal+", "Rescisão de Contrato de Trabalho Intermitente"]
 ---
 
@@ -66,19 +66,17 @@ Essas informações são necessárias para garantir o correto cálculo das **mé
 
 O cálculo da rescisão do trabalhador intermitente depende da correta parametrização dos eventos e das fórmulas utilizadas pelo sistema. Além disso, o comportamento do cálculo varia conforme o tipo de desligamento e a existência de convocações no período de referência.
 
-#### ![Imagem 1: Eventos e fórmulas da rescisão comum a todos os tipos](https://ajuda.sankhya.com.br/hc/article_attachments/42315079811863) Eventos e fórmulas da rescisão comum a todos os tipos
+#### \*\*Imagem 1: ** ** Eventos e fórmulas da rescisão comum a todos os tipos\*\*Eventos e fórmulas da rescisão comum a todos os tipos
 
 É necessário parametrizar os [Eventos](https://ajuda.sankhya.com.br/hc/pt-br/articles/33041194565911) que participarão do cálculo da rescisão do intermitente quando há convocação na referência, conforme exemplos abaixo:
 
-**(1)** **Evento saldo salário**
+\*\***(1)**\*\***Evento saldo salário**
 
-![Imagem 2: (1) Evento saldo salário](https://ajuda.sankhya.com.br/hc/article_attachments/40417209262615)
+![Imagem 2: ** (1) ** Evento saldo salário](https://ajuda.sankhya.com.br/hc/article_attachments/40417209262615)
 
-####
+\*\***(1)**\*\***Evento DSR saldo salário**
 
-**(1)** **Evento DSR saldo salário**
-
-![Imagem 3: (1) Evento DSR saldo salário](https://ajuda.sankhya.com.br/hc/article_attachments/40417238340887)
+![Imagem 3: ** (1) ** Evento DSR saldo salário](https://ajuda.sankhya.com.br/hc/article_attachments/40417238340887)
 
 Os **eventos de férias, média de férias e 1/3 constitucional, 13º salário (normal e média)** e respectivas médias devem possuir como **regra de cálculo as folhas Normal, Rescisão e Intermitente**, pois poderão participar de qualquer uma dessas apurações.
 
@@ -88,9 +86,7 @@ As outras parametrizações seguem conforme legislação vigente para cada tipo 
 
 As fórmulas relacionadas ao contrato intermitente devem seguir o **padrão disponibilizado na base modelo da Sankhya**.
 
-#### ![Imagem 4: Tipos de Rescisão](https://ajuda.sankhya.com.br/hc/article_attachments/42315079813655) Tipos de Rescisão
-
-#####
+#### \*\*Imagem 4: ** ** Tipos de Rescisão\*\*Tipos de Rescisão
 
 ##### 2.1. Rescisão sem justa causa iniciativa do empregador
 
@@ -110,36 +106,36 @@ Quando o trabalhador **não possuir remunerações decorrentes de convocações 
 
 Nessa situação, ao processar a rescisão por **iniciativa do empregador sem justa causa**, o sistema gera automaticamente o demonstrativo **Folha Intermitente sem Valor**, registrando que não houve valores de remuneração a serem considerados no período de apuração.
 
-**(3)Evento 262- Aviso prévio indenizado intermitente**
+\*\***(3)**\*\***Evento 262- Aviso prévio indenizado intermitente**
 
-[GIF animado: Imagem 5: (3) Evento 262- Aviso prévio indenizado intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417238343063)
+[GIF animado: Imagem 5: \*\* (3) \*\* Evento 262- Aviso prévio indenizado intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417238343063)
 
 **Fórmula**
 
 | 262 - IF(QueFuncionario.CODCATEGESOCIAL <> 111, 0, IF((&TIPFOL = 'R') AND (&AVISO =     'S') AND (&CAUAFA = 60), ((&BaseMediaInterm / IF(&MesesMediaInterm > 0,   &MesesMediaInterm, 1)) / 30) \* &Diaavi, 0)) |
 | --- |
 
-**(3)Evento 263- férias API intermitente**
+\*\***(3)**\*\***Evento 263- férias API intermitente**
 
-[GIF animado: Imagem 6: (3) Evento 263- férias API intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417238343831)
+[GIF animado: Imagem 6: \*\* (3) \*\* Evento 263- férias API intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417238343831)
 
 **Fórmula**
 
 | 263- IF(QueFuncionario.CODCATEGESOCIAL <> 111, 0, IF((&TIPFOL = 'R') AND (&AVISO =   'S') AND (&CAUAFA = 60), (&E262 / 12) \* &MESPROPAPFER, 0)) |
 | --- |
 
-**(3)Evento 264- 13º API intermitente**
+\*\***(3)**\*\***Evento 264- 13º API intermitente**
 
-[GIF animado: Imagem 7: (3) Evento 264- 13º API intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417209272215)
+[GIF animado: Imagem 7: \*\* (3) \*\* Evento 264- 13º API intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417209272215)
 
 **Fórmula**
 
 | 264- IF(QueFuncionario.CODCATEGESOCIAL <> 111, 0, IF((&TIPFOL = 'R') AND (&AVISO =   'S') AND (&CAUAFA = 60), (&E262 / 12) \* &MESPROPAP, 0)) |
 | --- |
 
-**(3)Evento 265- ⅓ de férias API intermitente**
+\*\***(3)**\*\***Evento 265- ⅓ de férias API intermitente**
 
-[GIF animado: Imagem 8: (3) Evento 265- ⅓ de férias API intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417209273111)
+[GIF animado: Imagem 8: \*\* (3) \*\* Evento 265- ⅓ de férias API intermitente](https://ajuda.sankhya.com.br/hc/article_attachments/40417209273111)
 
 **Fórmula**
 
@@ -202,7 +198,7 @@ Se não houver convocação, é gerado apenas um evento demonstrativo para emiti
 | **Exemplo cálculo com convocação na referência**   - **Aviso prévio**   ![Imagem 39: Aviso prévio](https://ajuda.sankhya.com.br/hc/article_attachments/42315079854231)   - **Cálculo**   ![Imagem 40: Cálculo](https://ajuda.sankhya.com.br/hc/article_attachments/42315049388951)  ![Imagem 41: Cálculo](https://ajuda.sankhya.com.br/hc/article_attachments/42315049389719)  ![Imagem 42: Cálculo](https://ajuda.sankhya.com.br/hc/article_attachments/42315079857559)   - **TRCT**   ![Imagem 43: TRCT](https://ajuda.sankhya.com.br/hc/article_attachments/42315049392023)  ![Imagem 44: TRCT](https://ajuda.sankhya.com.br/hc/article_attachments/42315049393815) |
 | --- |
 
-**(3)** Próximas etapas:
+![Imagem 45: Próximas etapas:](https://ajuda.sankhya.com.br/hc/article_attachments/40417238353815) Próximas etapas:
 
 - **liberar a folha para o eSocial**;
 - **enviar os eventos de desligamento ao eSocial (S-2299)**;

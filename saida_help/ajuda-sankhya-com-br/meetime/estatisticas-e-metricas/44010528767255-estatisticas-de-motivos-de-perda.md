@@ -3,7 +3,7 @@ id: "44010528767255"
 titulo: "Estatísticas de motivos de perda"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010528767255-Estat%C3%ADsticas-de-motivos-de-perda"
 trilha: "Meetime > Estatísticas e Métricas"
-atualizado_em: "2026-10-05T18:41:03Z"
+atualizado_em: "2026-11-11T16:06:29Z"
 rotulos: ["sync_hc", "meetime", "sync_hash_90a8760fa4bd", "meetime_407"]
 ---
 
@@ -49,7 +49,7 @@ Nesta tela todos os motivos de perda agrupados são por time. Ao passar o cursor
 
 ![Imagem 7: Nesta tela todos os motivos de perda agrupados são por time. Ao passar o cursor sobre as barras do gráfico é possível…](https://ajuda.sankhya.com.br/hc/article_attachments/44010591095191)
 
-\*No gif acima temos que, para o time de Suporte, neste mês, 69% dos motivos de perda foram “não tem interesse”, 13 “cancelamento”, 6% "dados inválidos", 6% "desistiu da compra" e 6% “entrar em contato no futuro”.
+\*No gif acima temos que, neste mês, 69% dos motivos de perda foram “não tem interesse”, 13 “cancelamento”, 6% "dados inválidos", 6% "desistiu da compra" e 6% “entrar em contato no futuro”.
 
 ### 4. Por cadência
 

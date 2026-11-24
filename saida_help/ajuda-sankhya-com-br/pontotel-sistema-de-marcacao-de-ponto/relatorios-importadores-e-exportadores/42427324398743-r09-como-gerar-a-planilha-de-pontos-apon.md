@@ -3,7 +3,7 @@ id: "42427324398743"
 titulo: "R09 - Como gerar a planilha de pontos, apontamentos e informações dos empregados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427324398743-R09-Como-gerar-a-planilha-de-pontos-apontamentos-e-informa%C3%A7%C3%B5es-dos-empregados"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:11Z"
+atualizado_em: "2026-11-11T16:12:21Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329f2e737a1d49a93fc9b", "sync_hash_283c6ec33cce"]
 ---
 
@@ -59,4 +59,4 @@ Também apresenta as seguintes informações:
 
 O relatório R09 é uma excelente ferramenta para análise detalhada da jornada e dos registros dos colaboradores, facilitando o acompanhamento dos dados e a tomada de decisões na rotina de gestão de pessoas. Utilize esse relatório sempre que precisar de informações completas para auditoria, conferências ou integração com outros processos internos.
 
-Se precisar de auxílio para interpretar os dados ou configurar o relatório, conte com o nosso time de suporte! Estamos prontos para te ajudar pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0) sempre que precisar.
+Estamos prontos para te ajudar pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0) sempre que precisar.

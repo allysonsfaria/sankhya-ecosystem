@@ -3,7 +3,7 @@ id: "42951272456727"
 titulo: "Variações de Produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951272456727-Varia%C3%A7%C3%B5es-de-Produtos"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:59:05Z"
+atualizado_em: "2026-11-11T16:08:33Z"
 rotulos: ["zydon", "sync_hc", "zydon_213268989993", "sync_hash_25096ae403ba"]
 ---
 
@@ -44,8 +44,6 @@ Após a criação, as variações estarão disponíveis para vinculo na tela de 
 ![Imagem 3: Após a criação, as variações estarão disponíveis para vinculo na tela de cadastro de produtos, podendo ser selecionadas…](https://ajuda.sankhya.com.br/hc/article_attachments/42951255239703)
 
 ---
-
-Se precisar de ajuda adicional, entre em contato com nossa equipe de suporte.
 
 ---
 

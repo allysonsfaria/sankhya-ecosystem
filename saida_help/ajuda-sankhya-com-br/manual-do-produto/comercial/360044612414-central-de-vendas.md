@@ -3,7 +3,7 @@ id: "360044612414"
 titulo: "Central de Vendas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-10-22T13:20:15Z"
+atualizado_em: "2026-11-16T13:55:06Z"
 rotulos: ["ORDITENS", "AGRUPADANFEBOL", "CALCCUSTOMEDCAF", "EXPEDSENHA", "IMPEXPSEMCONF", "MASCARAPERCDESC", "NOTAADICEMP", "QRYCONSPROD", "MODCALCPRECDIN", "NOMPROCCALCPRE", "ATUALCOMITE", "CALCCOMMARGMIN", "DISDESAUTANTIMP", "FILTCONTPARCV", "PERCDESCFOB", "PERCDESCFOBCAB", "PRESERQTDVOL", "SOMAQTDVOL", "EXCLIBFECSESALV", "AJUSTARBASEDIN", "USADTSAILIVSAI", "ACVENDIAFIXOVCT", "RECVALCONSPROD", "DECVLRDSMBRLOTE", "APLVLRUNITEDIT", "INIBIREVTSTIPI", "AJUSTACSDECMOE", "DISTDESCIMPEMB", "DTNEGSERVCPA", "DEFCAMDUPFINNOT", "FATSOMAPESOM3P", "RETCONTRECMP", "TRANSFDIGQTDVLR", "IGNORAVENDCOMP", "ACEITATEFVENC", "CALAUTOFRETEWMS", "PERDEVNOTACOMPL", "DISDESAUTIMPEMB", "SAIIPISEMDESC", "INCFACPROLIS", "MAXCENTRAIS", "TAXINCCUST", "DESTITGNREIMP", "COPIAOUTRIMPDEV", "ATUALVENDITEM", "VALLOCKITMP; PREVEDTITEPROC", "DECVLRLIQARR", "LIGCACHEMETA; INITNFEREMESSA", "FORCATPROVCONF; IGNORACESPARCF2", "CALINDDESICMSST;USAVLRCTBBASDIN"]
 ---
 
@@ -31,7 +31,7 @@ Na Central de Vendas, serão realizados todos os lançamentos das operações de
 
 A grade Cabeçalho, agrupa os dados essenciais do documento; nela teremos a [Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Empresa) que realiza a venda, o [Parceiro](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494) cliente para o qual a venda vai ser, está, ou foi realizada, o [Tipo de Negociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o) utilizado no processo, e o [Tipo de Operação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) compatível com a negociação, sendo esta última, uma informação essencial para que as devidas atualizações de estoque, financeiro, livros fiscais ocorram corretamente.
 
-**Observação:** Caso a Empresa informada seja optante pelo Simples Nacional é necessário selecionar um código no campo\*\*"CSOSN"\*\*, localizado na aba [SIMPLES Nacional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS#abasimplesnacional), da tela [Alíquotas de ICMS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS). Do contrário, ao tentar emitir a nota será apresentada a mensagem:
+**Observação:** Caso a Empresa informada seja optante pelo Simples Nacional é necessário selecionar um código no campo **"CSOSN"**, localizado na aba [SIMPLES Nacional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS#abasimplesnacional), da tela [Alíquotas de ICMS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS). Do contrário, ao tentar emitir a nota será apresentada a mensagem:
 
 **"CSOSN não configurado na alíquota utilizada na emissão da nota. Cód Alíquota"**
 
@@ -56,7 +56,7 @@ O sistema só gera a tag `dPrevEntrega` se **todas** as seguintes condiçõe
 3. A finalidade da emissão seja **“1” (Normal)** ou **“4” (Devolução de mercadoria)**.
 4. A modalidade do frete **não seja** **“1”, “4” ou “9”**.
 
-Em caso de emissão de [CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044596834-Conhecimento-de-Transporte-Eletr%C3%B4nico-CT-e) na venda, para que as tags de Características Adicionais sejam geradas no documento fiscal é necessário inserir os campos **"Característica adicional do transporte"** e **"Característica adicional do serviço"** por meio do Configurador de Layout da Nota no cabeçalho da nota. Desse modo, ao preenchê-los, as tags  e  serão geradas no XML dentro do grupo **"Compl"** com o conteúdo dos campos citados, respectivamente, e a tag  do mesmo grupo, apresentará o nome do usuário emissor do documento.
+Em caso de emissão de [CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044596834-Conhecimento-de-Transporte-Eletr%C3%B4nico-CT-e) na venda, para que as tags de Características Adicionais sejam geradas no documento fiscal é necessário inserir os campos **"Característica adicional do transporte"** e **"Característica adicional do serviço"** por meio do Configurador de Layout da Nota no cabeçalho da nota. Desse modo, ao preenchê-los, as tags e serão geradas no XML dentro do grupo **"Compl"** com o conteúdo dos campos citados, respectivamente, e a tag do mesmo grupo, apresentará o nome do usuário emissor do documento.
 
 **Nota:** Após o lançamento da nota, poderá alterar as datas mencionadas acima, apenas se o parâmetro **"Obriga Dt. Negoc. igual a do servidor em COMPRAS? - DTNEGSERVCPA"** estiver desligado.
 
@@ -84,7 +84,7 @@ No campo **"Vendedor"**, você poderá informar o vendedor que realizou a venda.
 
 **Nota:** ao ligar o parâmetro **"Exibir apenas vendedores da empresa?"**, apenas os vendedores pertencentes à Empresa que realiza a venda serão apresentados.
 
-\*\*Nota:\*\*quando houver a tentativa de alteração do Vendedor quando a Nota já foi Aprovada, ao salvar a alteração, o sistema exibirá a seguinte mensagem:
+**Nota:** quando houver a tentativa de alteração do Vendedor quando a Nota já foi Aprovada, ao salvar a alteração, o sistema exibirá a seguinte mensagem:
 
 **"NF-e/NFS-e com status APROVADA não pode pode ter o vendedor alterado quando o parâmetro TIPTABPRECOS or 'Região do vendedor'ou Tipo de Negoc./Vendedor', ou quando houver cálculo de preço dinâmico.**
 
@@ -137,7 +137,7 @@ O bloco `intermediario` é enviado somente um por nota, não sendo possível e
 
 O campo **Controle do Indicador de Destinatário** é exclusivo para a emissão de NFS-e e define se o serviço foi prestado para o tomador principal ou para um terceiro. Ele atua em conjunto com o campo **Parceiro Destinatário**.
 
-Quando você seleciona a opção\*\*\*"1 - Destinatário não é o tomador"\*\*\*e preenche um parceiro válido, o sistema inclui automaticamente o grupo de tags de endereço desse destinatário no XML da prefeitura (suportando inclusive parceiros estrangeiros ou de outros municípios).
+Quando você seleciona a opção\***"1 - Destinatário não é o tomador"**\*e preenche um parceiro válido, o sistema inclui automaticamente o grupo de tags de endereço desse destinatário no XML da prefeitura (suportando inclusive parceiros estrangeiros ou de outros municípios).
 
 Caso utilize a opção **"0 - Destinatário próprio tomador"**, o sistema fatura a nota apenas com os dados do tomador padrão.
 
@@ -179,7 +179,7 @@ No campo **"Cód. Parceiro Retirada"**, você poderá informar um parceiro para 
 
 1. Na tela [Cadastro de Parceiros](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros), aba [Identificação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaidentificao), preencha as informações do estabelecimento como **"Razão social"**, **"Inscrição Estadual/ Identidade"** e na aba [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereo), o  **"CEP"** e o **"Cód. Cidade"**.
 2. Depois, na tela [Cadastro de Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas), aba [Local Retirada](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas#abalocalretirada), informe no campo **"Cód. do Parceiro Retirada"** o parceiro cadastrado anteriormente e acione a marcação **"Ativo"**.
-3. Feito isso, na [Central de vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas) realize o lançamento da nota fiscal com o campo **"Cód. Parceiro Retirada"** preenchido. Desse modo, a tag <\*\*retirada\*\*> do XML será gerada com as informações de identificação do estabelecimento e endereço do parceiro.
+3. Feito isso, na [Central de vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas) realize o lançamento da nota fiscal com o campo **"Cód. Parceiro Retirada"** preenchido. Desse modo, a tag <**retirada**> do XML será gerada com as informações de identificação do estabelecimento e endereço do parceiro.
 
 **Nota:** Ao realizar a inclusão de uma nota na Central de Vendas, se a **"Série da nota"** e o código da **"Empresa"** informados já estiverem em uso no Sankhya Checkout, o sistema apresentará a seguinte mensagem:
 
@@ -279,7 +279,7 @@ Este parâmetro é válido somente para o tipo de movimento Venda: P-V-D:
 
 **Nota:** Se este parâmetro estiver ligado, o sistema buscará o valor unitário do produto para realizar o cálculo do IPI, logo será necessário sempre digitar o respectivo valor do campo Vlr. Tot. Líq. Desejado mesmo não tendo desconto.
 
-\*\*Observação:\*\*quando o parâmetro **"Gera percentual Tag Aliquota IPI - GERPERCALIQIPI"** estiver ligado, o campo **"Alíq. IPI."** desta aba não será preenchido. No entanto, quando o parâmetro estiver desligado, o campo será automaticamente preenchido com a [Alíquota de IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI) configurada.
+**Observação:** quando o parâmetro **"Gera percentual Tag Aliquota IPI - GERPERCALIQIPI"** estiver ligado, o campo **"Alíq. IPI."** desta aba não será preenchido. No entanto, quando o parâmetro estiver desligado, o campo será automaticamente preenchido com a [Alíquota de IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112013-Al%C3%ADquotas-de-IPI) configurada.
 
 Por outro lado, **quando esse parâmetro estiver desativado**, o sistema poderá **retirar automaticamente o valor do IPI embutido do custo do produto**, desde que todas as seguintes condições sejam atendidas:
 
@@ -317,7 +317,7 @@ O campo **"Qtd. tributação para exportação"**, possibilita informar qual a q
 
 ![Imagem 8: Informe no parâmetro CFOPTRIBEXPORT os CFOP´s no qual deseja que sejam incluídos na geração da tag , sendo eles: 5504,…](https://ajuda.sankhya.com.br/hc/article_attachments/25834717844887) Informe no parâmetro CFOPTRIBEXPORT os CFOP´s no qual deseja que sejam incluídos na geração da tag , sendo eles: 5504, 5505, 6504, 6505, 5501, 5502, 6501, 6502, 5949, 6949, 5101, 5102, 5105, 5106, 5118, 5119, 5155, 5156, 5663, 5666, 5905, 5923, 6101, 6102, 6105, 6106, 6118, 6119, 6155, 6156, 6663, 6666, 6923.
 
-\*\*Observação:\*\*os CFOP´s devem ser separados por vírgulas e a coluna **"TGFITE.QTDTRIBEXPORT"** deverá possuir um valor maior que zero.
+**Observação:** os CFOP´s devem ser separados por vírgulas e a coluna **"TGFITE.QTDTRIBEXPORT"** deverá possuir um valor maior que zero.
 
 O campo **"Metro Cúbico"** da nota (TGFCAB) é preenchido automaticamente com o valor do campo **"M3"** da tela [Formação de Carga](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612274). Sendo assim, ao salvar itens em um Pedido de Venda, por exemplo, o sistema não calcula automaticamente o metro cúbico total da nota. Esse cálculo é feito apenas na Formação de Carga.
 
@@ -333,7 +333,7 @@ Este painel apenas será apresentado após o produto kit ser salvo na grade Iten
 
 **Observação:** lembre-se que ao informar um produto tipo kit, ao preencher o campo Quantidade na grade de itens da Central de Vendas, o sistema registrará até no máximo 9 casas decimais.
 
-\*\*Nota:\*\*atualmente, o sistema não realiza transferências de produtos Kit, pois esta se trata de uma operação que executa a explosão do Kit.
+**Nota:** atualmente, o sistema não realiza transferências de produtos Kit, pois esta se trata de uma operação que executa a explosão do Kit.
 
 **Observação:** caso o parâmetro **"Configuração para Kit Independente - CONFKITIND"** esteja habilitado, ao lançar um produto tipo kit não será possível alterar o campo **"Quantidade Total"** do painel Matéria-Prima. Assim, para que este campo seja editável o parâmetro deve estar desabilitado.
 
@@ -363,7 +363,7 @@ Após a configuração, o campo passa a ser exibido na Central de Vendas e pode 
 
 - Se houver valor informado, o sistema gera a tag
 
-   no XML do CT-e com o valor correspondente.
+  no XML do CT-e com o valor correspondente.
 - Se não houver valor informado, a tag não será gerada.
 - A tag é aplicável apenas para CST **60** e **90**.
 
@@ -650,11 +650,13 @@ Nesta etapa, o sistema calcula uma base para a distribuição, considerando o va
 1. **Cálculo do** `vlrTotDesc` **(valor total do desconto baseado no custo):** `vlrTotDesc = valor custo * quantidade negociada = 1,50 * 1 = R$ 1,50`
 2. **Identificação do** `cobradoAMais`**:** Como `vlrTotItem` (R$ 2,00) é maior que `vlrTotDesc` (R$ 1,50), o sistema calcula o `cobradoAMais`. `cobradoAMais = vlrTotItem - vlrTotDesc = 2,00 - 1,50 = R$ 0,50`
 
-   > **Observação:** É neste ponto que reside a principal diferença. Se o valor unitário não fosse alterado e fosse igual ao preço de tabela, o `cobradoAMais` seria zero, não impactando os cálculos seguintes.
+> **Observação:** É neste ponto que reside a principal diferença. Se o valor unitário não fosse alterado e fosse igual ao preço de tabela, o `cobradoAMais` seria zero, não impactando os cálculos seguintes.
+
 3. **Cálculo da Parcela** `max` **inicial:** `max = vlrTotDesc * descMax / 100 = 1,50 * 10 / 100 = R$ 0,15`
 4. **Atualização de** `total` **e** `max`**:**
-   - `total = total (anterior) + max + cobradoAMais = 0 + 0,15 + 0,50 = R$ 0,65`
-   - `max = max - (vlrTotDesc - vlrTotItem) - vlrDesc = 0,15 - (-0,50) - 0 = R$ 0,65`
+
+- `total = total (anterior) + max + cobradoAMais = 0 + 0,15 + 0,50 = R$ 0,65`
+- `max = max - (vlrTotDesc - vlrTotItem) - vlrDesc = 0,15 - (-0,50) - 0 = R$ 0,65`
 
 **Produto 96:**
 
@@ -668,8 +670,9 @@ Nesta etapa, o sistema calcula uma base para a distribuição, considerando o va
 2. **Identificação do** `cobradoAMais`**:** Como `vlrTotItem` (R$ 3,00) é igual a `vlrTotDesc` (R$ 3,00). `cobradoAMais = 0`
 3. **Cálculo da Parcela** `max` **inicial:** `max = vlrTotDesc * descMax / 100 = 3,00 * 10 / 100 = R$ 0,30`
 4. **Atualização de** `total` **e** `max`**:**
-   - `total = total (anterior) + max + cobradoAMais = 0,65 + 0,30 + 0 = R$ 0,95`
-   - `max = max - (vlrTotDesc - vlrTotItem) - vlrDesc = 0,30 - (3,00 - 3,00) - 0 = R$ 0,30`
+
+- `total = total (anterior) + max + cobradoAMais = 0,65 + 0,30 + 0 = R$ 0,95`
+- `max = max - (vlrTotDesc - vlrTotItem) - vlrDesc = 0,30 - (3,00 - 3,00) - 0 = R$ 0,30`
 
 **Parte 2: Cálculo dos Coeficientes e Descontos Finais**
 
@@ -710,7 +713,7 @@ Quando há necessidade de recalcular o repasse, o sistema executa automaticament
 O recálculo somente é realizado quando:
 
 - O valor da nota é maior que zero;
-- O valor total de \*\*Desconto de Redução de Base\*\* também é maior que zero.
+- O valor total de **Desconto de Redução de Base** também é maior que zero.
 
 Caso essas condições não sejam atendidas, o recálculo não é aplicado.
 
@@ -775,11 +778,11 @@ Quando for informado um percentual de desconto no rodapé da nota e este for alt
 
 #### Aba Transporte
 
-Na aba Transporte temos, os dados a respeito do frete do documento que está sendo lançado, tais como, o **"Parceiro Transportador"**, a **"Quantidade de Volumes"** destinados à carga da nota, qual será o **"Tipo do frete"**, ou seja, se **"Incluso"** ou **"Extra nota"** , se será **"CIF"**  **\***  ou **"FOB"\*\*\*\*\*\***, entre outras informações.
+Na aba Transporte temos, os dados a respeito do frete do documento que está sendo lançado, tais como, o **"Parceiro Transportador"**, a **"Quantidade de Volumes"** destinados à carga da nota, qual será o **"Tipo do frete"**, ou seja, se **"Incluso"** ou **"Extra nota"** , se será **"CIF"**\* ou **"FOB"**\*\*, entre outras informações.
 
-CIF\*\*\*\*\* - O frete é pago por quem envia a mercadoria, ou seja, o Remetente.
+CIF\* - O frete é pago por quem envia a mercadoria, ou seja, o Remetente.
 
-FOB\*\*\*\*\*\* - O frete é pago por quem recebe a mercadoria, ou seja, o Destinatário.
+FOB\*\* - O frete é pago por quem recebe a mercadoria, ou seja, o Destinatário.
 
 **Observações:**
 
@@ -865,7 +868,7 @@ Deste modo, tem-se a Quantidade dividida pelo número de embalagens:
 
 Ou seja, na soma, o sistema preencherá o campo Qtd. volumes com 5.
 
-\*\*Soma dos Volumes dos pedidos:\*\*Esta opção vai somar a Quantidade de Volumes dos pedidos, de forma que quando estes forem faturados, esta soma será a quantidade de volumes na nota, ou seja:
+**Soma dos Volumes dos pedidos:** Esta opção vai somar a Quantidade de Volumes dos pedidos, de forma que quando estes forem faturados, esta soma será a quantidade de volumes na nota, ou seja:
 
 1. Pedido | Qtd. Volumes = 10
 2. Pedido | Qtd. Volumes = 15
@@ -904,7 +907,7 @@ O parâmetro **"Usa Perc. Desc. FOB no rodapé (Venda)? - PERCDESCFOBCAB"** quan
 
 Indique também o número de **"Lacres"** das unidades de transporte. Caso haja mais de um lacre por unidade, preencha os dados separados por ponto e vírgula (;).
 
-Além disso, se nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893#abanf-enfc-e), a marcação **"Gerar múltiplas tags  no XML?"** estiver habilitada, serão geradas no XML da nota uma TAG para cada número de lacre informado.
+Além disso, se nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893#abanf-enfc-e), a marcação **"Gerar múltiplas tags no XML?"** estiver habilitada, serão geradas no XML da nota uma TAG para cada número de lacre informado.
 
 **Nota:** o campo **"Vlr. do frete"** e **"Vlr. frete calc"** é alterado no faturamento com base na variação entre o total dos produtos da origem e o total dos produtos do destino. Sendo assim, tem-se a seguinte fórmula:
 
@@ -1154,8 +1157,6 @@ O sistema bloqueia a confirmação da nota quando:
 - A soma dos valores registrados na aba ultrapassa o valor total da NFS-e
 - Há mais de um registro com o mesmo CNPJ, CPF ou NIF para o mesmo fornecedor
 
-Na emissão da NFS-e pelo Nota Gateway, os registros desta aba são enviados no JSON, no grupo `reembolsoRepasseRessarcimento`. Para saber mais, acesse [NFS-e e Reforma Tributária: Configuração e Uso do IBS/CBS via Nota Gateway](https://ajuda.sankhya.com.br/hc/pt-br/articles/36881907516567-NFS-e-e-Reforma-Tribut%C3%A1ria-Configura%C3%A7%C3%A3o-e-Uso-do-IBS-CBS-via-Nota-Gateway#repasses-reembolsos).
-
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#graderodap)
 
 #### Aba Financeiro
@@ -1196,6 +1197,10 @@ O botão ![clip7883](https://ajuda.sankhya.com.br/hc/article_attachments/3600610
 Já o botão ![Botão](https://ajuda.sankhya.com.br/hc/article_attachments/15422162153367) **"Receber"** é empregado nos recebimentos feitos com cartão de crédito; será aberto o pop-up **"Recebimento com cartão"** para concretização do procedimento. Este botão é utilizado na rotina [Integração com TEF AUTTAR](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109873).
 
 **Observação:** A Central de Vendas não aceita o tipo de pagamento POS, apenas TEF.
+
+**ℹ️ Nota**
+
+Se a empresa estiver configurada para PIX TEF, o botão **Receber** pergunta antes a forma de recebimento: **Cartão** ou **PIX**. O cancelamento de um recebimento via PIX TEF é feito pela Movimentação Financeira. Para saber mais, acesse [Como receber títulos via PIX TEF no Financeiro](https://ajuda.sankhya.com.br/hc/pt-br/articles/44827071066263#recebercentral).
 
 O botão ![Imagem 31: O botão "Outras Opções..." é composto por duas funcionalidades:](https://ajuda.sankhya.com.br/hc/article_attachments/27465287904919) **"Outras Opções..."** é composto por duas funcionalidades:
 
@@ -1300,7 +1305,7 @@ Caso seja informado os dois tipos de documentos para o mesmo Parceiro Emissor Do
 
 **"Só pode ser informado um único tipo de documento anterior por parceiro, impedindo que o cadastro seja salvo."**
 
-Assim, cadastrando apenas um tipo de documento anterior para o parceiro, ao confirmar o lançamento, e visualizar o XML do CT-e, então será gerado o subgrupo referente a informação inserida,  ou , e suas respectivas tags com o conteúdo preenchido nos campos correspondentes a cada uma, e o documento deverá ser aprovado.
+Assim, cadastrando apenas um tipo de documento anterior para o parceiro, ao confirmar o lançamento, e visualizar o XML do CT-e, então será gerado o subgrupo referente a informação inserida, ou , e suas respectivas tags com o conteúdo preenchido nos campos correspondentes a cada uma, e o documento deverá ser aprovado.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#graderodap)
 
@@ -1380,7 +1385,7 @@ Para registrar essa retenção, você verá novas opções na tela do sistema. V
 
 #### 2. Campos para Preencher
 
-Uma vez que você configure a nova aba na tela, os seguintes campos estarão disponíveis para preenchimento, permitindo que o sistema gere o grupo  no XML da NF-e:
+Uma vez que você configure a nova aba na tela, os seguintes campos estarão disponíveis para preenchimento, permitindo que o sistema gere o grupo no XML da NF-e:
 
 |  |  |
 | --- | --- |
@@ -1637,7 +1642,7 @@ O acionamento deste botão, efetua o recálculo dos custos e/ou preços conforme
 
 **Importante:** Quando o parâmetro **"Recalcula preços quando altera Tipo de Negociação: - RECPRECOTPV"** estiver com a opção **"Nunca"** selecionada e o campo TIPLANCNOTA com a opção diferente de 'Q' na tabela TGFPRO do [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113), o valor do produto não será recalculado ao alterar o Parceiro na Central de Vendas.
 
-\*\*Observação:\*\*Com o parâmetro RECPRECOTPV configurado com a opção **"Sempre"** e na tela [Tipos de Negociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o#top), aba [Características](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o#abacaractersticas), o campo **"Tipo da Taxa"**, estiver selecionado com a opção **"Juro taxa Única"**, ao realizar a troca do Tipo de Negociação em um lançamento em moeda, tanto no tipo de título anterior quanto no novo o sistema irá realizar o recálculo dos valores zerando o desconto da moeda.
+**Observação:** Com o parâmetro RECPRECOTPV configurado com a opção **"Sempre"** e na tela [Tipos de Negociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o#top), aba [Características](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o#abacaractersticas), o campo **"Tipo da Taxa"**, estiver selecionado com a opção **"Juro taxa Única"**, ao realizar a troca do Tipo de Negociação em um lançamento em moeda, tanto no tipo de título anterior quanto no novo o sistema irá realizar o recálculo dos valores zerando o desconto da moeda.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#botesnotopodatela)
 
@@ -1981,12 +1986,7 @@ Esta funcionalidade atende os seguintes processos de venda:
 
 **Transferir valor do desconto para o campo destaque - TRANSFDESCDEST:** este parâmetro por padrão se encontra habilitado, tendo como funcionalidade retirar o valor negativo contido no campo **"Desconto total por item"** deixando-o zerado e assim transferi-lo positivamente para o campo **"Vlr. Destaque"**; ambos localizados no [Rodapé](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#graderodap) da nota. Caso esteja desligado, não ocorrerá a transferência dos valores. Sendo que, este parâmetro é aplicado em notas de devolução.
 
-**Valida acesso alterações em notas não confirmadas - VALACESSONOTA:** define se o sistema verifica o acesso **Alterar** da tela [Acessos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044596854-Acessos#parametrosqueinfluenciamosacessos) antes de permitir alterações em notas não confirmadas.
-
-- **Ligado:** o usuário só consegue alterar a nota se tiver o acesso **Alterar** liberado. Sem esse acesso, o sistema bloqueia a alteração e exibe a mensagem "O usuário logado não possui permissão para alterar o documento 'Nota de venda'".
-- **Desligado:** o sistema não verifica o acesso **Alterar**. O usuário consegue alterar a nota mesmo sem essa permissão.
-
-**Importante:** com o parâmetro ligado, incluir um item na nota também conta como alteração, porque o sistema recalcula os valores do cabeçalho. Por isso, o usuário que precisa incluir itens deve ter os acessos **Incluir** e **Alterar** liberados.
+**Valida acesso alterações em notas não confirmadas - VALACESSONOTA:** quando este parâmetro estiver desligado, você conseguirá realizar alterações nos itens das notas, desde que, você possua permissões para incluir, alterar e/ou excluir os itens (tela [Acessos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044596854-Acessos)). Caso contrário, estando ligado, não conseguirá realizar essas alterações.
 
 **Arredondar desconto p/2 casas decimais? - DECDESC2:** este parâmetro quando habilitado, força o arredondamento dos valores para duas casas decimais, desconsiderando o número de casas do produto e do volume alternativo. Em casos de utilização de desconto com mais de duas casas decimais nos itens, poderá ocorrer uma diferença de valores entre a base do ICMS e o valor total da nota devido ao arredondamento. Portanto, nesta situação, é necessário habilitar este parâmetro para que os valores sejam ajustados.
 
@@ -2055,7 +2055,7 @@ Por outro lado, habilitando o parâmetro acima e tendo no cabeçalho de um pedid
 
 **Não consumir limite de crédito por Tipo Título? - VALLIMCRETIT:** neste parâmetro você pode definir a maneira em que o limite de crédito e/ou débito do cliente será consumido nas operações de vendas de acordo com os [Tipos de Título](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044606494-Tipos-de-T%C3%ADtulo). Desta forma, nas configurações deste parâmetro temos as seguintes opções:
 
-- \*\*Nenhum:\*\*Selecionando esta opção, será consumido o limite de crédito na utilização de ambos os cartões.
+- **Nenhum:** Selecionando esta opção, será consumido o limite de crédito na utilização de ambos os cartões.
 - **Apenas crédito:** Quando esta opção estiver configurada, não será consumido o limite de crédito quando o cartão de crédito for utilizado;
 - **Apenas débito:** Optando por esta alternativa, o sistema não consumirá o limite de débito caso utilize o cartão de débito nas operações de vendas;
 - **Ambos:** Com esta opção, não será consumido o limite de crédito em ambos os casos, tanto para utilização de cartão de crédito quanto para cartão de débito;
@@ -2079,7 +2079,7 @@ Por outro lado, habilitando o parâmetro acima e tendo no cabeçalho de um pedid
 
 **Usar saldo FLEX do Pedido? - SALDOFLEXPEDIDO:** através da habilitação deste parâmetro, será possível utilizar o [Saldo Flex](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603054) no próprio pedido que está sendo negociado, ou seja, o valor poupado em um produto poderá ser utilizado no próprio pedido, em outro produto e, assim, os valores de acréscimo serão somados ao saldo do pedido e não ao saldo do cliente.
 
-**Importação, tag vOutro da nota sem valor do ICMS e - VOUTNOTASEMICMS:** ao habilitar este parâmetro, os valores do ICMS e do FCP interno serão retirados da tag  da nota durante a geração do XML.
+**Importação, tag vOutro da nota sem valor do ICMS e - VOUTNOTASEMICMS:** ao habilitar este parâmetro, os valores do ICMS e do FCP interno serão retirados da tag da nota durante a geração do XML.
 
 **Distribuir desconto p/ produtos s/ valor máximo? - DISTDESCPRODSM:** quando este parâmetro estiver habilitado e o desconto máximo do produto for igual a zero ou vazio tem-se que, o desconto no Rodapé da Nota será distribuído normalmente, considerando como desconto máximo do Produto, o valor inserido no campo **"% Desconto máximo"** do Tipo de Negociação vinculado à esta Nota.
 
@@ -2213,13 +2213,13 @@ Então, com o parâmetro INIBIREVTSTIPI ligado, o valor final da nota permanece 
 
 Por outro lado, se o parâmetro estiver desligado e for realizada a geração do livro fiscal das notas de saída, o sistema manterá o comportamento atual, ou seja, irá gerar o campo Dt. do movimento com a mesma data do campo Dt. Neg.
 
-\*\*Ajust. a base igual ao Ajust. da BaseRed(TGFDIN)? - AJUSTARBASEDIN:\*\*quando esse parâmetro estiver ligado, será feito o ajuste da diferença referente à base TGFDIN da mesma maneira que é feito o ajuste da BASERED, ou seja, distribuída entre os itens.
+**Ajust. a base igual ao Ajust. da BaseRed(TGFDIN)? - AJUSTARBASEDIN:** quando esse parâmetro estiver ligado, será feito o ajuste da diferença referente à base TGFDIN da mesma maneira que é feito o ajuste da BASERED, ou seja, distribuída entre os itens.
 
 **Usa cotação da nota de origem - USACOTNOTAORIG:** com esse parâmetro ligado, o sistema irá manter a cotação das notas conforme as opções **"Preço em Moeda"** e **"Preço de Venda"** do campo **"Usar como preço"** definidas nas respectivas [TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral)'s das notas de origem e destino.
 
 **Dias p/ notificação notas não confirmadas - DIASNOTANAOCONF:** quando esse parâmetro for configurado com um valor maior que zero, na tela [Notas Não Confirmadas](https://ajuda.sankhya.com.br/hc/pt-br/articles/10847777335319) o sistema exibirá um painel com as notas não confirmadas conforme a quantidade de dias a partir da **"Data de Negociação"**. Porém, se o parâmetro for configurado com o valor '0', a tela exibirá somente um painel com todas as notas não confirmadas existentes nas Centrais independente da quantidade dos dias.
 
-\*\*Refazer financeiro ao editar Outros Imp. de itens? - REFAZFINIMPPROD:\*\*quando esse parâmetro estiver desligado, o financeiro não será refeito após a edição de Outros Impostos dos itens da nota. Caso esteja ligado, sempre será recalculado o financeiro após editar os Outros Impostos dos itens.
+**Refazer financeiro ao editar Outros Imp. de itens? - REFAZFINIMPPROD:** quando esse parâmetro estiver desligado, o financeiro não será refeito após a edição de Outros Impostos dos itens da nota. Caso esteja ligado, sempre será recalculado o financeiro após editar os Outros Impostos dos itens.
 
 **Decimais para custo desimb. imposto - DECDESIMIMP:** utilize o parâmetro para que, ao realizar o faturamento de um Pedido de Venda, os impostos sejam desembutidos, de acordo com o número informado de decimais.
 
@@ -2248,7 +2248,7 @@ Por outro lado, se o parâmetro estiver desligado e for realizada a geração do
 
 **Considerar reserva global para reserva específica - VALESTUSARESERV:** quando este parâmetro estiver ligado, o sistema vai considerar a quantidade na reserva de estoque com o controle vazio, dessa forma, mesmo lançando o item com o lote informado, o sistema verificará todo o estoque do produto verificando se será possível efetuar a reserva ou não do produto escolhido.
 
-\*\*Permite editar/excluir tít. receb. administrativo? - PERMEDITRECADM:\*\*caso queira realizar determinada alteração em recebimentos com cartão na [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414), basta ligar esse parâmetro. Porém, é importante ressaltar que se não houver a conferência de lançamentos do cartão e baixa manual na [Movimentação Financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114753), poderão ocorrer inconsistências nos lançamentos e/ou recebimentos.
+**Permite editar/excluir tít. receb. administrativo? - PERMEDITRECADM:** caso queira realizar determinada alteração em recebimentos com cartão na [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414), basta ligar esse parâmetro. Porém, é importante ressaltar que se não houver a conferência de lançamentos do cartão e baixa manual na [Movimentação Financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114753), poderão ocorrer inconsistências nos lançamentos e/ou recebimentos.
 
 **Utilizar nova estratégia de corte no faturamento? - CONTSLDCORTEFAT:** esse parâmetro foi criado para cenários onde se realiza o corte em itens de um pedido por meio dos Portais. Posteriormente, ao faturar este pedido ocorre a explosão de lote e caso o parâmetro esteja desligado o corte será realizado em cada item daquele produto que sofreu a explosão de lote. Para melhor compreensão, considere o seguinte exemplo:
 
@@ -2269,7 +2269,7 @@ Se for utilizado o WMS e o corte for efetuado por meio da tela [Formação de Ca
 
 **Prevenir a edição de itens em processamento? - PREVEDTITEPROC:** quando este parâmetro estiver ativado, na tela [Configurador de Layout da Nota](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602634-Configurador-de-Layout-da-Nota), na grade de **"Itens"** é necessário inserir entre o campo **"Produto"** e os campos não editáveis, algum campo editável que seja diferente dos campos **"Quantidade"**, **"Vlr Unitário"** e **"Valor Total"**.
 
-**Destaca imp.federais na NF-e mista qdo.não retido? - DESTIMPNRETNFEM:** ao ligar esse parâmetro, a tag  será calculada pelo valor bruto dos produtos/serviços e, ao gerar o XML e destacar os impostos retidos na nota mesmo se os impostos estão inclusos na nota e configurados para subtrair no financeiro. Porém, esse comportamento só irá ocorrer quando a NF-e for mista, sendo esta de produtos e serviços para Brasília/DF.
+**Destaca imp.federais na NF-e mista qdo.não retido? - DESTIMPNRETNFEM:** ao ligar esse parâmetro, a tag será calculada pelo valor bruto dos produtos/serviços e, ao gerar o XML e destacar os impostos retidos na nota mesmo se os impostos estão inclusos na nota e configurados para subtrair no financeiro. Porém, esse comportamento só irá ocorrer quando a NF-e for mista, sendo esta de produtos e serviços para Brasília/DF.
 
 **UFs que somam os impostos retidos na NFe - UFSSOMAIMPRET:** informe nesse parâmetro as UF's que gostaria que os parâmetros **"Somar valor de imposto retido no valor total da no - SOMIMPRETVLRNOT"** e DESTIMPNRETNFEM destaquem os impostos retidos no XML da nota. Porém, se não houver UF's no campo **"Texto"** do parâmetro UFSSOMAIMPRET, todas as UF's serão consideradas na geração do XML.
 
@@ -2333,16 +2333,21 @@ Ao alterar o parceiro para "Parceiro 2":
 **Usa VLRCTB baseado na TGFDIN p/ NFe Emis. Prpria. - USAVLRCTBBASDIN:** se este parâmetro estiver ativado, o sistema altera o cálculo do valor contábil dos itens na [Geração ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045115953-Gera%C3%A7%C3%A3o-ICMS-IPI). Confira como funciona:
 
 1. **Operações de saída ou entrada (empresa não optante pelo Simples Nacional):**
-   - Se o item não tiver base com diferimento, será usada a base de ICMS normal como valor base, em vez da base reduzida.
+
+- Se o item não tiver base com diferimento, será usada a base de ICMS normal como valor base, em vez da base reduzida.
+
 2. **Compras, importações ou nacionalizações (CFOP 3000-3999):**
-   - O valor contábil do item será calculado de forma diferente. O sistema soma:
-     - Valor total (VLRTOT);
-     - IPI (VLRIPI);
-     - PIS (VLRPIS);
-     - Cofins da importação (VLRCOFINSIMP);
-     - Despesas aduaneiras (VLRDESPADUA).
+
+- O valor contábil do item será calculado de forma diferente. O sistema soma:
+  - Valor total (VLRTOT);
+  - IPI (VLRIPI);
+  - PIS (VLRPIS);
+  - Cofins da importação (VLRCOFINSIMP);
+  - Despesas aduaneiras (VLRDESPADUA).
+
 3. **Notas com complementos de ICMS (CST20 ou CST51):**
-   - Assim como no item 1, será usada a base de ICMS normal como valor base, e não a base reduzida.
+
+- Assim como no item 1, será usada a base de ICMS normal como valor base, e não a base reduzida.
 
 **Valida preench dt val contr.adicional por dt val? - VALCONTDTVAL:** quando este parâmetro estiver ativado, o sistema impedirá que o item seja salvo sem o preenchimento do campo **"Data de Validade"** na grade de [Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#gradedeitens). Para que essa validação seja aplicada, é necessário atender às seguintes condições no [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos):
 

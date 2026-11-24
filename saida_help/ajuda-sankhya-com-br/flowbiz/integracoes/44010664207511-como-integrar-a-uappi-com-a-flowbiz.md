@@ -3,7 +3,7 @@ id: "44010664207511"
 titulo: "Como integrar a Uappi com a Flowbiz"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010664207511-Como-integrar-a-Uappi-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:43:13Z"
+atualizado_em: "2026-11-11T16:06:10Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_112", "sync_hash_b0accab5e5a7"]
 ---
 
@@ -50,7 +50,5 @@ Caso tenha nosso módulo **avançado de CRM ativo**, crie outro **token**, e i
 ![Imagem 4: GET customers/queue DELETE customers/queue DELETE customers/queue/{idCodigoCliente} GET customers/{idCodigoCliente} GET…](https://ajuda.sankhya.com.br/hc/article_attachments/44010676161047)
 
 Pronto! Sua chave **API** foi criada automaticamente.
-
-Basta encaminhar ao time de suporte técnico, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)
 
 Em caso de dúvidas, não hesite em nos acionar no chat da ferramenta!

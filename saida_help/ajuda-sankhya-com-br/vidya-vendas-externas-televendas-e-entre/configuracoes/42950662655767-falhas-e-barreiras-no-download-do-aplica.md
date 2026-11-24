@@ -3,7 +3,7 @@ id: "42950662655767"
 titulo: "Falhas e Barreiras no Download do Aplicativo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950662655767-Falhas-e-Barreiras-no-Download-do-Aplicativo"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Configurações"
-atualizado_em: "2026-08-24T16:08:39Z"
+atualizado_em: "2026-11-11T16:08:56Z"
 rotulos: ["sync_hc", "vidya", "vidya_593597", "sync_hash_0a37519f13a1"]
 ---
 
@@ -29,8 +29,6 @@ Ocorre quando o gestor ou o vendedor encontra dificuldades para baixar, instalar
 1. **Identidade Visual Correta:** Acesse a Play Store no Android do vendedor e busque estritamente por **"Vidya Force"**, localizando o aplicativo que possui a **logo branca** oficial.
 2. **Uso de Link Direto:** Para pular etapas de busca, utilize o endereço oficial direto da loja: `[https://play.google.com/store/apps/details?id=com.vidyacodeforce](https://play.google.com/store/apps/details?id=com.vidyacodeforce)`.
 3. **Verificação de Região:** Caso o app não apareça, confirme nas configurações do celular do vendedor se a loja está apontada para a localidade do Brasil.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o aplicativo persistir em não aparecer na busca mesmo com os termos corretos e a Play Store configurada no Brasil.
 - Ao clicar no link direto e o sistema do Google acusar que o aplicativo é incompatível ou indisponível para o país.

@@ -3,7 +3,7 @@ id: "44010542202007"
 titulo: "Como criar campanhas com Templates Dinâmicos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010542202007-Como-criar-campanhas-com-Templates-Din%C3%A2micos"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:40:56Z"
+atualizado_em: "2026-11-11T16:06:30Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_22", "sync_hash_6bdf58dd024b"]
 ---
 
@@ -61,4 +61,4 @@ Caso desejar, podes enviar um e-mail teste
 
 💡 **Pronto!** Sua campanha com **template dinâmico** está configurada.
 
-Se precisar de ajuda, é só entrar em contato com nossa equipe de suporte — estamos aqui para ajudar! 😊
+😊

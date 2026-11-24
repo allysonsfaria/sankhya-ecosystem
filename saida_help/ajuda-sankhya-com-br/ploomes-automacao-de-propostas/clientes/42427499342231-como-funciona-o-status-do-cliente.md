@@ -3,7 +3,7 @@ id: "42427499342231"
 titulo: "Como funciona o Status do cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427499342231-Como-funciona-o-Status-do-cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:04:40Z"
+atualizado_em: "2026-11-11T16:09:53Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7939134", "sync_hash_88347f69db4b"]
 ---
 
@@ -74,5 +74,3 @@ Após cadastrar todas as opções desejadas, salve o campo e, em seguida, salve 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

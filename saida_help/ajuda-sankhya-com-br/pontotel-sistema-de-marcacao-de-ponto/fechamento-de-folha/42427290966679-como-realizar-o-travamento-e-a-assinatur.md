@@ -3,7 +3,7 @@ id: "42427290966679"
 titulo: "Como realizar o travamento e a assinatura da folha de ponto para fechamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427290966679-Como-realizar-o-travamento-e-a-assinatura-da-folha-de-ponto-para-fechamento"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-03T13:29:43Z"
+atualizado_em: "2026-11-11T16:12:53Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328effadca8acdfca7fa6", "sync_hash_164ab61bdbd3"]
 ---
 
@@ -101,5 +101,3 @@ Se necessário, o sistema permite também **exportar a folha travada** em PDF pa
 ---
 
 O travamento de folhas é uma etapa essencial para garantir que os registros estejam prontos para o fechamento da folha de ponto. Para mais informações, consulte nossos tutoriais no [site de Suporte](https://suporte.pontotel.com.br/).
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "42427443766039"
 titulo: "Como preencher automaticamente o primeiro nome do cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427443766039-Como-preencher-automaticamente-o-primeiro-nome-do-cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:03:33Z"
+atualizado_em: "2026-11-11T16:10:12Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6773143", "sync_hash_b0724de5980e"]
 ---
 
@@ -35,7 +35,7 @@ Após concluir a configuração, salve a fórmula, depois salve o campo e, por f
 
 ## Como fazer a automação?
 
-**⚠️ Importante:** para realizar esse passo, é necessário ter contratado o **Módulo de Automações**. Caso ainda não tenha, entre em contato com o **Suporte** ou com a sua **Gerente de Contas** para obter mais informações.
+**⚠️ Importante:** para realizar esse passo, é necessário ter contratado o **Módulo de Automações**.
 
 - Acesse **Administração** > **Automações**;
 - Selecione **Cliente** > **Nova automação**;
@@ -69,5 +69,3 @@ Após a execução, a automação pode ser excluída ou desabilitada para evitar
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

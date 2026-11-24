@@ -3,7 +3,7 @@ id: "42951307191191"
 titulo: "Como criar sua conta Zydon Pay"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951307191191-Como-criar-sua-conta-Zydon-Pay"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:00:26Z"
+atualizado_em: "2026-11-11T16:08:31Z"
 rotulos: ["zydon", "sync_hc", "zydon_213269001627", "sync_hash_1f70385dac23"]
 ---
 
@@ -45,7 +45,7 @@ Com a conta aprovada, a tela muda e você passa a visualizar extrato, saldo disp
 ## Perguntas frequentes
 
 **Minha conta foi reprovada. O que fazer?**
-Verifique se o CNPJ/CPF confere exatamente com os dados bancários cadastrados. Se o problema persistir, entre em contato com o suporte Zydon pelo chat da plataforma informando o motivo de reprovação exibido na tela.
+Verifique se o CNPJ/CPF confere exatamente com os dados bancários cadastrados.
 
 **Quanto tempo leva a aprovação?**
 A análise de KYC pode levar de alguns minutos até 2 dias úteis, dependendo da completude das informações. Você receberá uma notificação quando concluída.

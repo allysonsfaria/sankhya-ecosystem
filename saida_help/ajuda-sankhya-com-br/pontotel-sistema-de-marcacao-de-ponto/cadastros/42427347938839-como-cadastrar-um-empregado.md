@@ -3,7 +3,7 @@ id: "42427347938839"
 titulo: "Como cadastrar um empregado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427347938839-Como-cadastrar-um-empregado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-07T16:17:36Z"
+atualizado_em: "2026-11-11T16:12:02Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee0e5d900db61039b68c", "sync_hash_f4178729170a"]
 ---
 
@@ -132,5 +132,3 @@ Após preencher todos os campos, clique em **Criar empregado.**
 ---
 
 Pronto! Seu colaborador está devidamente cadastrado no sistema, e apto a registrar o ponto. Com o cadastro criado, a folha de ponto do colaborador será gerada automaticamente, ajudando você a acompanhar os registros de maneira prática e eficiente.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

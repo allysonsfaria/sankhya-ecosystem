@@ -3,7 +3,7 @@ id: "42427486550807"
 titulo: "Exibição condicional de campos no formulário"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427486550807-Exibi%C3%A7%C3%A3o-condicional-de-campos-no-formul%C3%A1rio"
 trilha: "PLOOMES: Automação de propostas  > Campos e formulários"
-atualizado_em: "2026-08-11T16:14:44Z"
+atualizado_em: "2026-11-11T16:10:11Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452353", "sync_hash_0809b93f6b1d"]
 ---
 
@@ -42,8 +42,6 @@ Clique em "Configurar" para definir a fórmula de regra da exibição.
 **4. Configure a fórmula**
 
 Agora vamos criar uma fórmula em Javascript**.** Se nossa fórmula retornar verdadeiro (true), o campo será ocultado. Se retornar falso (false), será exibido.
-
-Caso tenha dificuldade com essa etapa do processo, não hesite em pedir ajuda a nosso time de suporte.
 
 Vou criar um exemplo onde meu campo (Porte da empresa) será exibido se o segmento for igual a "Distribuidora".
 
@@ -90,5 +88,3 @@ Abaixo, um exemplo do funcionamento da fórmula ao cadastrar um novo cliente:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

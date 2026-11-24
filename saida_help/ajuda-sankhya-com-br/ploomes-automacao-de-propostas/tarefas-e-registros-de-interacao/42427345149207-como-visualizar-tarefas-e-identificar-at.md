@@ -3,7 +3,7 @@ id: "42427345149207"
 titulo: "Como visualizar tarefas e identificar atrasos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427345149207-Como-visualizar-tarefas-e-identificar-atrasos"
 trilha: "PLOOMES: Automação de propostas  > Tarefas e registros de interação"
-atualizado_em: "2026-08-10T17:59:52Z"
+atualizado_em: "2026-11-11T16:11:19Z"
 rotulos: ["sync_hc", "ploomes_5452237", "ploomes", "sync_hash_6cf5bbc61e84"]
 ---
 
@@ -83,5 +83,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

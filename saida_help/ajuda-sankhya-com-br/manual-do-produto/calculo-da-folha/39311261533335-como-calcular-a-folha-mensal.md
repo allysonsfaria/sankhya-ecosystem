@@ -3,14 +3,14 @@ id: "39311261533335"
 titulo: "Como calcular a folha mensal"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39311261533335-Como-calcular-a-folha-mensal"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Cálculo da Folha"
-atualizado_em: "2026-10-02T15:35:50Z"
+atualizado_em: "2026-11-09T19:14:25Z"
 rotulos: ["Cálculo", "Impostos", "eSocial", "ID: br.com.sankhya.rh.CalculoIndFolha", "Folha de Pagamento", "FPINSSMESAMES", "FPATUMESAPU", "FPALTCALCULO", "Cálculo Individual", "Cálculo Coletivo", "Pessoal+", "FPRELATHOLERITE", "Legislação Trabalhista"]
 ---
 
 # Como calcular a folha mensal
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
 **ID da Tela:** br.com.sankhya.rh.CalculoIndFolha
 
 ---
@@ -76,71 +76,84 @@ Antes de realizar o cálculo mensal, verifique se:
 
 ### 3. Jornada de Uso
 
-**(1)** A tela de **Cálculos**(Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:
+![Imagem 1: A tela de Cálculos (Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:](https://ajuda.sankhya.com.br/hc/article_attachments/39312444054551) A tela de **Cálculos** (Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:
 
 1. Pela barra de pesquisa do Sankhya Om;
 
-   ![Imagem 1: Pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/39312449860247)
+![Imagem 2: Pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/39312449860247)
+
 2. Pelo **Gerenciador de DP** (Pessoal+ > Rotinas Folha), clicando sobre o menu **Cálculos**.
 
-   ![Imagem 2: Pelo Gerenciador de DP (Pessoal+ > Rotinas Folha), clicando sobre o menu Cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/39312449861783)
+![Imagem 3: Pelo Gerenciador de DP (Pessoal+ > Rotinas Folha), clicando sobre o menu Cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/39312449861783)
 
-**(2)**  O cálculo de folha mensal pode ser realizado de duas formas:
+![Imagem 4: O cálculo de folha mensal pode ser realizado de duas formas:](https://ajuda.sankhya.com.br/hc/article_attachments/39312449862935)  O cálculo de folha mensal pode ser realizado de duas formas:
 
 - [coletiva](https://ajuda.sankhya.com.br/hc/pt-br/articles/39311261533335-Como-calcular-a-folha-mensal#h_01KMN9T6V9VMMTP3H52XTBVM5Y);
 - [individual](https://ajuda.sankhya.com.br/hc/pt-br/articles/39311261533335-Como-calcular-a-folha-mensal#h_01KMN9T6WBSEDE4S2YB7WVY5YN).
 
 Clique sobre a opção desejada.
 
-![Imagem 3: Clique sobre a opção desejada.](https://ajuda.sankhya.com.br/hc/article_attachments/39312449867671)
+![Imagem 5: Clique sobre a opção desejada.](https://ajuda.sankhya.com.br/hc/article_attachments/39312449867671)
 
 #### 🔹 Cálculo mensal coletivo
 
-[GIF animado: Imagem 4: 🔹 Cálculo mensal coletivo](https://ajuda.sankhya.com.br/hc/article_attachments/39318532102679)
+[GIF animado: Imagem 6: 🔹 Cálculo mensal coletivo](https://ajuda.sankhya.com.br/hc/article_attachments/39318532102679)
 
 1. Clique em **Coletivo**.
 2. Selecione **Mensal** e preencha as etapas abaixo:
-   - Etapa 1 – **Informações Gerais**
-     - Informe a **Referência** (mês/ano) e a **Data de Pagamento**.
-     - Ao marcar a opção **Apenas folhas não calculadas**, serão apresentadas nas próximas etapas somente os colaboradores que não tiveram folhas de pagamento calculadas na referência selecionada.
-   - Etapa 2 – **Empresas**
-     - Selecione a(s) **empresa**(s).
-   - Etapa 3 – **Departamentos**
-     - Selecione os **departamentos** (opcional).
-   - Etapa 4 – **Funcionários**
-     - Defina os **colaboradores**.
 
-       Nesta etapa é possível realizar filtros de seleção para agilizar a escolha dos colaboradores.
-   - Etapa 5 – **Calcular**
-     - Clique em **Calcular**.
+- Etapa 1 – **Informações Gerais**
+
+  - Informe a **Referência** (mês/ano) e a **Data de Pagamento**.
+  - Ao marcar a opção **Apenas folhas não calculadas**, serão apresentadas nas próximas etapas somente os colaboradores que não tiveram folhas de pagamento calculadas na referência selecionada.
+- Etapa 2 – **Empresas**
+
+  - Selecione a(s) **empresa**(s).
+- Etapa 3 – **Departamentos**
+
+  - Selecione os **departamentos** (opcional).
+- Etapa 4 – **Funcionários**
+
+  - Defina os **colaboradores**.
+
+    Nesta etapa é possível realizar filtros de seleção para agilizar a escolha dos colaboradores.
+- Etapa 5 – **Calcular**
+
+  - Clique em **Calcular**.
+
 3. Acesse a tela **Gerenciador de Folhas** (Pessoal+ > Rotinas Folha) para realizar:
-   - as devidas conferências;
-   - confirmação da folha;
-   - emissão dos recibos de pagamento;
-   - integrações contábil e financeira;
-   - liberação da folha para o eSocial.
+
+- as devidas conferências;
+- confirmação da folha;
+- emissão dos recibos de pagamento;
+- integrações contábil e financeira;
+- liberação da folha para o eSocial.
 
 #### 🔹 Cálculo mensal individual
 
-[GIF animado: Imagem 5: 🔹 Cálculo mensal individual](https://ajuda.sankhya.com.br/hc/article_attachments/39318306139927)
+[GIF animado: Imagem 7: 🔹 Cálculo mensal individual](https://ajuda.sankhya.com.br/hc/article_attachments/39318306139927)
 
 1. Clique em **Individual**.
 2. Selecione **Mensal** e preencha as etapas abaixo:
-   - Etapa 1 – **Informações Gerais**
-     - Informe: **Referência**, **Data de Pagamento**, **Empresa** e **Funcionário**.
-   - Etapa 2 – **Calcular**
-     - Escolha o **Modo de cálculo**:
-       - Calcular com log (recomendado);
-       - Calcular sem log;
-       - Calcular com log de incorporações.
 
-         No **LOG** serão apresentados os dados das fórmulas principais e suas auxiliares, as variáveis utilizadas no cálculo e logo abaixo, os valores das funções contidas em cada uma delas.
-     - Clique em **Calcular**.
+- Etapa 1 – **Informações Gerais**
+  - Informe: **Referência**, **Data de Pagamento**, **Empresa** e **Funcionário**.
+- Etapa 2 – **Calcular**
+  - Escolha o **Modo de cálculo**:
+
+    - Calcular com log (recomendado);
+    - Calcular sem log;
+    - Calcular com log de incorporações.
+
+      No **LOG** serão apresentados os dados das fórmulas principais e suas auxiliares, as variáveis utilizadas no cálculo e logo abaixo, os valores das funções contidas em cada uma delas.
+  - Clique em **Calcular**.
+
 3. Realize a [conferência da folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/39318926935191) e, estando tudo certo, clique em **Confirmar Folha**.
 4. Clique em **Documentos** para emitir ou enviar o **holerite mensal**.
 5. Acesse a tela **Gerenciador de Folhas** (Pessoal+ > Rotinas Folha) para realizar:
-   - integrações contábil e financeira;
-   - liberação da folha para o eSocial.
+
+- integrações contábil e financeira;
+- liberação da folha para o eSocial.
 
 ### 4. Principais parâmetros da rotina de cálculos
 
@@ -203,7 +216,7 @@ Impacto:
 
 ## Perguntas Frequentes (FAQ)
 
-**(1)** **Geral**
+![Imagem 8: Geral](https://ajuda.sankhya.com.br/hc/article_attachments/39312444054551) **Geral**
 
 **1.1 Posso calcular a folha sem lançar movimentações?**
 
@@ -225,7 +238,7 @@ Sim, a conferência é obrigatória antes de confirmar a folha.
 
 Quando precisar entender como os valores foram calculados ou analisar erros.
 
-**(2)** **IRRF**
+![Imagem 9: IRRF](https://ajuda.sankhya.com.br/hc/article_attachments/39312449862935) **IRRF**
 
 **2.1 Por que o IRRF está calculando com regra antiga em 2026?**
 
@@ -283,9 +296,9 @@ Faça esta validação no [**cadastro do evento**](https://ajuda.sankhya.com.br/
 - **Evento duplicado**
   Verifique se existe evento padrão e personalizado com a mesma finalidade ativos ao mesmo tempo.
 
-Para mais detalhes sobre o IRRF, acesse o artigo [Imposto de renda 2026: entenda os impactos no Cálculo da Folha de Pagamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/36918778442391).
+![Imagem 10: Para mais detalhes sobre o IRRF, acesse o artigo Imposto de renda 2026: entenda os impactos no Cálculo da Folha de…](https://ajuda.sankhya.com.br/hc/article_attachments/39425315393303) Para mais detalhes sobre o IRRF, acesse o artigo [Imposto de renda 2026: entenda os impactos no Cálculo da Folha de Pagamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/36918778442391).
 
-**(3)** **INSS**
+![Imagem 11: INSS](https://ajuda.sankhya.com.br/hc/article_attachments/39425322754711) **INSS**
 
 **3.1 Por que o INSS não está sendo calculado corretamente?**
 
@@ -339,7 +352,7 @@ Verifique:
 
 É necessário fazer **o cadastro do múltiplo vínculo + o lançamento dos eventos** conforme orientação do artigo [Cadastro de Remuneração em outras Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/28137503967255).
 
-**(4)** **DSR**
+![Imagem 12: DSR](https://ajuda.sankhya.com.br/hc/article_attachments/39425315396503) **DSR**
 
 **4.1 Por que o DSR não calculou corretamente sobre horas extras ou dias?**
 
@@ -357,7 +370,7 @@ Algumas causas são comuns, verifique:
 - Campos: **Dia de Início da Apuração** no **cadastro do colaborador** e **Dia de apuração de ponto** no [cadastro da empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/37988711948311) sem preenchimento.
 - O campo **Carga Horária** no **cadastro do colaborador** não preenchido.
 
-**(5)** **Afastamentos e Atestados**
+![Imagem 13: Afastamentos e Atestados](https://ajuda.sankhya.com.br/hc/article_attachments/39425322757783) **Afastamentos e Atestados**
 
 **5.1 Atestado médico (dias parte empresa)**
 
@@ -413,7 +426,7 @@ Algumas causas são comuns, verifique:
 
   Exclua o cálculo anterior, recalcule a folha e valide se não existem outras ocorrências em aberto.
 
-(6)** Salário Família**
+**![Imagem 14: Salário Família](https://ajuda.sankhya.com.br/hc/article_attachments/39425315400599) Salário Família**
 
 **6.1 Por que o valor correspondente ao salário-família não foi calculado para o dependente cadastrado?**
 
@@ -438,15 +451,17 @@ Verifique a **tabela de faixas/valor da cota da competência**, a data de admiss
 
 Por padrão, o sistema **não calcula salário-família retroativo automaticamente**. O pagamento retroativo deve ser feito por meio de **evento personalizado de salário-família retroativo**, lançado no movimento do colaborador.
 
-**(7)**  **Impacto das Regras de Cálculo**
+![Imagem 15: Impacto das Regras de Cálculo](https://ajuda.sankhya.com.br/hc/article_attachments/39426207241239)  **Impacto das Regras de Cálculo**
 
 **7.1 Por que meu colaborador admitido no dia 31 não teve o dia trabalhado calculado corretamente?**
 
-Isso acontece quando a regra não está preparada para meses com 31 dias. Acesse a tela **Regras de Cálculo** e marque a opção **Calcular resíduo de admissões em meses que não possuem 30 dias**. Depois, recalcule a folha para que o último dia do mês seja considerado.
+Isso acontece quando o **Tipo de Mês** da regra está como **Comercial (30 Dias)** e a opção **Calcula resíduo de admissões em meses que não possuem 30 dias** está desmarcada. Nesse cenário, o mês tem 30 dias para o cálculo, e a admissão no dia 31 não gera dia trabalhado. Acesse a tela **Regras de Cálculo**, marque essa opção e recalcule a folha: o sistema paga 1 dia, com o salário dividido por 31.
 
 **7.2 Por que meu colaborador admitido no dia 30 do mês calculou apenas 1 dia no mês?**
 
-Verifique na tela **Regras de Cálculo** se o **Tipo de mês** está como **mês Comercial (30 dias)**. Nesse cenário, o sistema considera apenas 1 dia. Se a empresa trabalha com a quantidade real de dias do mês, altere para **mês Real (28, 29, 30 e 31)**, reinicie o sistema e recalcule a folha.
+Verifique na tela **Regras de Cálculo** se o **Tipo de mês** está como **mês Comercial (30 dias)**. Nesse cenário, o sistema considera apenas 1 dia em meses de 31 dias. Para que sejam considerados os 2 dias (30 e 31), marque a opção **Calcula resíduo de admissões em meses que não possuem 30 dias** ou, se a empresa trabalha com a quantidade real de dias em todos os meses, altere para **mês Real (28, 29, 30 e 31)**. Depois, reinicie o sistema e recalcule a folha.
+
+📚 Consulte os exemplos em [Como o sistema calcula o salário proporcional](https://ajuda.sankhya.com.br/hc/pt-br/articles/39936375428503#dias-do-mes).
 
 **7.3 Por que o arredondamento do salário líquido não está sendo aplicado?**
 

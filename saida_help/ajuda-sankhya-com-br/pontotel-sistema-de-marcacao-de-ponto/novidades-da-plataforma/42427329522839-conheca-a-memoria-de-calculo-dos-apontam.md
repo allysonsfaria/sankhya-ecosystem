@@ -3,7 +3,7 @@ id: "42427329522839"
 titulo: "Conheça a Memória de Cálculo dos Apontamentos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427329522839-Conhe%C3%A7a-a-Mem%C3%B3ria-de-C%C3%A1lculo-dos-Apontamentos"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-03T12:54:19Z"
+atualizado_em: "2026-11-11T16:11:39Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f327e893308a20025914", "sync_hash_05faac97ff26"]
 ---
 
@@ -64,11 +64,9 @@ A Memória de Cálculo é sua aliada para:
 
 1. **O ícone "i" não aparece para mim. O que fazer?**
 
-   - Certifique-se de que seu usuário possui permissão de acesso ao nível de RH. Caso a dúvida persista, entre em contato com nosso suporte.
+   - Certifique-se de que seu usuário possui permissão de acesso ao nível de RH.
 2. **A memória de cálculo considera ajustes manuais?**
 
    - Sim. Se houver ajustes manuais na jornada, o sistema recalcula os valores e a memória de cálculo refletirá a nova lógica baseada nesses ajustes.
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

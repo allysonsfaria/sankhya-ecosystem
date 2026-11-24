@@ -3,7 +3,7 @@ id: "44011160721175"
 titulo: "Quais configurações devem ser feitas no Bling! ERP para o funcionamento no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011160721175-Quais-configura%C3%A7%C3%B5es-devem-ser-feitas-no-Bling-ERP-para-o-funcionamento-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:56:24Z"
+atualizado_em: "2026-11-11T16:04:48Z"
 rotulos: ["sync_hc", "magis5", "magis5_204050497917", "sync_hash_f795e08af6ba"]
 ---
 
@@ -105,6 +105,4 @@ Desça até o final da página e finalize clicando no botão **"Salvar"**.
 
 ![Imagem 21: Desça até o final da página e finalize clicando no botão "Salvar" .](https://ajuda.sankhya.com.br/hc/article_attachments/44011137588375)
 
-Feitos todos estes processos, o seu Bling deverá estar configurado corretamente. Caso encontre quaisquer problemas, não hesite em entrar em contato com nosso [suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
-
-[![Universidade Magis5](https://ajuda.sankhya.com.br/hc/article_attachments/44011129806999)](https://download.magis5.com.br/universidade-magis5?utm_source=central_de_ajuda&utm_medium=link&utm_campaign=central_de_ajuda&hsLang=pt-br)
+Feitos todos estes processos, o seu Bling deverá estar configurado corretamente.

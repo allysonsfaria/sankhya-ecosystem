@@ -3,7 +3,7 @@ id: "360051315453"
 titulo: "Parâmetros - Portal de importação de XML"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360051315453-Par%C3%A2metros-Portal-de-importa%C3%A7%C3%A3o-de-XML"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-08-05T18:00:41Z"
+atualizado_em: "2026-11-16T13:31:38Z"
 rotulos: ["Configuração", "NF-e", "XML", "Importação", "USACRPROJNATCAB", "VALCHAVETERC", "CONCNPJIEIMPXML", "DHSAIENTIMPXML", "TOPIMPORTXML", "VALBONIFPEDNOT", "Parâmetros", "br.com.sankhya.cac.ImportacaoXMLNota", "Parâmetros - Portal de importação de XML", "NATPADIMPCTEP", "CRPADIMPCTEP", "CFOPLIGNFEIXML", "TPVMODIMPDEVVEN", "IMPZIPMODFAST", "TOPDIGIMPXMLCTE", "IMPCTEIMPITERE", "IMPCOMVENMESBAS", "STPORDATA", "PERMALTTOPXML", "LIGPEDPARCMAT", "CALBCICMSXMLLOT", "Portal de Importação Parâmetros Validação", "Configurações e Opções", "Parâmetros do Portal de Importação de XML", "CTEALTVLRFREXNT", "CONFDIGICMSIPI", "Comercial"]
 ---
 
@@ -24,7 +24,6 @@ Neste artigo, encontre os parâmetros que influenciam na rotina [Portal de impor
 Primeiramente, é feita a importação do XML por da tela Portal de importação de XML, em seguida, ao realizar o lançamento da nota no [Portal de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045111953), ocorre a validação da chave; esta validação depende da configuração do parâmetro VALCHAVETERC, onde são possíveis três opções de marcação:
 
 - **Não valida:** quando o parâmetro estiver definido como Não valida (definição padrão), depois de importado o XML e, ao lançar a nota de compra na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793), mesmo que existam divergências entre a chave importada, e a chave lançada, a nota poderá ser confirmada sem que nenhuma mensagem seja apresentada.
-
 - **Valida e avisa:** definindo o parâmetro com esta opção, depois da importação do XML, ao confirmar a nota na Central de Compras, caso existam divergências entre as chaves, será exibida uma mensagem semelhante a apresentada a seguir (a mensagem muda de acordo com as divergências encontradas):
 
 **"Informação**
@@ -57,7 +56,8 @@ Primeiramente, é feita a importação do XML por da tela Portal de importação
 
 Mesmo com estas divergências, será possível realizar a confirmação da nota.
 
-**Nota:** as Notas Fiscais Eletrônicas de Terceiros que são enviadas para o [Recebimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/360025238814-Recebimento-de-Mercadorias), também passarão pela validação efetuada pelo referido parâmetro, ou seja, ao serem enviadas, caso existam divergências, uma mensagem semelhante à apresentada acima é exibida. Caso não seja dada a sequência na confirmação do procedimento (clicando em **"Não"**), o campo **"Status WMS"** correspondente à nota, irá permanecer como **"Não enviado"**.
+| **ℹ️ Nota**  As Notas Fiscais Eletrônicas de Terceiros que são enviadas para o [Recebimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/360025238814-Recebimento-de-Mercadorias), também passarão pela validação efetuada pelo referido parâmetro, ou seja, ao serem enviadas, caso existam divergências, uma mensagem semelhante à apresentada acima é exibida. Caso não seja dada a sequência na confirmação do procedimento (clicando em **"Não"**), o campo **"Status WMS"** correspondente à nota, irá permanecer como **"Não enviado"**. |
+| --- |
 
 Caso exista divergência apenas no número aleatório da chave, será apresenta a seguinte mensagem:
 
@@ -109,7 +109,8 @@ O parâmetro **DHSAIENTIMPXML**, no contexto da importação de XML, atualmente 
 
 Com o referido parâmetro ativado, na aba **"Pedidos"**, grade **"Itens importados"**, ao clicar no botão **"Ligar pedidos mais antigos"**, as ligações só poderão ser feitas entre notas bonificadas e pedidos bonificados e vice versa. Já na grade **"Pedidos disponíveis"**, ao clicar no botão **"Buscar novos pedidos"**, caso a nota seja bonificada, só serão apresentados pedidos bonificados e vice versa.
 
-**Nota:** o sistema também realiza as validações a respeito de pedidos e notas bonificadas, quando este procedimento é realizado na Central de Compras por meio do botão Outras Opções, opção **"Importar XML de nota fiscal eletrônica"** ou **"Importar XML de nota fiscal eletrônica (substituindo itens)"**, e ainda pelo botão Outras Opções na grade de itens na opção **"Documentos relacionados"**; no pop-up que é aberto por meio desta opção, caso seja feita a tentativa de lidação de um pedido bonificado com alguma nota não bonificada e vice versa, será exibida uma mensagem de erro, impedindo tal ligação.
+| **ℹ️ Nota**  O sistema também realiza as validações a respeito de pedidos e notas bonificadas, quando este procedimento é realizado na Central de Compras por meio do botão Outras Opções, opção **"Importar XML de nota fiscal eletrônica"** ou **"Importar XML de nota fiscal eletrônica (substituindo itens)"**, e ainda pelo botão Outras Opções na grade de itens na opção **"Documentos relacionados"**; no pop-up que é aberto por meio desta opção, caso seja feita a tentativa de lidação de um pedido bonificado com alguma nota não bonificada e vice versa, será exibida uma mensagem de erro, impedindo tal ligação.  A importação de XML pela Central é uma rotina descontinuada e não recebe novas implementações ou melhorias. Utilize o [Portal de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354). |
+| --- |
 
 **Usar o mesmo CR/Projeto/Natureza da nota? - USACRPROJNATCAB:** quando habilitado, fará com que os campos **"Projeto"**, **"Natureza"** e **"Centro de Resultado"** do **"Financeiro da Nota"**, estejam preenchidos com os mesmos dados apresentados nestes campos presentes no **"Cabeçalho da Nota"**. Caso algum destes campos seja modificado no Cabeçalho da Nota, quando esta alteração é salva, o Financeiro da Nota também é modificado.
 
@@ -151,9 +152,9 @@ Ao tentar processar, o sistema faz novamente a validação do parâmetro CONCNPJ
 
 Se o parâmetro estiver desligado, o sistema considera apenas o CPF/CNPJ na validação da importação do XML. Isso significa que uma nota será importada para a empresa com o menor número de cadastro, mesmo que a Inscrição Estadual não corresponda ao XML, pois, com o parâmetro desativado, a Inscrição Estadual não é validada.
 
-É importante destacar que, com o parâmetro CONCNPJIEIMPXML ativado, o sistema compara a Inscrição Estadual (IE) registrada no [Cadastro de Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas) com a tag **<IE>** do grupo **<Dest>** no XML da NFe. Caso a tag contenha zeros à esquerda, esses serão desconsiderados, permitindo a importação do XML mesmo que haja diferença na formatação da IE. 
+É importante destacar que, com o parâmetro CONCNPJIEIMPXML ativado, o sistema compara a Inscrição Estadual (IE) registrada no [Cadastro de Empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas) com a tag **<IE>** do grupo **<Dest>** no XML da NFe. Caso a tag contenha zeros à esquerda, esses serão desconsiderados, permitindo a importação do XML mesmo que haja diferença na formatação da IE.
 
-Por outro lado, se o parâmetro estiver desativado, o sistema seguirá o comportamento padrão, validando apenas o CNPJ/CPF e desconsiderando a IE. Nesse caso, a NFe será importada para o cadastro que apresentar o menor número associado ao mesmo CNPJ/CPF do XML. 
+Por outro lado, se o parâmetro estiver desativado, o sistema seguirá o comportamento padrão, validando apenas o CNPJ/CPF e desconsiderando a IE. Nesse caso, a NFe será importada para o cadastro que apresentar o menor número associado ao mesmo CNPJ/CPF do XML.
 
 O comportamento do parâmetro CONCNPJIEIMPXML ocorre apenas na rotina do Portal de Importação de XML.
 
@@ -167,17 +168,19 @@ O comportamento do parâmetro CONCNPJIEIMPXML ocorre apenas na rotina do Portal 
 
 Portanto, na ausência da chave de referência, a marcação **"Desconsidera Nfe de orig. referenciada? (Importação de XML)"** da aba [NF-e/NFC-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abanfe/nfce) da [TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) poderá ser acionada. Assim, a nota será importada, mas, o vínculo com a nota de origem não será realizado.
 
-**Preferir TOP digitada na importao de CT-e?- TOPDIGIMPXMLCTE:** para a importação do XML do CT-e, o sistema não considera o [Tipo de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114) informado na aba [Modelo de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abamodelodeimportaodexml) que foi vinculado nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893). Isto é, atualmente o sistema busca a TOP definida no campo **"Tipo Operação"** localizado no botão [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências de Importação do CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), seção**"Movimentação Financeira"**. No entanto, quando o parâmetro TOPDIGIMPXMLCTE estiver ligado, na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793) o sistema informará a TOP definida na grade do Portal de Importação.
+**Preferir TOP digitada na importao de CT-e?- TOPDIGIMPXMLCTE:** para a importação do XML do CT-e, o sistema não considera o [Tipo de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114) informado na aba [Modelo de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abamodelodeimportaodexml) que foi vinculado nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893). Isto é, atualmente o sistema busca a TOP definida no campo **"Tipo Operação"** localizado no botão [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências de Importação do CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), seção **"Movimentação Financeira"**. No entanto, quando o parâmetro TOPDIGIMPXMLCTE estiver ligado, na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793) o sistema informará a TOP definida na grade do Portal de Importação.
 
 Já quando o parâmetro TOPDIGIMPXMLCTE estiver desligado e a marcação **"Importar CT-e com Cabeçalho"** da seção **"Nota de Compra"** estiver marcada, o sistema informará no XML do Portal de Importação o Tipo Operação informado na seção Movimentação Financeira. E na Central de Compras, será apresentada a TOP informada na seção Nota de Compra.
 
 **Importar CTE com regra de imposto da central? - IMPCTEIMPITERE:** com o parâmetro ligado ao importar um CT-e, o sistema irá calcular o CST IPI de acordo com as [Regras para buscar a CST de IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360042753354-Regras-para-Buscar-a-CST-de-IPI-e-o-c%C3%A1lculo-do-imposto-no-Sistema-SankhyaW).
 
-**Observação:** caso o parâmetro acima esteja habilitado e a marcação **"Tem IPI?"** da aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaimpostos) da tela [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) desligada, o sistema irá considerar o CST de IPI conforme configurado na TOP.
+| **ℹ️ Nota**  Caso o parâmetro acima esteja habilitado e a marcação **"Tem IPI?"** da aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaimpostos) da tela [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) desligada, o sistema irá considerar o CST de IPI conforme configurado na TOP. |
+| --- |
 
 **Importa compra e venda na mesma base? - IMPCOMVENMESBAS:** para que uma nota de emissão própria pelo [Portal de importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML) fique com o Status NF-e igual à **"Aprovada"**, é necessário que este parâmetro esteja desligado.
 
-**Nota:** se o CNPJ do emitente e do destinatário existirem na base, a nota primeiro será importada como compra para depois ser importada como NF-e de emissão própria.
+| **ℹ️ Nota**  Se o CNPJ do emitente e do destinatário existirem na base, a nota primeiro será importada como compra para depois ser importada como NF-e de emissão própria. |
+| --- |
 
 **Priorizar Emissão Própria na importação de NF-e - PRIOEMISPROPNFE:** quando ligado, pode-se importar o mesmo XML na base duas vezes, priorizando o tipo Emissão Própria e, posteriormente o tipo Compra.
 
@@ -189,13 +192,20 @@ Além disso, ao habilitar apenas o parâmetro IMPCOMVENMESBAS, o sistema ainda i
 
 **Utilizar Tip.Neg. do modelo ao importar Dev.Venda? - TPVMODIMPDEVVEN:** quando habilitado, o **"Tipo de Negociação"** informado no [Modelo de Notas e Pedidos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360051706514-Modelo-de-Notas-e-Pedidos) que será considerado ao realizar a importação da nota de devolução no Portal de Importação de XML.
 
+**Considerar proporção do IPI por quantidade na devolução de venda? - COMPROPIPIDEV:** quando este parâmetro estiver habilitado, na importação do XML de devolução de venda com a marcação **"Considerar valores de IPI da nota de Venda na nota de Devolução de Venda"** acionada, o sistema calculará a proporção do IPI recuperado da nota de origem com base na quantidade devolvida, convertendo-a previamente para a unidade de cadastro do produto. Dessa forma, devoluções integrais mantêm a mesma base de cálculo e o mesmo valor de IPI da nota de venda, mesmo quando a unidade informada no XML do parceiro é diferente da unidade cadastrada no sistema.
+
+Com o parâmetro desabilitado, o sistema mantém o comportamento anterior, calculando a proporção do IPI pelo valor dos itens.
+
+| **ℹ️ Nota**  Quando o produto não possuir volume alternativo cadastrado, a proporção será calculada pelo valor dos itens, e a ocorrência será registrada no log. |
+| --- |
+
 **Calcula Base de ICMS Proporcional Imp XML Lote? - CALBCICMSXMLLOT:** se a empresa utilizar a redução da base de cálculo e o parâmetro estiver ativado, durante a importação do XML, o sistema aplicará o cálculo inverso. Assim, ao invés de recompor a base de cálculo do imposto, a redução será considerada, resultando em uma base de cálculo de ICMS menor do que a informada no arquivo original.
 
 **Valida controle por grade na importação do XML? - VALCONTGRADEXML:** quando ligado, o sistema irá validar a importação de produtos que possuem controle por grade, porém, a grade do produto deve ser configurada no [Portal de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045111953).
 
 **Tolerância p/ divergência impostos na Import. XML - TOLIMPIMPORTXML:** pode-se informar neste parâmetro, um valor para tolerância de arredondamento no recálculo de imposto. Porém, caso haja necessidade de importar os valores de imposto sem essa tolerância, o valor a ser informado no parâmetro deve ser configurado com **"0.00"**, desse modo, a divergência pode ser informada na tela onde pode-se escolher os valores do arquivo ou de recálculo.
 
-**Excl. ICMS BC PIS/COFINS Ent. Portal Imp. MP 1159 - EXCICMSBCPISCOF:** com o parâmetro ativado, na importação de XML o sistema terá o seguinte comportamento: 
+**Excl. ICMS BC PIS/COFINS Ent. Portal Imp. MP 1159 - EXCICMSBCPISCOF:** com o parâmetro ativado, na importação de XML o sistema terá o seguinte comportamento:
 
 - **Na importação de XML de compra de mercadorias para uso e consumo - contribuinte do ICMS:** o sistema irá subtrair o valor que consta na tag **<vICMS>** da base de cálculo do PIS/COFINS;
 - **Na importação de XML de compra de mercadoria para uso e consumo - optante pelo simples nacional:** o sistema irá subtrair o valor que consta na tag **<vCredICMSSN>** da base de cálculo do PIS/COFINS;
@@ -204,7 +214,7 @@ Além disso, ao habilitar apenas o parâmetro IMPCOMVENMESBAS, o sistema ainda i
 - **Na importação de XML de aquisição de frete por CT-e, (situação em que o valor pode ser tomado como crédito pelo destinatário):** quando a UF de origem da prestação for igual a UF do emitente,  o sistema irá subtrair o valor que consta na tag **<vICMS>** da base de cálculo do PIS/COFINS;
 - **Na importação de XML de aquisição de frete por CT-e, (situação em que o valor pode ser tomado como crédito pelo destinatário):** quando a UF de origem da prestação for diferente da UF do emitente, o sistema irá subtrair o valor que consta na tag **<vICMSOutraUF>** da base de cálculo do PIS/COFINS.
 
-**N Alt vlr frete extra nota propria ao importar CTe? - CTEALTVLRFREXNT:** quando este parâmetro estiver habilitado, ao importar um CT-e com nota própria referenciada, que possua o campo **"Tipo do Frete"** preenchido com a opção **"Extra nota"** na aba **"Transportes"** das Centrais de [Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#abatransporte) e [Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#abatransporte), as informações sobre **"Vlr. do Frete"**, **"Base do ICMS do Frete"** e **"ICMS sobre o frete"** não serão alteradas. 
+**N Alt vlr frete extra nota propria ao importar CTe? - CTEALTVLRFREXNT:** quando este parâmetro estiver habilitado, ao importar um CT-e com nota própria referenciada, que possua o campo **"Tipo do Frete"** preenchido com a opção **"Extra nota"** na aba **"Transportes"** das Centrais de [Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#abatransporte) e [Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#abatransporte), as informações sobre **"Vlr. do Frete"**, **"Base do ICMS do Frete"** e **"ICMS sobre o frete"** não serão alteradas.
 
 **Vlr total da nota e peso p/ calc. do rateio de frete -** **VLRTOTNOTAPESO:**  quando este parâmetro estiver ativado, o sistema distribui o valor total da carga entre as notas fiscais. Caso esteja desativado, utiliza diretamente o valor da nota fiscal (**VLRNOTA**) da tabela **TGFCAB**, sem rateio.
 

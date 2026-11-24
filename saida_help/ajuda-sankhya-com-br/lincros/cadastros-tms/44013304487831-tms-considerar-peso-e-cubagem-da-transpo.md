@@ -3,7 +3,7 @@ id: "44013304487831"
 titulo: "[TMS] - Considerar Peso e Cubagem da Transportadora"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013304487831--TMS-Considerar-Peso-e-Cubagem-da-Transportadora"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:53:58Z"
+atualizado_em: "2026-11-11T16:03:36Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432704", "sync_hash_b04dc2805587"]
 ---
 
@@ -31,7 +31,7 @@ A mesma lógica para cubagem, por padrão o sistema irá buscar o '00' onde tudo
 
 Outro ponto importante a respeito da utilização desta configuração, é que no sistema estas podem ser aplicadas para a empresa através de parâmetros de empresa (considerarCubagemTransportadora e considerarPesoTransportadora), podendo por exemplo, aplicar para a empresa toda e manter false em determinadas transportadoras.
 
-Para mais informações a respeito do funcionamento desta configuração de empresa, entra em contato com o Suporte Lincros, através do e-mail: [atendimento@lincros.com](mailto:atendimento@lincros.com)
+Para mais informações a respeito do funcionamento desta configuração de empresa.
 
 **Obs.:** Na configuração da transportadora (empresa) o sistema utiliza um valor como defatult, ou seja, padrão, uma vez que as transportadoras possuem inúmeras formas de descrever. Então sempre, verificar o campo em questão de como está informado no Dacte.
 

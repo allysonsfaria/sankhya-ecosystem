@@ -3,7 +3,7 @@ id: "42427431073431"
 titulo: "Como gerar uma lista de clientes que compraram neste ano?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427431073431-Como-gerar-uma-lista-de-clientes-que-compraram-neste-ano"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:52Z"
+atualizado_em: "2026-11-11T16:10:37Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452134", "sync_hash_9efa7b3aaeb1"]
 ---
 
@@ -30,5 +30,3 @@ Veja também:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

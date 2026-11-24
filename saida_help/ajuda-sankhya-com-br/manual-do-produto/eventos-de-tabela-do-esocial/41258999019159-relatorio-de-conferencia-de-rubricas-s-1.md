@@ -3,13 +3,13 @@ id: "41258999019159"
 titulo: "Relatório de Conferência de Rubricas (S-1010)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41258999019159-Relat%C3%B3rio-de-Confer%C3%AAncia-de-Rubricas-S-1010"
 trilha: "Manual do Produto > Pessoas+ > eSocial > Eventos de Tabela do eSocial"
-atualizado_em: "2026-10-15T17:40:34Z"
+atualizado_em: "2026-10-30T12:26:11Z"
 rotulos: ["Configuração", "Eventos", "Relatórios", "Impostos", "eSocial", "Pessoal+", "ID: br.com.sankhya.rh.CadastroEventos", "Relatório de Conferência de Rubricas para eSocial (S-1010)"]
 ---
 
 # Relatório de Conferência de Rubricas (S-1010)
 
-**Módulo:**Pessoal+
+**Módulo:** Pessoal+
 **Versão Mínima:** 5.102
 **Caminho de Acesso: Pessoal+ > Cadastros > Eventos**
 **ID da Tela:** br.com.sankhya.rh.CadastroEventos
@@ -61,7 +61,7 @@ As informações são apresentadas em formato de grade e podem ser ordenadas, fi
 
 Antes de utilizar o relatório, verifique:
 
-- Acesso à tela **Eventos** (Pessoal+ > Cadastros) liberado pela rotina **Acessos**(Configurações > Controle de Acessos);
+- Acesso à tela **Eventos** (Pessoal+ > Cadastros) liberado pela rotina **Acessos** (Configurações > Controle de Acessos);
 - Permissão de acesso ao empregador desejado;
 - Existência de eventos S-1010 enviados com sucesso ao eSocial;
 - Integração com o eSocial devidamente configurada.
@@ -78,7 +78,8 @@ Antes de utilizar o relatório, verifique:
 1. Acesse a tela **Eventos** (Pessoal+ > Cadastros).
 2. Clique no botão **Conferência de Rubricas eSocial (S-1010)** no canto inferior direito da tela.
 
-   Será aberto um pop-up para seleção do empregador.
+Será aberto um pop-up para seleção do empregador.
+
 3. Informe o **Empregador** que deseja consultar.
 4. Selecione o formato para exportação do relatório:
 

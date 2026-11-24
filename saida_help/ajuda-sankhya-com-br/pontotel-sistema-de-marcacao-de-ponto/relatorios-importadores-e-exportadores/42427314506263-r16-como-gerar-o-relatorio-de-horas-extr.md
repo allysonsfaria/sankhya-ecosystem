@@ -3,7 +3,7 @@ id: "42427314506263"
 titulo: "R16 - Como gerar o relatório de horas extras?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427314506263-R16-Como-gerar-o-relat%C3%B3rio-de-horas-extras"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-07T16:17:37Z"
+atualizado_em: "2026-11-11T16:12:11Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ede953d5d89e5c721be2", "sync_hash_1ee49807b57c"]
 ---
 
@@ -81,4 +81,4 @@ Se desejar, marque a opção correspondente para que o sistema também envie o r
 
 Manter o controle das horas extras é fundamental para uma gestão transparente, eficiente e em conformidade com a legislação trabalhista. O relatório R16 da Pontotel facilita esse acompanhamento, trazendo todas as informações detalhadas para análise, tomada de decisão e comunicação com a equipe.
 
-Se tiver dúvidas ao gerar ou interpretar o relatório, fale com nosso suporte pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para ajudar você em cada etapa!
+Estamos prontos para ajudar você em cada etapa!

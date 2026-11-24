@@ -3,7 +3,7 @@ id: "44011044974487"
 titulo: "Política Anti-Spam da Vivo: Como isso impacta sua operação e como se preparar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011044974487-Pol%C3%ADtica-Anti-Spam-da-Vivo-Como-isso-impacta-sua-opera%C3%A7%C3%A3o-e-como-se-preparar"
 trilha: "Meetime > Ligações"
-atualizado_em: "2026-10-05T18:53:24Z"
+atualizado_em: "2026-11-11T16:05:08Z"
 rotulos: ["sync_hc", "meetime", "sync_hash_d0708c191b03", "meetime_1816"]
 ---
 
@@ -41,8 +41,6 @@ Recursos como a Bina Inteligente podem ajudar na distribuição dos números uti
 
 Após a determinação da [Anatel](https://cloudchat2.cloudhumans.com/hc/meetime/articles/1768852415-mudancas-na-telefonia-vo_ip-_-despacho-da-anatel-n-262-2024-coge-sco), cada empresa precisa realizar as ligações utilizando seus próprios números e por isso foi adquirido um número em cada operadora parceira para a realização das chamadas.
 
-Para solicitar números adicionais e ativar a Bina Inteligente, entre em contato com nosso time de CS pelo WhatsApp: [(48) 3204-7590](https://api.whatsapp.com/send/?phone=554832047590&text&type=phone_number&app_absent=0) ou e-mail: [++sucesso@meetime.com.br++](mailto:sucesso@meetime.com.br).
-
 ## Conte com nosso time de CS
 
 Cada operação tem uma realidade diferente, com volumes de chamadas, frequências e públicos específicos.
@@ -50,5 +48,3 @@ Cada operação tem uma realidade diferente, com volumes de chamadas, frequênci
 Por isso, se você quiser entender melhor como esse cenário pode impactar a sua operação, **fale com o nosso time de Sucesso do Cliente.**
 
 Nosso time pode analisar o seu caso de forma personalizada, avaliar possíveis impactos nas suas métricas e ajudar a encontrar as melhores soluções para manter suas comunicações funcionando bem e gerando bons resultados.
-
-Entre em contato com nosso time de CS pelo WhatsApp: (48) 3204-7590 ou e-mail: [sucesso@meetime.com.br](mailto:sucesso@meetime.com.br).

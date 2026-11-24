@@ -3,7 +3,7 @@ id: "42427348073751"
 titulo: "Como readmitir um colaborador desligado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427348073751-Como-readmitir-um-colaborador-desligado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:27Z"
+atualizado_em: "2026-11-11T16:12:00Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee154039e531b88dd4c2", "sync_hash_09f83952ecdc"]
 ---
 
@@ -37,5 +37,3 @@ A plataforma Pontotel possui uma ferramenta específica para reverter o desligam
 ---
 
 Ao seguir esses passos, o sistema irá reativar o cadastro do colaborador, removendo a data de desligamento e permitindo que ele volte a registrar o ponto e ter sua jornada gerenciada normalmente.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

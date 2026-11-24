@@ -3,7 +3,7 @@ id: "42427273487895"
 titulo: "Como reativar um usuário no sistema"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427273487895-Como-reativar-um-usu%C3%A1rio-no-sistema"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:51:46Z"
+atualizado_em: "2026-11-11T16:13:13Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328dd5fb5dfb427a63516", "sync_hash_cb24e0a4a6d7"]
 ---
 
@@ -39,5 +39,3 @@ Pensando nisso, preparamos este artigo para mostrar como é simples reativar um 
 ---
 
 Reativar usuários no Pontotel é simples e seguro: você apenas precisa encontrá-los na lista de desligados e ativar novamente. Esse fluxo permite manter todos os registros intactos enquanto controla o acesso e a utilização dos usuários de forma estruturada.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

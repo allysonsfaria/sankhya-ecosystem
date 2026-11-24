@@ -3,7 +3,7 @@ id: "42427456416791"
 titulo: "É possível restringir o acesso de um usuário por IP ou para acessar o Ploomes de um determinado local?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427456416791-%C3%89-poss%C3%ADvel-restringir-o-acesso-de-um-usu%C3%A1rio-por-IP-ou-para-acessar-o-Ploomes-de-um-determinado-local"
 trilha: "PLOOMES: Automação de propostas  > FAQ > Acesso e autenticação"
-atualizado_em: "2026-08-03T13:00:01Z"
+atualizado_em: "2026-11-11T16:10:17Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452415", "sync_hash_a0674a475fd8"]
 ---
 
@@ -20,5 +20,3 @@ Usuários que possuem conta no Ploomes podem acessar o sistema de qualquer dispo
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

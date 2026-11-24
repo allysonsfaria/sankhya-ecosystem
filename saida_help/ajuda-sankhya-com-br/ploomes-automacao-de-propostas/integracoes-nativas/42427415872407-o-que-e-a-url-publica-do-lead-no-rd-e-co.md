@@ -3,7 +3,7 @@ id: "42427415872407"
 titulo: "O que é a URL Pública do Lead no RD e como Ativar/Desativar ?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427415872407-O-que-%C3%A9-a-URL-P%C3%BAblica-do-Lead-no-RD-e-como-Ativar-Desativar"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:00:56Z"
+atualizado_em: "2026-11-11T16:10:58Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5648118", "sync_hash_f0bc4b128a59"]
 ---
 
@@ -32,5 +32,3 @@ Dessa forma, é importante lembrar que a URL pública poderá ser acessada por q
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail suporte@ploomes.com.

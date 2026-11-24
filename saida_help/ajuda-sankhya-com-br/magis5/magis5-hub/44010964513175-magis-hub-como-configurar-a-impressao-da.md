@@ -3,7 +3,7 @@ id: "44010964513175"
 titulo: "[Magis HUB] Como configurar a impressão da etiqueta unificada para os pedidos Shopee, Mercado Livre e Tik Tok Shop?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010964513175--Magis-HUB-Como-configurar-a-impress%C3%A3o-da-etiqueta-unificada-para-os-pedidos-Shopee-Mercado-Livre-e-Tik-Tok-Shop"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:51:33Z"
+atualizado_em: "2026-11-11T16:05:19Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055206962", "sync_hash_0788edbae11c"]
 ---
 
@@ -16,8 +16,6 @@ rotulos: ["sync_hc", "magis5", "magis5_204055206962", "sync_hash_0788edbae11c"]
 ### Como habilitar a funcionalidade de etiqueta unificada?
 
 **Atenção: Ative esta opção apenas após concluir o faturamento e a expedição de todos os pedidos da sua loja.**
-
-Caso esteja enfrentando problemas **somente com a impressão da etiqueta de envio**, entre em contato com o nosso [time de Suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) para podermos realizar o **reset da etiqueta**.
 
 Feito o login no Magis5, vá para **"Configurações"**, depois até **"Integrações"** e por último clique em **"Marketplaces"**.
 

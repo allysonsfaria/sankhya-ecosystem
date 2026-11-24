@@ -3,7 +3,7 @@ id: "42427414227479"
 titulo: "Integração Neppo - Automação de envio ativo de WhatsApp"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427414227479-Integra%C3%A7%C3%A3o-Neppo-Automa%C3%A7%C3%A3o-de-envio-ativo-de-WhatsApp"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:16Z"
+atualizado_em: "2026-11-11T16:10:51Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12554434", "sync_hash_b6d97e85175d"]
 ---
 
@@ -151,5 +151,3 @@ Na mesma tela, você pode acompanhar o **status de consumo** da cota:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "42427328446359"
 titulo: "Entenda o significado das cores do banco de horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427328446359-Entenda-o-significado-das-cores-do-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:23Z"
+atualizado_em: "2026-11-11T16:11:49Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2f00bdd896bb58180ad", "sync_hash_39b906c581f2"]
 ---
 
@@ -36,4 +36,3 @@ Significa que o banco de horas está vencido, indicando que o limite foi atingid
 ---
 
 Essas cores permitem uma análise rápida da situação de cada colaborador, ajudando gestores e equipes a tomarem decisões com mais agilidade e clareza.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

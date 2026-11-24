@@ -3,8 +3,8 @@ id: "39352144268567"
 titulo: "Erro no Cálculo do 13º Projetado para Novembro"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39352144268567-Erro-no-C%C3%A1lculo-do-13%C2%BA-Projetado-para-Novembro"
 trilha: "Solução de Problemas > Pessoal+"
-atualizado_em: "2026-07-29T13:22:48Z"
-rotulos: ["Configuração", "Folha", "Configuração Funcionários", "Erro", "Regra de Cálculo", "Artigo criado KCS", "Sankhya RH - KCS"]
+atualizado_em: "2026-11-19T11:26:21Z"
+rotulos: ["Configuração", "Folha", "Configuração Funcionários", "Erro", "Regra de Cálculo", "Artigo criado KCS", "Artigo atualizado KCS", "Sankhya RH - KCS"]
 ---
 
 # Erro no Cálculo do 13º Projetado para Novembro
@@ -31,8 +31,10 @@ Para resolver este problema, siga os passos abaixo:
 
 **(3)**Caso as configurações estejam corretas e o problema persista, verifique se há alguma **"Parametrização específica"** no cadastro do funcionário que possa estar sobrescrevendo a regra do sindicato.
 
+- Verifique também o **evento 301** (Pessoal+ » Cadastros » Eventos). Se ele estiver **personalizado e vinculado a uma fórmula diferente da padrão** (por exemplo, a **fórmula 10078**), vincule a **fórmula 301** a ele.
+
 **(4)**Recalcule a folha de 13º salário após confirmar todas as configurações.
 
 **CAUSA**
 
-O erro ocorre quando há inconsistência entre as configurações da regra de cálculo e o vínculo com o sindicato, ou quando existe alguma configuração específica no cadastro do funcionário que sobrescreve a regra padrão. Também pode ocorrer se a alteração na regra de cálculo foi feita após o cálculo já ter sido processado, sendo necessário recalcular a folha para aplicar as novas configurações.
+O erro ocorre quando há inconsistência entre as configurações da regra de cálculo e o vínculo com o sindicato, ou quando existe alguma configuração específica no cadastro do funcionário que sobrescreve a regra padrão. Também pode ocorrer quando o **evento 301 está personalizado e vinculado a uma fórmula diferente da padrão** (como a fórmula 10078), o que compromete o cálculo. Além disso, se a alteração na regra de cálculo foi feita após o cálculo já ter sido processado, é necessário recalcular a folha para aplicar as novas configurações.

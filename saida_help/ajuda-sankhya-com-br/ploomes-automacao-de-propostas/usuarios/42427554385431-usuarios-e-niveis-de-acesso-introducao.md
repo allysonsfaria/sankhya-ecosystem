@@ -3,7 +3,7 @@ id: "42427554385431"
 titulo: "Usuários e Níveis de acesso: Introdução"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427554385431-Usu%C3%A1rios-e-N%C3%ADveis-de-acesso-Introdu%C3%A7%C3%A3o"
 trilha: "PLOOMES: Automação de propostas  > Usuários"
-atualizado_em: "2026-08-11T16:14:29Z"
+atualizado_em: "2026-11-11T16:09:45Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452368", "sync_hash_3813cce028e5"]
 ---
 
@@ -61,5 +61,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

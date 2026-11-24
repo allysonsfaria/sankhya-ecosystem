@@ -3,7 +3,7 @@ id: "44010047759639"
 titulo: "Como adicionar contatos em uma lista"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010047759639-Como-adicionar-contatos-em-uma-lista"
 trilha: "Flowbiz > Listas de Contatos"
-atualizado_em: "2026-10-05T18:29:35Z"
+atualizado_em: "2026-11-11T16:07:45Z"
 rotulos: ["sync_hc", "sync_hash_f209ccd38d5e", "flowbiz", "flowbiz_71"]
 ---
 
@@ -93,5 +93,3 @@ Em **Campos terminado por** escolha a opção **"Ponto-e-vírgula"**, em **C
 Ao **fim da importação será gerado um relatório** informando total de contatos importados, duplicados, com problema, rejeitados e corrigidos. Caso seu arquivo possua erros, você poderá fazer download do arquivo, podendo corrigi-los para importar novamente:
 
 ![Imagem 16: OBS: Os campos personalizados precisam ser criados antes da importação , de acordo com os dados existentes em sua…](https://ajuda.sankhya.com.br/hc/article_attachments/44010111064343)
-
-Caso fique com dúvida no processo, é só acionar o suporte no chat da ferramenta.

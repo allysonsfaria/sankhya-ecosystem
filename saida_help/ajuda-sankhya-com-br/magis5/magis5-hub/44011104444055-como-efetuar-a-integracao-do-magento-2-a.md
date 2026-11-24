@@ -3,7 +3,7 @@ id: "44011104444055"
 titulo: "Como efetuar a integração do Magento 2 (Adobe Commerce) com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011104444055-Como-efetuar-a-integra%C3%A7%C3%A3o-do-Magento-2-Adobe-Commerce-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:55:18Z"
+atualizado_em: "2026-11-11T16:04:57Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_277116e7fc02", "magis5_204051622057"]
 ---
 
@@ -96,4 +96,4 @@ Finalize clicando em **"Realizar Integração"**.
 
 ![Imagem 15: Finalize clicando em "Realizar Integração" .](https://ajuda.sankhya.com.br/hc/article_attachments/44011113356567)
 
-Após isto, sua integração com o Magento 2 será concluída. Caso encontrar quaisquer problemas, não hesite em [entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
+Após isto, sua integração com o Magento 2 será concluída.

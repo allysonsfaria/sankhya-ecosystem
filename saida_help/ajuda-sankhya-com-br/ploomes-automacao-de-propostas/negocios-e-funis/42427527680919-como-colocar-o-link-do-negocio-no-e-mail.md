@@ -3,7 +3,7 @@ id: "42427527680919"
 titulo: "Como colocar o link do negócio no e-mail?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427527680919-Como-colocar-o-link-do-neg%C3%B3cio-no-e-mail"
 trilha: "PLOOMES: Automação de propostas  > Negócios e funis"
-atualizado_em: "2026-08-10T18:04:54Z"
+atualizado_em: "2026-11-11T16:09:49Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5616866", "sync_hash_ed569c64a9e8"]
 ---
 
@@ -11,7 +11,7 @@ rotulos: ["sync_hc", "ploomes", "ploomes_5616866", "sync_hash_ed569c64a9e8"]
 
 ## Criação do Campo
 
-Primeiro vamos criar um campo do tipo: Texto Simples no Funil desejado (Menu > Configurar Funil > Formulário de Novo Negócio > Adicionar Campo > Criar Campo) chamado **Link do Negócio**:
+Primeiro vamos criar um campo do tipo: Texto Simples no Funil desejado (Menu > Configurar Funil > Formulário de Novo Negócio > Adicionar Campo &gt.
 
 ![Imagem 1: Primeiro vamos criar um campo do tipo: Texto Simples no Funil desejado (Menu > Configurar Funil > Formulário de Novo…](https://downloads.intercomcdn.com/i/o/kg4ewnrl/1884337801/af07882f9b69498af54753a66123/1.png?expires=1786536000&signature=956256f7aec994d5a7f61c9382a9741393729b61f41b8ab89d5df2c5a64e7368&req=dSgvEsp9molfWPMW3nq%2Bgb0bCRbN13w7hCNgHfRndfebUPwFPS0JLhS5rTOd%0AQTdnoGwjYji2Yl2kkKu4MS0BvAA%3D%0A)
 

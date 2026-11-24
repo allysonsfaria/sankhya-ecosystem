@@ -3,7 +3,7 @@ id: "42427280460951"
 titulo: "R06 - Como gerar a Planilha de Apontamentos Customizável (Filtros Avançados)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427280460951-R06-Como-gerar-a-Planilha-de-Apontamentos-Customiz%C3%A1vel-Filtros-Avan%C3%A7ados"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:21Z"
+atualizado_em: "2026-11-11T16:12:15Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329f94fc2b2b31f66db23", "sync_hash_5a9d95616f7f"]
 ---
 
@@ -118,5 +118,3 @@ Exemplo de planilha do R06 na aba "Resumo por local"
 ---
 
 O R06 é a sua "lupa" sobre a folha de ponto. Com ele, você investiga problemas específicos sem precisar abrir a folha de cada colaborador um a um.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

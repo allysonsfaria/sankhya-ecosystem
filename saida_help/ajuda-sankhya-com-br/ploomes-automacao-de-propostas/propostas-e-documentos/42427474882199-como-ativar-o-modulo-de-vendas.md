@@ -3,7 +3,7 @@ id: "42427474882199"
 titulo: "Como ativar o módulo de vendas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427474882199-Como-ativar-o-m%C3%B3dulo-de-vendas"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:12Z"
+atualizado_em: "2026-11-11T16:10:18Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452272", "sync_hash_1679e5a76e73"]
 ---
 
@@ -26,5 +26,3 @@ Você também pode configurar alguns detalhes do módulo clicando na seta ao lad
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

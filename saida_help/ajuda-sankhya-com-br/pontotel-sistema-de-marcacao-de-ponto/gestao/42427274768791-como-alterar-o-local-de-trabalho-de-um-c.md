@@ -3,7 +3,7 @@ id: "42427274768791"
 titulo: "Como alterar o Local de Trabalho de um coletor (dispositivo)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427274768791-Como-alterar-o-Local-de-Trabalho-de-um-coletor-dispositivo"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:52:05Z"
+atualizado_em: "2026-11-11T16:13:01Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e6c8f57b203409937d", "sync_hash_a919cc9cd10d"]
 ---
 
@@ -41,5 +41,3 @@ Passo a passo para ajustar locais de trabalho do coletor
 ---
 
 Pronto! O dispositivo coletor foi atualizado e já está vinculado ao(s) novo(s) local(is) de trabalho. A partir de agora, todos os colaboradores associados a esse local poderão registrar o ponto neste dispositivo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao site [Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

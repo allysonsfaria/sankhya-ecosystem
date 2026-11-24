@@ -3,15 +3,15 @@ id: "20941208310167"
 titulo: "Como gerar o Informe de Rendimentos pela folha ou pelo eSocial"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial"
 trilha: "Manual do Produto > Pessoas+ > Encargos e Obrigações Legais > Nova DIRF e Informe de Rendimentos > Conferência do IRRF no eSocial"
-atualizado_em: "2026-10-01T18:04:15Z"
+atualizado_em: "2026-11-09T18:43:48Z"
 rotulos: ["Impostos", "Declaração", "DIRF", "eSocial", "Folha de Pagamento", "br.com.sankhya.rh.GeracaoGuias", "Geração  de Guias", "Pessoal+", "Informe de Rendimentos", "Instrução Normativa RFB n.º 2.060/2021"]
 ---
 
 # Como gerar o Informe de Rendimentos pela folha ou pelo eSocial
 
 **Módulo:** Pessoal+
-**Versão Mínima:**5.76.0 
-**SAN eSocial:** 3.41 
+**Versão Mínima:** 5.76.0
+**SAN eSocial:** 3.41
 **Caminho de Acesso:** Pessoal+ > Rotinas Folha > Geração de Guias
 **ID da Tela:** br.com.sankhya.rh.GeracaoGuias
 
@@ -19,15 +19,15 @@ rotulos: ["Impostos", "Declaração", "DIRF", "eSocial", "Folha de Pagamento", "
 
 ### Sumário
 
-[Descrição e Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEJHKYYGM5YWS98TP86S0AF8)
-[1. Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHHEN852B34DK3P1A507270)
-[2. Jornada de Uso](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHHGHRW2B5R424TB1D8269E)
-   [Gerar o Informe](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KR3VH745TNHTQQRQQH0S19ZK)
-   [Qual forma usar](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#qual-forma-usar)
- [3. Pontos de Atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHNMN6QYYQCG0TZ0MPH1EF2)
- [4. Dicas de Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHNMN6WDR35643HV50GGNQK)
-[Perguntas Frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHNMN6Z0WGXED0EBMY26XGP)
-[Artigos Relacionados](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01M3W2ZSVAPCBW53V7HDRV9NJ5)
+- [Descrição e Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEJHKYYGM5YWS98TP86S0AF8)
+- [1. Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHHEN852B34DK3P1A507270)
+- [2. Jornada de Uso](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHHGHRW2B5R424TB1D8269E)
+  - [Gerar o Informe](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KR3VH745TNHTQQRQQH0S19ZK)
+  - [Qual forma usar](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#qual-forma-usar)
+- [3. Pontos de Atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHNMN6QYYQCG0TZ0MPH1EF2)
+- [4. Dicas de Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHNMN6WDR35643HV50GGNQK)
+- [Perguntas Frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01KEHNMN6Z0WGXED0EBMY26XGP)
+- [Artigos Relacionados](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167-Como-gerar-o-Informe-de-Rendimentos-pela-folha-ou-pelo-eSocial#h_01M3W2ZSVAPCBW53V7HDRV9NJ5)
 
 ---
 
@@ -53,7 +53,8 @@ As duas formas usam o mesmo modelo de PDF. O que muda é a origem dos valores:
 Confira estes pontos antes de gerar. Eles evitam informes vazios ou com valores incorretos.
 
 - **Permissões necessárias**
-  - Acesso liberado para a tela **Geração de Guias** (Pessoal+ > Rotinas Folha). Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
+
+  - Acesso liberado para a tela **Geração de Guias** (Pessoal+ > Rotinas Folha). Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
   - Acesso às empresas que vai selecionar.
 - **Configurações prévias**
 
@@ -72,10 +73,12 @@ Confira estes pontos antes de gerar. Eles evitam informes vazios ou com valores 
   - O funcionário tem CPF cadastrado.
   - Para enviar o informe por e-mail, o funcionário tem e-mail cadastrado.
 - **Para gerar pela Folha de pagamento**
+
   - As folhas do ano-base estão calculadas e têm data de pagamento dentro do ano. O sistema usa o regime de caixa: vale a data de pagamento, não a competência.
   - Os eventos (rubricas) estão marcados para uso no eSocial e têm a incidência de IRRF correta. Eventos sem incidência de IRRF não entram no informe.
   - A categoria eSocial do funcionário está correta. Ela define a natureza do rendimento e o código de receita.
 - **Para gerar pelo eSocial (S-5002)**
+
   - Os eventos S-1210 do ano-base foram transmitidos.
   - Os retornos S-5002 foram recebidos e importados no sistema. Sem S-5002, o funcionário não aparece na lista.
   - Se houve pagamento de processo trabalhista no ano, o S-2501 do processo foi enviado e teve retorno do eSocial.
@@ -95,12 +98,15 @@ Com as configurações realizadas, acesse a tela **Geração de Guias** e, prime
 
 1. Preencha o campo **Ano base (Ano calendário)** com o ano em que os rendimentos foram pagos.
 
-   Aparecem apenas trabalhadores com pagamento nesse ano, pela **data de pagamento** da folha.
+Aparecem apenas trabalhadores com pagamento nesse ano, pela **data de pagamento** da folha.
 
-   Desligados aparecem normalmente se receberam algum valor no período.
+Desligados aparecem normalmente se receberam algum valor no período.
+
 2. Selecione a **Forma de Geração** do relatório:
-   - **Folha de pagamento (cálculo):** utiliza os valores calculados na folha, considerando a data de pagamento no ano-base, como: salários, férias, 13º, pensões, previdência, plano de saúde e IRRF;
-   - **eSocial (S-5002):** utiliza exclusivamente os retornos do eSocial, considerando apenas trabalhadores com pagamento enviado no evento S-1210 e retorno disponível do S-5002 dentro do ano-base informado.
+
+- **Folha de pagamento (cálculo):** utiliza os valores calculados na folha, considerando a data de pagamento no ano-base, como: salários, férias, 13º, pensões, previdência, plano de saúde e IRRF;
+- **eSocial (S-5002):** utiliza exclusivamente os retornos do eSocial, considerando apenas trabalhadores com pagamento enviado no evento S-1210 e retorno disponível do S-5002 dentro do ano-base informado.
+
 3. Marque **Liberar informes para os funcionários** se quiser disponibilizar os informes no **Portal RH** e enviá-los por e-mail.
 4. Clique na etapa **2 Empresas** ou no botão **Próximo** para avançar para a próxima etapa.
 
@@ -111,7 +117,8 @@ Com as configurações realizadas, acesse a tela **Geração de Guias** e, prime
 
 1. Clique nos cards das **Empresas** responsáveis pelo Informe.
 
-   A lista mostra só as matrizes; as filiais entram automaticamente.
+A lista mostra só as matrizes; as filiais entram automaticamente.
+
 2. Avance para a próxima etapa.
 
 ![Imagem 2: Avance para a próxima etapa.](https://ajuda.sankhya.com.br/hc/article_attachments/37564073129751)
@@ -120,31 +127,32 @@ Com as configurações realizadas, acesse a tela **Geração de Guias** e, prime
 
 1. Selecione os colaboradores que irão compor o Informe:
 
-   - individualmente, clicando nos respectivos cards ou
-   - utilizando a opção **Marcar todos**.
-2. Para facilitar essa seleção, utilize os **Filtros** padrões ou personalizados (por meio da opção **Gerenciar filtros**).
+- individualmente, clicando nos respectivos cards ou
+- utilizando a opção **Marcar todos**.
+
+2. Para facilitar essa seleção, utilize os ![Imagem 3: Para facilitar essa seleção, utilize os Filtros padrões ou personalizados (por meio da opção Gerenciar filtros ).](https://ajuda.sankhya.com.br/hc/article_attachments/20954231167511) **Filtros** padrões ou personalizados (por meio da opção **Gerenciar filtros**).
 3. Avance para a etapa final.
 
-[GIF animado: Imagem 3: Avance para a etapa final.](https://ajuda.sankhya.com.br/hc/article_attachments/37564096952343)
+[GIF animado: Imagem 4: Avance para a etapa final.](https://ajuda.sankhya.com.br/hc/article_attachments/37564096952343)
 
 **Etapa 4 – Gerar**
 
 1. Clique no botão **Gerar.**
 
-   Os Informes estarão disponíveis para:
+Os Informes estarão disponíveis para:
 
-   - salvar no computador;
-   - imprimir;
-   - enviar por e-mail.
+- salvar no computador;
+- imprimir;
+- enviar por e-mail.
 
-![Imagem 4: enviar por e-mail.](https://ajuda.sankhya.com.br/hc/article_attachments/37564096955287)
+![Imagem 5: enviar por e-mail.](https://ajuda.sankhya.com.br/hc/article_attachments/37564096955287)
 
 - Para envio por e-mail, clique em **Enviar comprovantes por e-mail** e confirme.
 
   | **⚠️** **Atenção**  O ícone de e-mail (envelope) só aparece se a marcação **Liberar informes para os funcionários** tiver sido habilitada na etapa 1 da geração. |
   | --- |
 
-![Imagem 5: O ícone de e-mail (envelope) só aparece se a marcação Liberar informes para os funcionários tiver sido habilitada na…](https://ajuda.sankhya.com.br/hc/article_attachments/37564073132567)
+![Imagem 6: O ícone de e-mail (envelope) só aparece se a marcação Liberar informes para os funcionários tiver sido habilitada na…](https://ajuda.sankhya.com.br/hc/article_attachments/37564073132567)
 
 | ℹ️ **Nota** Gerando pelo eSocial (S-5002): o que muda Na opção **eSocial (S-5002)**, o Informe é gerado com base nas informações enviadas ao eSocial e nos respectivos retornos do S-5002.   1. o evento **S-1210** (informações de pagamento) enviado dentro do ano-base; e 2. o retorno do evento **S-5002** (imposto de renda retido na fonte) disponível para o mesmo período.   Os valores são a soma dos retornos do S-5002 por CPF do beneficiário, de janeiro a dezembro do ano-base.   | **⚠️** **Atenção**  O Informe é gerado com base nos retornos do eSocial. Por isso, se houver eventos ainda sem retorno ou alterações na folha que ainda não foram refletidas no eSocial, os valores podem ser diferentes dos apresentados na geração pela folha. | | --- |   **Processos trabalhistas no Informe**  A partir da versão **5.129**, na forma **eSocial (S-5002)**, o Informe também considera os valores pagos em processos trabalhistas enviados ao eSocial (evento **S-2501**). Esses valores são somados aos demais rendimentos do funcionário, sem substituir nem duplicar.  Os valores são apresentados nos campos correspondentes do Informe, conforme sua natureza:   - **Valores do próprio ano** (decisão da Justiça do Trabalho ou acordo em comissão de conciliação): somados aos rendimentos tributáveis, ao INSS, à pensão alimentícia, ao IRRF e ao 13º salário. Diárias, ajuda de custo, indenizações, abono pecuniário e auxílio-moradia vão para os rendimentos isentos. - **Valores de anos anteriores**: aparecem em **Rendimentos Recebidos Acumuladamente (RRA)**, com o número do processo, a natureza, a quantidade de meses, as despesas com a ação judicial e o IRRF. - **Informações Complementares**: mostram os meses de pagamento do RRA e a pensão alimentícia de cada beneficiário, separada por tipo (mensal, 13º salário e rendimento isento).  | **⚠️** **Atenção**  Para que os valores de processos trabalhistas sejam considerados no Informe, o evento S-2501 precisa ter retorno do eSocial. Se o S-2501 for retificado, somente a versão mais recente será considerada. Se o evento for excluído, os valores do processo deixarão de ser considerados no Informe. | | --- | |
 | --- | --- | --- |
@@ -174,6 +182,16 @@ Em qualquer caso, use a mesma forma para todos os trabalhadores do ano-base.
 - É gerado **um Informe por empregador**.
 - Quando o trabalhador possui mais de um contrato com o mesmo empregador, os valores são **agrupados**.
 - Rendimentos com **exigibilidade suspensa** são apresentados separadamente, conforme a legislação.
+- O **13º salário** do campo **5 – Rendimentos Sujeitos à Tributação Exclusiva** é o valor líquido. O sistema desconta do 13º as deduções do próprio 13º:
+
+  - dedução de dependentes;
+  - pensão alimentícia;
+  - contribuição previdenciária oficial;
+  - contribuição previdenciária complementar;
+  - FAPI;
+  - IRRF.
+
+  Quando as deduções somam mais que o 13º, o campo vem zerado. A regra é a mesma nas duas formas de geração.
 
 ### 4. Dicas de Usabilidade
 
@@ -222,6 +240,16 @@ Quando o S-2501 for retificado, o Informe considera somente a **versão mais rec
 **10. O processo trabalhista foi enviado, mas o S-2501 ainda não teve retorno. Os valores aparecem no Informe?**
 
 Não. Os valores do processo trabalhista são considerados no Informe após o **S-2501 ter retorno do eSocial**.
+
+**11. O 13º salário veio zerado no campo 5. Por quê?**
+
+O campo 5 mostra o 13º líquido, ou seja, o 13º menos as deduções do 13º: dependentes, pensão alimentícia, contribuição previdenciária oficial e complementar, FAPI e IRRF. Quando as deduções somam mais que o 13º, o campo vem zerado. Isso vale para as duas formas de geração.
+
+Por exemplo, um funcionário recebeu R$ 340,79 de 13º na rescisão. A dedução de dependentes foi de R$ 379,18 e a contribuição previdenciária, de R$ 38,33. As deduções somam R$ 417,51, mais que o 13º, e o campo 5 vem zerado.
+
+Se o 13º deveria aparecer, confira a incidência de IRRF dos eventos de 13º. O campo 5 soma só os eventos com incidência **12 – Rendimento Tributável – 13º Salário**.
+
+📚 Consulte: [IRRF do 13º salário sobre o aviso prévio indenizado](https://ajuda.sankhya.com.br/hc/pt-br/articles/44887556336023).
 
 ### Artigos Relacionados
 

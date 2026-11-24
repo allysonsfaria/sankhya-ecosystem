@@ -3,7 +3,7 @@ id: "44010938941591"
 titulo: "Limite de Mensagens para WhatsApp - Meta"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010938941591-Limite-de-Mensagens-para-WhatsApp-Meta"
 trilha: "Flowbiz > Meta"
-atualizado_em: "2026-10-05T18:51:19Z"
+atualizado_em: "2026-11-11T16:05:21Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_132", "sync_hash_460688e05e5d"]
 ---
 
@@ -40,4 +40,4 @@ Se todos os critérios forem atendidos, a Meta normalmente **eleva seu limite e
 
 Se a qualidade cair (ou seja, muitos bloqueios ou denúncias), o limite pode ser mantido ou até reduzido em um nível.
 
-Caso ainda tenha dúvidas, é só entrar em contato com nossa equipe de suporte pelo chat da ferramenta — estamos aqui para ajudar! 😊
+😊

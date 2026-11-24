@@ -3,7 +3,7 @@ id: "42427328920855"
 titulo: "Como habilitar o banco de horas para um colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427328920855-Como-habilitar-o-banco-de-horas-para-um-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T12:54:10Z"
+atualizado_em: "2026-11-11T16:11:45Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f30822ec0b90181d9f66", "sync_hash_b8c6882cd4c6"]
 ---
 
@@ -21,8 +21,6 @@ O banco de horas permite registrar e compensar as horas extras ou negativas dos 
 2. Caso haja regra(s) de banco criada(s), veja se sua configuração está conforme o esperado.
 3. Se não houver nenhuma regra criada, crie uma nova regra.
 
-> ⚠️ Atenção: caso não saiba como criar uma regra de banco de horas, [entre em contato](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0) com nosso time de suporte para auxiliarmos na criação
-
 ---
 
 ## 2. Aplique a regra no cadastro do empregado
@@ -38,5 +36,3 @@ O banco de horas permite registrar e compensar as horas extras ou negativas dos 
 5. Após salvar, o saldo de banco de horas passará a aparecer na folha do colaborador.
 
 ---
-
-Se precisar de auxílio ou tiver dúvidas sobre a configuração do banco de horas, entre em contato com o nosso time pelo Chat integrado na plataforma ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700)!

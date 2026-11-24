@@ -3,7 +3,7 @@ id: "42427299843223"
 titulo: "Como excluir ou inativar uma escala"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427299843223-Como-excluir-ou-inativar-uma-escala"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:53:47Z"
+atualizado_em: "2026-11-11T16:12:00Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee17d047ef83d5e17efa", "sync_hash_3461c7d7574e"]
 ---
 
@@ -71,5 +71,3 @@ Mensagem de erro quando há um empregado vinculado à escala
 ---
 
 Excluir ou inativar uma escala que não está sendo usada ajuda a manter o sistema Pontotel organizado e evita confusões nos registros de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

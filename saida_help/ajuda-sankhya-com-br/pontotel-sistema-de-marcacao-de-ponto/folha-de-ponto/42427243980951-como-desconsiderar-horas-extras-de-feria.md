@@ -3,7 +3,7 @@ id: "42427243980951"
 titulo: "Como desconsiderar horas extras de feriado de um colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427243980951-Como-desconsiderar-horas-extras-de-feriado-de-um-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:25Z"
+atualizado_em: "2026-11-11T16:12:49Z"
 rotulos: ["sync_hc", "sync_hash_383729321a95", "pontotel", "pontotel_6a3329cf682962f5c8e6fb6e"]
 ---
 
@@ -41,5 +41,3 @@ Neste artigo, veremos como configurar essa alteração diretamente no cadastro d
 ---
 
 Após realizar a configuração, as horas extras realizadas em feriados deixarão de ser consideradas nos cálculos do colaborador selecionado, conforme a regra aplicada. Essa configuração pode ser utilizada para atender acordos internos, políticas específicas ou necessidades operacionais da empresa.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

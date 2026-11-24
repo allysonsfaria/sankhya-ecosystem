@@ -3,7 +3,7 @@ id: "42427481264279"
 titulo: "Quais são os módulos do sistema?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427481264279-Quais-s%C3%A3o-os-m%C3%B3dulos-do-sistema"
 trilha: "PLOOMES: Automação de propostas  > Geral"
-atualizado_em: "2026-08-11T16:14:35Z"
+atualizado_em: "2026-11-11T16:09:52Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5596340", "sync_hash_72fc46ee733d"]
 ---
 
@@ -334,7 +334,6 @@ Para contratar algum dos módulos adicionais, entre em contato com:
 - a pessoa responsável pelo seu relacionamento com o Ploomes (CS).
 
   ou
-- nosso time de suporte (para ter direcionamentos).
 
 ---
 
@@ -349,5 +348,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

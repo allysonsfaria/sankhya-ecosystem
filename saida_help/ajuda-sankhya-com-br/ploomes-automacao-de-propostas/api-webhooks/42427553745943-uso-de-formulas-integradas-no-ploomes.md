@@ -3,7 +3,7 @@ id: "42427553745943"
 titulo: "Uso de Fórmulas Integradas no Ploomes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427553745943-Uso-de-F%C3%B3rmulas-Integradas-no-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > API & Webhooks"
-atualizado_em: "2026-08-11T16:14:30Z"
+atualizado_em: "2026-11-11T16:09:47Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12894829", "sync_hash_87cf409c6e3b"]
 ---
 
@@ -118,5 +118,3 @@ Consulte a referência completa de códigos HTTP [aqui](https://developer.mozill
 
 - O método usado não é aceito pela API de destino.
 - Verifique a documentação da API utilizada.
-
-Qualquer dúvida pontual sobre esse tipo de fórmula pode ser direcionada à nossa equipe de suporte que estará à disposição para te apoiar.

@@ -3,7 +3,7 @@ id: "360044613234"
 titulo: "Tela Configuração de Armazenagem"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613234-Tela-Configura%C3%A7%C3%A3o-de-Armazenagem"
 trilha: "Manual do Produto > Suprimentos e Estoque > WMS"
-atualizado_em: "2026-07-29T14:14:28Z"
+atualizado_em: "2026-11-19T21:50:51Z"
 rotulos: ["AJUDA DO SKW", "manual", "Configuração", "WMS", "Estoque", "WMSINCEXPAUTO", "Armazenagem Seletiva", "Configuração de Armazenagem", "Indefinido", "WMSDIGLOTARMEXP", "br.com.sankhya.configuracao.armazenagem", "Configuração de Armazenagem manual", "Configuração de estratégias de armazenagem", "Geração de tarefas para endereço indefinido", "Mensagens personalizadas no coletor de dados", "Squad WMS", "Armazenagem"]
 ---
 
@@ -164,9 +164,11 @@ O sistema tenta armazenar o produto em endereços que já possuem o mesmo produt
 
 ![Exemplo de armazenagem no endereço 1051 completando com o produto A](https://ajuda.sankhya.com.br/hc/article_attachments/360086297853)
 
-**⚠️ Atenção**
+**ℹ️ Nota**
 
-Quando a quantidade restante a armazenar for menor que um palete completo (a quantidade de **lastro × camada** configurada para o produto), essa quantidade residual **não é armazenada** nesse endereço — a capacidade que sobrar fica sem uso nessa execução. Exemplo: restam 50 unidades para armazenar, o palete completo do produto equivale a 20 unidades e o endereço tem folga para 80; o sistema gera 2 tarefas de 20 unidades (40 no total) e as 10 unidades restantes não são direcionadas para esse endereço. Esse comportamento é diferente do que ocorre em [Endereços Vazios](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613234-Tela-Configura%C3%A7%C3%A3o-de-Armazenagem#enderecosvazios), onde a quantidade residual pode ser aproveitada no mesmo endereço.
+Com as marcações **Usar lastro x camada** e **Múltiplas tarefas no mesmo endereço** habilitadas na regra, e com os cadastros de lastro × camada e de peso ou cubagem no produto (veja [Consolidação de paletes no mesmo endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613234-Tela-Configura%C3%A7%C3%A3o-de-Armazenagem#consolidacao)), a quantidade que sobra depois dos paletes completos também é armazenada no mesmo endereço, numa última tarefa, até a capacidade disponível dele. Exemplo: restam 50 unidades para armazenar, o palete completo do produto equivale a 20 unidades e o endereço tem capacidade disponível para 80. O sistema gera 2 tarefas de 20 unidades e uma terceira de 10, todas para esse mesmo endereço: as 50 unidades ficam juntas, sem precisar de outro endereço para as 10 restantes.
+
+Com a marcação **Múltiplas tarefas no mesmo endereço** habilitada, o sistema também considera para completar o endereço que ainda não tem o produto guardado, mas já tem uma tarefa de armazenagem desse produto ainda não confirmada. A quantidade respeita a capacidade disponível do endereço, que já desconta o que está guardado e as tarefas ainda não confirmadas. Com a marcação desabilitada, o sistema só considera o endereço que já tem o produto guardado.
 
 #### Preferir Endereços
 
@@ -346,5 +348,4 @@ Esse serviço de mensagens pode ser aplicado nos seguintes processos:
 
 ## Pontos de atenção
 
-- **Completar Endereços** e **Endereços Vazios** tratam o resíduo (quantidade menor que um palete completo) de forma diferente: em Endereços Vazios o resíduo pode ser aproveitado no mesmo endereço; em Completar Endereços, não — a capacidade restante fica ociosa nessa execução. Os dois nomes sugerem "completar ao máximo", mas o comportamento real de Completar Endereços é mais conservador do que o nome indica.
 - A consolidação de paletes no mesmo endereço depende de três condições simultâneas: cadastro de peso e/ou cubagem no produto, cadastro de lastro × camada no produto, e as marcações de regra habilitadas. A ausência de qualquer uma delas desativa a consolidação silenciosamente, sem aviso na interface.

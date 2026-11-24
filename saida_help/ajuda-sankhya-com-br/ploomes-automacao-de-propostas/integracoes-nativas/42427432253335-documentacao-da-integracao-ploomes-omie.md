@@ -3,7 +3,7 @@ id: "42427432253335"
 titulo: "Documentação da Integração Ploomes - Omie"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427432253335-Documenta%C3%A7%C3%A3o-da-Integra%C3%A7%C3%A3o-Ploomes-Omie"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:57Z"
+atualizado_em: "2026-11-11T16:10:52Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452457", "sync_hash_1fa6d0c0f953"]
 ---
 
@@ -472,5 +472,3 @@ Esse comportamento é uma limitação do Omie e, por consequência, impacta a in
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

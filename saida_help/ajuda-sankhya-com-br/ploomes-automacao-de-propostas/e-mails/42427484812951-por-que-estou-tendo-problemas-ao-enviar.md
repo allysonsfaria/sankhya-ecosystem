@@ -3,7 +3,7 @@ id: "42427484812951"
 titulo: "Por que estou tendo problemas ao enviar e-mails pelo Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427484812951-Por-que-estou-tendo-problemas-ao-enviar-e-mails-pelo-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-03T13:29:02Z"
+atualizado_em: "2026-11-11T16:10:25Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452322", "sync_hash_ea88339acbb9"]
 ---
 
@@ -51,5 +51,3 @@ Alguns servidores de SMTP, como o KingHost, bloqueiam o envio de e-mails interna
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

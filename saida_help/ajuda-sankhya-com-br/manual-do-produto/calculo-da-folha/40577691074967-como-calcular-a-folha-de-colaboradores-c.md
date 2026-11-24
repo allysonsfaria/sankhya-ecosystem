@@ -3,15 +3,15 @@ id: "40577691074967"
 titulo: "Como calcular a folha de colaboradores com múltiplos contratos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/40577691074967-Como-calcular-a-folha-de-colaboradores-com-m%C3%BAltiplos-contratos"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Cálculo da Folha"
-atualizado_em: "2026-10-02T15:36:23Z"
+atualizado_em: "2026-10-30T12:26:23Z"
 rotulos: ["Configuração", "Contrato", "Impostos", "Folha", "eSocial", "ID: br.com.sankhya.rh.CalculoIndFolha", "Pessoal+", "Cálculo para Múltiplos Contratos"]
 ---
 
 # Como calcular a folha de colaboradores com múltiplos contratos
 
 **Módulo:** Pessoal+
-**Versão Mínima:**5.103
-**Caminho de Acesso:**Pessoal+ › Rotinas Folha › Cálculos
+\*\*Versão Mínima:\*\*5.103
+\*\*Caminho de Acesso:\*\*Pessoal+ › Rotinas Folha › Cálculos
 **ID da Tela:** br.com.sankhya.rh.CalculoIndFolha
 
 ---
@@ -49,8 +49,9 @@ Também será considerado múltiplo contrato quando houver, na mesma competênci
 | Contrato ativo e outro desligado na mesma competência | Sim |
 | Transferência para outra filial do mesmo empregador, sem coexistência de contratos ativos | Não |
 
-| **⚠️** **Atenção**  Uma transferência entre empresas do mesmo empregador não caracteriza múltiplo contrato quando existe continuidade contratual e apenas um vínculo permanece ativo. |
+|  |
 | --- |
+| **⚠️** **Atenção** Uma transferência entre empresas do mesmo empregador não caracteriza múltiplo contrato quando existe continuidade contratual e apenas um vínculo permanece ativo. |
 
 ### Pré-requisitos
 
@@ -59,7 +60,7 @@ Antes de processar a folha, garanta que:
 - A opção **Considerar múltiplos contratos nos cálculos** esteja marcada como **Sim** no cadastro da empresa matriz (Pessoal+ > Cadastros > Empresas).
 - As filiais estejam corretamente vinculadas à empresa matriz.
 - Os contratos do trabalhador estejam cadastrados com o mesmo CPF e para o mesmo empregador (mesmo CNPJ raiz).
-- Para trabalhadores autônomos, os Recibos de Pagamento de Autônomo (RPAs) da competência já tenham sido calculados, ou o sistema bloqueia o cálculo.
+- Para trabalhadores autônomos, os Recibos de Pagamento de Autônomo (RPAs) da competência já tenham sido calculados.
 
 ### Jornada de Uso
 
@@ -73,8 +74,9 @@ A rotina é automática após a ativação. Siga os passos para configurar e val
 
    ![Imagem 1: Na aba Informações Gerais , ative a opção Considerar múltiplos contratos nos cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/41598008924695)
 
-   | ℹ️ **Nota**  Esta configuração é centralizada. Uma vez ativada na matriz, ela é aplicada automaticamente a todas as filiais vinculadas, não sendo necessário repetir o processo. |
+   |  |
    | --- |
+   | ℹ️ **Nota** Esta configuração é centralizada. Uma vez ativada na matriz, ela é aplicada automaticamente a todas as filiais vinculadas, não sendo necessário repetir o processo. |
 
 #### 2. Confira o cadastro dos trabalhadores
 
@@ -103,8 +105,9 @@ A rotina é automática após a ativação. Siga os passos para configurar e val
    4. O INSS respeita o teto da categoria.
    5. O IRRF é calculado sobre a base consolidada real.
 
-   | **⚠️** **Atenção**  Se um trabalhador autônomo tiver RPAs pendentes de cálculo na competência, o sistema irá bloquear o cálculo da folha mensal para ele com a mensagem:   "**Atenção! Cálculo não permitido. Calcule os RPA(s) antes de processar o mensal.**" |
+   |  |
    | --- |
+   | **⚠️** **Atenção** Se um trabalhador autônomo tiver RPAs pendentes de cálculo na competência, o sistema irá bloquear o cálculo da folha mensal para ele com a mensagem:  \*"**Atenção! Cálculo não permitido. Calcule os RPA(s) antes de processar o mensal.**"\* |
 
 #### 4. Conferência da(s) folha(s)
 
@@ -156,7 +159,7 @@ O usuário tenta excluir uma folha que impacta cálculos posteriores por recompo
 
 ### Pontos de Atenção
 
-🔹**Validações realizadas no cadastro do trabalhador**
+#### 🔹Validações realizadas no cadastro do trabalhador
 
 Ao cadastrar ou alterar um trabalhador que possua múltiplos contratos para o mesmo empregador, o sistema realiza validações adicionais para auxiliar na conferência das informações.
 
@@ -176,8 +179,9 @@ Ao cadastrar ou alterar um trabalhador que possua múltiplos contratos para o me
 
   Caso isso ocorra, será apresentada uma mensagem de confirmação para que você decida se deseja prosseguir.
 
-  | ℹ️ **Nota**  As validações de carga horária, código de carga horária e código de função são apenas informativas. Você pode optar por prosseguir com o cadastro após confirmar a mensagem apresentada pelo sistema. |
+  |  |
   | --- |
+  | ℹ️ **Nota** As validações de carga horária, código de carga horária e código de função são apenas informativas. Você pode optar por prosseguir com o cadastro após confirmar a mensagem apresentada pelo sistema. |
 - **Categorias que possuem bloqueio para múltiplos contratos**
 
   Algumas categorias para o eSocial não permitem mais de um contrato ativo para o mesmo empregador:
@@ -187,7 +191,7 @@ Ao cadastrar ou alterar um trabalhador que possua múltiplos contratos para o me
 
   As demais categorias continuam seguindo as regras de múltiplos contratos normalmente.
 
-🔹**Validações no Importador Folha**
+#### 🔹Validações no Importador Folha
 
 As mesmas regras também são consideradas durante a importação de colaboradores pelo **Importador Folha**.
 
@@ -197,7 +201,7 @@ Nesse processo:
 - **Estagiário (categoria 901)**: caso exista mais de um contrato ativo para o mesmo CPF e empregador, o registro também será rejeitado e informado na planilha de erros.
 - As validações referentes à carga horária semanal, código de carga horária e código de função **não bloqueiam a importação**. Os registros são importados normalmente, cabendo ao usuário revisar posteriormente as inconsistências apontadas, quando aplicável.
 
-🔹**Validações nas Requisições Individuais**
+#### 🔹Validações nas Requisições Individuais
 
 Além das validações realizadas durante o cadastro e a alteração do trabalhador, o sistema também verifica situações de múltiplos contratos na **aprovação individual de requisições**, garantindo maior conformidade com a legislação trabalhista e consistência das informações.
 
@@ -206,8 +210,9 @@ Essas validações são aplicadas nas aprovações realizadas pelas seguintes ro
 - **Painel de Lideranças** (Pessoal+ > Rotinas Folha);
 - **Gerenciador de DP** (Pessoal+ > Rotinas Folha).
 
-  | **⚠️** **Atenção**  As validações descritas nesta seção são aplicadas apenas às aprovações individuais. As aprovações em lote ainda não contemplam esse comportamento. |
+  |  |
   | --- |
+  | **⚠️** **Atenção** As validações descritas nesta seção são aplicadas apenas às aprovações individuais. As aprovações em lote ainda não contemplam esse comportamento. |
 
 As seguintes requisições possuem validações específicas:
 
@@ -231,8 +236,9 @@ Nesses casos, será apresentada uma mensagem informando que a legislação não 
   - prossiga com a aprovação; ou
   - cancele a operação para revisar a informação.
 
-    | **⚠️** **Atenção**  Essa validação possui caráter informativo e não impede a aprovação da requisição. |
+    |  |
     | --- |
+    | **⚠️** **Atenção** Essa validação possui caráter informativo e não impede a aprovação da requisição. |
 - **Requisição de Alteração Temporária de Carga Horária**
 
 O sistema compara os contratos ativos do mesmo CPF pertencentes à mesma empresa matriz.
@@ -248,7 +254,7 @@ Caso outro contrato ativo utilize o mesmo código de carga horária, será apres
 
 Assim como na alteração de função, essa validação é apenas informativa.
 
-🔹**Recálculo e exclusão de folhas com dependência**
+#### 🔹Recálculo e exclusão de folhas com dependência
 
 A alteração em um contrato pode impactar os valores de outros. Por isso, o sistema possui travas de segurança.
 
@@ -259,14 +265,15 @@ A alteração em um contrato pode impactar os valores de outros. Por isso, o sis
 
   O sistema registrará uma advertência no Gerenciador de Folhas para que você faça o ajuste de forma manual e controlada.
 
-🔹**Base legal para INSS e IRRF**
+#### 🔹Base legal para INSS e IRRF
 
 A recomposição de bases de INSS e IRRF segue as diretrizes da legislação previdenciária e da Receita Federal.
 
-| ℹ️ **Nota**  Este processo visa garantir a conformidade com as obrigações legais, como o teto de contribuição do INSS e a tabela progressiva do Imposto de Renda. É fundamental que as categorias dos trabalhadores (eSocial) e os eventos (rubricas) estejam configurados corretamente. Para mais detalhes, consulte sempre a legislação vigente. |
+|  |
 | --- |
+| ℹ️ **Nota** Este processo visa garantir a conformidade com as obrigações legais, como o teto de contribuição do INSS e a tabela progressiva do Imposto de Renda. É fundamental que as categorias dos trabalhadores (eSocial) e os eventos (rubricas) estejam configurados corretamente. Para mais detalhes, consulte sempre a legislação vigente. |
 
-🔹**Alertas**
+#### 🔹Alertas
 
 1. **O cálculo mensal do autônomo foi bloqueado**
 

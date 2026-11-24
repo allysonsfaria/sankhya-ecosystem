@@ -3,13 +3,11 @@ id: "42427671673367"
 titulo: "Como editar clientes em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427671673367-Como-editar-clientes-em-massa"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:06:59Z"
+atualizado_em: "2026-11-11T16:09:23Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7937243", "sync_hash_19bdd4206541"]
 ---
 
 # Como editar clientes em massa
-
-**Essa operação é irreversível e deve ser feita com muito cuidado - em caso de dúvidas, entre em contato com o suporte.**
 
 Existem diversos motivos para que se queira editar as informações dos seus clientes em massa. Por exemplo, caso um vendedor saia da empresa, seria estratégico transferir seus clientes para a responsabilidade de um outro vendedor. Realizar essa alteração manualmente demandaria um tempo considerável, por isso realizamos através da edição em massa.
 

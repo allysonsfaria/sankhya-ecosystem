@@ -3,7 +3,7 @@ id: "40279701222935"
 titulo: "Como calcular o dissídio (folha complementar)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/40279701222935-Como-calcular-o-diss%C3%ADdio-folha-complementar"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Reajustes Salariais e Dissídio"
-atualizado_em: "2026-10-02T15:38:13Z"
+atualizado_em: "2026-10-30T12:26:25Z"
 rotulos: ["Configuração", "Eventos", "Impostos", "ID: br.com.sankhya.rh.ReajusteSalarial", "br.com.sankhya.rh.RegrasCalculo", "Folha de Pagamento", "Dissídio", "ID: br.com.sankhya.rh.Sindicato", "Reajuste Salarial", "Pessoal+", "ID: br.com.sankhya.rh.CadastroEventos", "Reajuste Salarial CCT", "Cálculo de Dissídio (Folha Complementar)", "FPCALCDISSMEM"]
 ---
 
@@ -40,7 +40,7 @@ Essas diferenças são calculadas com base no novo salário e comparadas com os 
 
 Antes de calcular o dissídio, é essencial validar as configurações abaixo:
 
-**(1)** **Cadastro de Eventos**
+![Imagem 1: Cadastro de Eventos](https://ajuda.sankhya.com.br/hc/article_attachments/40280105811607) **Cadastro de Eventos**
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Cadastros
@@ -48,15 +48,15 @@ Antes de calcular o dissídio, é essencial validar as configurações abaixo:
 
 1. Acesse a tela [**Eventos**](https://ajuda.sankhya.com.br/hc/pt-br/articles/33041194565911) (Pessoal+ > Cadastros) e confira se todos os eventos que deverão participar do cálculo de dissídio estão:
 
-   - ativos;
-   - com o checkbox **Tem seus valores recalculados** marcado na aba **Avançado**;
-   - em casos de recálculo de rescisão, onde serão pagas as diferenças de verbas indenizadas, observar também se o checkbox **Evento de indenização integrante do Aviso Prévio Indenizado** está marcado;
-   - verifique se as bases de cálculo dos impostos (INSS, IRRF, FGTS) estão com a opção **Complementar** no campo **Evento como regra em cálculo de** na aba **Básico**.
+- ativos;
+- com o checkbox **Tem seus valores recalculados** marcado na aba **Avançado**;
+- em casos de recálculo de rescisão, onde serão pagas as diferenças de verbas indenizadas, observar também se o checkbox **Evento de indenização integrante do Aviso Prévio Indenizado** está marcado;
+- verifique se as bases de cálculo dos impostos (INSS, IRRF, FGTS) estão com a opção **Complementar** no campo **Evento como regra em cálculo de** na aba **Básico**.
 
-     | **⚠️** **Atenção**  Isso permite que o sistema trate corretamente os valores retroativos. |
-     | --- |
+  | **⚠️** **Atenção**  Isso permite que o sistema trate corretamente os valores retroativos. |
+  | --- |
 
-**(2)**  **Regras de Cálculo**
+![Imagem 2: Regras de Cálculo](https://ajuda.sankhya.com.br/hc/article_attachments/40280077366295)  **Regras de Cálculo**
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Cadastros
@@ -70,7 +70,7 @@ Antes de calcular o dissídio, é essencial validar as configurações abaixo:
   Essa configuração garante que o percentual de reajuste seja aplicado corretamente nos eventos.
 - **Admissões durante o período de referência**: marque **Considerar mês de admissão independente dos dias trabalhados** para que o sistema inclua corretamente o mês de admissão no cálculo do dissídio, mesmo quando o colaborador não trabalhou o mês completo. Sem essa marcação, colaboradores admitidos durante o período da convenção podem apresentar inconsistências no cálculo.
 
-**(3)** **Cadastro do Sindicato (CCT)**
+![Imagem 3: Cadastro do Sindicato (CCT)](https://ajuda.sankhya.com.br/hc/article_attachments/40280306399895) **Cadastro do Sindicato (CCT)**
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Cadastros
@@ -87,7 +87,7 @@ Antes de calcular o dissídio, é essencial validar as configurações abaixo:
   | **⚠️** **Atenção**  Sem essas informações, o sistema não consegue identificar o período do dissídio. |
   | --- |
 
-**(4)** **Reajuste Salarial**
+![Imagem 4: Reajuste Salarial](https://ajuda.sankhya.com.br/hc/article_attachments/40280673816087) **Reajuste Salarial**
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Rotinas Folha
@@ -95,8 +95,8 @@ Antes de calcular o dissídio, é essencial validar as configurações abaixo:
 
 1. Execute o [reajuste salarial](https://ajuda.sankhya.com.br/hc/pt-br/articles/40242689587095).
 
-   | **⚠️** **Atenção**  O dissídio depende diretamente do novo salário definido no reajuste. |
-   | --- |
+| **⚠️** **Atenção**  O dissídio depende diretamente do novo salário definido no reajuste. |
+| --- |
 
 **(1)** **Configurações relacionadas**
 
@@ -114,74 +114,79 @@ Antes de calcular o dissídio, é essencial validar as configurações abaixo:
 
 Após realizar o reajuste sindical, calcule a folha de dissídio.
 
-**(1)** A tela de **Cálculos**(Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:
+![Imagem 5: A tela de Cálculos (Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:](https://ajuda.sankhya.com.br/hc/article_attachments/40280105811607) A tela de **Cálculos** (Pessoal+ > Rotinas Folha) pode ser acessada de duas maneiras:
 
 1. Pela barra de pesquisa do Sankhya Om;
 
-![Imagem 1: Pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/40299736728343)
+![Imagem 6: Pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/40299736728343)
 
 2. Pelo **Gerenciador de DP** (Pessoal+ > Rotinas Folha), clicando sobre o menu **Cálculos**.
 
-![Imagem 2: Pelo Gerenciador de DP (Pessoal+ > Rotinas Folha), clicando sobre o menu Cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/40299736728599)
+![Imagem 7: Pelo Gerenciador de DP (Pessoal+ > Rotinas Folha), clicando sobre o menu Cálculos .](https://ajuda.sankhya.com.br/hc/article_attachments/40299736728599)
 
-**(2)**  O cálculo de folha adiantamento pode ser realizado de duas formas:
+![Imagem 8: O cálculo de folha adiantamento pode ser realizado de duas formas:](https://ajuda.sankhya.com.br/hc/article_attachments/40280077366295)  O cálculo de folha adiantamento pode ser realizado de duas formas:
 
 - coletiva;
 - individual.
 
 Clique sobre a opção desejada.
 
-![Imagem 3: Clique sobre a opção desejada.](https://ajuda.sankhya.com.br/hc/article_attachments/40299736728855)
+![Imagem 9: Clique sobre a opção desejada.](https://ajuda.sankhya.com.br/hc/article_attachments/40299736728855)
 
 1. Selecione o **Tipo de folha Dissídio**;
 2. Preencha as informações conforme o tipo de cálculo;
 3. Clique em **Calcular**.
 
-   Após o cálculo, a folha complementar será gerada com as diferenças.
+Após o cálculo, a folha complementar será gerada com as diferenças.
 
-   O sistema executa automaticamente:
+O sistema executa automaticamente:
 
-   - **Reprocessamento dos meses anteriores**:
-     - Identifica os períodos afetados pela CCT;
-     - Recalcula os eventos com o novo salário.
-   - **Aplicação do percentual de reajuste com base na regra de cálculo:**
-     - Aplica percentual em todos os eventos configurados;
-     - Respeita tipo de colaborador (mensalista ou não).
-   - **Recálculo das bases:**
-     - INSS recalculado por competência;
-     - IRRF ajustado conforme diferenças;
-     - FGTS recalculado automaticamente.
-   - **Separação por referência (os valores são apresentados com):**
-     - Referência de origem;
-     - Valores originais;
-     - Diferenças apuradas.
+- **Reprocessamento dos meses anteriores**:
+  - Identifica os períodos afetados pela CCT;
+  - Recalcula os eventos com o novo salário.
+- **Aplicação do percentual de reajuste com base na regra de cálculo:**
+  - Aplica percentual em todos os eventos configurados;
+  - Respeita tipo de colaborador (mensalista ou não).
+- **Recálculo das bases:**
+  - INSS recalculado por competência;
+  - IRRF ajustado conforme diferenças;
+  - FGTS recalculado automaticamente.
+- **Separação por referência (os valores são apresentados com):**
+  - Referência de origem;
+  - Valores originais;
+  - Diferenças apuradas.
+
 4. Após calcular, valide:
 
-   - **Proventos**
+- **Proventos**
 
-     - Diferenças agrupadas por evento;
-   - **Descontos**
+  - Diferenças agrupadas por evento;
+- **Descontos**
 
-     - INSS recalculado;
-     - IRRF correto;
-   - **Bases**
+  - INSS recalculado;
+  - IRRF correto;
+- **Bases**
 
-     - Base de INSS;
-     - Base de FGTS;
-     - Base de IRRF;
-   - **Detalhamento**
+  - Base de INSS;
+  - Base de FGTS;
+  - Base de IRRF;
+- **Detalhamento**
 
-     - Referência de origem visível;
-     - Memória de cálculo disponível.
+  - Referência de origem visível;
+  - Memória de cálculo disponível.
+
 5. Após a conferência, o sistema considera o cálculo concluído.
 6. Confirme a folha.
 7. Acesse **Documentos** para:
-   - Emitir holerite;
-   - Disponibilizar ao colaborador;
+
+- Emitir holerite;
+- Disponibilizar ao colaborador;
+
 8. Acesse [**Gerenciador de Folhas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40106318532247) para:
-   - Integração contábil;
-   - Integração financeira;
-   - Liberação para o eSocial;
+
+- Integração contábil;
+- Integração financeira;
+- Liberação para o eSocial;
 
 ### Pontos de Atenção
 

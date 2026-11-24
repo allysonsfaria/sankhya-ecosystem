@@ -3,7 +3,7 @@ id: "42427484628887"
 titulo: "Caso de uso - Limpeza de clientes duplicados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427484628887-Caso-de-uso-Limpeza-de-clientes-duplicados"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:46Z"
+atualizado_em: "2026-11-11T16:10:27Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7950340", "sync_hash_9ad036b76699"]
 ---
 
@@ -103,5 +103,3 @@ Siga os passos abaixo para definir um campo como **Campo chave**:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

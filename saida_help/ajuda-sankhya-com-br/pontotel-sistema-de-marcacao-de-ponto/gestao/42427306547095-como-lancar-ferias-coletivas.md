@@ -3,7 +3,7 @@ id: "42427306547095"
 titulo: "Como lançar férias coletivas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427306547095-Como-lan%C3%A7ar-f%C3%A9rias-coletivas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-09-03T13:34:41Z"
+atualizado_em: "2026-11-11T16:13:08Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e0a6d60dfc4f1f8d0f", "sync_hash_be85fe556449"]
 ---
 
@@ -31,5 +31,3 @@ Abaixo, você encontra o guia para realizar esse procedimento de forma prática 
 ---
 
 Garantir que as férias coletivas estejam corretamente registradas no sistema evita inconsistências na folha de ponto e nos relatórios. Em caso de dúvidas, consulte os artigos relacionados para mais orientações.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

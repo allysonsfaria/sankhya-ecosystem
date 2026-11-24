@@ -3,7 +3,7 @@ id: "44010689913879"
 titulo: "Como integrar a VTEX com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010689913879-Como-integrar-a-VTEX-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:43:28Z"
+atualizado_em: "2026-11-11T16:06:08Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_113", "sync_hash_5af765029046"]
 ---
 
@@ -28,5 +28,3 @@ Esse processo permite que você gerencie de forma eficiente o acesso de sistemas
 **❗Importante:** Necessitamos que seja liberado o acesso de Super Admin (Master) para captação dos dados requiridos na API.
 
 Pronto! Sua chave API foi criada automaticamente.
-
-Basta encaminhar ao time de suporte técnico, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)

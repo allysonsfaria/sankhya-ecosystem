@@ -3,7 +3,7 @@ id: "42951255344023"
 titulo: "Checkout - Configurações"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951255344023-Checkout-Configura%C3%A7%C3%B5es"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:59:32Z"
+atualizado_em: "2026-11-11T16:08:32Z"
 rotulos: ["zydon", "sync_hc", "zydon_213268989994", "sync_hash_d6458ae7233c"]
 ---
 
@@ -80,8 +80,6 @@ Sim — ao habilitar uma forma de pagamento diretamente no Checkout, ela fica di
 
 **Os campos extras do Carrinho são obrigatórios?**
 Depende da configuração de cada campo. Você define a obrigatoriedade ao criar ou editar cada campo extra.
-
-Para mais informações, entre em contato com nossa equipe de suporte.
 
 ---
 

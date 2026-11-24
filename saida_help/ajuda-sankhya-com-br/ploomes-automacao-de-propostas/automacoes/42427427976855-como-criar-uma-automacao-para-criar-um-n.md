@@ -3,7 +3,7 @@ id: "42427427976855"
 titulo: "Como criar uma automação para criar um negócio para clientes criados há X dias e sem negócio?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427427976855-Como-criar-uma-automa%C3%A7%C3%A3o-para-criar-um-neg%C3%B3cio-para-clientes-criados-h%C3%A1-X-dias-e-sem-neg%C3%B3cio"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:01:24Z"
+atualizado_em: "2026-11-11T16:10:50Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_14813688", "sync_hash_3e904dad48bd"]
 ---
 
@@ -64,7 +64,5 @@ Automatizar a criação de negócios para clientes sem oportunidades registradas
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).
 
 ##

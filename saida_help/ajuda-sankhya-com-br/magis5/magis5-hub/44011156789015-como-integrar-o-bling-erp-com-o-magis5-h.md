@@ -3,7 +3,7 @@ id: "44011156789015"
 titulo: "Como integrar o Bling! ERP com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011156789015-Como-integrar-o-Bling-ERP-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:57:52Z"
+atualizado_em: "2026-11-11T16:04:40Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048115774", "sync_hash_ff0bf860d2ec"]
 ---
 
@@ -118,7 +118,7 @@ Será aberto a tela para cadastrar o usuário Magis, para essa integração ser�
 
 Após concluir a criação do usuário **Magis5 HUB** no Bling, retorne ao Magis5, e na aba **Integração** no campo **"Usuário"**, preencha com o nome do usuário que você acabou de criar. No campo **"Senha"**, informe a mesma senha utilizada durante o cadastro desse usuário Magis5 no Bling.
 
-A criação deste usuário é fundamental para que a equipe de suporte do Magis5 possa acessar seu painel no Bling, quando necessário, e realizar eventuais ajustes durante o atendimento ou sempre que for solicitado suporte.
+quando necessário, e realizar eventuais ajustes durante o atendimento ou sempre que for solicitado suporte.
 
 ### Como fazer o preenchimento da aba "Deposito"
 
@@ -171,5 +171,3 @@ Para a forma de pagamento **"Dinheiro em Conta"**, preencher o campo Descrição
 ![Imagem 22: Para a forma de pagamento "Dinheiro em Conta" , preencher o campo Descrição com o texto: "Dinheiro em Conta".](https://ajuda.sankhya.com.br/hc/article_attachments/44011187764119)**
 
 Após realizar todos os passos anteriores, basta clicar em **"Salvar"** no Magis e a integração com o seu BLING! ERP estará concluída no Magis5!
-
-**Caso encontre algum problema, não hesite em [entrar em contato com nosso suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)**

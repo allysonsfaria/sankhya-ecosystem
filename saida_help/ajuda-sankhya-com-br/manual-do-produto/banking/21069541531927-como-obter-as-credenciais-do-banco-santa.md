@@ -2,8 +2,8 @@
 id: "21069541531927"
 titulo: "Como obter as credenciais do banco Santander"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/21069541531927-Como-obter-as-credenciais-do-banco-Santander"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-07-29T15:26:45Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-29T17:34:03Z"
 rotulos: ["Configuração", "Parceiro", "Banco Santander", "API", "Credenciais", "Santander"]
 ---
 
@@ -25,9 +25,9 @@ Para gerar a chave **"ClientID"** e **"ClientSecret"** do **Banco Santander**, 
 
 ![Imagem 6: Crie uma Aplicação no ambiente de "Produção" ;](https://ajuda.sankhya.com.br/hc/article_attachments/21069517606679)
 
-![Imagem 7: Clique em "Utilizo um parceiro" e selecione a Sankhya, assim aguarde a criação da Aplicação ;](https://ajuda.sankhya.com.br/hc/article_attachments/21069541517207) Clique em **"Utilizo um parceiro"** e selecione a Sankhya, assim aguarde a criação da Aplicação;
+![Imagem 7: Clique em "Utilizo um parceiro" e selecione a Sankhya, assim aguarde a criação da Aplicação;](https://ajuda.sankhya.com.br/hc/article_attachments/21069541517207) Clique em **"Utilizo um parceiro"** e selecione a Sankhya, assim aguarde a criação da Aplicação;
 
-![Imagem 8: Clique em "Utilizo um parceiro" e selecione a Sankhya, assim aguarde a criação da Aplicação ;](https://ajuda.sankhya.com.br/hc/article_attachments/21069517610903)
+![Imagem 8: Clique em "Utilizo um parceiro" e selecione a Sankhya, assim aguarde a criação da Aplicação;](https://ajuda.sankhya.com.br/hc/article_attachments/21069517610903)
 
 ![Imagem 9: Sendo o processo concluído com sucesso, as credenciais serão disponibilizadas dentro de 5 minutos em "Minhas…](https://ajuda.sankhya.com.br/hc/article_attachments/21069541521175) Sendo o processo concluído com sucesso, as credenciais serão disponibilizadas dentro de 5 minutos em **"Minhas Aplicações"**.
 

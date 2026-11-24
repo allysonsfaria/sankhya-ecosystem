@@ -3,7 +3,7 @@ id: "42427367046551"
 titulo: "Onde encontrar a versão do Aplicativo BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427367046551-Onde-encontrar-a-vers%C3%A3o-do-Aplicativo-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:31Z"
+atualizado_em: "2026-11-11T16:11:42Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f31939e2dd868ee87ec7", "sync_hash_5f0944c87daf"]
 ---
 
@@ -36,5 +36,4 @@ Saber a versão do aplicativo BatePonto instalada no seu dispositivo é importan
 
 ---
 
-Agora que você já sabe como encontrar a versão do app BatePonto, sempre que solicitar suporte envie essa informação para agilizar o atendimento.
-Se tiver dúvidas sobre atualização ou funcionamento do aplicativo, fale com nosso suporte pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para ajudar!
+Agora que você já sabe como encontrar a versão do app BatePonto, sempre que solicitar suporte envie essa informação para agilizar o atendimento. Estamos prontos para ajudar!

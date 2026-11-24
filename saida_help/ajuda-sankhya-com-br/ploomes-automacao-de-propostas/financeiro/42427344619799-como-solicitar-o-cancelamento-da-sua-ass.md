@@ -3,7 +3,7 @@ id: "42427344619799"
 titulo: "Como solicitar o cancelamento da sua assinatura do Ploomes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427344619799-Como-solicitar-o-cancelamento-da-sua-assinatura-do-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Financeiro"
-atualizado_em: "2026-08-10T17:58:24Z"
+atualizado_em: "2026-11-11T16:11:23Z"
 rotulos: ["sync_hc", "ploomes_5452373", "ploomes", "sync_hash_4f76248d602d"]
 ---
 
@@ -17,7 +17,7 @@ Veja abaixo as formas de encerrar sua assinatura.
 
 Para contas no período de teste inicial de 14 dias (trial), basta não efetuar o primeiro pagamento que a conta será bloqueada.
 
-Sua conta e dados permanecerão salvos apenas por **mais 30 dias**. Caso você mude de ideia neste período, basta entrar em contato com nossa equipe de atendimento.
+Sua conta e dados permanecerão salvos apenas por **mais 30 dias**.
 
 ## 2. Contas com assinaturas mensais
 
@@ -37,9 +37,7 @@ Para contas em período de assinatura (exceto as vindas do Omie, conforme [item 
    ![Imagem 4: Ao clicar em solicitar cancelamento, será aberto um formulário , no qual alguns dados precisam ser preenchidos.](https://downloads.intercomcdn.com/i/o/kg4ewnrl/1771491458/a00f089c2f0f85a04e25a7263e91/image.png?expires=1786536000&signature=99223de044ff1ae11cd2106f6ef89db9bc95e326dc0c9e6d52977af1d8a19aba&req=dScgF813nIVaUfMW3nq%2Bgc%2BVXEECq1591jVJrCMCVYmdkCQ7wz6hRaKnPJZC%0AhrQUE9EAV6GbdlsDdGlb16NHMms%3D%0A)
 5. Após o registro da solicitação, nosso time de Sucesso do Cliente entrará em contato para seguir com o trâmite em até 3 dias úteis.
 
-   Após o cancelamento, sua conta e dados permanecerão salvos apenas por **30 dias.** Caso você mude de ideia neste período, basta entrar em contato com nossa equipe de atendimento.
-
-   **Importante:** Caso existam faturas em aberto, será necessário quitá-las para finalizar o processo. Valores pagos não são reembolsáveis.
+   Após o cancelamento, sua conta e dados permanecerão salvos apenas por **30 dias.** Caso você mude de ideia neste período, será necessário quitá-las para finalizar o processo. Valores pagos não são reembolsáveis.
 
 ## 3. Contas contratadas através do Omie
 
@@ -47,10 +45,6 @@ Para clientes da Omie (Ploomes contratada na Omie.Store), a solicitação de can
 
 Passo a passo para cancelamento na Omie.Store: <https://ajuda.omie.com.br/pt-BR/articles/1382892-cancelando-um-aplicativo-contratado-na-omie-store>
 
-Canais de Suporte da Omie: <https://www.omie.com.br/suporte/>
-
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

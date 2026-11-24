@@ -3,7 +3,7 @@ id: "42427461206039"
 titulo: "Como excluir grupos de produto?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427461206039-Como-excluir-grupos-de-produto"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:04:02Z"
+atualizado_em: "2026-11-11T16:10:03Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452253", "sync_hash_3a25c83ce07e"]
 ---
 
@@ -28,5 +28,3 @@ Caso deseje manter os produtos vinculados ao grupo, selecione outro grupo para t
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

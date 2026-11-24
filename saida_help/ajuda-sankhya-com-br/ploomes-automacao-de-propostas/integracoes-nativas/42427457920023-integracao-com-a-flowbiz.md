@@ -3,7 +3,7 @@ id: "42427457920023"
 titulo: "Integração com a Flowbiz"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427457920023-Integra%C3%A7%C3%A3o-com-a-Flowbiz"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:03:19Z"
+atualizado_em: "2026-11-11T16:10:19Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12556202", "sync_hash_1fcaa6096cb4"]
 ---
 
@@ -293,5 +293,3 @@ Durante a atualização, o Ploomes sincroniza automaticamente as **opções de c
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com)

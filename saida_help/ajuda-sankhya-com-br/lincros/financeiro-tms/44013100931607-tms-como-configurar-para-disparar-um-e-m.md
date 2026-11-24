@@ -3,7 +3,7 @@ id: "44013100931607"
 titulo: "[TMS] - Como configurar para disparar um e-mail de resolução da pendência de Cálculo divergente de Fatura"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013100931607--TMS-Como-configurar-para-disparar-um-e-mail-de-resolu%C3%A7%C3%A3o-da-pend%C3%AAncia-de-C%C3%A1lculo-divergente-de-Fatura"
 trilha: "Lincros > TMS > Financeiro - TMS"
-atualizado_em: "2026-10-05T19:48:03Z"
+atualizado_em: "2026-11-11T16:03:42Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432949", "sync_hash_380c961d7115"]
 ---
 
@@ -32,6 +32,6 @@ Atualmente existe uma rotina pronta no TMS que pode ser configurada de acordo co
 
 ![Imagem 2: 5. No exemplo do print acima, o agendamento foi parametrizado para executar todos os dias às 17:30h;](https://ajuda.sankhya.com.br/hc/article_attachments/44013141201559)
 
-**Obs.:** Para habilitar o mesmo em um cliente mais antigo, deve ser passado o login dos usuários da empresa para a Infra limpar a fila SQS dos mesmos, para não notificar as pendências legadas. Basta solicitar ao Help Desk da Lincros através do e-mail: [atendimento@lincros.com](mailto:atendimento@lincros.com)
+**Obs.:** Para habilitar o mesmo em um cliente mais antigo, deve ser passado o login dos usuários da empresa para a Infra limpar a fila SQS dos mesmos, para não notificar as pendências legadas.
 
 "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos"

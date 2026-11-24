@@ -3,7 +3,7 @@ id: "44011115679639"
 titulo: "Como integrar a Intelipost com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011115679639-Como-integrar-a-Intelipost-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:56:01Z"
+atualizado_em: "2026-11-11T16:04:53Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048115776", "sync_hash_0ee827bb9051"]
 ---
 
@@ -16,10 +16,6 @@ rotulos: ["sync_hc", "magis5", "magis5_204048115776", "sync_hash_0ee827bb9051"]
 A Intelipost é uma plataforma de gestão de fretes (TMS), que possui conexão com transportadoras, proporcionando uma visão completa de entregas desde o cálculo do frete, gestão de despacho, rastreamento de entregas e serviços de consultoria logística.
 
 **Requisitos para começar**
-
-- Abra um chamado pela [Central de Ajuda](https://suporte.intelipost.com.br/servicedesk) para o time de **Suporte** da Intelipost solicitando a API Key da conta para integração com o Magis5 Hub.
-- Para a integração da Intelipost em seu canal de venda, será necessário auxílio do nosso time de **Suporte** para inserir códigos via API. 
-  Por conta disso, [abra um chamado pelo chat](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) localizado no canto inferior direito do seu painel do Magis5 Hub ou pelo nosso [WhatsApp](https://wa.me/551935321952).
 
 **Para essa integração, iremos dividir em 3 etapas:
 [1) Cadastro de logísticas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44011115679639-Como-integrar-a-Intelipost-com-o-Magis5-Hub#cadastro-logisticas)
@@ -158,9 +154,7 @@ Na aba de **Logística** preencha os campos conforme abaixo:
 
 Em seguida, clique na aba de **"Envio"** e clique em "**Novo Método de envio".**
 
-Nessa etapa será necessário entrar em contato com o nosso time de Suporte conforme mencionado nos [requisitos](https://ajuda.sankhya.com.br/hc/pt-br/articles/44011115679639-Como-integrar-a-Intelipost-com-o-Magis5-Hub#requisito).
-
-![Imagem 20: Nessa etapa será necessário entrar em contato com o nosso time de Suporte conforme mencionado nos requisitos .](https://ajuda.sankhya.com.br/hc/article_attachments/44011098679959)
+![Imagem 20: Em seguida, clique na aba de "Envio" e clique em " Novo Método de envio".](https://ajuda.sankhya.com.br/hc/article_attachments/44011098679959)
 
 Será necessário também verificar no [Painel de transportadoras da Intelipost](https://ajuda.sankhya.com.br/hc/pt-br/articles/44011115679639-Como-integrar-a-Intelipost-com-o-Magis5-Hub#cadastro-logisticas) o ID da transportadora para o preenchimento do campo **ID do método de envio**.
 

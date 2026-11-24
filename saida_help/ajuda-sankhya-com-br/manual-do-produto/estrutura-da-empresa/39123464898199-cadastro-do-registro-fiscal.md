@@ -3,7 +3,7 @@ id: "39123464898199"
 titulo: "Cadastro do Registro Fiscal"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39123464898199-Cadastro-do-Registro-Fiscal"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Estrutura da Empresa"
-atualizado_em: "2026-10-22T12:59:54Z"
+atualizado_em: "2026-10-30T12:26:29Z"
 rotulos: ["Configuração", "Impostos", "eSocial", "Folha de Pagamento", "br.com.sankhya.rh.RegistroFiscal", "Registro Fiscal", "PIS sobre a Folha de Pagamento", "FGTS", "Pessoal+"]
 ---
 
@@ -162,6 +162,9 @@ Configure a incidência do PIS sobre a folha de pagamento, quando aplicável à 
 - **Alíquota:** informe a alíquota aplicável. O campo fica habilitado somente quando **Empresa contribuinte** está marcada.
 - **Cód. da Receita:** informe o código da receita. O campo também fica habilitado somente quando **Empresa contribuinte** está marcada.
 
+  | **⚠️** **Atenção**  Quando a opção **Empresa contribuinte** está marcada, os campos **Alíquota** e **Cód. da Receita** são de preenchimento obrigatório.  Se algum deles ficar em branco, rotinas da folha que usam o Registro Fiscal podem ser bloqueadas, mesmo que não tenham relação direta com o PIS:  - a geração do **Resumo da Folha**, que exibe a mensagem **"Não foi possível gerar o resumo da folha. Motivo: null"**; - o **fechamento da referência**. Se a empresa não é contribuinte do PIS sobre a folha, mantenha a opção **Empresa contribuinte** desmarcada. |
+  | --- |
+
 📚 Para saber mais, consulte: [PIS sobre a folha de pagamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543).
 
 Depois de preencher os campos aplicáveis, confira as informações da aba Geral e salve o cadastro.
@@ -266,7 +269,7 @@ Essa aba é destinada à consulta e não permite edição.
 - **Histórico das competências:** competências com histórico utilizam os valores registrados para aquele período. Alterar o cadastro atual não substitui automaticamente esses valores.
 - **Desoneração da folha:** quando o percentual da receita bruta está preenchido, o sistema calcula o Percentual de INSS automaticamente. O Valor do INSS da Receita Bruta deve ser informado com base no valor apurado pela contabilidade.
 - **Adicional do SENAI:** para empresas com FPAS 507 ou 833 e código de terceiros 0079, a Taxa Terceiros é ajustada automaticamente a partir da competência 05/2026, conforme a quantidade de empregados.
-- **PIS sobre a folha:** confirme com a contabilidade se a empresa é contribuinte e quais informações devem ser preenchidas.
+- **PIS sobre a folha:** confirme com a contabilidade se a empresa é contribuinte. Se for, marque **Empresa contribuinte** e preencha obrigatoriamente **Alíquota** e **Cód. da Receita**. Com a opção marcada e esses campos em branco, o Resumo da Folha não é gerado e o fechamento da referência pode ser bloqueado. Se a empresa não for contribuinte, mantenha a opção desmarcada.
 - **Enquadramento tributário:** valide as opções do Simples Nacional, a desoneração e as demais informações fiscais com o responsável tributário antes de salvar o cadastro.
 
 ### Perguntas frequentes
@@ -303,3 +306,14 @@ Não, quando a empresa atende às condições previstas pelo sistema: FPAS 507 o
 **7. Quando devo revisar o Registro Fiscal?**
 
 Sempre que houver alteração de FAP, mudança legal ou tributária, mudança de enquadramento (como desoneração ou Simples Nacional) ou orientação da contabilidade.
+
+8. **Por que o Resumo da Folha não é gerado ou a referência não fecha?**
+
+Confira a seção **PIS sobre a folha** do Registro Fiscal da empresa:
+
+- se **Empresa contribuinte** está marcada, os campos **Alíquota** e **Cód. da Receita** precisam estar preenchidos;
+- se a empresa não é contribuinte do PIS sobre a folha, a opção **Empresa contribuinte** deve estar desmarcada.
+
+Depois de corrigir o cadastro, gere o Resumo da Folha ou feche a referência novamente.
+
+📚 Para saber mais, acesse: [Não foi possível gerar o resumo da folha. Motivo: null](https://ajuda.sankhya.com.br/hc/pt-br/articles/31062441514007) e [PIS sobre a folha de pagamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543).

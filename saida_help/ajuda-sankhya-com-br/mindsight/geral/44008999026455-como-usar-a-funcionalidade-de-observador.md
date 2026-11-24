@@ -3,7 +3,7 @@ id: "44008999026455"
 titulo: "👀 Como usar a funcionalidade de Observadores nas vagas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008999026455--Como-usar-a-funcionalidade-de-Observadores-nas-vagas"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:01:33Z"
+atualizado_em: "2026-11-11T16:08:05Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200944669308", "sync_hash_976fff92cef4"]
 ---
 
@@ -45,6 +45,3 @@ Essa função é ideal para gestores ou áreas envolvidas que precisam apenas te
   Usuários com permissão de **“Visualizar todas as vagas”** continuam com acesso irrestrito, mesmo se forem adicionados como observadores.
 
 ## 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

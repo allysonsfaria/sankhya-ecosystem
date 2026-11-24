@@ -72,6 +72,48 @@ def salvar_fontes(caminho_json: Path, fontes: list):
     except Exception as e:
         print(f"[AVISO] Falha ao salvar fontes.json: {e}")
 
+NOME_SKILL = "sankhya-ecosystem"
+# Nunca vai para os destinos: caches, controle de versão e estado local da extração.
+EXCLUIR_DIRS = ["__pycache__", ".git", ".venv"]
+EXCLUIR_ARQS = ["_estado.json", "_relatorio.json", ".trava", "*.log", "*.pyc", "*.tmp"]
+
+
+def destinos_skill() -> list:
+    """Pastas skills das IAs locais; só cria a pasta da skill se a pasta-mãe 'skills' existir."""
+    home = Path.home()
+    pais = [
+        home / ".claude" / "skills",
+        home / ".codex" / "skills",
+        home / ".agents" / "skills",
+        home / ".gemini" / "config" / "skills",
+        home / ".gemini" / "skills",
+        home / ".gemini" / "antigravity" / "skills",
+    ]
+    perfis = home / ".agy-perfis"
+    if perfis.is_dir():
+        pais += [p / ".gemini" / "config" / "skills" for p in sorted(perfis.iterdir()) if p.is_dir()]
+    return [pai / NOME_SKILL for pai in pais if pai.is_dir()]
+
+
+def propagar(skill_dir: Path):
+    """Espelha a skill (robocopy /MIR) nos destinos, removendo o que não existe mais na origem."""
+    if os.name != "nt":
+        print("[AVISO] Propagação automática só implementada para Windows (robocopy).")
+        return
+    for dest in destinos_skill():
+        if dest.resolve() == skill_dir.resolve() or dest.name != NOME_SKILL:
+            continue
+        # Arquivos excluídos do espelho não são apagados pelo /MIR: remove o estado antigo explicitamente.
+        for nome in ("_estado.json", "_relatorio.json"):
+            for existente in dest.glob(f"saida_help/*/{nome}"):
+                existente.unlink()
+        cmd = ["robocopy", str(skill_dir), str(dest), "/MIR", "/NFL", "/NDL", "/NJH", "/NJS", "/NP",
+               "/XD", *EXCLUIR_DIRS, "/XF", *EXCLUIR_ARQS]
+        codigo = subprocess.run(cmd, capture_output=True).returncode
+        # robocopy: códigos 0-7 são sucesso; >= 8 é falha
+        print(f"[{'OK' if codigo < 8 else 'ERRO'}] {dest} (robocopy {codigo})")
+
+
 def atualizar(url_especifica=None, nome_especifico=None, pasta_especifica=None, forcar=False, adicionar=False):
     script_dir = Path(__file__).resolve().parent
     skill_dir = script_dir.parent
@@ -140,22 +182,8 @@ def atualizar(url_especifica=None, nome_especifico=None, pasta_especifica=None, 
     ]
     res_cat = subprocess.run(cmd_cat)
 
-    print("\n=== Sincronizando com as IAs instaladas (Claude, Codex, AGY) ===")
-    user_home = Path.home()
-    destinos = [
-        user_home / ".claude" / "skills" / "sankhya-ecosystem",
-        user_home / ".codex" / "skills" / "sankhya-ecosystem",
-        user_home / ".gemini" / "config" / "skills" / "sankhya-ecosystem",
-    ]
-
-    for dest in destinos:
-        if dest.exists() and dest.resolve() != skill_dir.resolve():
-            try:
-                if os.name == "nt":
-                    subprocess.run(["robocopy", str(skill_dir), str(dest), "/E", "/NFL", "/NDL", "/NJH", "/NJS"], capture_output=True)
-                print(f"[OK] Sincronizado com: {dest}")
-            except Exception as e:
-                print(f"[AVISO] Falha ao sincronizar com {dest}: {e}")
+    print("\n=== Propagando para as IAs instaladas (espelho) ===")
+    propagar(skill_dir)
 
     if res_cat.returncode == 0:
         print("\n[OK] Atualizacao, reindexacao e sincronizacao concluidas com sucesso!")

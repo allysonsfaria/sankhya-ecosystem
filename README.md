@@ -100,6 +100,25 @@ python scripts/atualizar_acervo.py --url "https://outro-portal.sankhya.com.br" -
 
 ---
 
+### 3. Propagação para as IAs
+O `atualizar_acervo.py` espelha a skill (`robocopy /MIR`) em `.claude`, `.codex`, `.agents`, `.gemini/config`, `.gemini`, `.gemini/antigravity` e `.agy-perfis/*/.gemini/config`, só quando a pasta-mãe `skills` existe. Remove dos destinos o que saiu da origem e não leva `__pycache__`, `.git`, `_estado.json`, `_relatorio.json`, `.trava` nem logs.
+
+---
+
+## 🕓 Histórico de Atualizações
+
+### 24/11/2026
+- **Fontes**: Ajuda Sankhya (Zendesk), Portal do Desenvolvedor e Sankhya Design System, as 3 processadas.
+- **Ajuda Sankhya**: 9.809 artigos. 349 novos, 1.128 atualizados, 8.332 inalterados, 201 removidos, 0 erros.
+- **Portal do Desenvolvedor**: 358 artigos (antes 275). O site foi reestruturado: 103 novos, 255 atualizados, 20 removidos (as `recipes/` saíram do portal). 28 erros, todos HTTP 404 em links mortos do próprio site (repetidos numa segunda execução; sem correção possível do nosso lado). 1 ignorado (`docs/03_dynamicform.md`, é Markdown e não HTML).
+- **Design System**: 287 artigos, todos inalterados.
+- **Catálogos**: 10.096 telas/manuais e 358 itens de API/Docs. Correção em `gerar_catalogo.py`: o extrator passou a gravar `trilha` nas páginas do portal do desenvolvedor, o que jogava tudo em `catalogo_telas.json` e zerava `catalogo_apis.json`; agora o portal `developer*` vai sempre para APIs.
+- **Propagação**: `atualizar_acervo.py` passou a espelhar (`/MIR`) em todos os destinos acima, sem estado local nem caches.
+- **Atenção**: o portal do desenvolvedor grava textos relativos ("about 1 year ago"), então algumas dezenas de páginas aparecem como "atualizadas" a cada execução.
+- **Métricas** (saida_help): 10.232 para 10.463 arquivos; 89.459 KB para 88.959 KB.
+
+---
+
 ## 📂 Estrutura do Repositório
 
 ```

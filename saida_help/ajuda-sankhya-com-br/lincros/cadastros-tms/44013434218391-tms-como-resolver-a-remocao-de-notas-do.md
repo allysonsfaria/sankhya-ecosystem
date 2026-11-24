@@ -3,7 +3,7 @@ id: "44013434218391"
 titulo: "[TMS] - Como Resolver a Remoção de Notas do Embarque ao Importar o CT-e no Sistema"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013434218391--TMS-Como-Resolver-a-Remo%C3%A7%C3%A3o-de-Notas-do-Embarque-ao-Importar-o-CT-e-no-Sistema"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:57:39Z"
+atualizado_em: "2026-11-11T16:03:32Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432466", "sync_hash_15ebb20af9aa"]
 ---
 
@@ -35,8 +35,6 @@ O cliente relatou que, ao realizar cotações spots com embarques, o sistema est
 - O valor '3' faz com que o CT-e seja importado com erro caso haja mais de um pré-conhecimento agrupado, impedindo que qualquer nota seja removida do embarque. O erro gerado será mostrado, permitindo a análise do que causou a falha.
 
 ## Passo 3: Solicitação de Alteração do Parâmetro
-
-- Os parâmetros de empresa podem ser alterados apenas pela time de suporte ao cliente da Lincros. Caso seja necessário modificar o parâmetro, entre em contato com nosso time e informe a necessidade de alterar o valor do parâmetro **defineRegraCTeAgrupamentoEmbarque** para '3'.
 
 ## Passo 4: Teste Após Alteração
 

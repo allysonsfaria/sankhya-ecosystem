@@ -3,7 +3,7 @@ id: "42427220226327"
 titulo: "I05 - Como criar ou atualizar empregados em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427220226327-I05-Como-criar-ou-atualizar-empregados-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-07T16:18:02Z"
+atualizado_em: "2026-11-11T16:13:26Z"
 rotulos: ["sync_hc", "pontotel_6a332858a2d67f1d9d83bcb9", "sync_hash_edfbf46bd731", "pontotel"]
 ---
 
@@ -121,5 +121,3 @@ Para isso, basta utilizar a palavra reservada **`<APAGAR>`** na célula correspo
 ---
 
 Agora que você aprendeu como criar, atualizar e desligar cadastros de empregados de forma rápida e eficiente através da importação do I05, o processo de gestão de registros de funcionários na plataforma Pontotel se torna muito mais ágil. Ao seguir os passos e garantir que os dados estejam corretamente preenchidos, você evita erros e assegura que todas as informações sejam refletidas com precisão no sistema.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

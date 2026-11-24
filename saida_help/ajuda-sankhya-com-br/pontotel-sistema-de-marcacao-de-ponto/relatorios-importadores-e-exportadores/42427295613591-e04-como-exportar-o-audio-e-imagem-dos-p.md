@@ -3,7 +3,7 @@ id: "42427295613591"
 titulo: "E04 - Como exportar o Áudio e Imagem dos pontos dos empregados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427295613591-E04-Como-exportar-o-%C3%81udio-e-Imagem-dos-pontos-dos-empregados"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:34Z"
+atualizado_em: "2026-11-11T16:12:16Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329f87970be5b2cf7dc9f", "sync_hash_e3d78b783a93"]
 ---
 
@@ -54,5 +54,3 @@ Ao abrir o arquivo ZIP baixado, você encontrará as mídias organizadas. Veja c
 ---
 
 O E04 oferece a possibilidade de exportar do sistema a prova documental visual e auditiva dos registros de ponto, garantindo total **transparência** e segurança para a sua empresa e para os colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

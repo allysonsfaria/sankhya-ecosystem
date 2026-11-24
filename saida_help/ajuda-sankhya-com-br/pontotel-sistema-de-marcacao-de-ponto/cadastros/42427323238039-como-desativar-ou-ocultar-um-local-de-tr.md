@@ -3,7 +3,7 @@ id: "42427323238039"
 titulo: "Como desativar ou ocultar um local de trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427323238039-Como-desativar-ou-ocultar-um-local-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:52:56Z"
+atualizado_em: "2026-11-11T16:12:28Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e6282b247457090621", "sync_hash_660d472a5935"]
 ---
 
@@ -49,5 +49,3 @@ Este processo é ideal se você quer apenas "limpar" sua tela principal de cadas
 ---
 
 Pronto! Escolhendo entre "Desativar" ou "Ocultar", você mantém sua plataforma organizada e garante que apenas os locais de trabalho relevantes sejam utilizados na sua **gestão** diária.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

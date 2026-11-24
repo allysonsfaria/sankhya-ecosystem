@@ -3,7 +3,7 @@ id: "42427295400087"
 titulo: "R17 - Como gerar a Planilha de Afastamentos e Férias dos colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427295400087-R17-Como-gerar-a-Planilha-de-Afastamentos-e-F%C3%A9rias-dos-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:17Z"
+atualizado_em: "2026-11-11T16:12:18Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329f6d2474d3b422c2ecb", "sync_hash_68cde7f6d053"]
 ---
 
@@ -65,5 +65,3 @@ A planilha R17 é dividida em duas abas principais, facilitando a **gestão** da
 ---
 
 O R17 é uma ferramenta de **criação** e **evolução** do seu planejamento. Com ele, você tem uma visão completa e organizada de todas as ausências, garantindo que a **gestão** de férias e afastamentos sejam precisas e sem surpresas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

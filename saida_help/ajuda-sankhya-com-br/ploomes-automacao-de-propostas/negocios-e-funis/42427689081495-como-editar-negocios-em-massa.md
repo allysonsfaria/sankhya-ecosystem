@@ -3,13 +3,11 @@ id: "42427689081495"
 titulo: "Como editar negócios em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427689081495-Como-editar-neg%C3%B3cios-em-massa"
 trilha: "PLOOMES: Automação de propostas  > Negócios e funis"
-atualizado_em: "2026-08-11T16:14:00Z"
+atualizado_em: "2026-11-11T16:09:20Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7988350", "sync_hash_97db6ae32a7b"]
 ---
 
 # Como editar negócios em massa
-
-**Essa operação é irreversível e deve ser feita com muito cuidado - em caso de dúvidas, entre em contato com o suporte.**
 
 Existem diversos motivos para que se queira editar as informações dos seus negócios em massa.
 

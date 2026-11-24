@@ -3,7 +3,7 @@ id: "44012531287959"
 titulo: "[TMS] - Novo Relatório de Rastreamento de Cargas e Entregas: Acesso e Configuração"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012531287959--TMS-Novo-Relat%C3%B3rio-de-Rastreamento-de-Cargas-e-Entregas-Acesso-e-Configura%C3%A7%C3%A3o"
 trilha: "Lincros > TMS > Relatórios - TMS"
-atualizado_em: "2026-10-05T19:31:44Z"
+atualizado_em: "2026-11-11T16:03:52Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433471", "sync_hash_979c4fb4509e"]
 ---
 
@@ -104,4 +104,3 @@ Faça login no sistema de gerenciamento de cargas e entregas com suas credenciai
 ## Validação e Apoio Adicional:
 
 1. Valide se o relatório gerado atende às suas necessidades.
-2. Caso tenha dúvidas ou precise de mais informações, entre em contato com o suporte técnico através do chat ou telefone disponível no sistema.

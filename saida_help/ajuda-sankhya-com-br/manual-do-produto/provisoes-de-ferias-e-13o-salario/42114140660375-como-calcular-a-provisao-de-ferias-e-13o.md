@@ -3,16 +3,16 @@ id: "42114140660375"
 titulo: "Como calcular a provisão de férias e 13º em lote"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42114140660375-Como-calcular-a-provis%C3%A3o-de-f%C3%A9rias-e-13%C2%BA-em-lote"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Provisões de Férias e 13º Salário"
-atualizado_em: "2026-10-02T15:39:15Z"
+atualizado_em: "2026-10-30T12:26:26Z"
 rotulos: ["ID: br.com.sankhya.rh.GerenciadorFolha", "Folha de Pagamento", "Gerenciador de Folhas", "13º Salário", "Pessoal+", "Cálculo de Provisão de Férias e 13º Salário em Lote", "Integração Contábil da Provisão de Férias e 13º Salário", "Erros de Provisão", "Provisão de Férias", "Cálculo em Lote"]
 ---
 
 # Como calcular a provisão de férias e 13º em lote
 
 **Módulo:** Pessoal+
-**Versão Mínima:**5.111
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha > Gerenciador de Folhas
-**ID da Tela:**br.com.sankhya.rh.GerenciadorFolha
+\*\*Versão Mínima:\*\*5.111
+\*\*Caminho de Acesso:\*\*Pessoal+ > Rotinas Folha > Gerenciador de Folhas
+\*\*ID da Tela:\*\*br.com.sankhya.rh.GerenciadorFolha
 
 ---
 
@@ -108,7 +108,7 @@ Esta opção inicia o cálculo das provisões.
 
 Esta opção executa a integração contábil das provisões.
 
-Para conhecer todos os parâmetros da integração, consulte o artigo [**Integração Contábil da Provisão de Férias e 13º Salário**](https://ajuda.sankhya.com.br/hc/pt-br/articles/42228740888727).
+Para conhecer todos os parâmetros da integração, consulte o artigo [**Integração Contábil da Provisão de Férias e 13º Salário**](https://ajuda.sankhya.com.br/hc/pt-br/articles/7091338417431).
 
 #### 2.4 Cálculo de Provisão em Andamento
 
@@ -179,7 +179,7 @@ Caso o último cálculo não possua erros, o indicador não será exibido.
 
 - Utilize uma única execução para processar todas as empresas da competência.
 - Consulte a tela **Andamento** para acompanhar a evolução do cálculo.
-- Sempre verifique a aba **Erros de Provisão** após a conclusão do processamento.
+- Sempre verifique a aba **Erros** **de Provisão** após a conclusão do processamento.
 - Aguarde a conclusão do cálculo antes de executar a Integração Contábil das Provisões.
 
 ## Perguntas Frequentes (FAQ)
@@ -214,4 +214,4 @@ A funcionalidade permanece a mesma. Apenas o botão foi movido para o novo menu 
 
 **6. O que acontece quando executo um novo cálculo?**
 
-As informações de erro são substituídas pelo resultado mais recente. Se o novo cálculo não gerar erros, a aba **Erros de Provisão** permanecerá sem registros.
+As informações de erro são substituídas pelo resultado mais recente. Se o novo cálculo não gerar erros, a aba **Erros** **de Provisão** permanecerá sem registros.

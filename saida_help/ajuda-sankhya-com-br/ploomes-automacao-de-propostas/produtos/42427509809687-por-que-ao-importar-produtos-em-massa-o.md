@@ -3,7 +3,7 @@ id: "42427509809687"
 titulo: "Por que, ao importar produtos em massa, o nome do produto aparece repetido no campo “Grupo”?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427509809687-Por-que-ao-importar-produtos-em-massa-o-nome-do-produto-aparece-repetido-no-campo-Grupo"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-03T13:00:48Z"
+atualizado_em: "2026-11-11T16:09:58Z"
 rotulos: ["sync_hc", "ploomes", "sync_hash_352445d117ea", "ploomes_5452406"]
 ---
 
@@ -16,5 +16,3 @@ Por isso, é fundamental mapear corretamente a coluna correspondente ao **nome d
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

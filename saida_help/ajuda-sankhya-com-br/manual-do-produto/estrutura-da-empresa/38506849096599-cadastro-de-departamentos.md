@@ -3,7 +3,7 @@ id: "38506849096599"
 titulo: "Cadastro de Departamentos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/38506849096599-Cadastro-de-Departamentos"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Estrutura da Empresa"
-atualizado_em: "2026-10-22T11:16:35Z"
+atualizado_em: "2026-10-30T12:26:28Z"
 rotulos: ["Configuração", "Centro de Resultado", "FPMASCDEP", "FPREGFISCAL", "eSocial", "Cadastro", "Pessoal+", "ID: br.com.sankhya.pes.cad.departamentos", "Cadastro de Departamentos", "Máscara para Departamentos"]
 ---
 
@@ -171,8 +171,10 @@ Na configuração do departamento:
 1. No campo **Cód. Parceiro**, informe o parceiro que representa o tomador de serviço.
 2. No campo **Tipo Lotação**, selecione o tipo de lotação tributária correspondente, conforme a Tabela 10 do eSocial. A lista apresenta somente os tipos permitidos para departamentos.
 3. Quando o tipo de lotação for **2 — Obra de Construção Civil (Empreitada/Subempreitada)**, preencha, quando aplicável, as abas:
-   - **Inscrição do proprietário do CNO:** informe o tipo de inscrição e o número do CNPJ ou CPF do proprietário, quando ele não estiver identificado no CNO.
-   - **Inscrição do contratante:** informe o tipo de inscrição e o número do CNPJ ou CPF do contratante, quando a empresa atuar em regime de empreitada parcial ou subempreitada.
+
+- **Inscrição do proprietário do CNO:** informe o tipo de inscrição e o número do CNPJ ou CPF do proprietário, quando ele não estiver identificado no CNO.
+- **Inscrição do contratante:** informe o tipo de inscrição e o número do CNPJ ou CPF do contratante, quando a empresa atuar em regime de empreitada parcial ou subempreitada.
+
 4. Salve o cadastro.
 
 Observe as seguintes regras:

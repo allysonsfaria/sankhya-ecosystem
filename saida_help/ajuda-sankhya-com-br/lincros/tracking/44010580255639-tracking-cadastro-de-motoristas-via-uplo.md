@@ -3,7 +3,7 @@ id: "44010580255639"
 titulo: "[Tracking] Cadastro de motoristas via Upload"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010580255639--Tracking-Cadastro-de-motoristas-via-Upload"
 trilha: "Lincros > Tracking"
-atualizado_em: "2026-10-05T18:41:02Z"
+atualizado_em: "2026-11-11T16:06:25Z"
 rotulos: ["sync_hc", "lincros", "lincros_15556339", "sync_hash_5cd2778bc0ad"]
 ---
 
@@ -19,7 +19,7 @@ Menu > Cadastros > Motoristas
 
 ## Pré-Requisitos
 
-A integração de importação de motoristas deve estar ativa no ambiente. Caso não esteja habilitada, é necessário abrir chamado com o suporte Lincros para solicitar a ativação.
+A integração de importação de motoristas deve estar ativa no ambiente.
 
 ## Cadastro de Motoristas via Upload
 

@@ -3,7 +3,7 @@ id: "42951046552599"
 titulo: "Guia de configuração do Portal B2B"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951046552599-Guia-de-configura%C3%A7%C3%A3o-do-Portal-B2B"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:51:34Z"
+atualizado_em: "2026-11-11T16:08:49Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266005392", "sync_hash_a917b9525f64"]
 ---
 
@@ -15,7 +15,6 @@ Como usar esta trilha
 
 1. Siga os artigos na **ordem apresentada** - cada etapa complementa a anterior.
 2. Conclua completamente cada tópico antes de avançar para o próximo.
-3. Se tiver dúvidas em alguma etapa, acione o suporte antes de prosseguir.
 
 Roteiro de configuração
 
@@ -37,7 +36,7 @@ Roteiro de configuração
 
 Precisa de ajuda?
 
-Se tiver dúvidas ou encontrar dificuldades em qualquer etapa, entre em contato com nosso suporte. Estamos à disposição para auxiliar na configuração e lançamento do seu portal.
+Estamos à disposição para auxiliar na configuração e lançamento do seu portal.
 
 ---
 

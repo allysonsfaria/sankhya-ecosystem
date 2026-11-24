@@ -3,7 +3,7 @@ id: "42427433233431"
 titulo: "Por que as opções de produtos opcionais não aparecem ao importar uma planilha?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427433233431-Por-que-as-op%C3%A7%C3%B5es-de-produtos-opcionais-n%C3%A3o-aparecem-ao-importar-uma-planilha"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:01:30Z"
+atualizado_em: "2026-11-11T16:10:48Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452401", "sync_hash_b5524df570fe"]
 ---
 
@@ -16,5 +16,3 @@ Ao importar uma planilha de **Produtos**, as opções de mapeamento de produtos 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

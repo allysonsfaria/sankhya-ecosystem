@@ -3,7 +3,7 @@ id: "42427246139543"
 titulo: "Como reprovar ou excluir um dispositivo (coletor) do sistema"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427246139543-Como-reprovar-ou-excluir-um-dispositivo-coletor-do-sistema"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:52:58Z"
+atualizado_em: "2026-11-11T16:12:27Z"
 rotulos: ["sync_hc", "pontotel_6a3329e72bff110bdc09d77b", "pontotel", "sync_hash_2ed5b3bbd695"]
 ---
 
@@ -58,5 +58,3 @@ Ao clicar no ícone de lixeira, o coletor é removido do sistema. Se o dispositi
 ---
 
 Ao descadastrar coletores que não são mais utilizados, você garante maior segurança e organização para o controle de pontos na sua empresa.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

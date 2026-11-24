@@ -3,7 +3,7 @@ id: "44010075510423"
 titulo: "[TMS] - Tabela de frete não localizada: transportadora com mais de um cadastro (CNPJ matriz e filial)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010075510423--TMS-Tabela-de-frete-n%C3%A3o-localizada-transportadora-com-mais-de-um-cadastro-CNPJ-matriz-e-filial"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T18:29:18Z"
+atualizado_em: "2026-11-11T16:07:43Z"
 rotulos: ["sync_hc", "lincros", "lincros_17312280", "sync_hash_68e94c895fcd"]
 ---
 
@@ -34,7 +34,7 @@ O TMS localiza a tabela de frete pelo cadastro da transportadora associado ao CN
 
 A correção é a **unificação de transportadoras**. O cadastro duplicado é absorvido pelo cadastro principal e passa a ser filial dele. Conhecimentos, notas, veículos, motoristas e tabelas são transferidos, e o cadastro duplicado é inativado.
 
-Essa rotina é realizada pela equipe Lincros. Abra um chamado com o suporte informando:
+Essa rotina é realizada pela equipe Lincros.
 
 - O CNPJ do cadastro que deve **permanecer** (o que possui a tabela de frete).
 - O CNPJ do cadastro que deve ser **unificado** (o duplicado).

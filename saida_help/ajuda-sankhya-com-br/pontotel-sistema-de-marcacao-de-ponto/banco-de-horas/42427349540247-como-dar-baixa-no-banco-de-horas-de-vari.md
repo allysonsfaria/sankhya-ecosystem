@@ -3,7 +3,7 @@ id: "42427349540247"
 titulo: "Como dar baixa no banco de horas de vários colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427349540247-Como-dar-baixa-no-banco-de-horas-de-v%C3%A1rios-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:22Z"
+atualizado_em: "2026-11-11T16:11:48Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2f79b2dfc6f614f9c98", "sync_hash_969c8f8e6fc7"]
 ---
 
@@ -47,5 +47,3 @@ Neste artigo, você aprenderá como utilizar essa funcionalidade para gerenciar 
 ---
 
 A funcionalidade de baixa de banco em massa permite que você zere os saldos anteriores e inicie novos ciclos com agilidade, garantindo um controle mais claro e estruturado. Utilize essa ferramenta sempre que necessário.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

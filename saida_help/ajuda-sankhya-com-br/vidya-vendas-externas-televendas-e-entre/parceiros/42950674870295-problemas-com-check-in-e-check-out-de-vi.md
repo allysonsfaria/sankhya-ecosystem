@@ -3,7 +3,7 @@ id: "42950674870295"
 titulo: "Problemas com Check-in e Check-out de Visitas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950674870295-Problemas-com-Check-in-e-Check-out-de-Visitas"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Parceiros"
-atualizado_em: "2026-08-24T16:59:57Z"
+atualizado_em: "2026-11-11T16:08:58Z"
 rotulos: ["sync_hc", "vidya", "vidya_593586", "sync_hash_a146ad7703b7"]
 ---
 
@@ -29,8 +29,6 @@ O vendedor não consegue iniciar o atendimento a um cliente na rota, fica impedi
 1. **Regularizar Pendência:** Caso o app avise sobre um check-out pendente, oriente o vendedor a concluir a marcação de saída da visita anterior para liberar o novo check-in.
 2. **Parametrização no ERP:** Acesse o Sankhya e certifique-se de que existe pelo menos uma "Atividade" cadastrada (mesmo que configurada como inativa), pois o app exige essa referência estrutural.
 3. **Reset de Conexão Local:** Se o erro de check-out persistir mesmo com a atividade cadastrada, peça para o vendedor fazer logout (Sair) da sua conta no app e realizar um novo login para recarregar as tabelas lógicas.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o aplicativo falhar na validação de raio geográfico, aceitando marcações fora do perímetro real do estabelecimento.
 - Caso os registros de entrada e saída feitos com sucesso no celular sumam ou não integrem nos relatórios gerenciais do Sankhya.

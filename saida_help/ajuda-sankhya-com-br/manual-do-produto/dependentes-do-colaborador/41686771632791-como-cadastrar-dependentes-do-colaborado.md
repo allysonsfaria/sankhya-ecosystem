@@ -3,7 +3,7 @@ id: "41686771632791"
 titulo: "Como cadastrar dependentes do colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41686771632791-Como-cadastrar-dependentes-do-colaborador"
 trilha: "Manual do Produto > Pessoas+ > Colaboradores > Dependentes do Colaborador"
-atualizado_em: "2026-10-16T17:47:36Z"
+atualizado_em: "2026-11-03T14:10:27Z"
 rotulos: ["Requisições", "ID: br.com.sankhya.cadastro.funcionarios", "ID: br.com.sankhya.rh.Requisicoes", "eSocial", "Folha de Pagamento", "Inclusão de Dependente", "Configuração Funcionários", "Pensão Alimentícia", "Cadastro", "Pessoal+", "Cadastro de Dependentes", "Salário-família"]
 ---
 
@@ -63,6 +63,7 @@ Utilize essa opção quando a empresa trabalha com fluxo de aprovação.
 4. Clique em **Incluir Dependente**;
 5. Preencha os dados obrigatórios do dependente;
 6. Caso seja um pensionista, marque a opção **Pensionista** e informe:
+
    - tipo da pensão;
    - valor ou percentual;
    - parceiro responsável pelo recebimento.
@@ -79,7 +80,7 @@ Utilize essa opção quando possuir permissão para alterar diretamente o cadast
 
 [GIF animado: Imagem 2: Utilize essa opção quando possuir permissão para alterar diretamente o cadastro do colaborador.](https://ajuda.sankhya.com.br/hc/article_attachments/41692357376791)
 
-1. Acessea tela **Configuração Funcionários** (Pessoal+ > Cadastros);
+1. Acesse a tela **Configuração Funcionários** (Pessoal+ > Cadastros);
 2. Informe a **Empresa**;
 3. Localize o colaborador;
 4. Acesse a aba **Dependentes**;
@@ -105,6 +106,7 @@ Utilize essa opção quando possuir permissão para alterar diretamente o cadast
 - Os dados do dependente podem impactar diretamente o cálculo da folha de pagamento.
 - Alterações em dependentes podem gerar necessidade de envio do evento **S-2205** ao eSocial.
 - Dependentes utilizados para IRRF, plano de saúde ou pensão alimentícia devem possuir todas as informações exigidas pela legislação.
+- No cálculo da folha, a dedução de IRRF aparece em uma linha para cada dependente elegível. Consulte [Como conferir a dedução de IRRF por dependente no cálculo da folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/44737718930967).
 - Em empresas que utilizam fluxo de aprovação, as alterações realizadas por requisição somente terão efeito após aprovação.
 
 ### 5. Dicas de Usabilidade

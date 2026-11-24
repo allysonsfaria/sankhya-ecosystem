@@ -3,7 +3,7 @@ id: "42427423142935"
 titulo: "O que significa quando um campo \"deve pertencer a uma lista de produtos\"?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427423142935-O-que-significa-quando-um-campo-deve-pertencer-a-uma-lista-de-produtos"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:02:51Z"
+atualizado_em: "2026-11-11T16:10:28Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452271", "sync_hash_0cf49e8fbe0f"]
 ---
 
@@ -31,5 +31,3 @@ Os **campos de Produto da proposta** só podem ser inseridos dentro de um **Mult
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

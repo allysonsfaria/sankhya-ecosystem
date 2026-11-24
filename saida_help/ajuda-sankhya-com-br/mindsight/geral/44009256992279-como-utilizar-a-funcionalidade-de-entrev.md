@@ -3,7 +3,7 @@ id: "44009256992279"
 titulo: "📋 Como utilizar a funcionalidade de entrevistas no ATS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009256992279--Como-utilizar-a-funcionalidade-de-entrevistas-no-ATS"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:07:17Z"
+atualizado_em: "2026-11-11T16:07:58Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946677832", "sync_hash_ba886314554a"]
 ---
 
@@ -62,6 +62,3 @@ rotulos: ["sync_hc", "mindsight", "mindsight_200946677832", "sync_hash_ba8863145
      👤 Usuários com permissão para criação/edição de vagas e roteiros.
 
 ### 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

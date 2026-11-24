@@ -3,7 +3,7 @@ id: "44008838725015"
 titulo: "12. Como abrir um grupo de avaliação para preenchimento?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008838725015-12-Como-abrir-um-grupo-de-avalia%C3%A7%C3%A3o-para-preenchimento"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:57:36Z"
+atualizado_em: "2026-11-11T16:08:17Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_6edbdd5c4470", "mindsight_200941445726"]
 ---
 
@@ -34,5 +34,3 @@ Isto ocorre quando o grupo de avaliação encontra-se fechado para preenchimento
   ![Imagem 4: Selecione a toggle, e quando ficar azul, significa que o grupo foi aberto:](https://ajuda.sankhya.com.br/hc/article_attachments/44008807810199)
 
 - Para concluir o ajuste, clique em "**Enviar**".
-
-Caso tenha dúvidas, não hesite em nos contatar: **[Como entrar em contato com o suporte da Mindsight?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**

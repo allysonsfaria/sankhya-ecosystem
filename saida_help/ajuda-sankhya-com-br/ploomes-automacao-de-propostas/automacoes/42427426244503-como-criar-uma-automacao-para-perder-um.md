@@ -3,7 +3,7 @@ id: "42427426244503"
 titulo: "Como criar uma automação para perder um negócio após X dias sem contato?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427426244503-Como-criar-uma-automa%C3%A7%C3%A3o-para-perder-um-neg%C3%B3cio-ap%C3%B3s-X-dias-sem-contato"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:45Z"
+atualizado_em: "2026-11-11T16:11:07Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452245", "sync_hash_f8fd3fb15d50"]
 ---
 
@@ -61,5 +61,3 @@ Manter o controle sobre negócios sem interação é essencial para garantir um 
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

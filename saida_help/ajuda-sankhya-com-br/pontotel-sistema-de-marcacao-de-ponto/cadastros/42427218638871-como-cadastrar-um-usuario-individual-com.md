@@ -3,7 +3,7 @@ id: "42427218638871"
 titulo: "Como cadastrar um usuário individual (com perfil de funcionário)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427218638871-Como-cadastrar-um-usu%C3%A1rio-individual-com-perfil-de-funcion%C3%A1rio"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:59Z"
+atualizado_em: "2026-11-11T16:13:43Z"
 rotulos: ["sync_hc", "pontotel_6a33ee3726e8f95c269ec829", "sync_hash_3a7b74f62892", "pontotel"]
 ---
 
@@ -69,5 +69,3 @@ Neste artigo, você aprenderá como realizar esse cadastro, garantindo a gestão
 ---
 
 Cadastrar um usuário com perfil/permissão de funcionário é um processo importante para garantir que cada colaborador tenha acesso adequado às funcionalidades da plataforma. Ao entender como atribuir as permissões corretas, é possível otimizar a gestão de ponto, assegurando que os colaboradores possam registrar suas jornadas de trabalho de maneira eficiente, sem comprometer a segurança das informações.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

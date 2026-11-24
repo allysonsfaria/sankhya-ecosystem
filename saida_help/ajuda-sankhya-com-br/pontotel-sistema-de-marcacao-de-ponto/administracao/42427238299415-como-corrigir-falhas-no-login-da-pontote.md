@@ -3,7 +3,7 @@ id: "42427238299415"
 titulo: "Como corrigir falhas no login da Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427238299415-Como-corrigir-falhas-no-login-da-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T13:29:49Z"
+atualizado_em: "2026-11-11T16:13:12Z"
 rotulos: ["sync_hc", "sync_hash_5c46b86eab08", "pontotel", "pontotel_6a3328def5e6cd9c550da557"]
 ---
 
@@ -52,5 +52,3 @@ Nos logins protegidos com autenticação multifator, é importante que:
 Se o login já funcionou anteriormente e agora está apresentando falhas, verifique com o RH da sua empresa se o usuário foi desativado ou teve o acesso revogado.
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

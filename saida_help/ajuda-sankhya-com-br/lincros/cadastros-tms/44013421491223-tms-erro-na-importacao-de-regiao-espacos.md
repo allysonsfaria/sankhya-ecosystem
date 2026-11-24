@@ -3,7 +3,7 @@ id: "44013421491223"
 titulo: "[TMS] - Erro na Importação de Região: Espaços Extras nos CNPJs"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013421491223--TMS-Erro-na-Importa%C3%A7%C3%A3o-de-Regi%C3%A3o-Espa%C3%A7os-Extras-nos-CNPJs"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:57:51Z"
+atualizado_em: "2026-11-11T16:03:30Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432447", "sync_hash_251bad2279ca"]
 ---
 
@@ -36,4 +36,3 @@ O cliente relatou erro ao tentar importar a região da transportadora no sistema
 4. ## Validar a importação:
 
    - Caso o erro persista, verifique se há outros campos com problemas semelhantes.
-   - Se necessário, entre em contato com o suporte técnico para análise mais detalhada.

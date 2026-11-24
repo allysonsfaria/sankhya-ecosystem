@@ -3,7 +3,7 @@ id: "42950669818519"
 titulo: "Erro 400 ao Cadastrar ou Editar Clientes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950669818519-Erro-400-ao-Cadastrar-ou-Editar-Clientes"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendas"
-atualizado_em: "2026-08-24T16:09:08Z"
+atualizado_em: "2026-11-11T16:08:53Z"
 rotulos: ["sync_hc", "vidya", "vidya_593603", "sync_hash_17eee86ad20b"]
 ---
 
@@ -29,8 +29,6 @@ O vendedor tenta preencher o formulário para criar um novo cliente ou alterar d
 1. **Ciclo de Login Limpo:** Vá no menu lateral do aplicativo, acesse a aba **Perfil**, clique em **"Sair"** e aguarde o encerramento total. Abra o app, insira o usuário/senha e aguarde a sincronização inicial terminar para limpar o cache.
 2. **Refazer a Operação:** Com o cache higienizado, tente realizar o cadastro ou edição novamente.
 3. **Coleta de Evidências:** Se o erro persistir, tire um print da mensagem de erro e anote o CPF ou CNPJ do parceiro que está gerando a falha para análise técnica.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o Erro 400 continuar travando a tela mesmo após o procedimento completo de deslogar e logar no aplicativo.
 - Quando o documento (CPF/CNPJ) estiver comprovadamente correto e ativo na Receita Federal, mas o app falhar em puxar os dados automatizados.

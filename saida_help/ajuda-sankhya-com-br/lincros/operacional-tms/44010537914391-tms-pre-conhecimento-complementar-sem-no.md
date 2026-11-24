@@ -3,7 +3,7 @@ id: "44010537914391"
 titulo: "[TMS] - Pré-conhecimento Complementar sem Normal vinculado: dois erros na importação de CT-e"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010537914391--TMS-Pr%C3%A9-conhecimento-Complementar-sem-Normal-vinculado-dois-erros-na-importa%C3%A7%C3%A3o-de-CT-e"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T18:40:33Z"
+atualizado_em: "2026-11-11T16:06:32Z"
 rotulos: ["sync_hc", "lincros", "lincros_16796188", "sync_hash_0629c1f92a62"]
 ---
 
@@ -64,7 +64,7 @@ A classificação do pré-conhecimento (Normal, Complementar, etc.) é derivada 
 
 Esse cadastro não corrige os documentos que já falharam — apenas evita que novos CT-es caiam no mesmo problema.
 
-**Como solicitar suporte**: Caso haja dificuldade em localizar ou ajustar o pré-conhecimento, ou o CT-e original referenciado realmente não exista na base, abra um chamado com o suporte Lincros informando:
+**Como solicitar suporte**: Caso haja dificuldade em localizar ou ajustar o pré-conhecimento, ou o CT-e original referenciado realmente não exista na base.
 
 - Número/chave de acesso do CT-e com erro;
 - Se for o Erro 2, a chave de acesso do CT-e original referenciado (infCteComp/chCTe);

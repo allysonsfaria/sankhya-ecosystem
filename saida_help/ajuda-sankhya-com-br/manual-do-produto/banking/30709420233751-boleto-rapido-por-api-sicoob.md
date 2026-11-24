@@ -2,8 +2,8 @@
 id: "30709420233751"
 titulo: "Boleto rápido por API - Sicoob"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/30709420233751-Boleto-r%C3%A1pido-por-API-Sicoob"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-08-07T19:41:21Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-29T17:34:06Z"
 rotulos: ["Configuração", "Boleto", "Financeiro", "Boleto Rápido API", "Como obter credenciais", "API", "API do Banco", "Boleto Rápido", "Banco Sicoob", "Sicoob"]
 ---
 
@@ -26,13 +26,13 @@ Confira abaixo como credenciar uma conta do banco **Sicoob** no Boleto rápido.
 
 ## Configurações iniciais
 
-Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas)[**s**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas) e, em Configurações serviços Fintech › Boleto Rápido, na etapa "Selecionar conta", selecione a conta a ser credenciada. Clique em Avançar para iniciar a jornada de credenciamento. 
+Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas)[**s**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas) e, em Configurações serviços Fintech › Boleto Rápido, na etapa "Selecionar conta", selecione a conta a ser credenciada. Clique em Avançar para iniciar a jornada de credenciamento.
 
 ![Assistente de Melhores Práticas – Boleto Rápido, etapa Selecionar a conta para credenciar, com a lista de contas…](https://ajuda.sankhya.com.br/hc/article_attachments/42439226691095)
 
 O credenciamento do Boleto rápido é composto por três etapas:
 
-### ![Imagem 3: Modalidade do serviço](https://ajuda.sankhya.com.br/hc/article_attachments/42309645322263) Modalidade do serviço
+### Imagem 3: Modalidade do serviçoModalidade do serviço
 
 Para escolher a modalidade do serviço, selecione o **Boleto simples** ou o **Boleto híbrido**, que é o boleto tradicional, acrescido de um QR code para pagamento por PIX.
 
@@ -40,15 +40,13 @@ Para escolher a modalidade do serviço, selecione o **Boleto simples** ou o **Bo
 
 ![Assistente de Melhores Práticas – Boleto Rápido, etapa Selecionar tipo de serviço, com as opções Boleto Simples e…](https://ajuda.sankhya.com.br/hc/article_attachments/42439194234135)
 
-### ![Imagem 5: Configuração de cobrança](https://ajuda.sankhya.com.br/hc/article_attachments/42309645322903) Configuração de cobrança
-
-####
+### Imagem 5: Configuração de cobrançaConfiguração de cobrança
 
 #### **(1)** Configurar ações após o vencimento do título
 
 Nesta etapa é possível definir regras para a permanência do boleto, negativação e protesto.
 
-**(3)**Nessa opção, o campo **Permanência após o vencimento** indica se o boleto permanecerá ativo no banco após o vencimento: 
+**(3)**Nessa opção, o campo **Permanência após o vencimento** indica se o boleto permanecerá ativo no banco após o vencimento:
 
 - se a opção **Seguir com a permanência padrão do convênio** for selecionada, a validade dos boletos respeitará o prazo acordado com a instituição bancária no momento da contratação dos serviços de emissão de boletos;
 - já, escolhendo a opção **Configurar manualmente a permanência após o vencimento**, o prazo de permanência dos boletos após o vencimento deverá ser inserido no campo **Dias de permanência após o vencimento**.
@@ -89,11 +87,11 @@ Nesta etapa é possível definir regras para a permanência do boleto, negativa�
 - **configurar quantidade de dias:** será possível configurar uma quantidade de dias considerando a data de vencimento como base para cobrança de multa. Por exemplo, caso seja informado um dia no campo, será usada a Data de Vencimento + 1, ou seja, a multa será cobrada um dia a partir da data do vencimento. Com essa opção marcada, o campo **Dias para multa** deverá ser preenchido com um valor que não seja negativo.
 - ![Assistente de Melhores Práticas – Boleto Rápido, etapa Multa, com as opções de dispensa, percentual e valor fixo.](https://ajuda.sankhya.com.br/hc/article_attachments/42439194236695)
 
-**Observação:** é obrigatório o preenchimento de todos os campos que forem habilitados. 
+**Observação:** é obrigatório o preenchimento de todos os campos que forem habilitados.
 
 Ao concluir o credenciamento, os tópicos configurados corretamente serão marcados como finalizados, permitindo o avanço para a próxima etapa.
 
-#### ![Imagem 9: Credenciamento de conta](https://ajuda.sankhya.com.br/hc/article_attachments/42309651231511) Credenciamento de conta
+#### Imagem 9: Credenciamento de contaCredenciamento de conta
 
 Nesta etapa forneça os dados da conta:
 
@@ -123,7 +121,7 @@ Na etapa Ações Automáticas do Assistente de Melhores Práticas, poderão ser 
 
 ### **(1)** Baixa automática
 
-Determine se a **Baixa automática** será feita via API, conforme as alternativas: 
+Determine se a **Baixa automática** será feita via API, conforme as alternativas:
 
 - não realizar;
 - realizar na data de pagamento;
@@ -154,7 +152,7 @@ No campo **TOP Baixa boleto** informe uma TOP de lançamento ao título. Lembre
 
 ### **(1)** Conciliação automática
 
-O campo **Conciliação automática** pode ser configurado apenas quando o campo **Baixa Automática** não estiver com a opção **Não realizar** selecionada. Nele, defina a forma da Conciliação automática, conforme as opções: 
+O campo **Conciliação automática** pode ser configurado apenas quando o campo **Baixa Automática** não estiver com a opção **Não realizar** selecionada. Nele, defina a forma da Conciliação automática, conforme as opções:
 
 - não realizar;
 - realizar na data de pagamento;

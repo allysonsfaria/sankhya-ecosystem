@@ -3,19 +3,22 @@ id: "33874590545943"
 titulo: "Tela Cadastro de Alíquotas Monofásicas  - Reforma Tributária"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria"
 trilha: "Manual do Produto > Fiscal e Contábil > Reforma Tributária > Cadastro de impostos"
-atualizado_em: "2026-10-16T13:47:47Z"
+atualizado_em: "2026-11-13T11:51:39Z"
 rotulos: ["Configuração", "Fiscal", "Impostos", "br.com.sankhya.mgeliv.cadastros.AliquotaMonofasica", "Reforma Tributária", "Alíquotas de CBS", "Alíquotas de IBS"]
 ---
 
 # Tela Cadastro de Alíquotas Monofásicas  - Reforma Tributária
 
 **Módulo:** Fiscal / Tributário
-**Versão mínima:** 4.17.05 (Módulo Livros Fiscais) · 4.33b172, 4.34b225, 4.35b221 (Sankhya W)
 **Caminho de acesso:** **Menu Principal › Fiscal › Impostos › Alíquotas Monofásicas IBS/CBS**
+**Versão mínima:** 4.17.05 (Módulo Livros Fiscais) · 4.33b172, 4.34b225, 4.35b221 (Sankhya W)
+
+| **🚨 Risco operacional**  Esta tela foi **descontinuada** e removida do menu do Sankhya Om. As alíquotas monofásicas de IBS e CBS agora são cadastradas diretamente nas telas de Alíquotas de IBS e Alíquotas de CBS, nas seções **IBS Monofásico** e **CBS Monofásica**. Os valores aqui descritos **não foram migrados automaticamente** — recadastre-os nas novas telas. Este artigo é mantido apenas como referência histórica.  Acesse [Tela Cadastro de Alíquotas IBS — Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/articles/33820442146199-Tela-Cadastro-de-Al%C3%ADquotas-IBS-Reforma-Tribut%C3%A1ria) e [Tela Cadastro de Alíquotas CBS — Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/articles/33822014543895-Tela-Cadastro-de-Al%C3%ADquotas-CBS-Reforma-Tribut%C3%A1ria). |
+| --- |
 
 **Você encontra neste artigo:**
 
-| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#oque) [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#antes) [Diagrama de fluxo](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#fluxo) [Como cadastrar uma nova alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#cadastrar) [Como editar uma alíquota existente](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#editar) [Como duplicar uma alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#duplicar) | [Como excluir uma alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#excluir) [Visualização dos valores no documento fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#visualizar) [Cálculos](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#calculos) [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#pontos-atencao) [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#faq) |
+| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#oque)  [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#antes)  [Diagrama de fluxo](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#fluxo)  [Como cadastrar uma nova alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#cadastrar)  [Como editar uma alíquota existente](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#editar)  [Como duplicar uma alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#duplicar) | [Como excluir uma alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#excluir)  [Visualização dos valores no documento fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#visualizar)  [Cálculos](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#calculos)  [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#pontos-atencao)  [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/33874590545943-Tela-Cadastro-de-Al%C3%ADquotas-Monof%C3%A1sicas-Reforma-Tribut%C3%A1ria#faq) |
 | --- | --- |
 
 ---
@@ -32,7 +35,7 @@ A tela **Cadastro de Alíquotas Monofásicas IBS/CBS** é onde você gerencia as
 
 - Tabelas de referência atualizadas: UF, Município, CNAE, NCM, NBS, CST, `cClassTrib` e `TGFFOP`.
 - Integração com tabelas oficiais e parametrização de regras gerais configuradas.
-- Verifique as permissões de acesso antes de iniciar o cadastro. G
+- Verifique as permissões de acesso antes de iniciar o cadastro.
 - Garanta que todas as tabelas de referência estejam atualizadas antes de cadastrar ou editar alíquotas.
 
 ---
@@ -58,9 +61,8 @@ O fluxo abaixo resume as etapas das principais ações na tela de Cadastro de Al
 | **Alíquotas com Retenção Anterior** | Tributação Monofásica Própria sobre combustíveis cobrada anteriormente. Aplicável nos casos de revenda, comercialização ou distribuição sem importação. |
 | **Diferimento Monofásico** | Percentual de diferimento aplicado a operações específicas, como as envolvendo biocombustíveis (por exemplo, operações do produtor de biocombustível ou usina). |
 
-**ℹ️ Nota**
-
-Para criar regras gerais, deixe campos específicos em branco — eles serão gravados como **0**. NCM e NBS não podem ser preenchidos simultaneamente: o sistema bloqueará o cadastro e exibirá mensagem de erro. Preencha apenas um dos dois.
+| **ℹ️ Nota**  Para criar regras gerais, deixe campos específicos em branco — eles serão gravados como **0**. NCM e NBS não podem ser preenchidos simultaneamente: o sistema bloqueará o cadastro e exibirá mensagem de erro. Preencha apenas um dos dois. |
+| --- |
 
 4. Clique em **Salvar**. O sistema validará todos os dados. Se estiverem corretos, o cadastro será confirmado; caso contrário, uma mensagem indicará o que precisa ser ajustado.
 
@@ -98,9 +100,9 @@ Use para criar variações de alíquotas similares, otimizando o tempo de cadast
 
 Ao emitir um documento fiscal com incidência de IBS ou CBS no regime monofásico, o sistema calcula automaticamente os tributos conforme a quantidade tributável (`qTrib`) e a alíquota ad rem cadastrada. Você encontra no rodapé da nota fiscal os campos específicos para o regime monofásico:
 
-- `vIBSMono` **e** `vCBSMono` — valores calculados sobre a quantidade tributável.
-- `vIBSMonoReten` **e** `vCBSMonoReten` — valores calculados em cenários de retenção atual.
-- `vIBSMonoRet` **e** `vCBSMonoRet` — valores calculados em cenários de retenção anterior.
+- **`vIBSMono` e `vCBSMono`** — valores calculados sobre a quantidade tributável.
+- **`vIBSMonoReten` e `vCBSMonoReten`** — valores calculados em cenários de retenção atual.
+- **`vIBSMonoRet` e `vCBSMonoRet`** — valores calculados em cenários de retenção anterior.
 
 O sistema também calcula o diferimento e totaliza por item. Os totais consolidados do IBS e CBS monofásicos são exibidos no rodapé da nota.
 
@@ -176,9 +178,8 @@ vTotIBSMono = vIBSMono + vIBSMonoReten - vIBSMonoDif
 vTotCBSMono = vCBSMono + vCBSMonoReten - vCBSMonoDif
 ```
 
-**💡 Dica**
-
-Para saber o que significa cada sigla, acesse o [Glossário de Termos Técnicos Fiscais](https://ajuda.sankhya.com.br/hc/pt-br/articles/35013013220887-Gloss%C3%A1rio-de-Termos-T%C3%A9cnicos-Fiscais).
+| **💡 Dica**  Para saber o que significa cada sigla, acesse o [Glossário de Termos Técnicos Fiscais](https://ajuda.sankhya.com.br/hc/pt-br/articles/35013013220887-Gloss%C3%A1rio-de-Termos-T%C3%A9cnicos-Fiscais). |
+| --- |
 
 ---
 

@@ -3,7 +3,7 @@ id: "42427290210711"
 titulo: "Conheça a Jornada de Implantação da Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427290210711-Conhe%C3%A7a-a-Jornada-de-Implanta%C3%A7%C3%A3o-da-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Dúvidas frequentes"
-atualizado_em: "2026-08-03T13:29:45Z"
+atualizado_em: "2026-11-11T16:12:57Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328ebf19e2eb79802706b", "sync_hash_c61dce7d49ed"]
 ---
 
@@ -111,5 +111,3 @@ A seguir, você poderá conhecer cada etapa dessa jornada e entender o que será
 
 Ao compreender cada etapa da jornada de implantação, você está mais preparado para aproveitar todos os recursos da plataforma Pontotel de forma eficiente e segura.
 Seguindo todos os passos, sua empresa ganha autonomia, precisão e transparência na gestão da jornada de trabalho. Lembre-se de que nossa equipe está sempre disponível para tirar dúvidas e oferecer suporte, garantindo que essa implantação seja um sucesso e transforme a forma como você gerencia seu time.
-
-Para mais orientações, acesse nosso [site de suporte](https://suporte.pontotel.com.br/) ou fale conosco pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [Whatsapp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

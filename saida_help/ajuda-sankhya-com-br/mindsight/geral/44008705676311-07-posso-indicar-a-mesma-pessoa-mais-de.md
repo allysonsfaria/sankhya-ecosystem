@@ -3,7 +3,7 @@ id: "44008705676311"
 titulo: "07. Posso indicar a mesma pessoa mais de uma vez em grupos diferentes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008705676311-07-Posso-indicar-a-mesma-pessoa-mais-de-uma-vez-em-grupos-diferentes"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:54:44Z"
+atualizado_em: "2026-11-11T16:08:23Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200940754535", "sync_hash_26624b7995c6"]
 ---
 
@@ -46,4 +46,4 @@ Essa definição é feita nas **configurações do grupo avaliativo**, dentro da
 
 Após realizar os ajustes, clique em **“Enviar”** para salvar as alterações.
 
-Está com dúvidas sobre as configurações? Entre em contato conosco, estamos super à disposição para ajudar: **[Como entrar em contato com o suporte da Mindsight?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**
+Está com dúvidas sobre as configurações?

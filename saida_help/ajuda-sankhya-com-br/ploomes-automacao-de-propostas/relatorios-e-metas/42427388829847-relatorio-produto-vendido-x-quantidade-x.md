@@ -3,7 +3,7 @@ id: "42427388829847"
 titulo: "Relatório: Produto Vendido x Quantidade x Valor"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427388829847-Relat%C3%B3rio-Produto-Vendido-x-Quantidade-x-Valor"
 trilha: "PLOOMES: Automação de propostas  > Relatórios e metas"
-atualizado_em: "2026-08-11T16:15:00Z"
+atualizado_em: "2026-11-11T16:11:25Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452218", "sync_hash_2ba3abae95a6"]
 ---
 
@@ -71,4 +71,4 @@ O relatório exibe uma tabela com o produto, a quantidade total vendida e o valo
 
 Esse artigo te ajudou? Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
 
-Ficou com alguma dúvida? Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).
+Ficou com alguma dúvida?

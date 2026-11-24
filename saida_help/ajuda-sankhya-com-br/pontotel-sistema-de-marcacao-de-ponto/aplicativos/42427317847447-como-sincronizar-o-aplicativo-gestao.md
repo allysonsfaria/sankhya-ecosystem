@@ -3,7 +3,7 @@ id: "42427317847447"
 titulo: "Como sincronizar o Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427317847447-Como-sincronizar-o-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T12:54:12Z"
+atualizado_em: "2026-11-11T16:11:44Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f30f2db07190f104bb3a", "sync_hash_8600fef17f21"]
 ---
 
@@ -34,9 +34,6 @@ O aplicativo realiza a sincronização automática sempre que está aberto. No e
 
 ---
 
-> ⚠️ Atenção: Se notar informações desatualizadas ou divergentes, realize a sincronização manualmente antes de abrir um chamado de suporte.
-
 ---
 
 Manter o app Pontotel Gestão sincronizado é fundamental para garantir a confiabilidade dos registros e a integração com o sistema. Isso evita perdas de dados e agiliza o controle da jornada.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

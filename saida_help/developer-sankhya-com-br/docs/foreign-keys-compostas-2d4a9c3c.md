@@ -2,38 +2,38 @@
 id: "https://developer.sankhya.com.br/docs/foreign-keys-compostas"
 titulo: "🔗 Foreign Keys Compostas"
 url: "https://developer.sankhya.com.br/docs/foreign-keys-compostas"
-atualizado_em: "2026-09-08T19:12:52.000Z"
+trilha: "Docs > Foreign Keys Compostas"
 ---
 
 # 🔗 Foreign Keys Compostas
 
 # 🔗 Foreign Keys Compostas
 
-***
+---
 
 ## 📝 O que são Foreign Keys Compostas?
 
 Foreign Keys Compostas são chaves estrangeiras formadas por **múltiplas colunas** que referenciam uma chave primária composta de outra tabela. O SDK Sankhya oferece suporte através das anotações `@JoinColumn` e `@JoinColumns`.
 
-<Callout icon="⚠️" theme="warn">
-  ### **IMPORTANTE**: `@JoinColumn` e `@JoinColumns` são **APENAS** para `@ManyToOne` e `@OneToOne`.
+> ⚠️
+>
+> ### IMPORTANTE: `@JoinColumn` e `@JoinColumns` são APENAS para `@ManyToOne` e `@OneToOne`.
+>
+> Para `@OneToMany`, use o atributo `relationship` da própria anotação.
 
-  Para `@OneToMany`, use o atributo `relationship` da própria anotação.
-</Callout>
+| Relacionamento | Mapeamento de Colunas |
+| --- | --- |
+| `@ManyToOne` | `@JoinColumn` ou `@JoinColumns` |
+| `@OneToOne` | `@JoinColumn` ou `@JoinColumns` |
+| `@OneToMany` | `relationship = {@Relationship(...)}` |
 
-| Relacionamento | Mapeamento de Colunas                 |
-| -------------- | ------------------------------------- |
-| `@ManyToOne`   | `@JoinColumn` ou `@JoinColumns`       |
-| `@OneToOne`    | `@JoinColumn` ou `@JoinColumns`       |
-| `@OneToMany`   | `relationship = {@Relationship(...)}` |
-
-***
+---
 
 ## 🔧 Sintaxe
 
 ### @JoinColumn (FK Simples)
 
-```java
+```
 @ManyToOne
 @JoinColumn(
     name = "CODPARC",                   // Coluna FK na tabela local
@@ -45,7 +45,7 @@ private Parceiro parceiro;
 
 ### @JoinColumns (FK Composta)
 
-```java
+```
 @ManyToOne
 @JoinColumns({
     @JoinColumn(name = "NUNOTA", referencedColumnName = "NUNOTA", description = "Num. Nota"),
@@ -54,13 +54,13 @@ private Parceiro parceiro;
 private ItemNota itemNota;
 ```
 
-***
+---
 
 ## 💡 Exemplos Práticos
 
 ### Exemplo 1: PK Simples referenciando PK Composta
 
-```java
+```
 @JapeEntity(entity = "ChaveSimples", table = "TB_CHAVE_SIMPLES")
 public class ChaveSimples {
     @Id
@@ -93,7 +93,7 @@ public class ChaveComposta {
 
 ### Exemplo 2: PK Composta referenciando PK Composta
 
-```java
+```
 @Embeddable
 public class ChaveComposta2Id implements Serializable {
     @Column(name = "COL1")
@@ -119,7 +119,7 @@ public class ChaveComposta2 {
 
 ### Exemplo 3: @OneToMany com Pai de PK Composta
 
-```java
+```
 @Embeddable
 public class PaiId implements Serializable {
     @Column(name = "COL1")
@@ -153,10 +153,16 @@ public class Filha {
 }
 ```
 
-***
+---
 
 ## ✅ Boas Práticas
 
-* Use nomes descritivos — `CODEMP_CONTRATO` melhor que `EMP`
-* Mantenha a mesma ordem em `@JoinColumns` e `@Embeddable`
-* Prefira `Cascade.CREATE` e `Cascade.MERGE` ao invés de `Cascade.ALL`
+- Use nomes descritivos — `CODEMP_CONTRATO` melhor que `EMP`
+- Mantenha a mesma ordem em `@JoinColumns` e `@Embeddable`
+- Prefira `Cascade.CREATE` e `Cascade.MERGE` ao invés de `Cascade.ALL`
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

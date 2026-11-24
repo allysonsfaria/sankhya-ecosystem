@@ -3,7 +3,7 @@ id: "44010934725655"
 titulo: "Como gerar etiqueta no AliExpress para imprimir no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010934725655-Como-gerar-etiqueta-no-AliExpress-para-imprimir-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:50:38Z"
+atualizado_em: "2026-11-11T16:05:27Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055258246", "sync_hash_80f97081aaf1"]
 ---
 
@@ -41,5 +41,3 @@ Para isso vá até **"Configurações"**, **"Cadastros"** e depois em **"Logíst
 Se assegure nesta tela de ter as logísticas **"enderecoRemetente"** e **"aliExpressEntregas"** criadas. Elas geralmente são criadas de forma automática após a implantação. Caso não as encontre, refaça o cadastro de logística seguindo [este guia.](https://ajuda.magis5.com.br/cadastro/logistica/cadastro-de-logisticas-e-transportadoras?hsLang=pt-br)
 
 Se assegure também de **todas as informações de endereço estão iguais no AliExpress.**
-
-Se você encontrar qualquer dificuldade ou erro neste processo, não hesite em [entrar em contato com o nosso Suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).

@@ -3,7 +3,7 @@ id: "42427263802519"
 titulo: "Como cadastrar uma escala 12x36?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427263802519-Como-cadastrar-uma-escala-12x36"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:30Z"
+atualizado_em: "2026-11-11T16:12:04Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee06177ee23c57cc8a68", "sync_hash_a1d692c3608b"]
 ---
 
@@ -64,5 +64,3 @@ Também é possível inverter as jornadas, para que o primeiro dia da escala sej
 ---
 
 A escala 12×36 é uma solução eficiente para empresas que necessitam de operação contínua sem interrupções longas, mas requer precisão no cadastro para manter o ciclo de trabalho/descanso conforme o planejado. Seguindo os passos aqui, você garante que a escala funcione corretamente no Pontotel.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "44010238966551"
 titulo: "Como integrar a Magento com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010238966551-Como-integrar-a-Magento-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:33:13Z"
+atualizado_em: "2026-11-11T16:07:18Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_94", "sync_hash_3e6c8862cb38"]
 ---
 
@@ -46,7 +46,5 @@ Para integrar a **Magento** com a **Flowbiz**, precisamos gerar credenciais n
 **7. Obter Credenciais**:
 
 - As credenciais (como **Client ID** e **Client Secret**) podem ser copiadas diretamente após a ativação ou você pode acessar novamente para editar a integração e visualizar as credenciais geradas.
-
-Basta encaminhar ao time de suporte técnico, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)
 
 Em caso de dúvidas, não hesite em nos acionar no chat da ferramenta

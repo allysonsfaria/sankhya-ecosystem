@@ -3,7 +3,7 @@ id: "42427465974679"
 titulo: "Como conectar uma exportação do Power BI Desktop ao Power BI Online usando a Power BI Key?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427465974679-Como-conectar-uma-exporta%C3%A7%C3%A3o-do-Power-BI-Desktop-ao-Power-BI-Online-usando-a-Power-BI-Key"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:55Z"
+atualizado_em: "2026-11-11T16:10:43Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_14474117", "sync_hash_8185abff6233"]
 ---
 
@@ -117,5 +117,3 @@ Após concluir as configurações, o dashboard ficará disponível no Power BI O
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

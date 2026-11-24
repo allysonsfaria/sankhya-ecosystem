@@ -3,7 +3,7 @@ id: "44011057662743"
 titulo: "Como integrar o Carrefour ao Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011057662743-Como-integrar-o-Carrefour-ao-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:54:38Z"
+atualizado_em: "2026-11-11T16:05:02Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055258239", "sync_hash_160c1b25977a"]
 ---
 
@@ -56,6 +56,6 @@ Finalize clicando em **"Realizar Integração"**.
 
 ![Imagem 7: Finalize clicando em "Realizar Integração" .](https://ajuda.sankhya.com.br/hc/article_attachments/44011083333271)
 
-Após isto, sua integração com o Carrefour será concluída. Caso encontrar quaisquer problemas, não hesite em [entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
+Após isto, sua integração com o Carrefour será concluída.
 
 O marketplace não tem etiqueta pronta, tendo que gerar em integração direta de logístico, para mais informações acessar: [Cadastro de Logísticas e Transportadoras no Magis5 Hub](https://ajuda.magis5.com.br/cadastro/logistica/cadastro-de-logisticas-e-transportadoras?hsLang=pt-br)

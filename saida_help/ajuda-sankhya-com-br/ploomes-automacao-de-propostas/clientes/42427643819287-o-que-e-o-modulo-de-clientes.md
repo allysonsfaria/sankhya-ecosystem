@@ -3,7 +3,7 @@ id: "42427643819287"
 titulo: "O que é o módulo de clientes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427643819287-O-que-%C3%A9-o-m%C3%B3dulo-de-clientes"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:06Z"
+atualizado_em: "2026-11-11T16:09:22Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452155", "sync_hash_d527e32c6fe1"]
 ---
 
@@ -87,8 +87,6 @@ Em nossa Central de Conhecimento, você terá acesso a artigos mais específicos
 2. [Formulários](https://sankhya.zendesk.com/hc/pt-br/articles/42427491040791): aprenda a personalizá-los.
 3. [Novos clientes](https://sankhya.zendesk.com/hc/pt-br/articles/42427692279191): cadastrá-los ou importá-los?
 4. Exportação de dados: por que as colunas da tabela são importantes?
-
-Para dúvidas, sugestões, críticas e quaisquer outros tipos de feedback, entre em contato conosco pelo chat.
 
 Nos vemos online!
 

@@ -3,7 +3,7 @@ id: "42951122464663"
 titulo: "Como criar um desconto no pedido (cupom)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951122464663-Como-criar-um-desconto-no-pedido-cupom"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-09-26T09:35:23Z"
+atualizado_em: "2026-11-11T16:08:44Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266014757", "sync_hash_1a62b827aee9"]
 ---
 
@@ -67,8 +67,6 @@ Confirme se o pedido atende aos requisitos mínimos (valor ou quantidade), se o 
 Sim. Cada cupom tem seu próprio tipo de aplicação; você pode manter os dois cadastrados simultaneamente.
 
 ---
-
-Para mais detalhes ou ajuda adicional sobre desconto no pedido, nossa equipe de suporte está à disposição.
 
 ---
 

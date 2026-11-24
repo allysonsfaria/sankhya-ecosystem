@@ -3,7 +3,7 @@ id: "44011181934103"
 titulo: "Como integrar a VTEX com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011181934103-Como-integrar-a-VTEX-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:57:01Z"
+atualizado_em: "2026-11-11T16:04:43Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051623044", "sync_hash_e549f5b1e768"]
 ---
 
@@ -78,5 +78,4 @@ Finalize clicando em **"Realizar Integração"**.
 
 ![Imagem 11: Finalize clicando em "Realizar Integração" .](https://ajuda.sankhya.com.br/hc/article_attachments/44011132799383)
 
-Após isto, sua integração com a Loja Integrada será concluída. Caso encontrar quaisquer problemas, não hesite em [entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
-[![Universidade Magis5](https://ajuda.sankhya.com.br/hc/article_attachments/44011154216087)](https://download.magis5.com.br/universidade-magis5?utm_source=central_de_ajuda&utm_medium=link&utm_campaign=central_de_ajuda&hsLang=pt-br)
+Após isto, sua integração com a Loja Integrada será concluída.

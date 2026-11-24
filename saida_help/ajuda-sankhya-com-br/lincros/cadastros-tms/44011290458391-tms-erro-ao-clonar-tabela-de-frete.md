@@ -3,7 +3,7 @@ id: "44011290458391"
 titulo: "[TMS] - Erro ao Clonar Tabela de Frete"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011290458391--TMS-Erro-ao-Clonar-Tabela-de-Frete"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:00:54Z"
+atualizado_em: "2026-11-11T16:04:29Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_34c21f63b1bb", "lincros_13438773"]
 ---
 
@@ -57,5 +57,3 @@ Se já houver uma tabela clonada, siga uma das opções abaixo:
 ---
 
 ## 4 - Caso o Problema Persista
-
-Se mesmo após seguir esses passos a clonagem ainda não for permitida, entre em contato com o suporte técnico para uma análise mais detalhada.

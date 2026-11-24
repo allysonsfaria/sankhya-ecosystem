@@ -3,7 +3,7 @@ id: "42427253196311"
 titulo: "Coletânea de artigos sobre Escalas de Trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427253196311-Colet%C3%A2nea-de-artigos-sobre-Escalas-de-Trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Dúvidas frequentes"
-atualizado_em: "2026-08-03T13:29:54Z"
+atualizado_em: "2026-11-11T16:13:32Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33285443befeb85350d45e", "sync_hash_a86a89ac4ae5"]
 ---
 
@@ -25,4 +25,3 @@ Para ajudar você a utilizar todos os recursos relacionados a escalas na Pontote
 ---
 
 Esperamos que esta central ajude você a encontrar rapidamente o conteúdo necessário para configurar, alterar e gerenciar escalas de trabalho na Pontotel.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

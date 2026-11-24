@@ -3,7 +3,7 @@ id: "42951393052951"
 titulo: "Status de Pedidos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951393052951-Status-de-Pedidos"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:02:13Z"
+atualizado_em: "2026-11-11T16:08:28Z"
 rotulos: ["zydon", "sync_hc", "zydon_213269703314", "sync_hash_67861bc760dd"]
 ---
 
@@ -56,8 +56,6 @@ Para criar um novo status, clique em **"Novo Status"** e configure os campos sol
 É possível importar os status através de uma planilha, facilitando a configuração em massa.
 
 ---
-
-Para obter mais informações sobre o uso da tela de status de pedidos ou qualquer outra dúvida relacionada à gestão do vendas, entre em contato com nossa equipe de suporte.
 
 ---
 

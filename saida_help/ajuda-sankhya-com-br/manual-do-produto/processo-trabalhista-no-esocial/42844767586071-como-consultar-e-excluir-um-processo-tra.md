@@ -3,7 +3,7 @@ id: "42844767586071"
 titulo: "Como consultar e excluir um processo trabalhista"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42844767586071-Como-consultar-e-excluir-um-processo-trabalhista"
 trilha: "Manual do Produto > Pessoas+ > Processos Trabalhistas > Processo Trabalhista no eSocial"
-atualizado_em: "2026-10-02T17:47:29Z"
+atualizado_em: "2026-10-28T18:28:55Z"
 rotulos: ["Processo Trabalhista", "br.com.sankhya.ProcessoTrabalhista", "Excluir Processo Trabalhista"]
 ---
 
@@ -46,7 +46,7 @@ A pesquisa pode ser realizada pela empresa, número do processo, nome ou CPF do 
 3. Confirme a operação.
 4. Caso existam eventos S-2501 e S-2500 gerados individualmente, observe a ordem de exclusão indicada pelo sistema.
 
-   Quando houver S-2501 relacionado ao S-2500, o S-2501 deve ser excluído primeiro. Depois, deve ser realizada a exclusão do S-2500.
+Quando houver S-2501 relacionado ao S-2500, o S-2501 deve ser excluído primeiro. Depois, deve ser realizada a exclusão do S-2500.
 
 #### Excluir processos de mesmo número
 
@@ -59,7 +59,7 @@ Quando o **Número do Processo** estiver preenchido no painel de filtros, é pos
 5. Clique em **Remover processos selecionados**.
 6. Confirme a operação.
 
-   Na exclusão coletiva, o S-2501 é excluído somente para os trabalhadores selecionados.
+Na exclusão coletiva, o S-2501 é excluído somente para os trabalhadores selecionados.
 
 ### 4. Pontos de Atenção
 
@@ -74,6 +74,7 @@ Quando o **Número do Processo** estiver preenchido no painel de filtros, é pos
 - Antes de realizar uma exclusão coletiva, confira os cards selecionados.
 - Verifique se existem eventos S-2501 relacionados antes de excluir o processo.
 - Quando houver informações enviadas ao eSocial, siga a ordem de exclusão apresentada pelo sistema.
+- Na mesma tela, o ícone acima do botão **+** gera o [**Relatório de Conferência de Tributos e FGTS do Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/44601288480535), que compara os valores enviados com os retornos do eSocial.
 
 ## Perguntas Frequentes (FAQ)
 

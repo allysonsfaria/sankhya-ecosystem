@@ -3,7 +3,7 @@ id: "42427294423063"
 titulo: "R26 - Como gerar o relatório de sobreaviso"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427294423063-R26-Como-gerar-o-relat%C3%B3rio-de-sobreaviso"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:05Z"
+atualizado_em: "2026-11-11T16:12:22Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329eed2474d3b422c2ec2", "sync_hash_4e507bfdd30f"]
 ---
 
@@ -42,5 +42,3 @@ Feito o download, você receberá um arquivo compactado (.zip), contendo três a
 ---
 
 O relatório R26 é indispensável para o acompanhamento dos períodos de sobreaviso registrados, facilitando conferências, auditorias e o cumprimento das normas legais.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

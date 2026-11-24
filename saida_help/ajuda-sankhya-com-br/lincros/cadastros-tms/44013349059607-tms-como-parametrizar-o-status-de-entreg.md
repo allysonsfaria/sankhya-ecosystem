@@ -3,7 +3,7 @@ id: "44013349059607"
 titulo: "[TMS] - Como parametrizar o status de entrega e notificar por e-mail"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013349059607--TMS-Como-parametrizar-o-status-de-entrega-e-notificar-por-e-mail"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:54:37Z"
+atualizado_em: "2026-11-11T16:03:35Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432678", "sync_hash_fddf6f58084e"]
 ---
 
@@ -60,6 +60,6 @@ Abaixo segue os procedimentos de como realizar a configuração:
 
 O Lincros irá notificar sobre qualquer alteração de prazo, caso as ocorrências estejam com a ação de 'NotificarRastreamento', 'Transporte iniciado' e  'Entregue';
 
-Para que o TMS passe a enviar os e-mail´s, precisamos receber essa informação do cliente, assim iremos cadastrar os layouts padrão Lincros na base e ativar o envio do e-mail. Para isso é necessário solicitar ao suporte através da abertura de chamado ([atendimento@lincros.com](mailto:atendimento@lincros.com)).
+Para que o TMS passe a enviar os e-mail´s, precisamos receber essa informação do cliente, assim iremos cadastrar os layouts padrão Lincros na base e ativar o envio do e-mail.
 
  "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos".

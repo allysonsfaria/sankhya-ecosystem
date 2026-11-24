@@ -3,7 +3,7 @@ id: "42427306867863"
 titulo: "Como identificar os eventos na tela inicial"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427306867863-Como-identificar-os-eventos-na-tela-inicial"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:47Z"
+atualizado_em: "2026-11-11T16:13:05Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e3fadca8acdfca7fa4", "sync_hash_b9821ffeb8fd"]
 ---
 
@@ -52,5 +52,3 @@ Além do acesso pelo site, você também pode acompanhar todos esses eventos dir
 ---
 
 Utilizar a área de eventos programados e excepcionais da Pontotel é a melhor forma de garantir uma visão completa e atualizada da rotina da equipe, tornando a gestão do ponto ainda mais eficiente.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

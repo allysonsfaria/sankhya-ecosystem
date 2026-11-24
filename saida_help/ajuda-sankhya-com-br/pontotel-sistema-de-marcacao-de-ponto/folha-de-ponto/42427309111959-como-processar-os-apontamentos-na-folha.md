@@ -3,7 +3,7 @@ id: "42427309111959"
 titulo: "Como processar os apontamentos na folha de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427309111959-Como-processar-os-apontamentos-na-folha-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:31Z"
+atualizado_em: "2026-11-11T16:12:45Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d4f3575be6abc0d4c4", "sync_hash_8c07d4b7a1cb"]
 ---
 
@@ -37,5 +37,3 @@ Esse atalho processa todas as jornadas visíveis na folha e também recalcula ap
 ---
 
 Sempre que há alterações na plataforma, o sistema Pontotel processa e recalcula os apontamentos automaticamente. No entanto, esse processo pode levar alguns minutos para ser concluído, especialmente em folhas de muitos colaboradores ou ajustes recentes. Por isso, caso precise visualizar as informações de forma imediata após alguma mudança, utilize o processamento manual para garantir que todos os dados estejam atualizados antes de fechar o período. Dessa forma, você mantém a folha de ponto sempre correta e evita inconsistências no cálculo de jornadas e banco de horas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

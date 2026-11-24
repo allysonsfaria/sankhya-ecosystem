@@ -3,7 +3,7 @@ id: "44010269515927"
 titulo: "Como integrar a NuvemShop com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010269515927-Como-integrar-a-NuvemShop-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:34:15Z"
+atualizado_em: "2026-11-11T16:07:10Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_95", "sync_hash_ff9184003ddb"]
 ---
 
@@ -26,5 +26,3 @@ Irá abrir um painel de permissões de aplicativo. Clique em **"Aceitar e come�
 ## 4. Complete o Cadastro
 
 **Pronto!** 🙌
-
-Após efetuar o cadastro, clique em **“ENVIAR”**, nosso time de suporte técnico irá receber as credenciais e realizar a integração API!

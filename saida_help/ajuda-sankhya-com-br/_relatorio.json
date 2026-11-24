@@ -1,13 +1,13 @@
 {
  "status": "concluido",
- "inicio": "2026-10-22T21:54:50+00:00",
- "fim": "2026-10-22T21:59:06+00:00",
- "total_previsto": 9661,
+ "inicio": "2026-11-24T15:56:04+00:00",
+ "fim": "2026-11-24T15:58:05+00:00",
+ "total_previsto": 9814,
  "contadores": {
-  "novos": 9661,
-  "atualizados": 0,
-  "inalterados": 0,
-  "removidos": 0,
+  "novos": 6,
+  "atualizados": 7,
+  "inalterados": 9801,
+  "removidos": 1,
   "ignorados": 0,
   "erros": 0
  },

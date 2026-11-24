@@ -3,7 +3,7 @@ id: "42427328725527"
 titulo: "Como remover uma baixa de banco de horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427328725527-Como-remover-uma-baixa-de-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T12:54:08Z"
+atualizado_em: "2026-11-11T16:11:46Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_40e01e79a893", "pontotel_6a33f3028dac3d0a83001eab"]
 ---
 
@@ -41,5 +41,4 @@ Neste artigo, vamos explicar como remover uma baixa de banco de horas e garantir
 
 ---
 
-Ao seguir o passo a passo, você pode garantir a integridade dos registros e a precisão nos cálculos do banco de horas. Lembre-se de sempre revisar os dados antes de fazer alterações e, caso haja dúvidas, nossa equipe de suporte está pronta para ajudar.
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Ao seguir o passo a passo, você pode garantir a integridade dos registros e a precisão nos cálculos do banco de horas. Estamos prontos para te ajudar!

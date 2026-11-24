@@ -3,14 +3,14 @@ id: "35056595712279"
 titulo: "Integração de Apontamentos e Faltas Pontotel x  Verbas e Faltas Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/35056595712279-Integra%C3%A7%C3%A3o-de-Apontamentos-e-Faltas-Pontotel-x-Verbas-e-Faltas-Sankhya"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:36Z"
+atualizado_em: "2026-10-30T12:26:05Z"
 rotulos: ["Integração", "Folha de Pagamento", "Faltas", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "Pessoas+", "Verbas"]
 ---
 
 # Integração de Apontamentos e Faltas Pontotel x  Verbas e Faltas Sankhya
 
 **Módulo**: Pessoas+ / Integrações
-**Versão Mínima**: Pessoal+ 5.1.0
+**Versão Mínima**: Pessoas+ 5.1.0
 **Caminho de Acesso**: Pontotel > Gestão > Relatórios e Registros > Exportações: E02 - Arquivo para importação de apontamentos
 
 ---
@@ -37,7 +37,7 @@ rotulos: ["Integração", "Folha de Pagamento", "Faltas", "LOGTABOPER", "Pontote
 
 ### 1. Descrição da Funcionalidade
 
-A **integração de apontamentos e faltas entre Pontotel e Sankhya permite que os dados de fechamento da folha (verbas e faltas) parametrizados na Pontotel sejam enviados diretamente para o Sankhya Om**, eliminando a necessidade de exportação manual de arquivos. 
+A **integração de apontamentos e faltas entre Pontotel e Sankhya permite que os dados de fechamento da folha (verbas e faltas) parametrizados na Pontotel sejam enviados diretamente para o Sankhya Om**, eliminando a necessidade de exportação manual de arquivos.
 
 O processo pode ser realizado por meio de exportação de arquivo ou, de forma mais ágil, pelo acionamento de um botão na Pontotel, que registra os dados automaticamente nas tabelas do Sankhya Om.
 
@@ -48,7 +48,7 @@ O processo pode ser realizado por meio de exportação de arquivo ou, de forma m
   - Ter realizado o [setup de integração Sankhya/Pontotel](https://ajuda.sankhya.com.br/hc/pt-br/articles/34875102231063).
 - **Parâmetros essenciais**
   - Parametrização de verbas na Pontotel (E02).
-  - Módulo Pessoal+ atualizado na versão 5.1.0 ou superior.
+  - Módulo Pessoas+ atualizado na versão 5.1.0 ou superior.
 - **Configurações relacionadas**
   - Base Sankhya online e responsiva durante as consultas.
   - Token válido e URL atualizada no [Gateway](https://developer.sankhya.com.br/reference/requisi%C3%A7%C3%B5es-via-gateway).
@@ -67,7 +67,7 @@ O processo pode ser realizado por meio de exportação de arquivo ou, de forma m
 
 ![Imagem 2: 4.2. Acessa Gestão > Relatórios e Registros > Exportações: E02 - Arquivo para importação de apontamentos e gera o…](https://ajuda.sankhya.com.br/hc/article_attachments/35060117067799)
 
-**4.3.** Após a validação, seleciona a opção "Integrar verbas e faltas". 
+**4.3.** Após a validação, seleciona a opção "Integrar verbas e faltas".
 
 Os dados do arquivo são enviados diretamente ao Sankhya Om, sem necessidade de exportar da Pontotel e importar no outro sistema.
 
@@ -93,7 +93,7 @@ Somente as ocorrências de faltas existentes na folha do empregado na Pontotel s
 
 ![Imagem 5: Somente as ocorrências de faltas existentes na folha do empregado na Pontotel serão integradas para a TFPFAL do Sankhya…](https://ajuda.sankhya.com.br/hc/article_attachments/35059345832215)
 
-Débitos de banco de horas não são considerados faltas para integração.
+![Imagem 6: Débitos de banco de horas não são considerados faltas para integração.](https://ajuda.sankhya.com.br/hc/article_attachments/35059414778775) Débitos de banco de horas não são considerados faltas para integração.
 
 O DSR utiliza a função FaltasPeriodo no Sankhya Om para buscar registros na tabela TFPFAL e identificar faltas, dias de desconto de DSR ou férias, permitindo descontos sem parametrização de apontamento/verba na Pontotel.
 
@@ -103,7 +103,7 @@ Antes de ativar a integração, deve-se verificar se já utiliza os dados da tab
 
 Para que faltas derivadas de suspensões sejam integradas, é necessário que a folha do empregado na Pontotel tenha as duas sinalizações: falta e suspensão.
 
-![Imagem 6: Para que faltas derivadas de suspensões sejam integradas, é necessário que a folha do empregado na Pontotel tenha as…](https://ajuda.sankhya.com.br/hc/article_attachments/35059609582103)
+![Imagem 7: Para que faltas derivadas de suspensões sejam integradas, é necessário que a folha do empregado na Pontotel tenha as…](https://ajuda.sankhya.com.br/hc/article_attachments/35059609582103)
 
 Com ambas as sinalizações, a falta é enviada ao Sankhya Om para registro na TFPFAL com a informação de que se refere a uma suspensão.
 
@@ -115,9 +115,10 @@ Os dados Código de Empresa e Código de Funcionário são contemplados também,
 
 **Verbas**
 
-| **Dado** | **O que é** | **Exemplo** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela onde os dados são registrados: TFPMOV | | |
+| **Dado** | **O que é** | **Exemplo** |
+| Tabela onde os dados são registrados: TFPMOV |  |  |
 | Código do evento | Código da verba | 1234 |
 | Data da alteração | Data da integração | 01/12/2023 |
 | Referência | Período relativo aos movimentos | Novembro |
@@ -131,9 +132,10 @@ Os dados Código de Empresa e Código de Funcionário são contemplados também,
 
 **Faltas**
 
-| **Dado** | **O que é** | **Exemplo** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela onde os dados são registrados: TFPFAL | | |
+| **Dado** | **O que é** | **Exemplo** |
+| Tabela onde os dados são registrados: TFPFAL |  |  |
 | Data | Data da ocorrência da falta | 01/11/2023 |
 | Tipo | Tipo do registro | -1 |
 | Data da alteração | Data da integração | 01/12/2023 |
@@ -160,11 +162,11 @@ Os dados Código de Empresa e Código de Funcionário são contemplados também,
 
 ### 7. Casos de Uso
 
-✅ **Exemplo Real:** 
+✅ **Exemplo Real:**
 
 Integração de verbas e faltas de um período aberto para funcionários sem folha calculada, com validação prévia dos dados.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Tentativa de integração para período fechado ou funcionário com folha já calculada, resultando em falha no registro.
 

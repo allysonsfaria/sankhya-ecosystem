@@ -3,7 +3,7 @@ id: "42427309009431"
 titulo: "Conheça as teclas de atalho para agilizar a gestão das folhas de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427309009431-Conhe%C3%A7a-as-teclas-de-atalho-para-agilizar-a-gest%C3%A3o-das-folhas-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-10-05T13:31:00Z"
+atualizado_em: "2026-11-11T16:12:46Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d3a5bc4ce33bec3f6e", "sync_hash_e1d550584114"]
 ---
 
@@ -26,5 +26,3 @@ A plataforma Pontotel oferece uma série de atalhos de teclado para facilitar e 
 ---
 
 Utilizar os atalhos de teclado na tela de folhas de ponto é uma maneira prática de agilizar o seu trabalho e tornar o processo de gestão ainda mais eficiente. Aproveite esses recursos para ganhar tempo nas tarefas do dia a dia e facilitar a navegação pelo sistema Pontotel.
-
-Se tiver qualquer dúvida sobre o uso dos atalhos ou encontrar alguma dificuldade, nossa equipe de suporte está à disposição para ajudar. Entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

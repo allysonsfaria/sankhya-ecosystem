@@ -2,7 +2,7 @@
 id: "https://developer.sankhya.com.br/docs/autodd-geração-automática-do-dicionário-de-dados-data-dictionary"
 titulo: "🔄 AutoDD: Geração Automática do Dicionário de Dados (Data Dictionary)"
 url: "https://developer.sankhya.com.br/docs/autodd-geração-automática-do-dicionário-de-dados-data-dictionary"
-atualizado_em: "2026-09-28T16:24:06.000Z"
+trilha: "Docs > Autodd Geração Automática Do Dicionário De Dados Data Dictionary"
 ---
 
 # 🔄 AutoDD: Geração Automática do Dicionário de Dados (Data Dictionary)
@@ -15,32 +15,32 @@ Com o AutoDD, o desenvolvedor **não precisa mais criar manualmente arquivos XML
 
 > O AutoDD **não substitui** o mapeamento manual de outras features, como views, menus, dashboards, tree table, filters, etc. Ele é focado exclusivamente no mapeamento de **Table e NativeTable**.
 
-***
+---
 
 ## 🔗 Relação entre AutoDD e AutoDDL
 
-* **AutoDD**: Gera o dicionário de dados XML a partir das entidades Java.
-* **AutoDDL**: Converte o dicionário de dados XML (gerado pelo AutoDD ou manual) em scripts DDL (CREATE/ALTER) para Oracle/MSSQL.
+- **AutoDD**: Gera o dicionário de dados XML a partir das entidades Java.
+- **AutoDDL**: Converte o dicionário de dados XML (gerado pelo AutoDD ou manual) em scripts DDL (CREATE/ALTER) para Oracle/MSSQL.
 
 Essas features são **complementares**: o AutoDD elimina o trabalho manual de criar o XML, e o AutoDDL elimina o trabalho manual de converter o XML em DDL. Para usar o fluxo completo, é necessário habilitar **ambas** as features no `build.gradle` da raiz do projeto:
 
-```groovy
+```
 addon {
     autoDD=true
     autoDDL=true
 }
 ```
 
-***
+---
 
 ## ✨ Benefícios do AutoDD
 
-* ⚡ **Agilidade**: Não é mais necessário criar XMLs de dicionário de dados manualmente para mapear **entidades**. (views, menus, dashboards e etc... ainda precisam ser mapeados manualmente).
-* 🎯 **Menos Erro Humano**: Reduz falhas comuns de digitação e inconsistências de tipos.
-* 📏 **Padronização**: Garante que o modelo Java e o dicionário de dados estejam sempre sincronizados.
-* 🔄 **Integração Total**: Permite uso imediato do AutoDDL para geração de scripts de banco.
+- ⚡ **Agilidade**: Não é mais necessário criar XMLs de dicionário de dados manualmente para mapear **entidades**. (views, menus, dashboards e etc... ainda precisam ser mapeados manualmente).
+- 🎯 **Menos Erro Humano**: Reduz falhas comuns de digitação e inconsistências de tipos.
+- 📏 **Padronização**: Garante que o modelo Java e o dicionário de dados estejam sempre sincronizados.
+- 🔄 **Integração Total**: Permite uso imediato do AutoDDL para geração de scripts de banco.
 
-***
+---
 
 ## ⚙️ Como Funciona?
 
@@ -50,13 +50,13 @@ addon {
 4. O AutoDD processa as entidades e gera automaticamente o XML de dicionário de dados na pasta de build.
 5. (Opcional) Se o AutoDDL estiver habilitado, o XML gerado será convertido em scripts SQL DDL para Oracle/MSSQL.
 
-***
+---
 
 ## 💡 Exemplo Prático
 
 ### 1. Entidade Simples
 
-```java
+```
 @Data
 @NoArgsConstructor
 @JapeEntity(entity = "TST_MinhaClasse", table = "TST_MINHA_CLASSE", description = "Minha Classe Exemplo")
@@ -81,7 +81,7 @@ O AutoDD mapeia relacionamentos entre entidades usando `@JoinColumn` (para PK si
 
 #### Exemplo: Relacionamento com PK Simples
 
-```java
+```
 @Data
 @NoArgsConstructor
 @JapeEntity(entity = "TST_MinhaClasse", table = "TST_MINHA_CLASSE", description = "Minha Classe Exemplo")
@@ -131,7 +131,7 @@ public class MinhaOutraClasse {
 
 #### Exemplo: Relacionamento com PK Composta
 
-```java
+```
 @Embeddable
 @Data
 @NoArgsConstructor
@@ -186,8 +186,7 @@ Exemplo:
 
 Podemos criar uma instância customizada na tabela nativa de usuários `TSIUSU`:
 
-```java
-
+```
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
@@ -219,7 +218,7 @@ As expressões são utilizadas para enriquecer ou criar campos calculados.
 
 Ex:
 
-```java
+```
 // Expressão Bean Shell:
 @Expression(value = "return $ctx_usuario_logado;", type = Expression.Type.BEAN_SHELL)
 @Column(name = "USUARIO_ALTERACAO", description = "Usuario Logado", dataType = DataType.INTEGER)
@@ -233,11 +232,11 @@ private Long qtdAlteracoesUsuario;
 
 > É importante ressaltar que não é possível inserir uma instância nativa em uma tabela não nativa, mas o contrário é possível: Uma Tabela Nativa suporta instâncias nativas e não nativas.
 
-<Callout icon="⚠️" theme="warn">
-  ### Não adicione CAMPOS em tabelas nativas. Tabelas nativas têm carga elevada, e uma migração durante horário de pico pode derrubar o SankhyaOM. Use uma tabela de extensão com [merge-on-root](16_merge_on_root.md).
-</Callout>
+> ⚠️
+>
+> ### Não adicione CAMPOS em tabelas nativas. Tabelas nativas têm carga elevada, e uma migração durante horário de pico pode derrubar o SankhyaOM. Use uma tabela de extensão com [merge-on-root](https://developer.sankhya.com.br/docs/16_merge_on_root.md).
 
-***
+---
 
 ## Anotações e atributos
 
@@ -245,53 +244,53 @@ private Long qtdAlteracoesUsuario;
 
 Define uma entidade mapeada para o dicionário de dados.
 
-| Atributo         | Descrição                                                    | Obrigatório | Padrão |
-| ---------------- | ------------------------------------------------------------ | ----------- | ------ |
-| entity           | Nome da entidade no dicionário de dados                      | Sim         | N/A    |
-| table            | Nome da tabela no banco de dados                             | Sim         | N/A    |
-| isNativeTable    | Se true, gera \<nativeTable> ao invés de \<table>            | Não         | false  |
-| isNativeInstance | Indica se é uma instância nativa (requer isNativeTable=true) | Não         | false  |
-| description      | Descrição da entidade                                        | Não         | ""     |
-| parentInstance   | Instância pai (para herança)                                 | Não         | ""     |
-| resourceId       | ID do recurso                                                | Não         | ""     |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| entity | Nome da entidade no dicionário de dados | Sim | N/A |
+| table | Nome da tabela no banco de dados | Sim | N/A |
+| isNativeTable | Se true, gera <nativeTable> ao invés de <table> | Não | false |
+| isNativeInstance | Indica se é uma instância nativa (requer isNativeTable=true) | Não | false |
+| description | Descrição da entidade | Não | "" |
+| parentInstance | Instância pai (para herança) | Não | "" |
+| resourceId | ID do recurso | Não | "" |
 
 ### Anotação `@Column`
 
 Define o mapeamento de um campo para uma coluna da tabela.
 
-| Atributo        | Descrição                                | Obrigatório                   | Padrão |
-| --------------- | ---------------------------------------- | ----------------------------- | ------ |
-| name            | Nome da coluna na tabela                 | Sim                           | N/A    |
-| description     | Descrição do campo                       | Obrigatório se autoDDL = true | ""     |
-| dataType        | Tipo de dado (DataType enum)             | Obrigatório se autoDDL = true | NONE   |
-| documentation   | Documentação adicional do campo          | Não                           | ""     |
-| calculated      | Se o campo é calculado                   | Não                           | false  |
-| allowSearch     | Permite busca no campo                   | Não                           | false  |
-| allowDefault    | Permite valor padrão                     | Não                           | true   |
-| visibleOnSearch | Visível na pesquisa                      | Não                           | false  |
-| isPresentation  | Se é campo de apresentação               | Não                           | false  |
-| nullable        | Se permite valores nulos                 | Não                           | true   |
-| visible         | Se o campo é visível                     | Não                           | true   |
-| required        | Se o campo é obrigatório                 | Não                           | false  |
-| readOnly        | Se o campo é somente leitura             | Não                           | false  |
-| order           | Ordem do campo                           | Não                           | 0      |
-| size            | Tamanho do campo                         | Não                           | 0      |
-| precision       | Precisão (para decimais)                 | Não                           | 0      |
-| uiTabName       | Nome da aba na interface                 | Não                           | ""     |
-| uiGroupName     | Nome do grupo na interface               | Não                           | ""     |
-| targetInstance  | Instância alvo (para relacionamentos)    | Não                           | ""     |
-| targetField     | Campo alvo (para relacionamentos)        | Não                           | ""     |
-| targetType      | Tipo do alvo (para relacionamentos)      | Não                           | NONE   |
-| isNative        | Se é extensão de tabela nativa           | Não                           | false  |
-| properties      | Propriedades customizadas (@Property\[]) | Não                           | {}     |
-| options         | Opções para campos LISTA (@Option\[])    | Não                           | {}     |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| name | Nome da coluna na tabela | Sim | N/A |
+| description | Descrição do campo | Obrigatório se autoDDL = true | "" |
+| dataType | Tipo de dado (DataType enum) | Obrigatório se autoDDL = true | NONE |
+| documentation | Documentação adicional do campo | Não | "" |
+| calculated | Se o campo é calculado | Não | false |
+| allowSearch | Permite busca no campo | Não | false |
+| allowDefault | Permite valor padrão | Não | true |
+| visibleOnSearch | Visível na pesquisa | Não | false |
+| isPresentation | Se é campo de apresentação | Não | false |
+| nullable | Se permite valores nulos | Não | true |
+| visible | Se o campo é visível | Não | true |
+| required | Se o campo é obrigatório | Não | false |
+| readOnly | Se o campo é somente leitura | Não | false |
+| order | Ordem do campo | Não | 0 |
+| size | Tamanho do campo | Não | 0 |
+| precision | Precisão (para decimais) | Não | 0 |
+| uiTabName | Nome da aba na interface | Não | "" |
+| uiGroupName | Nome do grupo na interface | Não | "" |
+| targetInstance | Instância alvo (para relacionamentos) | Não | "" |
+| targetField | Campo alvo (para relacionamentos) | Não | "" |
+| targetType | Tipo do alvo (para relacionamentos) | Não | NONE |
+| isNative | Se é extensão de tabela nativa | Não | false |
+| properties | Propriedades customizadas (@Property[]) | Não |  |
+| options | Opções para campos LISTA (@Option[]) | Não |  |
 
 ### Anotação `@Expression`
 
-| Atributo | Descrição                       | Obrigatório | Padrão |
-| -------- | ------------------------------- | ----------- | ------ |
-| value    | A expressão em si.              | Sim         | N/A    |
-| type     | Tipos aceitos: Bean Shell e SQL | Sim         | N/A    |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| value | A expressão em si. | Sim | N/A |
+| type | Tipos aceitos: Bean Shell e SQL | Sim | N/A |
 
 ### Anotação `@Id`
 
@@ -301,37 +300,37 @@ Marca um campo como chave primária da entidade. A anotação não possui atribu
 
 Define a estratégia de geração da chave primária.
 
-| Atributo | Descrição                                   | Obrigatório | Padrão |
-| -------- | ------------------------------------------- | ----------- | ------ |
-| strategy | Estratégia de geração (GenerationType enum) | Não         | AUTO   |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| strategy | Estratégia de geração (GenerationType enum) | Não | AUTO |
 
 **Valores de GenerationType:**
 
-* `AUTO`: Geração automática pelo sistema (sequenceType="A")
-* `MANUAL`: Geração manual pela aplicação (sequenceType="M")
-* `SEQUENCE`: Geração automática pelo banco de dados. Não pode ser usada em tabelas nativas (sequenceType="M")
+- `AUTO`: Geração automática pelo sistema (sequenceType="A")
+- `MANUAL`: Geração manual pela aplicação (sequenceType="M")
+- `SEQUENCE`: Geração automática pelo banco de dados. Não pode ser usada em tabelas nativas (sequenceType="M")
 
 **importante:**
 `SEQUENCE` Funciona a partir das seguintes versões de banco de dados:
 
-* Funciona para Microsoft SQL Server (MSSQL) a partir da versão 2012 <br />
-* Funciona para Oracle a partir da versão 7
+- Funciona para Microsoft SQL Server (MSSQL) a partir da versão 2012
+- Funciona para Oracle a partir da versão 7
 
 ### Anotações de Relacionamento
 
 Todas as anotações de relacionamento (`@OneToOne`, `@OneToMany`, `@ManyToOne`) compartilham atributos comuns:
 
-| Atributo   | Descrição                                   | Obrigatório | Padrão |
-| ---------- | ------------------------------------------- | ----------- | ------ |
-| cascade    | Operações a propagar (Cascade\[] enum)      | Não         | NONE   |
-| fetchType  | Estratégia de carregamento (FetchType enum) | Não         | LAZY   |
-| expression | Expressão para enriquecer o relacionamento  | Não         | N/A    |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| cascade | Operações a propagar (Cascade[] enum) | Não | NONE |
+| fetchType | Estratégia de carregamento (FetchType enum) | Não | LAZY |
+| expression | Expressão para enriquecer o relacionamento | Não | N/A |
 
-**Atributo exclusivo do&#x20;**`@OneToMany`**:**
+**Atributo exclusivo do** `@OneToMany`**:**
 
-| Atributo              | Descrição                       | Obrigatório | Padrão |
-| --------------------- | ------------------------------- | ----------- | ------ |
-| orphanRemovalStrategy | Estratégia para entidades órfãs | Não         | NONE   |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| orphanRemovalStrategy | Estratégia para entidades órfãs | Não | NONE |
 
 > **Nota**: Use `@JoinColumn` ou `@JoinColumns` no lado `@ManyToOne`/`@OneToOne` para mapear as colunas FK.
 
@@ -339,17 +338,17 @@ Todas as anotações de relacionamento (`@OneToOne`, `@OneToMany`, `@ManyToOne`)
 
 Mapeia uma coluna de chave estrangeira para uma coluna de chave primária.
 
-| Atributo             | Descrição                                | Obrigatório                   | Padrão |
-| -------------------- | ---------------------------------------- | ----------------------------- | ------ |
-| name                 | Nome da coluna FK na tabela atual        | Sim                           | N/A    |
-| referencedColumnName | Nome da coluna PK na tabela referenciada | Sim                           | N/A    |
-| description          | Descrição do relacionamento              | Obrigatório se autoDDL = true | ""     |
+| Atributo | Descrição | Obrigatório | Padrão |
+| --- | --- | --- | --- |
+| name | Nome da coluna FK na tabela atual | Sim | N/A |
+| referencedColumnName | Nome da coluna PK na tabela referenciada | Sim | N/A |
+| description | Descrição do relacionamento | Obrigatório se autoDDL = true | "" |
 
 ### Anotação `@JoinColumns`
 
 Agrupa múltiplas `@JoinColumn` para mapear FKs compostas (quando a entidade referenciada tem PK composta).
 
-```java
+```
 @JoinColumns({
     @JoinColumn(name = "COL_FK_1", referencedColumnName = "COL_PK_1", description = "..."),
     @JoinColumn(name = "COL_FK_2", referencedColumnName = "COL_PK_2", description = "...")
@@ -360,19 +359,19 @@ Agrupa múltiplas `@JoinColumn` para mapear FKs compostas (quando a entidade ref
 
 Define propriedades customizadas para campos.
 
-| Atributo | Descrição  | Obrigatório |
-| -------- | ---------- | ----------- |
-| name     | Chave/nome | Sim         |
-| value    | Valor      | Sim         |
+| Atributo | Descrição | Obrigatório |
+| --- | --- | --- |
+| name | Chave/nome | Sim |
+| value | Valor | Sim |
 
 ### Anotação `@Option`
 
 Define opções para campos de tipo LIST.
 
-| Atributo | Descrição              | Obrigatório |
-| -------- | ---------------------- | ----------- |
-| value    | Valor da opção (chave) | Sim         |
-| label    | Rótulo exibido         | Sim         |
+| Atributo | Descrição | Obrigatório |
+| --- | --- | --- |
+| value | Valor da opção (chave) | Sim |
+| label | Rótulo exibido | Sim |
 
 ### Anotação `@IgnoreAutoDD`
 
@@ -380,69 +379,69 @@ Controla seletivamente quais entidades, campos e relacionamentos devem ser ignor
 
 **Aplicação:**
 
-* **Em classes**: Ignora toda a entidade no dicionário de dados
-* **Em campos**: Ignora apenas o campo específico
-* **Em relacionamentos**: Ignora o campo e o relacionamento
+- **Em classes**: Ignora toda a entidade no dicionário de dados
+- **Em campos**: Ignora apenas o campo específico
+- **Em relacionamentos**: Ignora o campo e o relacionamento
 
 **Principais casos de uso:**
 
-* Mapear entidades que já possuem dicionário de dados em outras soluções (nativas ou de terceiros)
-* Evitar duplicação de definições e conflitos durante instalação
-* Extender entidades existentes com campos customizados (marcando apenas campos existentes com `@IgnoreAutoDD`)
-* Referenciar campos e relacionamentos sem redefinir metadados
+- Mapear entidades que já possuem dicionário de dados em outras soluções (nativas ou de terceiros)
+- Evitar duplicação de definições e conflitos durante instalação
+- Extender entidades existentes com campos customizados (marcando apenas campos existentes com `@IgnoreAutoDD`)
+- Referenciar campos e relacionamentos sem redefinir metadados
 
 **Exemplo - Extendendo entidade existente:**
 
-```java
+```
 @JapeEntity(entity = "ParceiroExtendido", table = "TGFPAR")
 public class ParceiroExtendido {
-    
+
     // Campo nativo - não incluir no DD
     @Id
     @Column(name = "CODPARC")
     @IgnoreAutoDD
     private BigDecimal codigoParceiro;
-    
+
     // Campo nativo - não incluir no DD
     @Column(name = "NOMEPARC")
     @IgnoreAutoDD
     private String nomeRazaoSocial;
-    
+
     // Campo CUSTOMIZADO - incluir no DD (campo novo do add-on)
-    @Column(name = "SGT_SCORING", 
+    @Column(name = "SGT_SCORING",
             description = "Score de Crédito do Cliente",
             dataType = DataType.INTEGER)
     private BigDecimal scoringCredito;
 }
 ```
 
-<Callout icon="⚠️" theme="warn">
-  ### **Importante:** Sem `@IgnoreAutoDD`, você receberá alertas de conflito durante a instalação ao tentar redefinir estruturas já existentes em outras soluções.
-</Callout>
+> ⚠️
+>
+> ### Importante: Sem `@IgnoreAutoDD`, você receberá alertas de conflito durante a instalação ao tentar redefinir estruturas já existentes em outras soluções.
 
 ### Enums Importantes
 
 **DataType:**
 
-* `TEXT`, `TEXT_BOX`, `INTEGER`, `DECIMAL`, `DATE`, `DATE_TIME`, `TIME`
-* `CHECKBOX`, `LIST`, `SEARCH`, `HTML`, `FILE`, `MULTIPLE_FILES`, `IMAGE`
+- `TEXT`, `TEXT_BOX`, `INTEGER`, `DECIMAL`, `DATE`, `DATE_TIME`, `TIME`
+- `CHECKBOX`, `LIST`, `SEARCH`, `HTML`, `FILE`, `MULTIPLE_FILES`, `IMAGE`
 
 **Cascade:**
 
-* `ALL`: Permite todas as operações (criar, editar, excluir)
-* `NONE`: Não permite nenhuma operação (padrão)
-* `CREATE`, `UPDATE`, `DELETE`, `MERGE`: Operações específicas
+- `ALL`: Permite todas as operações (criar, editar, excluir)
+- `NONE`: Não permite nenhuma operação (padrão)
+- `CREATE`, `UPDATE`, `DELETE`, `MERGE`: Operações específicas
 
 **FetchType:**
 
-* `LAZY`: Carregamento sob demanda (padrão)
+- `LAZY`: Carregamento sob demanda (padrão)
 
 **OrphanRemovalStrategy:**
 
-* `DETACH`: Remove vínculo, mantém registro (seta FK para NULL)
-* `NONE`: Não remove órfãos (padrão)
+- `DETACH`: Remove vínculo, mantém registro (seta FK para NULL)
+- `NONE`: Não remove órfãos (padrão)
 
-***
+---
 
 ## Limitação Conhecida
 
@@ -451,10 +450,16 @@ Isso signfica que caracteres especiais (acentos, cedilha, etc.) não são suport
 
 É possível escapar esse caractere especial com o código ASCII correspondente. Exemplo, a palavra `'Código'` poderia ser escrita assim: `'C\u00F3digo'`.
 
-***
+---
 
 ## 📋 Boas Práticas
 
-* Use prefixos exclusivos para tabelas e entidades (ex: `SGT_`, `LOG_`).
-* Nunca use prefixo `AD_` (reservado do sistema).
-* Sempre revise os scripts antes de aplicar em ambientes produtivos.
+- Use prefixos exclusivos para tabelas e entidades (ex: `SGT_`, `LOG_`).
+- Nunca use prefixo `AD_` (reservado do sistema).
+- Sempre revise os scripts antes de aplicar em ambientes produtivos.
+
+Updated about 2 months ago
+
+---
+
+Did this page help you?

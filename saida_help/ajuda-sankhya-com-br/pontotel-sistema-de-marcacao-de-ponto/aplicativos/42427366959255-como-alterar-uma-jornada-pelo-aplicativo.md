@@ -3,7 +3,7 @@ id: "42427366959255"
 titulo: "Como alterar uma jornada pelo Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427366959255-Como-alterar-uma-jornada-pelo-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:33Z"
+atualizado_em: "2026-11-11T16:11:42Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f3168b8d0bafd955ff71", "sync_hash_7947621825c0"]
 ---
 
@@ -40,4 +40,3 @@ Alterar a jornada de trabalho de um colaborador pode ser necessário para ajusta
 ---
 
 A funcionalidade de troca de jornada pelo app Pontotel Gestão torna a gestão da equipe mais flexível e prática, permitindo ajustes em tempo real de acordo com a necessidade da empresa.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

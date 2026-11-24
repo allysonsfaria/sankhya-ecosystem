@@ -3,7 +3,7 @@ id: "42427650918551"
 titulo: "Como desativar um usuário?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427650918551-Como-desativar-um-usu%C3%A1rio"
 trilha: "PLOOMES: Automação de propostas  > Usuários"
-atualizado_em: "2026-08-11T16:14:17Z"
+atualizado_em: "2026-11-11T16:09:40Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452367", "sync_hash_9f3b6ada6259"]
 ---
 
@@ -14,7 +14,7 @@ Não é possível excluir usuários permanentemente da Ploomes, apenas desativá
 ⚠️ **Atenção**
 
 - Somente usuários com o perfil **Administrador** têm acesso à tela de **Administração** e, portanto, à ação de desativar um usuário.
-- **Para desativar** um usuário que também é **Administrador**, é necessário ser o **administrador principal** da conta. Para saber como **desativar um administrador principal**, entre em contato com o Suporte (via chat ou e-mail).
+- **Para desativar** um usuário que também é **Administrador**, é necessário ser o **administrador principal** da conta.
 - Se a sua conta utiliza **Login SSO com Microsoft**, alterações cadastrais de usuários (incluindo ativação e desativação) não podem ser feitas diretamente pelo Ploomes. Nesse cenário, a gestão do usuário deve ser feita pela plataforma **Entra ID** (Microsoft).
 
 Antes de desativar, pode ser necessário mover os clientes e negócios desse usuário para outro. Veja como fazer isso em:
@@ -66,5 +66,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

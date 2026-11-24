@@ -3,8 +3,8 @@ id: "37863116553879"
 titulo: "Como realizar o faturamento agrupado dos contratos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37863116553879-Como-realizar-o-faturamento-agrupado-dos-contratos"
 trilha: "Universidade Sankhya > Jornada de Serviços"
-atualizado_em: "2026-07-22T14:06:44Z"
-rotulos: ["Parceiro", "Faturamento", "Contrato", "Financeiro", "NFS-e"]
+atualizado_em: "2026-11-10T15:02:33Z"
+rotulos: ["Parceiro", "Faturamento", "Contrato", "Financeiro", "NFS-e", "Artigo atualizado KCS", "Financeiro - KCS"]
 ---
 
 # Como realizar o faturamento agrupado dos contratos
@@ -101,4 +101,4 @@ Na aba **Produtos/Serviços**, sub-aba **Ocorrências:**
 #### Correção e Repetição
 
 - Lembre-se de realizar a ativação do produto no contrato antes de tentar realizar o faturamento.
-- Não esqueça de marcar a flag **Agrupar Contratos** para gerar apenas uma nota para os dois contratos.
+- Não esqueça de marcar a flag **Agrupar Contratos** para gerar apenas uma nota para os dois contratos

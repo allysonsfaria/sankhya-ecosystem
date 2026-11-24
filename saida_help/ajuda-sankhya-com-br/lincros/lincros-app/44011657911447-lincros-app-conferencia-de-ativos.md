@@ -3,7 +3,7 @@ id: "44011657911447"
 titulo: "[Lincros APP] Conferencia de ativos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011657911447--Lincros-APP-Conferencia-de-ativos"
 trilha: "Lincros > Lincros APP"
-atualizado_em: "2026-10-05T19:08:37Z"
+atualizado_em: "2026-11-11T16:04:13Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_380f5b6f3beb", "lincros_13434779"]
 ---
 
@@ -17,8 +17,6 @@ rotulos: ["sync_hc", "lincros", "sync_hash_380f5b6f3beb", "lincros_13434779"]
 
 - Possuir os ativos cadastrados;
 - Possuir usuário cadastrado como conferente;
-- Ativar o parâmetro: **Utiliza Conferente** (Caminho: Parâmetros> Mobile) - Atenção: esse parâmetro deve ser ativo pelo time de suporte Lincros;
-- Ativar o parâmetro: **Habilitar Gestão de Ativos**(Caminho: Parâmetros> Mobile) - Atenção: esse parâmetro deve ser ativo pelo time de suporte Lincros;
 
 Vamos lá, primeiramente você precisa acessar o app com seu usuário conferente:
 

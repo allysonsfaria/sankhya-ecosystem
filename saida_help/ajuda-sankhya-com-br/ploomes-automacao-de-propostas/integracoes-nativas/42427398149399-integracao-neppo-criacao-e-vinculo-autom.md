@@ -3,7 +3,7 @@ id: "42427398149399"
 titulo: "Integração Neppo - Criação e vínculo automático de sessões e cards"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427398149399-Integra%C3%A7%C3%A3o-Neppo-Cria%C3%A7%C3%A3o-e-v%C3%ADnculo-autom%C3%A1tico-de-sess%C3%B5es-e-cards"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:15Z"
+atualizado_em: "2026-11-11T16:10:52Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12554047", "sync_hash_38f42c3a682f"]
 ---
 
@@ -116,5 +116,3 @@ O sistema criará um registro de interação informando que o funil não está m
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

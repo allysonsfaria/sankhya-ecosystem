@@ -3,7 +3,7 @@ id: "44008785344407"
 titulo: "01. Não recebi o e-mail de primeiro acesso ou de reset de senha, o que faço?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008785344407-01-N%C3%A3o-recebi-o-e-mail-de-primeiro-acesso-ou-de-reset-de-senha-o-que-fa%C3%A7o"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:55:37Z"
+atualizado_em: "2026-11-11T16:08:22Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200940754554", "sync_hash_c377fe41e349"]
 ---
 
@@ -27,8 +27,6 @@ E ainda continua com problemas, siga os passos mostrados nas etapas a seguir:
 - Confira o spam e o lixo eletrônico do provedor de e-mail;
 - Verifique se o provedor de e-mail está bloqueando o recebimento de e-mails para o remetente: **noreply@mg.mindsight.com.br**
 - Verifique com a área de T.I. da sua empresa se há scripts de segurança bloqueando o recebimento de e-mails do remetente: **noreply@mg.mindsight.com.br**
-
-- Se nenhum dessas soluções derem certo, entre em contato com o nosso time de suporte conforme os contatos informados no artigo: **[Como entrar em contato com o suporte?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**
 
 ## ETAPA AD/SSO:
 

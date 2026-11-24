@@ -2,35 +2,33 @@
 id: "https://developer.sankhya.com.br/docs/injeção-de-valores-value"
 titulo: "💉 Injeção de Valores (`@Value`)"
 url: "https://developer.sankhya.com.br/docs/injeção-de-valores-value"
-atualizado_em: "2026-09-08T19:13:15.000Z"
+trilha: "Docs > Injeção De Valores Value"
 ---
 
 # 💉 Injeção de Valores (`@Value`)
-
-<br />
 
 # 💉 Injeção de Valores (`@Value`)
 
 A anotação `@Value` permite injetar valores de configuração de diferentes fontes (variáveis de ambiente, propriedades do sistema ou parâmetros Sankhya) diretamente em seus componentes, tornando o código mais limpo, testável e desacoplado.
 
-***
+---
 
 ## 🤔 Por que usar `@Value`?
 
-* ✅ **Desacoplamento:** Separa configuração do código, facilitando mudanças entre ambientes
-* ✅ **Múltiplas Fontes:** Suporte para variáveis de ambiente, propriedades do sistema e parâmetros Sankhya
-* ✅ **Injeção Lazy:** Valores resolvidos sob demanda com cache automático para performance
-* ✅ **Type-Safe:** Conversão automática para tipos primitivos (Integer, Boolean, etc.)
-* ✅ **Valores Padrão:** Fallback quando a propriedade não está disponível
-* ✅ **Thread-Safe:** Implementação segura para ambientes multi-thread
+- ✅ **Desacoplamento:** Separa configuração do código, facilitando mudanças entre ambientes
+- ✅ **Múltiplas Fontes:** Suporte para variáveis de ambiente, propriedades do sistema e parâmetros Sankhya
+- ✅ **Injeção Lazy:** Valores resolvidos sob demanda com cache automático para performance
+- ✅ **Type-Safe:** Conversão automática para tipos primitivos (Integer, Boolean, etc.)
+- ✅ **Valores Padrão:** Fallback quando a propriedade não está disponível
+- ✅ **Thread-Safe:** Implementação segura para ambientes multi-thread
 
-***
+---
 
 ## 📊 Abordagem Antiga vs. Nova
 
 ### ❌ Abordagem Tradicional
 
-```java
+```
 // Código legado: acoplado e repetitivo
 public class PedidoService extends ServiceBean {
     public void processar(ServiceContext ctx) throws Exception {
@@ -64,7 +62,7 @@ public class PedidoService extends ServiceBean {
 
 ### ✅ Nova Abordagem com `@Value`
 
-```java
+```
 @Service(serviceName = "PedidoServiceSP")
 public class PedidoService {
     
@@ -90,7 +88,7 @@ public class PedidoService {
 }
 ```
 
-***
+---
 
 ## ⚙️ Tipos de Injeção
 
@@ -98,7 +96,7 @@ public class PedidoService {
 
 O valor é **resolvido imediatamente** durante a criação do objeto. Use para configurações sempre necessárias.
 
-```java
+```
 @Component
 public class DatabaseConfig {
     
@@ -121,15 +119,15 @@ public class DatabaseConfig {
 
 **Quando usar:**
 
-* ✅ Valores necessários imediatamente na inicialização
-* ✅ Propriedades sempre utilizadas
-* ✅ Configurações críticas do sistema
+- ✅ Valores necessários imediatamente na inicialização
+- ✅ Propriedades sempre utilizadas
+- ✅ Configurações críticas do sistema
 
 ### 2. ⚡ Injeção Lazy com Cache (Recomendado)
 
 O valor é resolvido **apenas na primeira chamada** de `get()` e então **cacheado** para uso posterior.
 
-```java
+```
 @Component
 public class ServiceConfig {
     
@@ -156,13 +154,13 @@ public class ServiceConfig {
 
 **Quando usar:**
 
-* ✅ Valores que podem não ser necessários (uso condicional)
-* ✅ Propriedades de configuração opcional
-* ✅ Otimização de performance (evita resoluções desnecessárias)
+- ✅ Valores que podem não ser necessários (uso condicional)
+- ✅ Propriedades de configuração opcional
+- ✅ Otimização de performance (evita resoluções desnecessárias)
 
 **Benefícios do Cache:**
 
-```java
+```
 // Primeira chamada: busca o valor e cacheia (pode ser custoso)
 String url1 = databaseUrl.get(); // Resolução + Cache
 
@@ -172,7 +170,7 @@ String url3 = databaseUrl.get(); // Do cache
 String url4 = databaseUrl.get(); // Do cache
 ```
 
-***
+---
 
 ## 🎯 Fontes de Propriedades
 
@@ -180,7 +178,7 @@ String url4 = databaseUrl.get(); // Do cache
 
 Busca valores de variáveis de ambiente do sistema operacional.
 
-```java
+```
 @Value(value = "DATABASE_URL", type = ValueType.ENV_VAR, defaultValue = "jdbc:h2:mem:test")
 private Provider<String> databaseUrl;
 
@@ -190,7 +188,7 @@ private String apiKey;
 
 **Como definir:**
 
-```bash
+```
 # Linux/Mac
 export DATABASE_URL=jdbc:postgresql://localhost:5432/mydb
 export API_KEY=my-secret-key
@@ -204,7 +202,7 @@ set API_KEY=my-secret-key
 
 Busca valores de propriedades do sistema Java (definidas com `-D`).
 
-```java
+```
 @Value(value = "server.port", type = ValueType.SYSTEM_PROPERTY, defaultValue = "8080")
 private Integer serverPort;
 
@@ -214,7 +212,7 @@ private Boolean debugEnabled;
 
 **Como definir:**
 
-```bash
+```
 # Via linha de comando
 java -Dserver.port=9090 -Ddebug.enabled=true -jar myapp.jar
 
@@ -228,14 +226,14 @@ Busca valores dos parâmetros do sistema Sankhya via `MGECoreParameter`.
 
 **Sem grupo:**
 
-```java
+```
 @Value(param = "MAX_CONNECTIONS", type = ValueType.SANKHYA_PARAM, defaultValue = "10")
 private Provider<Integer> maxConnections;
 ```
 
 **Com grupo:**
 
-```java
+```
 @Value(param = "TIMEOUT", group = "CONNECTION", type = ValueType.SANKHYA_PARAM, defaultValue = "30")
 private Provider<Long> connectionTimeout;
 
@@ -247,30 +245,30 @@ private Integer retryCount;
 
 Sempre usa o `defaultValue`. Útil para valores fixos ou testes.
 
-```java
+```
 @Value(value = "fallback", type = ValueType.UNDEFINED, defaultValue = "default-value")
 private String fallbackValue; // Sempre será "default-value"
 ```
 
-***
+---
 
 ## 🔧 Tipos Suportados
 
 A conversão de tipos é automática:
 
-| Tipo Java             | Exemplo                                                                                   |
-| :-------------------- | :---------------------------------------------------------------------------------------- |
-| `String`              | `@Value(...) private String texto;`                                                       |
-| `Integer` / `int`     | `@Value(...) private Integer numero;`                                                     |
-| `Boolean` / `boolean` | `@Value(...) private Boolean flag;`                                                       |
-| `Long` / `long`       | `@Value(...) private Long id;`                                                            |
-| `Double` / `double`   | `@Value(...) private Double preco;`                                                       |
-| `Float` / `float`     | `@Value(...) private Float taxa;`                                                         |
-| `Provider<T>`         | `@Value(...) private Provider<String> lazy;` (suporta todos os tipos acima como genérico) |
+| Tipo Java | Exemplo |
+| --- | --- |
+| `String` | `@Value(...) private String texto;` |
+| `Integer` / `int` | `@Value(...) private Integer numero;` |
+| `Boolean` / `boolean` | `@Value(...) private Boolean flag;` |
+| `Long` / `long` | `@Value(...) private Long id;` |
+| `Double` / `double` | `@Value(...) private Double preco;` |
+| `Float` / `float` | `@Value(...) private Float taxa;` |
+| `Provider<T>` | `@Value(...) private Provider<String> lazy;` (suporta todos os tipos acima como genérico) |
 
 **Conversão Automática:**
 
-```java
+```
 // String "8080" → Integer 8080
 @Value(value = "server.port", type = ValueType.SYSTEM_PROPERTY, defaultValue = "8080")
 private Integer serverPort;
@@ -284,11 +282,11 @@ private Boolean debugEnabled;
 private Double taxa;
 ```
 
-***
+---
 
 ## 📝 Anatomia da Anotação
 
-```java
+```
 @Value(
     value = "PROPERTY_NAME",        // Nome da propriedade (alternativa a param)
     param = "PROPERTY_NAME",         // Nome do parâmetro (alternativa a value)
@@ -298,25 +296,25 @@ private Double taxa;
 )
 ```
 
-| Atributo       | Obrigatório | Descrição                                                      |
-| :------------- | :---------- | :------------------------------------------------------------- |
-| `value`        | ❌           | Nome da propriedade. Alternativa a `param`.                    |
-| `param`        | ❌           | Nome do parâmetro. Alternativa a `value`. Tem precedência.     |
-| `group`        | ❌           | Grupo do parâmetro (usado apenas com `SANKHYA_PARAM`).         |
-| `type`         | ✅           | Tipo da fonte (`ENV_VAR`, `SYSTEM_PROPERTY`, `SANKHYA_PARAM`). |
-| `defaultValue` | ✅           | Valor padrão usado quando a propriedade não é encontrada.      |
+| Atributo | Obrigatório | Descrição |
+| --- | --- | --- |
+| `value` | ❌ | Nome da propriedade. Alternativa a `param`. |
+| `param` | ❌ | Nome do parâmetro. Alternativa a `value`. Tem precedência. |
+| `group` | ❌ | Grupo do parâmetro (usado apenas com `SANKHYA_PARAM`). |
+| `type` | ✅ | Tipo da fonte (`ENV_VAR`, `SYSTEM_PROPERTY`, `SANKHYA_PARAM`). |
+| `defaultValue` | ✅ | Valor padrão usado quando a propriedade não é encontrada. |
 
-<Callout icon="⚠️" theme="warn">
-  ### **Importante:** Ao menos um entre `value` ou `param` deve ser fornecido. Se ambos forem especificados, `param` tem precedência.
-</Callout>
+> ⚠️
+>
+> ### Importante: Ao menos um entre `value` ou `param` deve ser fornecido. Se ambos forem especificados, `param` tem precedência.
 
-***
+---
 
 ## 💡 Exemplos Práticos
 
 ### Exemplo 1: Configuração de Banco de Dados
 
-```java
+```
 @Component
 public class DatabaseConfig {
     
@@ -350,7 +348,7 @@ public class DatabaseConfig {
 
 ### Exemplo 2: Feature Flags
 
-```java
+```
 @Service(serviceName = "PedidoServiceSP")
 public class PedidoService {
     
@@ -386,7 +384,7 @@ public class PedidoService {
 
 ### Exemplo 3: Configuração Multi-Ambiente
 
-```java
+```
 @Component
 public class ApiConfig {
     
@@ -420,13 +418,13 @@ public class ApiConfig {
 }
 ```
 
-***
+---
 
 ## ✨ Boas Práticas
 
 ### 1. ✅ Sempre Forneça `defaultValue`
 
-```java
+```
 // ✅ BOM: Tem fallback
 @Value(value = "DATABASE_URL", type = ValueType.ENV_VAR, defaultValue = "jdbc:h2:mem:test")
 private Provider<String> databaseUrl;
@@ -438,7 +436,7 @@ private Provider<String> databaseUrl;
 
 ### 2. ✅ Use Lazy para Valores Opcionais
 
-```java
+```
 // ✅ BOM: Lazy para valores condicionais
 @Value(param = "FEATURE_FLAG", type = ValueType.SANKHYA_PARAM, defaultValue = "false")
 private Provider<Boolean> featureFlag;
@@ -452,7 +450,7 @@ public void executar() {
 
 ### 3. ✅ Use Eager para Configurações Críticas
 
-```java
+```
 // ✅ BOM: Eager para valores sempre necessários
 @Value(value = "server.port", type = ValueType.SYSTEM_PROPERTY, defaultValue = "8080")
 private Integer serverPort;
@@ -465,7 +463,7 @@ public void initialize() {
 
 ### 4. ✅ Prefira Tipos Específicos
 
-```java
+```
 // ✅ BOM: Tipo específico (conversão automática)
 @Value(value = "server.port", type = ValueType.SYSTEM_PROPERTY, defaultValue = "8080")
 private Integer serverPort;
@@ -477,7 +475,7 @@ private String serverPort; // Teria que fazer Integer.parseInt() manualmente
 
 ### 5. ✅ Documente os Parâmetros
 
-```java
+```
 @Component
 public class EmailConfig {
     
@@ -499,13 +497,13 @@ public class EmailConfig {
 }
 ```
 
-***
+---
 
 ## 🚫 Anti-Patterns
 
 ### ❌ Não Use `@Value` em Constantes
 
-```java
+```
 // ❌ MAL: @Value em campo final/constante
 @Value(value = "APP_NAME", type = ValueType.ENV_VAR, defaultValue = "MyApp")
 private final String APP_NAME; // Não funciona!
@@ -517,7 +515,7 @@ private String appName;
 
 ### ❌ Não Misture Lógica de Negócio com Configuração
 
-```java
+```
 // ❌ MAL: Lógica de negócio baseada em configuração hardcoded
 @Value(param = "TAXA_PADRAO", type = ValueType.SANKHYA_PARAM, defaultValue = "0.05")
 private Double taxaPadrao;
@@ -542,7 +540,7 @@ public class CalculadoraService {
 
 ### ❌ Não Abuse de Valores Padrão Complexos
 
-```java
+```
 // ❌ MAL: Valor padrão muito complexo
 @Value(value = "CONFIG_JSON", type = ValueType.ENV_VAR, 
        defaultValue = "{\"host\":\"localhost\",\"port\":8080,\"ssl\":true}")
@@ -559,7 +557,7 @@ private Integer port;
 private Boolean sslEnabled;
 ```
 
-***
+---
 
 ## 🔍 Troubleshooting
 
@@ -573,7 +571,7 @@ private Boolean sslEnabled;
 2. Confirme que a classe está sendo gerenciada pelo Guice (não criada com `new`)
 3. Verifique se o tipo do campo é suportado
 
-```java
+```
 // ❌ Não funciona: classe não gerenciada
 public class MinhaClasse {
     @Value(...)
@@ -594,7 +592,7 @@ public class MinhaClasse {
 
 **Solução:** Use `defaultValue` com formato correto e trate entradas inválidas.
 
-```java
+```
 // Se a propriedade contém "abc" em vez de número, usa defaultValue
 @Value(value = "TIMEOUT", type = ValueType.SYSTEM_PROPERTY, defaultValue = "30")
 private Integer timeout; // Se TIMEOUT="abc", timeout será 30
@@ -608,36 +606,42 @@ private Integer timeout; // Se TIMEOUT="abc", timeout será 30
 
 **Solução para Testes:**
 
-```java
+```
 // Para testes, você pode limpar o cache
 ValueProvider<String> provider = (ValueProvider<String>) databaseUrl;
 provider.clearCache(); // Força nova resolução
 ```
 
-***
+---
 
 ## 🎯 Resumo
 
-| Aspecto                  | Injeção Eager          | Injeção Lazy                      |
-| :----------------------- | :--------------------- | :-------------------------------- |
-| **Sintaxe**              | `private String valor` | `private Provider<String> valor`  |
-| **Momento da Resolução** | Criação do objeto      | Primeira chamada de `get()`       |
-| **Cache**                | N/A (já resolvido)     | ✅ Sim (após primeira resolução)   |
-| **Performance**          | Resolve sempre         | Resolve apenas se necessário      |
-| **Uso Recomendado**      | Configurações críticas | Valores opcionais ou condicionais |
-| **Thread-Safety**        | ✅ Sim                  | ✅ Sim (double-checked locking)    |
+| Aspecto | Injeção Eager | Injeção Lazy |
+| --- | --- | --- |
+| **Sintaxe** | `private String valor` | `private Provider<String> valor` |
+| **Momento da Resolução** | Criação do objeto | Primeira chamada de `get()` |
+| **Cache** | N/A (já resolvido) | ✅ Sim (após primeira resolução) |
+| **Performance** | Resolve sempre | Resolve apenas se necessário |
+| **Uso Recomendado** | Configurações críticas | Valores opcionais ou condicionais |
+| **Thread-Safety** | ✅ Sim | ✅ Sim (double-checked locking) |
 
 **Escolha:**
 
-* Use **Eager** quando o valor for sempre necessário
-* Use **Lazy** quando o valor for opcional ou condicional (feature flags, etc.)
-* Sempre forneça `defaultValue` para comportamento previsível
-* Documente suas configurações para facilitar manutenção
+- Use **Eager** quando o valor for sempre necessário
+- Use **Lazy** quando o valor for opcional ou condicional (feature flags, etc.)
+- Sempre forneça `defaultValue` para comportamento previsível
+- Documente suas configurações para facilitar manutenção
 
-***
+---
 
 ## 📚 Veja Também
 
-* [Injeção de Dependências](06_dependency_injection.md)
-* [Serviços](03_service.md)
-* [Componentes](01_core_concepts.md)
+- [Injeção de Dependências](https://developer.sankhya.com.br/docs/06_dependency_injection.md)
+- [Serviços](https://developer.sankhya.com.br/docs/03_service.md)
+- [Componentes](https://developer.sankhya.com.br/docs/01_core_concepts.md)
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

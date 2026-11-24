@@ -3,7 +3,7 @@ id: "42427313027223"
 titulo: "I05 - Como cadastrar sobreavisos em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427313027223-I05-Como-cadastrar-sobreavisos-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:25Z"
+atualizado_em: "2026-11-11T16:12:13Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ede112e827d39189f542", "sync_hash_8506e6fe1bc4"]
 ---
 
@@ -73,5 +73,3 @@ Ao importar esses dados na Pontotel, o sistema processará automaticamente essas
 ---
 
 A importação em massa de sobreaviso é mais um recurso pensado para **transformar a rotina do seu RH**. Ao automatizar esse lançamento, você elimina o trabalho manual repetitivo e garante muito mais segurança e precisão para o fechamento da folha de pagamento.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "42427433911575"
 titulo: "Integração com Clicksign"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427433911575-Integra%C3%A7%C3%A3o-com-Clicksign"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:40Z"
+atualizado_em: "2026-11-11T16:10:44Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452445", "sync_hash_34db950a686e"]
 ---
 
@@ -155,5 +155,3 @@ Quando todos concluírem, o documento será finalizado no Ploomes (conforme a co
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

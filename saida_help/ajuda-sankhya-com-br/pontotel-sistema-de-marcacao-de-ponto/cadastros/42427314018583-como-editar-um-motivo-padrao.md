@@ -3,7 +3,7 @@ id: "42427314018583"
 titulo: "Como editar um motivo padrão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427314018583-Como-editar-um-motivo-padr%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:53:38Z"
+atualizado_em: "2026-11-11T16:12:05Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee01a2565687f778116a", "sync_hash_77ffa712c92d"]
 ---
 
@@ -29,5 +29,3 @@ Os motivos padrão são utilizados em diversas operações do sistema, como just
 ---
 
 Manter os motivos padrão atualizados contribui para uma gestão mais clara e evita dúvidas no dia a dia dos colaboradores e gestores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

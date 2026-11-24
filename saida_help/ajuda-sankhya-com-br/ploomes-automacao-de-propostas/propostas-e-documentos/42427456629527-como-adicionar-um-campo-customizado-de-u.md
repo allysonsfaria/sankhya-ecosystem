@@ -3,7 +3,7 @@ id: "42427456629527"
 titulo: "Como adicionar um campo customizado de usuário na proposta?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427456629527-Como-adicionar-um-campo-customizado-de-usu%C3%A1rio-na-proposta"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:24Z"
+atualizado_em: "2026-11-11T16:10:15Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452285", "sync_hash_c65ba770e6d9"]
 ---
 
@@ -39,5 +39,3 @@ Dentro do perfil de cada usuário, você pode preencher o campo criado para os u
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

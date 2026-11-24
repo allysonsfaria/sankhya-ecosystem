@@ -3,7 +3,7 @@ id: "44008826144151"
 titulo: "Funcionalidade de Tags no ATS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008826144151-Funcionalidade-de-Tags-no-ATS"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:58:09Z"
+atualizado_em: "2026-11-11T16:08:08Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200941612077", "sync_hash_e324e3891aa4"]
 ---
 
@@ -67,6 +67,3 @@ Com elas, você consegue buscar perfis de forma rápida e ter uma visão mais es
 - Usuários de configurações são responsáveis por manter a lista de tags atualizada.
 
 ## 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

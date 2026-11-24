@@ -3,7 +3,7 @@ id: "42427487837079"
 titulo: "Como filtrar dados de usuários inativos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427487837079-Como-filtrar-dados-de-usu%C3%A1rios-inativos"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:03:47Z"
+atualizado_em: "2026-11-11T16:10:08Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452137", "sync_hash_28f936a484ed"]
 ---
 
@@ -51,5 +51,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

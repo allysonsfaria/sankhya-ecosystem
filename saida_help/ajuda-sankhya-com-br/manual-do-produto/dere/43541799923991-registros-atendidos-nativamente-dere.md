@@ -3,7 +3,7 @@ id: "43541799923991"
 titulo: "Registros atendidos nativamente - DeRE"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43541799923991-Registros-atendidos-nativamente-DeRE"
 trilha: "Manual do Produto > Fiscal e Contábil > Fiscal > Escriturações e Declarações   > DeRE"
-atualizado_em: "2026-09-17T13:13:06Z"
+atualizado_em: "2026-11-03T15:19:21Z"
 ---
 
 # Registros atendidos nativamente - DeRE
@@ -12,12 +12,13 @@ Este artigo apresenta o **mapa de eventos da DeRE – Declaração de Regimes Es
 
 A DeRE é a obrigação acessória da Reforma Tributária (EC 132/2023) destinada aos contribuintes de **regimes específicos** de CBS e IBS, como serviços financeiros, planos de assistência à saúde e concursos de prognósticos. Seus eventos se dividem em três naturezas: **tabela** (série D-1000), com os dados cadastrais e o Plano Geral de Contas Comentado, que devem ser enviados antes dos demais; **periódicos**, de apuração mensal; e de **retorno** (série D-9000), devolvidos pelo ambiente do Fisco.
 
-**Observação:** a DeRE está em implantação por fases e o leiaute segue em evolução. Os eventos marcados como Em construção ainda não estão disponíveis no Sankhya — consulte as notas de versão para acompanhar a liberação.
+| **ℹ️ Nota**  A DeRE está em implantação por fases e o leiaute segue em evolução. Consulte as notas de versão para acompanhar a liberação de novos eventos. |
+| --- |
 
 | Tipo | Evento | Descrição | Considerações |
 | --- | --- | --- | --- |
-| **Tabela** | **D-1001** | Informações do Contribuinte | Em construção |
-| **D-1011** | Plano Geral de Contas Comentado | Em construção |
+| **Tabela** | **D-1001** | Informações do Contribuinte | Disponível. Veja o passo a passo em [Processo D-1001 — Informações do Contribuinte](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605447288983-Processo-D-1001-Informa%C3%A7%C3%B5es-do-Contribuinte). |
+| **D-1011** | Plano Geral de Contas Comentado | Disponível. Veja o passo a passo em [Processo D-1011 — Plano Geral de Contas Comentado](https://ajuda.sankhya.com.br/hc/pt-br/articles/44737232089367-Processo-D-1011-Plano-Geral-de-Contas-Comentado). |
 | **Periódico** | **D-1101** | Balancete Mensal | — |
 | **D-1106** | Identificação de Aplicações Financeiras | — |
 | **D-1199** | Fechamento Mensal | — |

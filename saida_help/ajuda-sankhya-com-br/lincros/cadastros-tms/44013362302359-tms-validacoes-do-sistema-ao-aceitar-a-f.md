@@ -3,7 +3,7 @@ id: "44013362302359"
 titulo: "[TMS] - Validações do Sistema ao Aceitar a Fatura"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013362302359--TMS-Valida%C3%A7%C3%B5es-do-Sistema-ao-Aceitar-a-Fatura"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:55:14Z"
+atualizado_em: "2026-11-11T16:03:34Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432658", "sync_hash_f3a39dcf4fe5"]
 ---
 
@@ -14,8 +14,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13432658", "sync_hash_f3a39dcf4fe5"]
 **Objetivo**: Hoje a rotina de aceite de fatura efetua uma série de validações diferenciadas que definem se a fatura pode ou não ser aceita. Esse artigo tem como objetivo mostrar as validações que são feitas no processo de aceite de fatura, e todos os parâmetros de empresa envolvidos nessas validações.
 
 **Considerações**:
-
-- Somente o time de Suporte da Lincros pode alterar os valores dos parâmetros. Portanto, caso seja necessário realizar alguma alteração, contate o time de Suporte do TMS.
 
 ## Abaixo segue algumas validações:
 

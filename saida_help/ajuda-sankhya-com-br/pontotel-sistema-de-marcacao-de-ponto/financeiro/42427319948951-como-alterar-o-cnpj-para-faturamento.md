@@ -3,7 +3,7 @@ id: "42427319948951"
 titulo: "Como alterar o CNPJ para faturamento?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427319948951-Como-alterar-o-CNPJ-para-faturamento"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Financeiro"
-atualizado_em: "2026-08-07T16:17:26Z"
+atualizado_em: "2026-11-11T16:11:30Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f380ddbca270515133fd", "sync_hash_279aecc2d2f2"]
 ---
 
@@ -30,4 +30,4 @@ Se você precisa atualizar o CNPJ da sua empresa para fins de faturamento, siga 
 
 ---
 
-Se precisar de mais alguma informação ou suporte, entre em contato com a nossa equipe. Estamos à disposição para ajudar! 😊
+Estamos à disposição para ajudar! 😊

@@ -3,7 +3,7 @@ id: "42427497672599"
 titulo: "Como trocar o e-mail de um usuário"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427497672599-Como-trocar-o-e-mail-de-um-usu%C3%A1rio"
 trilha: "PLOOMES: Automação de propostas  > Usuários"
-atualizado_em: "2026-08-10T17:59:33Z"
+atualizado_em: "2026-11-11T16:09:50Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452372", "sync_hash_f184fba85d9e"]
 ---
 
@@ -94,5 +94,3 @@ Essa prática também é recomendada na **criação de novos usuários**, pois o
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

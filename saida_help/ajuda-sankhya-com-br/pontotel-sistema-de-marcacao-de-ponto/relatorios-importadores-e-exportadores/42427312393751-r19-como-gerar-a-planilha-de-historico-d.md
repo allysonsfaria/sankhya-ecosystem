@@ -3,7 +3,7 @@ id: "42427312393751"
 titulo: "R19 - Como gerar a Planilha de Histórico Disciplinar (Dispensas, Suspensões e Observações)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427312393751-R19-Como-gerar-a-Planilha-de-Hist%C3%B3rico-Disciplinar-Dispensas-Suspens%C3%B5es-e-Observa%C3%A7%C3%B5es"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-07T16:17:39Z"
+atualizado_em: "2026-11-11T16:12:18Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_cf9773fa3dba", "pontotel_6a3329f6bfcc21bf3d3c4c1b"]
 ---
 
@@ -67,5 +67,3 @@ O R19 contém três abas principais, oferecendo diferentes níveis de detalhe pa
 ---
 
 O R19 oferece a **transparência** necessária para auditorias de afastamentos justificados ou eventos disciplinares. Com o relatório em mãos, você tem todos os dados para a **gestão** de folha e análise de padrões de ausência.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "360044594494"
 titulo: "Cadastro de Parceiros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros"
 trilha: "Manual do Produto > Configurações e Cadastros > Cadastros"
-atualizado_em: "2026-09-28T14:12:25Z"
+atualizado_em: "2026-11-23T13:51:58Z"
 rotulos: ["Pedidos", "AJUDA DO SKW", "manual", "Etiquetas", "VLRCALIRRF", "SEFAZ", "SUFRAMA", "UTILPLANCESTAS", "ARMCONCADSFZ", "Razão Social", "EDI", "Crédito", "Endereço de Entrega", "Descontos", "Rotas", "Matriz", "Parceiros", "Parceiros manual", "ACEITACGCBRANCO", "ACEITACGCREPET", "ACEITAIEBRANCO", "ACEITAIEREPET", "Acessor", "Anexos", "Bloqueio", "Cliente", "Conta Adiantamento", "Conta Bancária", "Controle de Acessos", "CRITICAIE", "Fornecedor", "Liberação por Alçada", "MANNOMEPARCIMP", "Mapas", "PERMCNPJCONTATO", "Prazos", "QTDDIACONSSEFAZ", "SUGEREMATRIZ", "TABCRFORN", "TIPTABPRECOS", "USARCONVPAR", "USARDIAFIXOVCT", "Usuário", "Vendedor", "br.com.sankhya.core.cad.parceiros", "CORE_E00807", "jiva", "PERMNVENDPARC", "CONVCFOPTOMSERV", "UTILGRUPPF"]
 ---
 
@@ -19,7 +19,7 @@ No sistema **Sankhya Om**, os Parceiros são todas as pessoas físicas ou juríd
 
 A integração das informações de clientes, fornecedores, representantes, traduz a adoção de maior foco sobre os dados fundamentais destes clientes e fornecedores, no sentido de constituir todas as fontes de dados existentes na empresa.
 
-Acesse os links abaixo para facilitar sua navegação no artigo: 
+Acesse os links abaixo para facilitar sua navegação no artigo:
 
 | Funcionalidades da tela | |
 | --- | --- |
@@ -45,7 +45,9 @@ Acesse os links abaixo para facilitar sua navegação no artigo: 
 | [Demais botões da tela](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#demaisbotesdatela) | [Botão Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#botooutrasopes...) |
 | [Parâmetros que influenciam nesta rotina](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#parmetrosqueinfluenciamnestarotina) | [Campo Adicional Limite de Crédito](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#campoadicionallimitedecrdito) |
 
-### Cadastrando um Parceiro
+###
+
+**Cadastrando um Parceiro**
 
 Para iniciar o cadastro de um Parceiro, opte por qualquer uma das três possibilidades abaixo:
 
@@ -55,7 +57,7 @@ Para iniciar o cadastro de um Parceiro, opte por qualquer uma das três possibil
 
 ![Imagem 5: Ao selecionar um registro qualquer, com a tela em modo formulário ou modo grade, terá o botão "Cadastrar Parceiro" que,…](https://ajuda.sankhya.com.br/hc/article_attachments/23945664198935) Ao selecionar um registro qualquer, com a tela em modo formulário ou modo grade, terá o botão ![Botão](https://ajuda.sankhya.com.br/hc/article_attachments/16035494923415) **"Cadastrar Parceiro"** que, ao ser pressionado, obtém-se na tela o mesmo comportamento citado na alternativa anterior;
 
-![Imagem 7: Acionando o botão (F8) do teclado, também é possível dar início ao cadastro de um Parceiro .](https://ajuda.sankhya.com.br/hc/article_attachments/23945664208663) Acionando o botão **[F8]** do teclado, também é possível dar início ao cadastro de um Parceiro.
+![Imagem 7: Acionando o botão (F8) do teclado, também é possível dar início ao cadastro de um Parceiro.](https://ajuda.sankhya.com.br/hc/article_attachments/23945664208663) Acionando o botão **[F8]** do teclado, também é possível dar início ao cadastro de um Parceiro.
 
 As informações inseridas neste cadastro, obrigatórias ou não, são de extrema importância para as rotinas em que exista um Parceiro envolvido, por isso, proceda com a inclusão e/ou edição de um registro de Parceiro de forma bastante atenciosa e coerente.
 
@@ -181,7 +183,7 @@ No campo **"Data de Registro CREA"** deve ser informada a data de registro no CR
 
 Informe no campo **"UF CREA expedidor"** a UF na qual o CREA do Parceiro foi expedido, caso este o tenha.
 
-**Observação:**os três últimos campos mencionados são apenas informativos.
+\*\*Observação:\*\*os três últimos campos mencionados são apenas informativos.
 
 O campo **"Usar razão social no Boleto Rápido"** definirá se o pagador/sacado do boleto será emitido utilizando o Nome do Parceiro ou a Razão Social deste. Quando selecionar a opção **"Sim"**, ao emitir o boleto rápido, a tag **<nome\_cliente>** será enviada na API de emissão de boleto com a Razão Social do Parceiro; por outro lado, caso selecione a opção **"Não é permitido usar razão social no Boleto Rápido, para pessoa física"**, o Nome do Parceiro que será enviado na tag **<nome\_cliente>**.
 
@@ -247,9 +249,9 @@ Ao ativar a marcação **"Transportadora própria"**, estará indicando que o Pa
 
 Por meio do campo **"Tipo"** é definida a função do Parceiro no sistema. Cada uma das definições deste campo possuem uma simbologia própria, conforme demonstra-se abaixo:
 
- ![CP09](https://ajuda.sankhya.com.br/hc/article_attachments/360061909613) **Cliente**;
+![CP09](https://ajuda.sankhya.com.br/hc/article_attachments/360061909613) **Cliente**;
 
- ![CP10](https://ajuda.sankhya.com.br/hc/article_attachments/360061909633) **Fornecedor**;
+![CP10](https://ajuda.sankhya.com.br/hc/article_attachments/360061909633) **Fornecedor**;
 
 **Nota:** ao selecionar uma das opções acima, considere as informações abaixo:
 
@@ -269,27 +271,27 @@ Por meio do campo **"Tipo"** é definida a função do Parceiro no sistema. Cada
 
 **Observação:** quando um Parceiro for Vendedor, será habilitada nesta mesma tela a aba [Vendedor/Comprador](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abavendedorcomprador), que visa facilitar o cadastro de Vendedores sem a necessidade de acessar a respectiva tela de cadastro para fazê-lo.
 
- ![CP12](https://ajuda.sankhya.com.br/hc/article_attachments/360060978934) **Usuário;**
+![CP12](https://ajuda.sankhya.com.br/hc/article_attachments/360060978934) **Usuário;**
 
- ![CP13](https://ajuda.sankhya.com.br/hc/article_attachments/360060978954) **Transportadora;**
+![CP13](https://ajuda.sankhya.com.br/hc/article_attachments/360060978954) **Transportadora;**
 
 **Nota:** com essa opção selecionada, na aba [Transporte](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#abatransporte) da [Grade Rodapé](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#graderodap) das Centrais, o campo **"Parceiro Transportadora"** apresentará somente os Parceiros do Tipo Transportadora; nas demais telas relacionadas à gestão de logística será utilizado o campo **"Transportadora"** para exibir os Parceiros do Tipo Transportadora e **"Parceiro"** para o Parceiro da nota em questão, que pode ser Cliente ou Fornecedor conforme preenchimento prévio na Central.
 
- ![CP14](https://ajuda.sankhya.com.br/hc/article_attachments/360060978974) **Agência;**
+![CP14](https://ajuda.sankhya.com.br/hc/article_attachments/360060978974) **Agência;**
 
- ![CP15](https://ajuda.sankhya.com.br/hc/article_attachments/360060978994) **Conta Adiantamento;**
+![CP15](https://ajuda.sankhya.com.br/hc/article_attachments/360060978994) **Conta Adiantamento;**
 
 **Observação:** caso a opção Conta Adiantamento seja definida, será habilitada nesta tela a aba [Conta Bancária](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abacontabancria) para que uma conta possa ser associada ao Parceiro.
 
- ![CP16](https://ajuda.sankhya.com.br/hc/article_attachments/360061909653) **Motorista;**
+![CP16](https://ajuda.sankhya.com.br/hc/article_attachments/360061909653) **Motorista;**
 
 **Nota:** os Parceiros do Tipo Motorista são utilizados no campo **"Motorista"** do [Painel Principal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595054-Pesagem#painelprincipal) da tela [Pesagem](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595054).
 
-![Imagem 21: O cadastro de um Parceiro do Tipo Motorista ou Transportadora não afeta as regras com o Tipo Cliente ou Fornecedor .](https://ajuda.sankhya.com.br/hc/article_attachments/16079255607575) O cadastro de um Parceiro do Tipo Motorista ou Transportadora não afeta as regras com o Tipo Cliente ou Fornecedor.
+![Imagem 21: O cadastro de um Parceiro do Tipo Motorista ou Transportadora não afeta as regras com o Tipo Cliente ou Fornecedor.](https://ajuda.sankhya.com.br/hc/article_attachments/16079255607575) O cadastro de um Parceiro do Tipo Motorista ou Transportadora não afeta as regras com o Tipo Cliente ou Fornecedor.
 
- ![CP17](https://ajuda.sankhya.com.br/hc/article_attachments/360061909673) **Médico;**
+![CP17](https://ajuda.sankhya.com.br/hc/article_attachments/360061909673) **Médico;**
 
- ![CP18](https://ajuda.sankhya.com.br/hc/article_attachments/360061909693) **Agrônomo.**
+![CP18](https://ajuda.sankhya.com.br/hc/article_attachments/360061909693) **Agrônomo.**
 
 Pode-se selecionar mais de uma opção para o mesmo Parceiro, desde que ele exerça as funções selecionadas junto à empresa. De acordo com as opções definidas, o Parceiro estará visível em rotinas diferentes no sistema, ou seja, se um Parceiro é apenas Cliente, ele não poderá ser utilizado no [Portal de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045111953).
 
@@ -305,7 +307,7 @@ Utilize o campo **"Identificação de Estrangeiro"** para Parceiros do exterior,
 
 Quando habilitar o parâmetro **"Aceita CGC/CPF de Parceiros Estrangeiro Repetido - ACEITACGCESTREP"** será possível o preenchimento do campo Identificação de Estrangeiro com informações de um cadastro já existente no sistema; ignorando assim a validação de CGC/CPF repetidos.
 
-Na geração da NF-e, a tag **<idEstrangeiro>** será preenchida no XML, caso a operação seja venda para o exterior ou o comprador seja estrangeiro. Para as demais situações, este campo poderá permanecer vazio.
+Na geração da NF-e, a tag <**idEstrangeiro**> será preenchida no XML, caso a operação seja venda para o exterior ou o comprador seja estrangeiro. Para as demais situações, este campo poderá permanecer vazio.
 
 **Nota:** quando uma venda no checkout for realizada e este campo estiver preenchido, mas o campo CNPF/CNPJ constar como nulo, o sistema reconhecerá o parceiro cadastrado como Estrangeiro, e esta identificação será gerada na nota fiscal emitida na compra.
 
@@ -333,7 +335,7 @@ Defina também se o Parceiro cadastrado será o **"Proprietário"**, o **"Compra
 
 Nesta aba cadastre as informações referentes à localização do Parceiro, das quais pode destacar, endereço, número, complemento, bairro, cidade, CEP, telefone, celular/fax, e-mail etc.
 
-![Imagem 25: Nesta aba cadastre as informações referentes à localização do Parceiro , das quais pode destacar, endereço, número,…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004813101)
+![Imagem 25: Nesta aba cadastre as informações referentes à localização do Parceiro, das quais pode destacar, endereço, número,…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004813101)
 
 Alguns dados deste cadastro, tais como a **"Cidade"**, são fundamentais para o cálculo de impostos nas vendas e compras para os Parceiros.
 
@@ -371,7 +373,9 @@ De forma similar à informação anterior, no campo **"Cidade"** informe a cidad
 
 O território onde o Parceiro está inserido é informado no campo **"Região"**; esta informação pode ser utilizada para definir as regiões por vendedor, tabelas de preços etc. Este campo deve ser pré-cadastrado em [Cadastro de Regiões](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044599074). Porém, caso não exista a região previamente cadastrada no sistema, inclua-a na tela Pesquisa, onde exibe-se o botão Ir para cadastro. Ao clicar neste botão, será aberta a tela para efetuar o cadastro da Região.
 
-#### Atualização automática de Região no Cadastro de Parceiros
+####
+
+**Atualização automática de Região no Cadastro de Parceiros**
 
 Para facilitar o preenchimento, o **sistema preenche o campo Região automaticamente com base no endereço do parceiro**. Esse comportamento depende de como as Cidades e os Bairros foram configurados previamente.
 
@@ -623,7 +627,7 @@ Caso o limite de seu cliente seja extrapolado, esta opção irá determinar se e
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abacrdito)
 
-#### Seção EDZ
+#### \*\*\*\*Seção EDZ
 
 Esta seção traz os campos referentes à consulta de análise de crédito junto à consulta da EDZ; tela [Configuração EDZ](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601214).
 
@@ -645,7 +649,7 @@ No campo **"Status envio EDZ"** existirão as seguintes opções para seleção:
 
 #### Seção Dias fixos para pagamento
 
-![Imagem 30: Esta seção será habilitada apenas ao habilitar o parâmetro "Utiliza regra de vencimento para dias fixos? -…](https://ajuda.sankhya.com.br/hc/article_attachments/23945484865175) Esta seção será habilitada apenas ao habilitar o parâmetro **"Utiliza regra de vencimento para dias fixos? - USARDIAFIXOVCT"**. 
+![Imagem 30: Esta seção será habilitada apenas ao habilitar o parâmetro "Utiliza regra de vencimento para dias fixos? -…](https://ajuda.sankhya.com.br/hc/article_attachments/23945484865175) Esta seção será habilitada apenas ao habilitar o parâmetro **"Utiliza regra de vencimento para dias fixos? - USARDIAFIXOVCT"**.
 
 Destaca-se ainda que, com os parâmetros USARDIAFIXOVCT e **"Altera calculo de vencimento para dias fixos? - CALDIAFIXOVCT"** ligados, e na tela [Tipo de Negociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o), aba [Características](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173-Tipos-de-Negocia%C3%A7%C3%A3o#abacaractersticas) a marcação **"Fixa Vencimento"** selecionada, a data sugerida por meio de pop-up, serão os dias fixos configurados para o Parceiro.
 
@@ -812,7 +816,7 @@ A seguir confira o enquadramento (Cód. Enq. Legal IPI Entrada ou Saída) adequa
 | Cód. Sit. Trib. IPI Entrada = 04  ou  Cód. Sit. Trib. IPI Saída = 54 | Enquadramento de 001 a 099 |
 | Cód. Sit. Trib. IPI Entrada = 05  ou  Cód. Sit. Trib. IPI Saída = 55 | Enquadramento de 101 a 199 |
 
-Para mais informações relacionados à tabela de códigos de enquadramento legal de IPI, consulte a NT2015.002 disponível no link: <http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=mCnJajU4BKU=> 
+Para mais informações relacionados à tabela de códigos de enquadramento legal de IPI, consulte a NT2015.002 disponível no link: <http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=mCnJajU4BKU=>
 
 Quando os campos Cód.Enq.Legal IPI Entrada e/ou Cód.Enq.Legal IPI Saída estiverem vazios, o sistema irá considerar o código **"999"**. De qualquer forma, este código deverá ser informado manualmente nas situações de tributação normal ou de outras tributações.
 
@@ -1027,9 +1031,9 @@ O campo **Tipo de Imunidade ISS** define a classificação legal de imunidade 
 
 O sistema cruza esta informação com o cadastro de **Natureza de Operação**. Quando você emite uma nota utilizando uma natureza marcada como **"Imune/Isenta"**, o sistema lê a opção que você selecionou neste campo do parceiro e a envia para a prefeitura. Se a natureza da operação for tributada (não imune), o sistema ignora este campo e não envia a tag, evitando erros de validação.
 
-Através da marcação **"Enquadro no Art. 227. para cálculo de IPI?"**, indique que as compras efetuadas com o parceiro em questão permitirão o enquadramento no Art. 227**\*** e consequentemente o crédito do IPI.
+Através da marcação **"Enquadro no Art. 227. para cálculo de IPI?"**, indique que as compras efetuadas com o parceiro em questão permitirão o enquadramento no Art. 227\*\*\*\*\* e consequentemente o crédito do IPI.
 
-**\***Art. 227. Os estabelecimentos industriais, e os que lhes são equiparados, poderão ainda, creditar-se do imposto relativo a matéria-prima, produto intermediário e material de embalagem, adquiridos de comerciante atacadista não contribuinte, calculado pelo adquirente, mediante aplicação da alíquota a que estiver sujeito o produto, sobre cinquenta por cento do seu valor, constante da respectiva nota fiscal (Decreto-Lei no 400, de 1968, art. 6o).
+\*\*\*\*\*Art. 227. Os estabelecimentos industriais, e os que lhes são equiparados, poderão ainda, creditar-se do imposto relativo a matéria-prima, produto intermediário e material de embalagem, adquiridos de comerciante atacadista não contribuinte, calculado pelo adquirente, mediante aplicação da alíquota a que estiver sujeito o produto, sobre cinquenta por cento do seu valor, constante da respectiva nota fiscal (Decreto-Lei no 400, de 1968, art. 6o).
 
 Ao realizar a marcação **"Desconsiderar desconto da nota/item na base de cálculo dos impostos ISS e IRF:"**, o sistema não aplicará o desconto nas bases de cálculo dos impostos IRF e ISS.
 
@@ -1041,7 +1045,7 @@ O campo **"Tributação Contr.Previdenciária (Prod.Rural)"** demonstrará a for
 - Sobre a comercialização da produção;
 - Sobre a folha de pagamento.
 
-A configuração desse campo irá impactar na visualização de aquisição por produtor rural e Relatório de Totais Por Evento dessa aba. Sabendo disso, o sistema fará a seguinte validação: 
+A configuração desse campo irá impactar na visualização de aquisição por produtor rural e Relatório de Totais Por Evento dessa aba. Sabendo disso, o sistema fará a seguinte validação:
 
 - Ao definir a opção Sobre a comercialização da produção, os campos da seção **"Totalizador de aquisição por produtor rural"** da aba [2055](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045116553-EFD-Reinf#abar2055-aquisi%C3%A7%C3%A3odeprodu%C3%A7%C3%A3orural) da [EFD - Reinf](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045116553-EFD-Reinf) serão preenchidos com os valores do XML de retorno e assim, serão apresentados no Relatório dos totais por Evento da EFD - Reinf;
 - Porém, caso a opção Sobre a Folha de Pagamento seja selecionada, os valores dos campos da seção Totalizador de aquisição por produtor rural da aba 2055 da EFD - Reinf ficarão vazios e, consequentemente, não serão exibidos no Relatório dos totais por Evento da EFD - Reinf, uma vez que, a RFB não irá retornar valores nas tags de totais de impostos.
@@ -1050,7 +1054,7 @@ A configuração desse campo irá impactar na visualização de aquisição por 
 
 **Nota:** na geração do EFD-Reinf, no evento R-2055, quando o campo Tributação Contr. Previdenciária (Prod. Rural) for alterado, será gerada uma sequência do tipo de envio **"Alteração"** e status do registro igual à **"Pendente"**.
 
-**Importante:** se o campo acima for alterado para **"Sobre a comercialização da produção"**, a tag **<indOpcCP>S</indOpcCP>** não será gerada. 
+**Importante:** se o campo acima for alterado para **"Sobre a comercialização da produção"**, a tag <**indOpcCP**>**S**</**indOpcCP**> não será gerada.
 
 Em relação à marcação **"Parceiro com Interdependência"**, quando habilitá-la, será disponibilizada a aba **"Empresas Interdependentes"** no Cadastro de Parceiros. Esta nova aba possibilita vincular todas as Empresas que possuem interdependência com o Parceiro em questão.
 
@@ -1093,13 +1097,13 @@ O campo Regime esp. tributação ISS (NFS-e) atrasa o regime de tributação ao 
 
 Desse modo, no campo acima, informe o grupo exceção de PIS/COFINS e em seguida, nos campos **"Grupo"** das telas [Alíquota de PIS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600434-Al%C3%ADquotas-de-PIS) e [Alíquotas de COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108813-Al%C3%ADquotas-de-COFINS) insira a exceção no formato **"ALIQPISCOFINS: número da exceção"**, além dos campos **"Grupo PIS"** e **"Grupo COFINS"** do [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos), aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abaimpostos), do Produto que será utilizado na compra/venda.
 
-Ao habilitar a marcação **"Desconsiderar desconto da nota/item na base de cálculo do INSS"**, o sistema irá ignorar o desconto para o imposto INSS e utilizar o valor bruto do serviço prestado para a composição da Base de Cálculo do INSS. 
+Ao habilitar a marcação **"Desconsiderar desconto da nota/item na base de cálculo do INSS"**, o sistema irá ignorar o desconto para o imposto INSS e utilizar o valor bruto do serviço prestado para a composição da Base de Cálculo do INSS.
 
 A marcação **"Possui Suframa para PIS/COFINS"** tem o objetivo de atender a regra de vendas para a Zona Franca de Manaus e a Área de Livre Comércio, ou seja, com ela habilitada, os valores que seriam devidos à título de PIS/COFINS serão dados como desconto no total da nota, sem influenciar o valor do produto.
 
 **Importante:** com a marcação acima habilitada e o campo **"Alíquota Suframa"** do Cadastro de [Alíquotas de PIS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600434-Al%C3%ADquotas-de-PIS) e [Alíquotas de COFINS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108813-Al%C3%ADquotas-de-COFINS) preenchido, a nota sendo de venda e o CST do PIS e COFINS igual à **"06 - Alíquota Zero"**, o cálculo desses dois impostos será feito preenchendo os campos de Alíquota e Valor de PIS/COFINS desonerados, sendo que, isso vale tanto para incidência no produto quanto para despesas acessórias.
 
-**Observação:** a soma dos valores de PIS/COFINS desonerados dos impostos do item será incluída no campo **"Valor PIS/COFINS Desonerados"** do [Rodapé da Nota](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#graderodap) e, no XML, existem os valores desonerados adicionados à tag **<vDesc>**.
+**Observação:** a soma dos valores de PIS/COFINS desonerados dos impostos do item será incluída no campo **"Valor PIS/COFINS Desonerados"** do [Rodapé da Nota](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#graderodap) e, no XML, existem os valores desonerados adicionados à tag <**vDesc**>.
 
 ![dica](https://ajuda.sankhya.com.br/hc/article_attachments/16079241399319) Caso houver divergências retornadas do API ReceitasWS com as informações da Receita Federal, é necessário entrar em contato diretamente com a ReceitaWS para correção.
 
@@ -1170,13 +1174,11 @@ Utilizar sempre Pessoa Física (PF) para clientes Estrangeiro.
 
 Exemplo do resultado no JSON, para um parceiro com o Nro. do NIF preenchido:
 
-```
 "cliente": {
-    "tipoPessoa": "F",
-    "nome": "PARCEIRO NIF",
-    "cpfCnpj": "66879123"
+"tipoPessoa": "F",
+"nome": "PARCEIRO NIF",
+"cpfCnpj": "66879123"
 }
-```
 
 **Impacto no sistema**
 O valor resolvido é enviado no campo cliente.cpfCnpj do JSON de emissão da NFS-e no padrão nacional (integração eNotas/Nota Gateway) e aparece como CNPJ / CPF / NIF do Tomador do Serviço na DANFSe. A regra vale independentemente do papel do parceiro (tomador ou destinatário), pois o JSON utiliza um único objeto cliente. O Nro. do NIF é gravado em TGFCPL (NUMINDNIF); a Identificação de Estrangeiro e o CNPJ / CPF ficam em TGFPAR (IDESTRANGEIRO e CGC\_CPF).
@@ -1213,7 +1215,7 @@ Selecione as **"Informações sobre isenção e imunidade"** da Empresa dentre a
 
 **Nota:** as opções 2 e 3 são permitidas apenas para órgãos da Administração Pública Federal Direta, autarquias e fundações da Administração Pública Federal, empresas públicas, sociedades de economia mista, ou demais entidades em que a que União detenha maioria do capital social sujeito a voto, recebe recursos do Tesouro Nacional e está obrigada a registrar a execução orçamentária no Siafi.
 
-**Observação:** se a opção 1 - Entidade não isenta/não imune - Tributação normal do campo acima for configurada, a tag **<isenlmun>** não será gerada.
+**Observação:** se a opção 1 - Entidade não isenta/não imune - Tributação normal do campo acima for configurada, a tag <**isenlmun**> não será gerada.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1231,7 +1233,7 @@ Para saber mais, acesse o link das configurações: [Registro C177](https://ajud
 
 O campo **“Órgão Público”** serve para indicar se o parceiro é um órgão do governo, como ministério, secretaria estadual ou prefeitura. Se você marcar **“SIM”**, o sistema vai entender que a operação envolve um ente público.
 
-Ao selecionar **"SIM"**, será exibida uma lista suspensa obrigatória denominada **Tipo de Ente Governamental**, onde deve-se especificar o nível de governo ao qual o parceiro pertence: União, Estado, Distrito Federal ou Município. 
+Ao selecionar **"SIM"**, será exibida uma lista suspensa obrigatória denominada **Tipo de Ente Governamental**, onde deve-se especificar o nível de governo ao qual o parceiro pertence: União, Estado, Distrito Federal ou Município.
 
 No campo **"Modalidade de Prestação"** indique como o serviço é prestado ao tomador no exterior, entre as opções 0 - Desconhecido, 1 - Transfronteiriço, 2 - Consumo no Brasil, 3 - Mov. Temp. Pessoas Físicas e 4 - Consumo no Exterior. A informação é utilizada na emissão da NFS-e Padrão Nacional para tomadores estrangeiros.
 
@@ -1243,7 +1245,7 @@ Para saber mais, acesse o link [Emissão de NFS-e no padrão nacional para tomad
 
 **Como gerar as tags de Compra Governamental no XML**
 
-O sistema gera a tag **<gCompraGov>** (Grupo de Compra Governamental) quando as configurações abaixo são realizadas:
+O sistema gera a tag <**gCompraGov**> (Grupo de Compra Governamental) quando as configurações abaixo são realizadas:
 
 1. No [Cadastro de Parceiros](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros):
 
@@ -1276,7 +1278,7 @@ Para as Notas Fiscais de Serviço (NFS-e) sujeitas às regras do IBS/CBS, o sist
 - **Órgãos Públicos:** Se o parceiro estiver configurado como Órgão Público e possuir o **"Tipo de Ente Governamental"** preenchido, o sistema enviará automaticamente a esfera correspondente (União, Estado, DistritoFederal ou Municipio) dentro do grupo ibsCbs.
 - **Parceiros Privados:** Caso o parceiro não possua classificação de ente governamental, a tag não será gerada (será omitida do JSON automaticamente). Isso garante a conformidade da nota e evita erros de validação nas operações com empresas privadas ou pessoas físicas.
 
-**(1)** Para mais informações acesse a categoria da [Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/categories/34702076010775-Reforma-tribut%C3%A1ria) ou o [Guia da Reforma](https://www.sankhya.com.br/guia-reforma-tributaria/#introducao).
+**(1)**Para mais informações acesse a categoria da [Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/categories/34702076010775-Reforma-tribut%C3%A1ria) ou o [Guia da Reforma](https://www.sankhya.com.br/guia-reforma-tributaria/#introducao).
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1292,7 +1294,7 @@ Para registrar e transmitir informações detalhadas de obras ou imóveis nas no
 - **Operação:** campo obrigatório do tipo seleção que define a natureza do registro entre **Imóvel** ou **Construção Civil**.
 - **Código CIB e Inscrição Imobiliária Fiscal:** campos de preenchimento livre comuns a ambos os tipos de operação, utilizados para identificação fiscal do local.
 - **Código da Obra, ART e CEI:** campos exclusivos para a operação de **Construção Civil**. Caso a operação seja definida como "Imóvel", esses campos são desabilitados automaticamente pelo sistema.
-- **Bloco de Endereço:** reúne os dados de CEP, Logradouro, Número, Complemento, Bairro e Cidade, servindo para localizar geograficamente a obra ou o imóvel.
+- **Bloco de Endereço:** reúne os dados de CEP, Logradouro, Número, Complemento, Bairro, Cidade e País, servindo para localizar geograficamente a obra ou o imóvel. O **País** é opcional e não é conferido com a UF nem com a cidade informadas. **{disponível a partir do erpCore 5.28 e mgeliv 5.53}**
 
 #### Vínculo e Seleção na Central de Vendas
 
@@ -1310,6 +1312,7 @@ O motor de geração do arquivo de transmissão prioriza os dados preenchidos no
 - Se a operação selecionada for **Construção Civil**, o sistema gera obrigatoriamente o nó técnico construcaoCivil no JSON.
 - Se a operação for **Imóvel**, o objeto gerado na raiz da transmissão será obrigatoriamente o nó imovel.
 - Para Construção Civil, caso o campo **Código da Obra** esteja vazio, o sistema preenche automaticamente o sub-objeto de endereço com os dados detalhados (logradouro, bairro, etc.) informados na nota.
+- Nesse endereço da obra, o país é enviado com o nome do país (exemplo: Brasil), somente quando o campo **País** estiver preenchido no local de operação usado na nota. Sem o País, o endereço é enviado como antes. Para a operação **Imóvel**, o país não é enviado.
 - Campos que não possuírem informação são enviados como null para garantir a conformidade com o padrão técnico do Gateway de emissão.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
@@ -1344,7 +1347,7 @@ A marcação **"Considerar valor total dos itens mais valor total tributado para
 
 No campo **"E-mail p/ envio NF-e/NFS-e/CT-e"** deverão ser informados os e-mail's do Parceiro para onde serão enviados os XML's das Notas Fiscais Eletrônicas e também das Notas Fiscais de Serviço Eletrônicas. Este campo permite informar mais de um endereço de e-mail. Para separar um e-mail do outro, deve-se utilizar ponto e vírgula **(;)** não podendo existir espaços entre os e-mail's informados e os separadores. Por exemplo, ao informar três e-mail's, faça da seguinte forma (atente-se para os separadores entre os e-mail's):
 
-**leonardo@sankhya.com.br;fernanda@sankhya.com.br;vinicius@sankhya.com.br**
+**[leonardo@sankhya.com.br](mailto:leonardo@sankhya.com.br);[fernanda@sankhya.com.br](mailto:fernanda@sankhya.com.br);[vinicius@sankhya.com.br](mailto:vinicius@sankhya.com.br)**
 
 Indique no campo **"E-mail específico p/ envio NFS-e"** os e-mail's do Parceiro para onde serão enviados os XML's das Notas Fiscais de Serviço Eletrônicas. Deste modo, trata-se de um campo específico para o envio de XML para NFS-e. A separação de um e-mail do outro será por meio de ponto e vírgula **(;)** não devendo existir espaços entre os e-mail's informados e os separadores. Caso este campo não esteja preenchido, serão utilizados os e-mail's informados no campo E-mail p/ envio NF-e/NFS-e/CT-e.
 
@@ -1352,7 +1355,7 @@ Ao efetuar a marcação **"Enviar DANFE/XML por e-mail para Redespacho (Recebedo
 
 **Observação:** para que os e-mails sejam enviados corretamente, insira no campo E-mail p/ envio NF-e/NFS-e/CT-e (localizado nesta aba do Cadastro de Parceiros) o e-mail do Parceiro, bem como, nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893), aba [NF-e/NFC-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Empresa#abanf-enfc-e), o campo **"Ambiente NF-e/NFC-e"** deverá possuir a opção **"Produção"** selecionada.
 
-Quando o campo **"E-mail específico p/ envio CT-e"** estiver preenchido, o sistema irá priorizá-lo ao invés de pegar o e-mail informado no campo **"E-mail p/ envio NF-e/NFS-e/CT-e"**, preenchendo a tag **<email>** e enviando para o e-mail informado o XML do CTe aprovado. Caso não esteja preenchido, será utilizado o e-mail informado no campo E-mail p/ envio NF-e/NFS-e/CT-e.
+Quando o campo **"E-mail específico p/ envio CT-e"** estiver preenchido, o sistema irá priorizá-lo ao invés de pegar o e-mail informado no campo **"E-mail p/ envio NF-e/NFS-e/CT-e"**, preenchendo a tag <**email**> e enviando para o e-mail informado o XML do CTe aprovado. Caso não esteja preenchido, será utilizado o e-mail informado no campo E-mail p/ envio NF-e/NFS-e/CT-e.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1380,7 +1383,7 @@ Os campos desta aba serão alimentados através da opção **Importar dados cada
 
 > **Importante:** a SEFAZ não garante a integridade dos dados disponibilizados por este serviço, sendo assim, deve-se verificar as informações previamente para evitar inconsistências no cadastro.
 
-**Nota:** quando ligar o parâmetro **"UF's não possuem url para consulta de cadastro - UFNAOTEMCONSCAD"**, ao informar uma **"Cidade"** (aba [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereo)) referente, a aba Informações do Contribuintes será habilitado para edição. 
+**Nota:** quando ligar o parâmetro **"UF's não possuem url para consulta de cadastro - UFNAOTEMCONSCAD"**, ao informar uma **"Cidade"** (aba [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereo)) referente, a aba Informações do Contribuintes será habilitado para edição.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1388,7 +1391,7 @@ Os campos desta aba serão alimentados através da opção **Importar dados cada
 
 Esta aba é destinada ao registro dos dados acerca do Endereço de Entrega do Parceiro.
 
-![Imagem 42: Esta aba é destinada ao registro dos dados acerca do Endereço de Entrega do Parceiro .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004684842)
+![Imagem 42: Esta aba é destinada ao registro dos dados acerca do Endereço de Entrega do Parceiro.](https://ajuda.sankhya.com.br/hc/article_attachments/1500004684842)
 
 O **"CEP p/ entrega"** (Código de Endereçamento Postal) é o local destinado ao registro do CEP do Endereço de Entrega do Parceiro. Neste campo, assim como ocorre no campo CEP presente na aba [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereo), acione o ícone representado pela "lupa", onde será aberta a tela **"Consulta de CEP"** sendo possível, além de consultar, cadastrar um novo CEP.
 
@@ -1449,13 +1452,13 @@ Sendo assim, será impresso na nota (campo Observação) o endereço de entrega 
 
 Nesta aba, serão registradas as informações referentes ao endereço de Recebimento e/ou Trabalho do Parceiro.
 
-![Imagem 44: Nesta aba, serão registradas as informações referentes ao endereço de Recebimento e/ou Trabalho do Parceiro .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004685042)
+![Imagem 44: Nesta aba, serão registradas as informações referentes ao endereço de Recebimento e/ou Trabalho do Parceiro.](https://ajuda.sankhya.com.br/hc/article_attachments/1500004685042)
 
 O **"CEP p/ recebimento"** (Código de Endereçamento Postal) é o local destinado ao registro do CEP do Endereço de Recebimento do Parceiro. Neste campo, assim como ocorre no campo CEP presente na aba [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereo), pode-se acionar o ícone representado pela "lupa" onde será aberta a tela **"Consulta de CEP"** sendo possível além de consultar, cadastrar um novo CEP.
 
 O ícone dos Correios ![CP21](https://ajuda.sankhya.com.br/hc/article_attachments/360060979034) localizado à frente do campo CEP p/ recebimento também apresenta o mesmo comportamento do ícone localizado à frente do campo CEP na aba Endereço.
 
-Informe no campo **"Endereço p/ recebimento"**, o endereço de recebimento do Parceiro. 
+Informe no campo **"Endereço p/ recebimento"**, o endereço de recebimento do Parceiro.
 
 O campo **"Número recebimento"** é destinado a numeração do endereço de recebimento do Parceiro.
 
@@ -1495,7 +1498,7 @@ Informe no campo **"Data de admissão"** a data e hora de ingresso do Parceiro a
 
 A aba **"Tipo Negociação"** recebe a configuração que servirá de sugestão no lançamento de notas para este Parceiro, em relação aos Tipos de Negociação.
 
-![Imagem 47: A aba "Tipo Negociação" recebe a configuração que servirá de sugestão no lançamento de notas para este Parceiro , em…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004685142)
+![Imagem 47: A aba "Tipo Negociação" recebe a configuração que servirá de sugestão no lançamento de notas para este Parceiro, em…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004685142)
 
 No momento da inclusão de um documento na [Central - Compras | Vendas | Mov. Internas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110973), em seu cabeçalho após a escolha do Parceiro, o sistema sugere no campo Tipo de Negociação a informação inserida no campo **"Sugestão Entrada/Cotação"** quando se tratar de uma Compra e a informação do campo **"Sugestão Saída"** quando se tratar de uma Venda.
 
@@ -1551,11 +1554,11 @@ A marcação **"Possui Acesso Banco Talentos"** possibilitará ao Contato do Par
 
 O campo **"Cód. Usuário B2B"** integra as [Configurações para Cotação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602454) e será utilizado no [Portal de Cotação Online](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114073); para configurar o acesso do contato ao Portal de Cotação online, deve-se, primeiramente, cadastrar um usuário fictício no sistema e dar a ele acesso à tela do Portal de Cotação Online. Em seguida, este usuário deverá ser vinculado ao Contato do Parceiro no campo Cód. Usuário B2B; além disto, insira o **"Nome Contato"** e seu **"Email"**.
 
-O botão ![botão](https://ajuda.sankhya.com.br/hc/article_attachments/16079400477975) **"Alterar Senha** [**B2B"**](mailto:B@B") localizado no alto desta aba (Contatos), é utilizado para definir e/ou editar a senha para acesso ao Portal de Cotação Online, bem como às rotinas que forem liberadas para o Parceiro. A senha informada servirá somente para este contato cadastrado.
+O botão ![botão](https://ajuda.sankhya.com.br/hc/article_attachments/16079400477975) **"Alterar Senha** [**B2B"**](mailto:B@B%22) localizado no alto desta aba (Contatos), é utilizado para definir e/ou editar a senha para acesso ao Portal de Cotação Online, bem como às rotinas que forem liberadas para o Parceiro. A senha informada servirá somente para este contato cadastrado.
 
 **Importante:** somente usuários com permissões de acesso específicas poderão alterar o Usuário e/ou a Senha B2B cadastrados. Para tanto, localiza-se a tela Acessos, escolhe-se o módulo Configurações > Cadastros > Parceiros, e depois de definir-se o(s) usuário(s) desejado(s), marca-se para o(s) mesmo(s) a opção **"Manutenção usuário B2B"**.
 
-A marcação **"Responsável pela cobrança"** indica quem é o responsável pelo recebimento de cobranças de uma empresa. 
+A marcação **"Responsável pela cobrança"** indica quem é o responsável pelo recebimento de cobranças de uma empresa.
 
 O campo **"Recebe Nota por email"** é utilizado para casos em que há envio de pedidos/notas pelos Portais e no [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) tem-se a configuração para envio de E-mail para o Contato (aba [E-mails da TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abae-mailsdatop), campo **"Tipo"**). Se esta opção estiver marcada, será enviado o e-mail; caso contrário, não será enviado.
 
@@ -1589,7 +1592,7 @@ Os dois últimos campos citados são apresentados caso o parâmetro **"Utiliza p
 
 Podem ser cadastrados nesta sub-aba, por meio do campo **"Perfil"** os Perfis do Contato do Parceiro; esta informação permite conhecer mais os Contatos visando a melhora nas relações comerciais e pessoais com os mesmos.
 
-![Imagem 50: Podem ser cadastrados nesta sub-aba, por meio do campo "Perfil" os Perfis do Contato do Parceiro ; esta informação…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004686902)
+![Imagem 50: Podem ser cadastrados nesta sub-aba, por meio do campo "Perfil" os Perfis do Contato do Parceiro; esta informação…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004686902)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abacontatos)
 
@@ -1597,7 +1600,7 @@ Podem ser cadastrados nesta sub-aba, por meio do campo **"Perfil"** os Perfis do
 
 Esta sub-aba permite indicar quais serão os Produtos, Grupos de Produtos ou Classificações de Produtos que este Parceiro (vendedor) será responsável por responder as cotações.
 
-![Imagem 51: Esta sub-aba permite indicar quais serão os Produtos , Grupos de Produtos ou Classificações de Produtos que este…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004829401)
+![Imagem 51: Esta sub-aba permite indicar quais serão os Produtos, Grupos de Produtos ou Classificações de Produtos que este…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004829401)
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abacontatos) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1621,7 +1624,7 @@ O campo **"Limite de Crédito"** irá receber a informação referente ao limite
 
 Nesta aba será possível cadastrar possíveis descontos para um Parceiro. Ela será apresentada caso habilite o parâmetro **"Usar Desconto Financeiro por Parceiro? - USADESCFIN"**.
 
-![Imagem 53: Nesta aba será possível cadastrar possíveis descontos para um Parceiro . Ela será apresentada caso habilite o parâmetro…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004830181)
+![Imagem 53: Nesta aba será possível cadastrar possíveis descontos para um Parceiro. Ela será apresentada caso habilite o parâmetro…](https://ajuda.sankhya.com.br/hc/article_attachments/1500004830181)
 
 Para perfeita utilização desta aba, é necessário que realizar um cadastro prévio do desconto na tela [Descontos Financeiros por Parceiro](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044606354).
 
@@ -1651,7 +1654,7 @@ Informe um **"Percentual"** (índice) a ser utilizado nas negociações com o Pa
 
 Além disso, é possível cadastrar uma **"Fórmula"** que será considerada no cálculo do Valor Unitário Líquido do Produto da Nota.
 
-**Observação:** se o parâmetro acima estiver ligado, o sistema não irá considerar o desconto para reduzir a base de cálculo do ICMS no lançamento de uma nota nas centrais. 
+**Observação:** se o parâmetro acima estiver ligado, o sistema não irá considerar o desconto para reduzir a base de cálculo do ICMS no lançamento de uma nota nas centrais.
 
 Determine a **"Classificação de ICMS"** do Parceiro quando for realizado o cálculo de ICMS por empresa. Este campo possui as seguintes opções:
 
@@ -1771,7 +1774,7 @@ Para cada produto informado na [sub-aba Geral](https://ajuda.sankhya.com.br/hc/p
 
 Esta aba visa o cadastro de Outros Impostos para o Parceiro, além daqueles já configurados na aba [Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal).
 
-![Imagem 59: Esta aba visa o cadastro de Outros Impostos para o Parceiro , além daqueles já configurados na aba Fiscal .](https://ajuda.sankhya.com.br/hc/article_attachments/24256170257175)
+![Imagem 59: Esta aba visa o cadastro de Outros Impostos para o Parceiro, além daqueles já configurados na aba Fiscal .](https://ajuda.sankhya.com.br/hc/article_attachments/24256170257175)
 
 Ao selecionar o **"Imposto"**, os demais campos desta aba serão preenchidos automaticamente de acordo com as configurações do tipo de imposto previamente cadastradas no [Cadastro de Imposto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044599834-Impostos).
 
@@ -1783,7 +1786,7 @@ A marcação **"Calcular"** estará definindo que o imposto em questão deverá
 
 Esta aba será utilizada para inserção de informações/documentações agregadas ao Parceiro.
 
-![Imagem 60: Esta aba será utilizada para inserção de informações/documentações agregadas ao Parceiro .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004693902)
+![Imagem 60: Esta aba será utilizada para inserção de informações/documentações agregadas ao Parceiro.](https://ajuda.sankhya.com.br/hc/article_attachments/1500004693902)
 
 Os botões ![Botão](https://ajuda.sankhya.com.br/hc/article_attachments/16035494923415) **"Inserir"**, ![Botão](https://ajuda.sankhya.com.br/hc/article_attachments/16079691176471) **"Excluir"** e ![botão](https://ajuda.sankhya.com.br/hc/article_attachments/16079723119127) **"Editar"** são responsáveis pela inclusão, exclusão, edição e visualização dos anexos inseridos nesta aba, respectivamente.
 
@@ -1811,7 +1814,7 @@ Não sendo feito o preenchimento do Parceiro na tela Rotas, é possível fazê-l
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
-### Aba Interc. Elet. de Dados
+### \*\*\*\*Aba Interc. Elet. de Dados
 
 Esta aba é apresentada por meio da ativação do parâmetro **"Usar vários conv.no parc.p/gerar Nosso Número? - USARCONVPAR"**. É importante ressaltar que sse parâmetro não exercerá influência em uma conta bancária configurada para trabalhar com a API de um boleto rápido.
 
@@ -1831,7 +1834,7 @@ Esta aba será apresentada para os Parceiros marcados com o tipo **"Fornecedor"*
 
 **Importante:** esta aba faz parte de uma rotina específica do MGE, não tendo assim funcionalidade no **Sankhya Om**.
 
-![Imagem 66: Importante: esta aba faz parte de uma rotina específica do MGE , não tendo assim funcionalidade no Sankhya Om .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004696702)
+![Imagem 66: Importante: esta aba faz parte de uma rotina específica do MGE, não tendo assim funcionalidade no Sankhya Om .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004696702)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1841,7 +1844,7 @@ Assim como a aba anterior, esta também será apresentada apenas para os Parceir
 
 **Importante:** esta aba faz parte de uma rotina específica do MGE, não tendo assim funcionalidade no **Sankhya Om**.
 
-![Imagem 67: Importante: esta aba faz parte de uma rotina específica do MGE , não tendo assim funcionalidade no Sankhya Om .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004836601)
+![Imagem 67: Importante: esta aba faz parte de uma rotina específica do MGE, não tendo assim funcionalidade no Sankhya Om .](https://ajuda.sankhya.com.br/hc/article_attachments/1500004836601)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#top)
 
@@ -1925,9 +1928,9 @@ Assim que o fornecedor responder à cotação, caso haja uma moeda diferente do 
 
 ### Aba Acesso ao XML da NF-e/CTe
 
-Através desta aba, vincule um grupo de pessoas autorizadas para baixar o XML por Parceiro, para que, ao emitir NF-e's ou CT-e's, a tag **<autXML>** leve essa informação (pessoas autorizadas para fazer o download do XML).
+Através desta aba, vincule um grupo de pessoas autorizadas para baixar o XML por Parceiro, para que, ao emitir NF-e's ou CT-e's, a tag <**autXML**> leve essa informação (pessoas autorizadas para fazer o download do XML).
 
-![Imagem 74: Através desta aba, vincule um grupo de pessoas autorizadas para baixar o XML por Parceiro , para que, ao emitir NF-e's…](https://ajuda.sankhya.com.br/hc/article_attachments/11787106180119)
+![Imagem 74: Através desta aba, vincule um grupo de pessoas autorizadas para baixar o XML por Parceiro, para que, ao emitir NF-e's…](https://ajuda.sankhya.com.br/hc/article_attachments/11787106180119)
 
 O campo **"Sequência"** será preenchido de forma automática.
 
@@ -2020,7 +2023,6 @@ O botão **"Outras Opções..."** é acionado por meio do ícone ![Botão](https
 - A opção **"Validar CNPJ/CPF"** verifica a autenticidade do CNPJ/CPF conforme a configuração dos parâmetros **"Aceita CGC/CPF repetido? - ACEITACGCREPET"** e **"Aceita CGC/CPF de Parceiro em branco? - ACEITACGCBRANCO"** para todos os Parceiros selecionados pelo botão **"Filtros"**; caso não existam Parceiros selecionados por meio dos filtros, a consulta/validação do CNPJ/CPF será feita para o Parceiro posicionado na tela.
 - Quando selecionar a opção **"Copiar Endereço Principal p; End. Entrega..."**, será feita a cópia do endereço principal do Parceiro (aba [Endereço](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereo)) para seu endereço de entrega (aba [Endereço de entrega](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaendereodeentrega)); isso ocorrerá nos Parceiros selecionados pelo botão Filtros; caso não existam Parceiros selecionados por meio dos filtros, a cópia será realizada apenas para o Parceiro posicionado na tela.
 - O campo **"Seleção"** ao qual a opção **"Alterar o campo "Seleção de TODOS parceiros presentes na grade..."** se refere, está localizado na aba [Identificação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abaidentificao); é uma informação adicional utilizada para classificar os Parceiros com o critério desejado. Pode-se classificar os Parceiros da cidade do Norte em "A", os da cidade do Sul em "Z", por exemplo. O critério de preenchimento deste campo pode ser definido livremente. Sua alimentação não depende de nenhum cadastro prévio. Ao acionar esta opção, o sistema irá questionar qual o novo preenchimento desejado para o campo Seleção; ao definir a nova opção e clicar em **"Aplicar"**, ela será inserida no campo Seleção dos Parceiros selecionados na grade por meio de algum preceito informado na tela inicial, ou pelo botão Filtros.
-
 - Ao selecionar a opção **"Impressão de Etiquetas"**, será aberto um pop-up de mesmo nome, onde serão determinados o modelo de etiqueta a ser utilizado (este modelo deve ser previamente configurado na tela [Modelos de Etiquetas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110993)), a quantidade de etiquetas por Parceiro a serem impressas e se serão impressas etiquetas apenas para os Parceiros selecionados (filtrados na tela) ou para todos os Parceiros presentes na grade. Sendo necessário imprimir etiquetas para todos os Parceiros apresentados/filtrados na grade, a marcação **"Imprimir etiquetas para todos os parceiros da grade"** presente no pop-up **"Impressão de Etiquetas"** deverá estar selecionada. Ao solicitar a impressão das etiquetas, o sistema irá gerar um relatório com os dados selecionados e realizará a impressão, através da impressora padrão.
 - A utilização da opção 'Atualizar situação cadastral SEFAZ/SUFRAMA' atualiza exclusivamente os campos 'Situação Cadastral SEFAZ', 'Data/Hora da Última Consulta SEFAZ', 'Situação Cadastral SUFRAMA' e 'Data/Hora da Última Consulta SUFRAMA', localizados na aba Fiscal.
 
@@ -2039,11 +2041,11 @@ Os dados gerados pela utilização desta opção, irão alimentar a tela [Consul
 
 Este pop-up comporta os filtros CNPJ / CPF, Insc. Estadual / Identidade e UF que serão empregados na importação dos dados. Além disto, quando for informado apenas o CNPJ e a UF, poderá ocorrer no retorno do XML a existência de mais de uma inscrição estadual ativa. Nessa situação, serão listadas no pop-up as inscrições estaduais, com a situação e endereço de cada uma, permitindo assim a escolha de uma delas.
 
-Esta opção possibilita a atualização dos dados do Parceiro. As opções de pesquisa localizadas à frente dos campos, proporcionam a busca, por exemplo, do endereço cadastrado no sistema compatível com o endereço retornado pela SEFAZ. Após preencher o endereço, bairro e cidade e clicar em **"Confirmar"**, os dados do Parceiro serão atualizados de acordo com os dados informados. 
+Esta opção possibilita a atualização dos dados do Parceiro. As opções de pesquisa localizadas à frente dos campos, proporcionam a busca, por exemplo, do endereço cadastrado no sistema compatível com o endereço retornado pela SEFAZ. Após preencher o endereço, bairro e cidade e clicar em **"Confirmar"**, os dados do Parceiro serão atualizados de acordo com os dados informados.
 
 **Importante:** a SEFAZ não garante que os dados de endereço do Parceiro estejam atualizados.
 
-Considere ainda que, se o Parceiro for optante pelo Simples Nacional, a marcação Optante Simples Nacional? da aba [Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal) será habilitada automaticamente. 
+Considere ainda que, se o Parceiro for optante pelo Simples Nacional, a marcação Optante Simples Nacional? da aba [Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#abafiscal) será habilitada automaticamente.
 
 **Observação:** no processo de importação, existem as seguintes situações:
 
@@ -2078,7 +2080,7 @@ No pop-up mencionado, observe o botão **"Importar"** que, ao ser acionado, os d
 
 A tela de Cadastro de Parceiros é composta pelas abas, que foram descritas até aqui, e também por botões que executam diversas funções dentro desta rotina. Abaixo aprenda sobre cada um deles:
 
-**Ir para a Página inicial:** este botão apresenta a **"Tela inicial"** do Cadastros de Parceiros. Esta tela é equivalente para todas as telas no formato [HTML5](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110733-HTML5).
+![botão](https://ajuda.sankhya.com.br/hc/article_attachments/16080161542551) **Ir para a Página inicial:** este botão apresenta a **"Tela inicial"** do Cadastros de Parceiros. Esta tela é equivalente para todas as telas no formato [HTML5](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110733-HTML5).
 
 ![Botão](https://ajuda.sankhya.com.br/hc/article_attachments/16035494923415) **Cadastrar Parceiro:** inicie o cadastro de um Parceiro.
 
@@ -2108,11 +2110,11 @@ As informações necessárias para se efetuar as configurações de integração
 
 ![Botão](https://ajuda.sankhya.com.br/hc/article_attachments/16080079610263) **Outras Opções:** as funcionalidades disponibilizadas por este botão podem ser acessadas no link [Botão Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Cadastro-de-Parceiros#botooutrasopes...).
 
-![Imagem 92: Configuração da Tela: por meio deste botão, realize a configuração da tela e suas respectivas abas e campos de forma…](https://ajuda.sankhya.com.br/hc/article_attachments/16343420655767) **Configuração da Tela:** por meio deste botão, realize a configuração da tela e suas respectivas abas e campos de forma mais proveitosa e adequada. Além disso, é possível determinar como irá ocorrer a geração da numeração da tela, seja **"Automática"** ou **"Manual"**.
+![Imagem 93: Configuração da Tela: por meio deste botão, realize a configuração da tela e suas respectivas abas e campos de forma…](https://ajuda.sankhya.com.br/hc/article_attachments/16343420655767) **Configuração da Tela:** por meio deste botão, realize a configuração da tela e suas respectivas abas e campos de forma mais proveitosa e adequada. Além disso, é possível determinar como irá ocorrer a geração da numeração da tela, seja **"Automática"** ou **"Manual"**.
 
 **Observação:** um bloco dourado, conforme exemplo na imagem abaixo, é representado como um campo, porém, pode ser um grupo de campos, uma grade, entre outras.
 
-![Imagem 93: Observação: um bloco dourado, conforme exemplo na imagem abaixo, é representado como um campo, porém, pode ser um grupo…](https://ajuda.sankhya.com.br/hc/article_attachments/14040915216407)
+![Imagem 94: Observação: um bloco dourado, conforme exemplo na imagem abaixo, é representado como um campo, porém, pode ser um grupo…](https://ajuda.sankhya.com.br/hc/article_attachments/14040915216407)
 
 Estes blocos são fechados, desse modo, não é possivel alterar os campos presentes na aba, é permitido apenas esconder ou mover para outras abas. As abas que fazem parte dessa configuração, são:
 

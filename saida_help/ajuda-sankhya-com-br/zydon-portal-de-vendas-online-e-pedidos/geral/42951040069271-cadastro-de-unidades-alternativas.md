@@ -3,7 +3,7 @@ id: "42951040069271"
 titulo: "Cadastro de Unidades Alternativas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951040069271-Cadastro-de-Unidades-Alternativas"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:52:31Z"
+atualizado_em: "2026-11-11T16:08:47Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266005401", "sync_hash_1a6490b02230"]
 ---
 
@@ -52,8 +52,6 @@ Outra alternativa é acessar diretamente o cadastro de unidades:
 - **Organização**: Centraliza a gestão de unidades relacionadas aos produtos.
 
 ---
-
-Para obter mais informações sobre o uso da tela de cadastro de unidades ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

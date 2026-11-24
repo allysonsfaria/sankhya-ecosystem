@@ -3,7 +3,7 @@ id: "39470148960663"
 titulo: "Controle de Modificações de Eventos e Fórmulas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39470148960663-Controle-de-Modifica%C3%A7%C3%B5es-de-Eventos-e-F%C3%B3rmulas"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Eventos e Regras de Cálculo"
-atualizado_em: "2026-10-07T15:39:36Z"
+atualizado_em: "2026-10-30T12:26:31Z"
 rotulos: ["Configuração", "Eventos", "Fórmulas", "Folha", "Pessoal+", "Auditoria", "br.com.sankhya.mgepes.TFPAuditaFolha", "Controle de Modificações", "Auditoria de Eventos e Fórmulas"]
 ---
 
@@ -58,7 +58,7 @@ A tela é **somente leitura**, ou seja, não permite alteração dos dados audit
 
 ### 1. Descrição da Funcionalidade
 
-A rotina registra e apresenta o **histórico de alterações realizadas nas instâncias auditáveis dos cadastros de Eventos e Fórmulas.**
+A rotina registra e apresenta o **histórico de alterações realizadas nas instâncias auditáveis dos cadastros de** **Eventos e** **Fórmulas.**
 
 A auditoria de **Eventos** contempla os principais campos das abas abaixo.
 
@@ -101,7 +101,7 @@ Cada registro exibe de forma consolidada:
 
 - **Instância:** eventos e fórmulas.
 - **Campo alterado:** código e descrição.
-- **Data** e **Hora** da alteração.
+- **Data** e**Hora** da alteração.
 - **Usuário responsável.**
 
 Ao selecionar um item da grade principal, a tela apresenta em uma grade inferior a comparação:
@@ -171,7 +171,7 @@ Isso facilita análises cronológicas e específicas.
    - valor atual;
    - tipo da alteração.
 
-   [GIF animado: Imagem 3: tipo da alteração.](https://ajuda.sankhya.com.br/hc/article_attachments/39472412375447)
+     [GIF animado: Imagem 3: tipo da alteração.](https://ajuda.sankhya.com.br/hc/article_attachments/39472412375447)
 
    Quando a alteração for em **Fórmulas**, a visualização mostrará o conteúdo completo:
 

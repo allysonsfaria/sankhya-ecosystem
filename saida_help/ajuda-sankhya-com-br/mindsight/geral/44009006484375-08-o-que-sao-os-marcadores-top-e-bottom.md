@@ -3,7 +3,7 @@ id: "44009006484375"
 titulo: "08. O que são os marcadores Top e Bottom?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009006484375-08-O-que-s%C3%A3o-os-marcadores-Top-e-Bottom"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:02:12Z"
+atualizado_em: "2026-11-11T16:08:04Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200944669318", "sync_hash_d9198e97b9cd"]
 ---
 
@@ -50,4 +50,4 @@ VOCÊ SÓ PODE ADICIONAR MARCADORES NAS PESSOAS QUE VOCÊ FINALIZOU A AVALIAÇÃ
 
 **4 - COMO BP/RH TEM ACESSO AOS MARCADORES?**
 
-Apenas os(as) usuários(as) que tem a visão de Administrador podem exportar e ter acesso aos marcadores. Se você tiver apenas o acesso de RH e tem marcadores como obrigatórios na sua rodada, entre em contato com o time de atendimento conforme indicado no artigo: [Como entrar em contato com o suporte?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)
+Apenas os(as) usuários(as) que tem a visão de Administrador podem exportar e ter acesso aos marcadores. Se você tiver apenas o acesso de RH e tem marcadores como obrigatórios na sua rodada.

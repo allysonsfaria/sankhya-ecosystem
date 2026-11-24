@@ -3,7 +3,7 @@ id: "42427388775575"
 titulo: "Relatórios: Volume de propostas e negócios por mês"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427388775575-Relat%C3%B3rios-Volume-de-propostas-e-neg%C3%B3cios-por-m%C3%AAs"
 trilha: "PLOOMES: Automação de propostas  > Relatórios e metas"
-atualizado_em: "2026-08-11T16:15:00Z"
+atualizado_em: "2026-11-11T16:11:26Z"
 rotulos: ["sync_hc", "ploomes_5452215", "ploomes", "sync_hash_5cbe100b7c74"]
 ---
 
@@ -67,5 +67,3 @@ O gráfico exibe a comparação mensal entre a quantidade de Negócios e a quant
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

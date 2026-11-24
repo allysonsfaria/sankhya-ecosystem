@@ -3,7 +3,7 @@ id: "44012214302999"
 titulo: "[Routing] - Release Notes 2.17"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012214302999--Routing-Release-Notes-2-17"
 trilha: "Lincros > Releases (Atualizações) > Routing (Releases)"
-atualizado_em: "2026-10-05T19:23:13Z"
+atualizado_em: "2026-11-11T16:03:56Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434045", "sync_hash_ffc25a0b8213"]
 ---
 
@@ -53,9 +53,9 @@ Foi adicionado na tela de consulta de pedidos o indicador na coluna "Endereço E
 
 ## Parâmetro Session Cache - CTRL+Z - Desfazer várias ações
 
-Agora será possível desfazer várias ações durante a roteirização pressionando CTRL+Z do teclado. Para habilitar esta função, deve-se entrar em contato com o suporte ([atendimento@lincros.com](mailto:atendimento@lincros.com)).
+Agora será possível desfazer várias ações durante a roteirização pressionando CTRL+Z do teclado.
 
-![Imagem 8: Agora será possível desfazer várias ações durante a roteirização pressionando CTRL+Z do teclado. Para habilitar esta…](https://ajuda.sankhya.com.br/hc/article_attachments/44012204274455)
+![Imagem 8: Agora será possível desfazer várias ações durante a roteirização pressionando CTRL+Z do teclado.](https://ajuda.sankhya.com.br/hc/article_attachments/44012204274455)
 
 ---
 

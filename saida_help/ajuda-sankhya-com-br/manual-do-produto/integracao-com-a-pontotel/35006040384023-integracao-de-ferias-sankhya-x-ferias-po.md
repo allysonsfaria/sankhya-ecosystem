@@ -3,7 +3,7 @@ id: "35006040384023"
 titulo: "Integração de Férias Sankhya x Férias Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/35006040384023-Integra%C3%A7%C3%A3o-de-F%C3%A9rias-Sankhya-x-F%C3%A9rias-Pontotel"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:45Z"
+atualizado_em: "2026-10-30T12:26:03Z"
 rotulos: ["Configuração", "Integração", "ID: br.com.sankhya.rh.ProgramacaoFeriasMais", "Férias", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "Pessoas+"]
 ---
 
@@ -36,7 +36,7 @@ rotulos: ["Configuração", "Integração", "ID: br.com.sankhya.rh.ProgramacaoFe
 
 ### 1. Descrição da Funcionalidade
 
-A **integração de férias entre Sankhya e Pontotel** automatiza o lançamento, atualização e exclusão de períodos de férias dos colaboradores. 
+A **integração de férias entre Sankhya e Pontotel** automatiza o lançamento, atualização e exclusão de períodos de férias dos colaboradores.
 
 Os registros feitos no Sankhya Om são sincronizados com a Pontotel, refletindo diretamente na folha de ponto e cadastro do colaborador. O fluxo contempla também a exclusão automática de lançamentos e permite configurar se o colaborador será removido do REP-P durante as férias, garantindo maior controle e agilidade na gestão de jornadas.
 
@@ -68,28 +68,29 @@ Os registros feitos no Sankhya Om são sincronizados com a Pontotel, refletindo 
 - Cadastro na Pontotel
 
   ![Imagem 3: Cadastro na Pontotel](https://ajuda.sankhya.com.br/hc/article_attachments/35011007430935)
-- Folha na Pontotel 
+- Folha na Pontotel
 
   ![Imagem 4: Folha na Pontotel](https://ajuda.sankhya.com.br/hc/article_attachments/35010969830295)
 
   É possível definir se os lançamentos integrados no cadastro e folha do colaborador devem removê-lo do REP-P durante as férias. Caso seja removido, ele não estará disponível nos coletores para registro de ponto.
 
-O fluxo contempla a criação/atualização e também a exclusão de férias, que devem ser realizadas no Sankhya Om. O lançamento será atualizado ou removido da Pontotel, desde que a folha esteja destravada.
+![Imagem 5: O fluxo contempla a criação/atualização e também a exclusão de férias, que devem ser realizadas no Sankhya Om. O…](https://ajuda.sankhya.com.br/hc/article_attachments/35010969831703) O fluxo contempla a criação/atualização e também a exclusão de férias, que devem ser realizadas no Sankhya Om. O lançamento será atualizado ou removido da Pontotel, desde que a folha esteja destravada.
 
 **4.3.** Campos integrados: férias (Sankhya) → férias (Pontotel)
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela consultada no Sankhya: TFPFER | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabela consultada no Sankhya: TFPFER |  |  |
 | CODEMP | Código do funcionário | O código do empregador e código do funcionário são utilizados para identificar na Pontotel o empregado cujo período deverá ser abonado. O código do cadastro do empregado na Pontotel deverá ter código igual à concatenação CODEMP+CODFUNC. |
-| CODFUNC |
+| CODFUNC |  |  |
 | CODEMP | Código | Código único que identifica o lançamento na Pontotel e permite que o mesmo seja identificado o equivalente no Sankhya. |
-| CODFUNC |
-| DTINIAQUI |
-| SEQUENCIA |
+| CODFUNC |  |  |
+| DTINIAQUI |  |  |
+| SEQUENCIA |  |  |
 | DTSAIDA | Início | Início do período de férias. |
 | DTSAIDA | Fim | Final do período de férias. Note que é considerado DTSAIDA, que deve estar preenchido no Sankhya Om. |
-| NUMDIASFER |
+| NUMDIASFER |  |  |
 
 ### 5. Pontos de Atenção
 
@@ -106,11 +107,11 @@ O fluxo contempla a criação/atualização e também a exclusão de férias, qu
 
 ### 7. Casos de Uso
 
-✅ **Exemplo Real:** 
+✅ **Exemplo Real:**
 
 Lançamento de férias aprovado no Sankhya Om, com data de saída preenchida e folha destravada, refletindo automaticamente na Pontotel.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Tentativa de integrar férias com folha travada ou período sobreposto, impedindo a sincronização
 

@@ -3,7 +3,7 @@ id: "44011000132375"
 titulo: "[Tracking] Alerta de atraso na entrega"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011000132375--Tracking-Alerta-de-atraso-na-entrega"
 trilha: "Lincros > Tracking"
-atualizado_em: "2026-10-05T18:51:56Z"
+atualizado_em: "2026-11-11T16:05:17Z"
 rotulos: ["sync_hc", "lincros", "lincros_13438050", "sync_hash_6f4a0bd27564"]
 ---
 
@@ -71,7 +71,7 @@ A diferença entre o ETA e a data prevista é exibida junto ao ícone, seguindo 
 
 ## Configurações necessárias
 
-**Importante:** para ativar essa funcionalidade, entre em contato com o suporte da Lincros pelo Intercom e solicite a ativação do serviço de integração. Embora o parâmetro na unidade de negócio possa ser habilitado pelo próprio cliente, é importante que a Lincros habilite o serviço de integração para garantir o funcionamento correto.
+Embora o parâmetro na unidade de negócio possa ser habilitado pelo próprio cliente, é importante que a Lincros habilite o serviço de integração para garantir o funcionamento correto.
 
 1. Habilitar o parâmetro de cálculo ETA em: **Cadastro > Unidade de negócio > Configurações gerais > Habilitar cálculo ETA**. Essa configuração habilita o processamento do tempo estimado de chegada nas entregas. Os ícones de alerta só serão exibidos quando esse parâmetro estiver ativo.
 

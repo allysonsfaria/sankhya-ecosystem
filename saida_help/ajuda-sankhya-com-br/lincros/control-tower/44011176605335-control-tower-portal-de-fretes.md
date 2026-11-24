@@ -3,7 +3,7 @@ id: "44011176605335"
 titulo: "[Control Tower] - Portal de Fretes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011176605335--Control-Tower-Portal-de-Fretes"
 trilha: "Lincros > Control Tower"
-atualizado_em: "2026-10-05T18:56:02Z"
+atualizado_em: "2026-11-11T16:04:47Z"
 rotulos: ["sync_hc", "lincros", "lincros_13439367", "sync_hash_d5db2427e1f8"]
 ---
 
@@ -59,7 +59,5 @@ Caminho:  Load > Histórico > Paradas;
 
 1. Na tela inicial de monitoramento, clique sobre a load ou parada na qual você deseja avançar o processo de forma manual;
 2. Após isso, clique na aba “Opções”, insira a data respectiva à finalização e clique em “Encerrar Parada”;
-
-**Obs**.: Caso sinta a necessidade de alteração de alguns desses parâmetros, entre em contato com a nossa equipe de Help Desk.
 
  "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos"

@@ -3,7 +3,7 @@ id: "42427424377495"
 titulo: "Como enviar e-mails automaticamente por meio de automações de funil?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427424377495-Como-enviar-e-mails-automaticamente-por-meio-de-automa%C3%A7%C3%B5es-de-funil"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:17Z"
+atualizado_em: "2026-11-11T16:11:14Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452241", "sync_hash_63a7b633b6c4"]
 ---
 
@@ -71,5 +71,3 @@ Preencha o assunto do e-mail e o conteúdo. Por fim, salve a automação para co
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

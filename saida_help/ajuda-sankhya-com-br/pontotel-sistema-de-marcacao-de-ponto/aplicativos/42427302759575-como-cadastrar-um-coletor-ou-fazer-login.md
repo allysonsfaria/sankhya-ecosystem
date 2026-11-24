@@ -3,7 +3,7 @@ id: "42427302759575"
 titulo: "Como cadastrar um coletor ou fazer login no Aplicativo BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427302759575-Como-cadastrar-um-coletor-ou-fazer-login-no-Aplicativo-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:27Z"
+atualizado_em: "2026-11-11T16:11:33Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f360a2ef03a239c990bf", "sync_hash_5788761969c4"]
 ---
 
@@ -61,5 +61,3 @@ Na primeira vez que for acessar o aplicativo BatePonto, será necessário fazer 
 ---
 
 O App BatePonto está configurado e pronto para uso! Você não precisará repetir esse processo, a menos que troque de aparelho ou reinstale o aplicativo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

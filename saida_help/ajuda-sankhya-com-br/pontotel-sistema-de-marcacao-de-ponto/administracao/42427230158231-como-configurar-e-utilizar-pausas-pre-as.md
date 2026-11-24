@@ -3,7 +3,7 @@ id: "42427230158231"
 titulo: "Como configurar e utilizar pausas pré-assinaladas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427230158231-Como-configurar-e-utilizar-pausas-pr%C3%A9-assinaladas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:50:56Z"
+atualizado_em: "2026-11-11T16:13:36Z"
 rotulos: ["sync_hc", "pontotel_6a33284f206228b3ab9d77e1", "sync_hash_4906fe0815c5", "pontotel"]
 ---
 
@@ -196,5 +196,3 @@ Usuários com permissão para editar regras de cálculo e cadastros de empregado
 ---
 
 As pausas pré-assinaladas ajudam a automatizar o controle dos intervalos, reduzindo ajustes manuais na folha de ponto e garantindo maior aderência às regras de jornada da sua empresa. Ao escolher o modelo mais adequado entre jornada prevista, jornada executada ou jornada adaptativa, é possível tornar o tratamento das pausas mais preciso e compatível com a realidade dos colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao[site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo[WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

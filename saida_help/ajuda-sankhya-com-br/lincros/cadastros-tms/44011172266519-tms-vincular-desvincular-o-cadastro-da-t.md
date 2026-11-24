@@ -3,7 +3,7 @@ id: "44011172266519"
 titulo: "[TMS] - Vincular/Desvincular o Cadastro da Transportadora à Empresa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011172266519--TMS-Vincular-Desvincular-o-Cadastro-da-Transportadora-%C3%A0-Empresa"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T18:57:54Z"
+atualizado_em: "2026-11-11T16:04:38Z"
 rotulos: ["sync_hc", "lincros", "lincros_13439022", "sync_hash_77deca570e2d"]
 ---
 
@@ -39,7 +39,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13439022", "sync_hash_77deca570e2d"]
 
 4. Desta forma, a transportadora estará vinculada à empresa, e seu cadastro poderá ser utilizado nos processos que envolvem a transportadora, como Notas Fiscais, Pré-conhecimentos, Embarques, Ordens de Coleta etc.
 
-**Obs.:** Se nenhum cadastro for localizado na pesquisa de vínculo, deve ser aberto um chamado para a equipe de **Helpdesk** da Lincros, encaminhando no e-mail o cadastro completo da transportadora, para que ele seja replicado ao sistema e vinculado à empresa.
+**Obs.:** Se nenhum cadastro for localizado na pesquisa de vínculo, encaminhando no e-mail o cadastro completo da transportadora, para que ele seja replicado ao sistema e vinculado à empresa.
 
  Para realizar o **desvínculo** do cadastro de transportadoras à empresa, siga os procedimentos abaixo:
 

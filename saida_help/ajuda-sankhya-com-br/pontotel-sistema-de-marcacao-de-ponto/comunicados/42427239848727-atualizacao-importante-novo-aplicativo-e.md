@@ -3,7 +3,7 @@ id: "42427239848727"
 titulo: "Atualização Importante: Novo Aplicativo em conformidade com a Portaria 671 do Ministério do Trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427239848727-Atualiza%C3%A7%C3%A3o-Importante-Novo-Aplicativo-em-conformidade-com-a-Portaria-671-do-Minist%C3%A9rio-do-Trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Comunicados"
-atualizado_em: "2026-08-03T12:51:22Z"
+atualizado_em: "2026-11-11T16:13:22Z"
 rotulos: ["sync_hc", "sync_hash_e017f4b1f257", "pontotel_6a33285c84c5ab2970dcd5ae", "pontotel"]
 ---
 
@@ -22,4 +22,4 @@ Faça o download do aplicativo BatePonto pelos de acordo com a plataforma do seu
 - [Sistema operacional Android](https://play.google.com/store/apps/details?id=com.pontotel.bateponto&hl=pt_BR&gl=US&pli=1)
 - [Sistema operacional IOS](https://apps.apple.com/br/app/bateponto-controle-de-ponto/id1531898009)
 
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

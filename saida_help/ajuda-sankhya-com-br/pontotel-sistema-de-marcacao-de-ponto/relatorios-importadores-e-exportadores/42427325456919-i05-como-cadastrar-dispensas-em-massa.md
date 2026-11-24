@@ -3,7 +3,7 @@ id: "42427325456919"
 titulo: "I05 - Como cadastrar dispensas em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427325456919-I05-Como-cadastrar-dispensas-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:33Z"
+atualizado_em: "2026-11-11T16:12:14Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_6ee23a67d558", "pontotel_6a33eddcd914e99c41d2a6d9"]
 ---
 
@@ -107,5 +107,3 @@ A planilha é dividida em três seções principais para facilitar a organizaç�
 ---
 
 Essa entrega representa um grande passo na automatização dos seus processos de RH, gerando ganhos significativos de produtividade.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

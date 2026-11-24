@@ -3,7 +3,7 @@ id: "43822814034583"
 titulo: "Implantação e Acessos do Pessoas+: por onde começar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43822814034583-Implanta%C3%A7%C3%A3o-e-Acessos-do-Pessoas-por-onde-come%C3%A7ar"
 trilha: "Manual do Produto > Pessoas+ > Implantação e Acessos do Pessoas+ > Usuários e Permissões do Pessoas+"
-atualizado_em: "2026-09-29T14:31:54Z"
+atualizado_em: "2026-11-07T00:23:50Z"
 rotulos: ["Implantação e Acessos do Pessoas+: por onde começar", "Criar o usuário do consultor", "Definir os líderes e os liderados", "Configurar o envio de e-mails"]
 ---
 
@@ -65,7 +65,7 @@ Informe quem é o líder imediato de cada colaborador e, quando houver, o líder
 #### Etapa 4 – Configurar o envio de e-mails e os acessos corporativos
 
 - Configure a conta de e-mail da empresa usada para enviar holerites, relatórios e a recuperação de senha do Portal RH. Veja [Como configurar a conta SMTP para envio de e-mails?](https://ajuda.sankhya.com.br/hc/pt-br/articles/4406041274647).
-- Informe o e-mail corporativo dos colaboradores que vão usar o Sankhya Pass e o Workspace RH. Veja [Uso do E-mail Corporativo no Sankhya Pass e no Workspace RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/40497635266583).
+- Informe o e-mail corporativo dos colaboradores que vão usar o Sankhya Pass e o Workspace RH. Consulte [Uso do E-mail Corporativo no Sankhya Pass](https://ajuda.sankhya.com.br/hc/pt-br/articles/40497635266583).
 
 #### Etapa 5 – Configurar a empresa e os cadastros da folha
 

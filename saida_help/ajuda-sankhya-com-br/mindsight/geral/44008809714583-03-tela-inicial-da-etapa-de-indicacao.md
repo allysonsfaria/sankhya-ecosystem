@@ -3,7 +3,7 @@ id: "44008809714583"
 titulo: "03. Tela inicial da etapa de indicação"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008809714583-03-Tela-inicial-da-etapa-de-indica%C3%A7%C3%A3o"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:58:01Z"
+atualizado_em: "2026-11-11T16:08:09Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200941445731", "sync_hash_77a873d53c96"]
 ---
 
@@ -67,7 +67,7 @@ São as pessoas que você avaliará.
 
 Os responsáveis pela implementação do projeto na sua empresa podem configurar outros grupos avaliativos, com definições diferentes das apresentadas aqui. Essa é uma decisão específica de cada organização.
 
-Caso existam grupos diferentes, recomendamos que você entre em contato diretamente com o time de RH da sua empresa para esclarecer como eles foram definidos e como funcionam no seu processo de avaliação.
+Caso existam grupos diferentes.
 
 ## Quer saber o que significa a tela validação do time ou como acompanhar as solicitações do seu time? Leia o artigo abaixo:
 

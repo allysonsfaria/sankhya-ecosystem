@@ -3,7 +3,7 @@ id: "42427319183255"
 titulo: "Como obter a 2° via do Boleto Bancário?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427319183255-Como-obter-a-2-via-do-Boleto-Banc%C3%A1rio"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Financeiro"
-atualizado_em: "2026-08-03T12:54:29Z"
+atualizado_em: "2026-11-11T16:11:33Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f351b3eb608147fb7bd3", "sync_hash_aedc5a32c32f"]
 ---
 
@@ -45,5 +45,3 @@ Como padrão, nossos boletos também são enviados automaticamente por e-mail, c
 2. Caso não encontre, confira também as pastas de **Spam** ou **Lixo Eletrônico**.
 
 ---
-
-Caso siga os dois métodos, mas ainda não localize o boleto bancário, entre em contato com o nosso suporte.

@@ -3,7 +3,7 @@ id: "42951081564823"
 titulo: "Configurações de Busca"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951081564823-Configura%C3%A7%C3%B5es-de-Busca"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:54:14Z"
+atualizado_em: "2026-11-11T16:08:43Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266014760", "sync_hash_35b43822ea55"]
 ---
 
@@ -170,8 +170,6 @@ Essa lógica garante uma busca mais direcionada e relevante para o usuário, res
        [![Imagem 7: O sistema sugere palavras como "cadeira", indicando que a busca regular consegue interpretar variações e pequenos…](https://ajuda.sankhya.com.br/hc/article_attachments/42951127720087)](https://ajuda.sankhya.com.br/hc/article_attachments/42951127720087)
 
    ---
-
-   Para obter mais informações sobre o uso das configurações de busca ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 **Campo**
 

@@ -3,7 +3,7 @@ id: "42427307790103"
 titulo: "Tudo o que você precisa saber sobre a Universidade Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427307790103-Tudo-o-que-voc%C3%AA-precisa-saber-sobre-a-Universidade-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Dúvidas frequentes"
-atualizado_em: "2026-08-03T12:52:12Z"
+atualizado_em: "2026-11-11T16:12:57Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328ecfaa893c373a9acd0", "sync_hash_37a0453ad043"]
 ---
 
@@ -98,6 +98,6 @@ Nós queremos que você tenha clareza sobre sua evolução no treinamento.
 
 Agora você já sabe como navegar pela Universidade Pontotel e aproveitar todos os nossos conteúdos para se tornar um especialista na gestão de ponto.
 
-Se ainda restar alguma dúvida, confira o vídeo abaixo com o passo a passo para utilizar nossa plataforma de ensino. E lembre-se: nossa equipe de suporte está sempre à disposição pelo chat integrado ao site Gestão ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!
+Se ainda restar alguma dúvida, confira o vídeo abaixo com o passo a passo para utilizar nossa plataforma de ensino.
 
 [Vídeo: tutorial do artigo](https://www.youtube.com/watch?v=9jQTYEgW2mM)

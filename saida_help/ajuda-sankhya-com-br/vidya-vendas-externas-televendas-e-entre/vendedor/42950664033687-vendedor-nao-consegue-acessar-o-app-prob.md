@@ -3,7 +3,7 @@ id: "42950664033687"
 titulo: "Vendedor não Consegue Acessar o App (Problemas de Login)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950664033687-Vendedor-n%C3%A3o-Consegue-Acessar-o-App-Problemas-de-Login"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendedor"
-atualizado_em: "2026-08-24T16:08:03Z"
+atualizado_em: "2026-11-11T16:09:00Z"
 rotulos: ["sync_hc", "vidya", "vidya_593584", "sync_hash_f8225652c46f"]
 ---
 
@@ -31,8 +31,6 @@ O vendedor insere suas credenciais na tela inicial do aplicativo, mas é impedid
 2. **Auditoria de Status (ERP):** Acesse o cadastro do usuário vendedor dentro do Sankhya e valide se a flag **"Ativo"** está marcada e se o campo de data de expiração não está vencido.
 3. **Revisar Parâmetros:** Certifique-se de que os dados de servidor e filial da empresa estão devidamente preenchidos nas configurações de inicialização do app.
 4. **Reset de Senha:** Caso o erro persista, gere uma nova senha temporária direto no Sankhya (ex: `123456`) e peça para o vendedor tentar o acesso com a nova credencial.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o usuário estiver ativo e com todas as permissões comerciais validadas no Sankhya, mas o login seguir rejeitado.
 - Se a mensagem em tela citar falhas de infraestrutura como "problema de token" ou "servidor não encontrado" com a internet do celular funcionando perfeitamente.

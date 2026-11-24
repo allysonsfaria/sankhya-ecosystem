@@ -3,7 +3,7 @@ id: "34944782141207"
 titulo: "Integração de Locais de Trabalho Sankhya x Pontotel (Departamento + Cidade de Trabalho)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34944782141207-Integra%C3%A7%C3%A3o-de-Locais-de-Trabalho-Sankhya-x-Pontotel-Departamento-Cidade-de-Trabalho"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:18Z"
+atualizado_em: "2026-10-30T12:26:01Z"
 rotulos: ["Configuração", "Departamento", "Integração", "ID: br.com.sankhya.cadastro.funcionarios", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "Pessoas+", "Cidade de Trabalho"]
 ---
 
@@ -36,9 +36,9 @@ rotulos: ["Configuração", "Departamento", "Integração", "ID: br.com.sankhya.
 
 ### 1. Descrição da Funcionalidade
 
-A **integração automatiza o cadastro e atualização dos Locais de Trabalho na Pontotel**, a partir da combinação Departamento + Cidade de Trabalho **dos funcionários cadastrados na Sankhya**. 
+A **integração automatiza o cadastro e atualização dos Locais de Trabalho na Pontotel**, a partir da combinação Departamento + Cidade de Trabalho **dos funcionários cadastrados na Sankhya**.
 
-O processo garante que os locais estejam sempre sincronizados, facilitando a associação correta dos empregados para registro de ponto e eliminando erros manuais. 
+O processo garante que os locais estejam sempre sincronizados, facilitando a associação correta dos empregados para registro de ponto e eliminando erros manuais.
 
 A integração ocorre automaticamente a cada 12 horas, trazendo agilidade e precisão para a gestão dos locais.
 
@@ -84,9 +84,10 @@ A integração ocorre automaticamente a cada 12 horas, trazendo agilidade e prec
 
 **4.5. Campos integrados: departamento e cidade de trabalho (Sankhya) → local de trabalho (Pontotel)**
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabelas consultadas no Sankhya: TFPFUN, TFPDEP e TSICID | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabelas consultadas no Sankhya: TFPFUN, TFPDEP e TSICID |  |  |
 | CODDEP + CODCIDTRAB -   DESCRDEP - NOMECID | Nome | Concatenação da descrição do código do departamento + código da cidade de trabalho + nome do departamento + cidade de trabalho do empregado. |
 | CODDEP + CODCIDTRAB | Código | Concatenação do CODDEP + CODCIDTRAB. |
 | UFNOMECID | Estado | UFNOMECID da tabela de cidades, associada ao CODCIDTRAB. |
@@ -117,7 +118,7 @@ A integração ocorre automaticamente a cada 12 horas, trazendo agilidade e prec
 Cadastro de funcionário com Departamento "Administrativo" e Cidade de Trabalho "Goiás". Após a execução da integração, o local "Administrativo - Goiás" é criado automaticamente na Pontotel.
 
 ❌ **Erro Comum:**
-Funcionário cadastrado sem Cidade de Trabalho preenchida no Sankhya Om. 
+Funcionário cadastrado sem Cidade de Trabalho preenchida no Sankhya Om.
 
 Resultado: local não integrado e empregado não criado/atualizado na Pontotel.
 

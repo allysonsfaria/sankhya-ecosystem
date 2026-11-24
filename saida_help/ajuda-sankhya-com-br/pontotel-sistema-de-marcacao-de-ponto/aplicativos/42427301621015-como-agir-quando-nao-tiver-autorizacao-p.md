@@ -3,7 +3,7 @@ id: "42427301621015"
 titulo: "Como agir quando não tiver autorização para fazer correções de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427301621015-Como-agir-quando-n%C3%A3o-tiver-autoriza%C3%A7%C3%A3o-para-fazer-corre%C3%A7%C3%B5es-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T13:29:21Z"
+atualizado_em: "2026-11-11T16:11:43Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f313512b950ad64a5f2c", "sync_hash_2c9d3e12537a"]
 ---
 
@@ -39,5 +39,3 @@ Para que a equipe consiga fazer ajustes nos pontos da folha, o administrador pre
 ---
 
 A liberação dessa funcionalidade promove a colaboração no controle de ponto e torna o processo de fechamento muito mais ágil para o time de gestão.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

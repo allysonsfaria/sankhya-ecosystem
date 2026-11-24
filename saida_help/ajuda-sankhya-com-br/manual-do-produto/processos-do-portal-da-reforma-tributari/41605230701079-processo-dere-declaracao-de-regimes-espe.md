@@ -3,7 +3,7 @@ id: "41605230701079"
 titulo: "Processo DeRE — Declaração de Regimes Específicos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos"
 trilha: "Manual do Produto > Fiscal e Contábil > Reforma Tributária > Comece por aqui > Processos do Portal da Reforma Tributária"
-atualizado_em: "2026-10-21T14:36:39Z"
+atualizado_em: "2026-11-12T21:50:30Z"
 rotulos: ["Configuração", "XML", "Impostos", "Reforma Tributária", "br.com.sankhya.mgeliv.reforma.portal", "Documentos Eletrônicos", "DeRE"]
 ---
 
@@ -15,6 +15,7 @@ rotulos: ["Configuração", "XML", "Impostos", "Reforma Tributária", "br.com.sa
 **Versão mínima SankhyaOm 4.35:** 4.35b777
 **Versão mínima Livros:** 5.38.0
 **Versão mínima Livros para envio em Produção:** 5.50
+**Versão mínima Módulo Contábil:** 5.27.0
 
 ---
 
@@ -32,9 +33,8 @@ rotulos: ["Configuração", "XML", "Impostos", "Reforma Tributária", "br.com.sa
 
 O módulo DeRE no Portal da Reforma Tributária é o ponto central para cumprir a Declaração de Regimes Específicos (DeRE), obrigação acessória instituída pela Lei Complementar nº 214/2025 para apuração do IBS e CBS em setores com regras tributárias diferenciadas. Por meio dele, você gera, assina digitalmente e transmite os eventos obrigatórios à Receita Federal, além de acompanhar o status de cada envio com rastreabilidade completa dentro do Sankhya Om.
 
-**💡 Dica**
-
-Para mais informações sobre a DeRE, consulte o [site oficial da Declaração de Regimes Específicos](https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere).
+| **💡 Dica**  Para mais informações sobre a DeRE, consulte o [site oficial da Declaração de Regimes Específicos](https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere). |
+| --- |
 
 ## Antes de começar
 
@@ -42,9 +42,8 @@ Para que as empresas apareçam no módulo DeRE, o Administrador do sistema preci
 
 Para transmitir eventos, você também precisa configurar as credenciais do Receita Integra da empresa para o ambiente desejado, conforme descrito em [Credenciais](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#credenciais), e ter o certificado digital ICP-Brasil A1 do mesmo CNPJ. Para enviar eventos no ambiente **1 – Produção**, o Livros precisa estar na versão 5.50 ou superior.
 
-**💡 Dica**
-
-Para instruções completas sobre como habilitar o módulo DeRE por empresa, acesse [Tela Portal da Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria).
+| **💡 Dica**  Para instruções completas sobre como habilitar o módulo DeRE por empresa, acesse [Tela Portal da Reforma Tributária](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria). |
+| --- |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#sumario)
 
@@ -61,6 +60,7 @@ A DeRE é transmitida por meio de eventos eletrônicos em formato XML, assinados
 No Sankhya Om, cada tipo de evento tem seu próprio artigo de documentação com o passo a passo completo. Confira abaixo os eventos disponíveis:
 
 - [DeRE — Evento D-1001: Informações do Contribuinte](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605447288983-Processo-D-1001-Informa%C3%A7%C3%B5es-do-Contribuinte).
+- [DeRE — Evento D-1011: Plano Geral de Contas Comentado](https://ajuda.sankhya.com.br/hc/pt-br/articles/44737232089367-Processo-D-1011-Plano-Geral-de-Contas-Comentado).
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#sumario)
 
@@ -114,9 +114,8 @@ Cada ambiente tem seu próprio par de Client\_ID e Client\_Secret. Ao selecionar
 
 O wizard do D-1001 transmite os eventos para o ambiente ativo da empresa. A coluna **Ambiente** do Histórico de Eventos registra o ambiente de cada evento, e o painel D-1001 exibe o status separadamente para cada ambiente.
 
-**🚨 Risco operacional**
-
-Eventos transmitidos com o ambiente **1 – Produção** têm validade fiscal perante a Receita Federal. Confira o ambiente ativo da empresa antes de concluir um envio.
+| **🚨 Risco operacional**  Eventos transmitidos com o ambiente **1 – Produção** têm validade fiscal perante a Receita Federal. Confira o ambiente ativo da empresa antes de concluir um envio. |
+| --- |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#sumario)
 
@@ -148,9 +147,8 @@ Você pode combinar os filtros Empresa, Período, Status, Tipo do evento, Opera�
 - **Baixar Retorno** — faz o download do XML de retorno recebido da Receita Federal, quando disponível.
 - **Excluir** — remove o registro do histórico. Disponível somente para eventos sem recibo de processamento nesta versão.
 
-**ℹ️ Nota**
-
-Você consegue atualizar eventos transmitidos em **1 – Produção** e em **2 – Produção Restrita**, independentemente do ambiente ativo configurado para a empresa em [Credenciais](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#credenciais).
+| **ℹ️ Nota**  Você consegue atualizar eventos transmitidos em **1 – Produção** e em **2 – Produção Restrita**, independentemente do ambiente ativo configurado para a empresa em [Credenciais](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#credenciais). |
+| --- |
 
 #### Limpar dados de teste
 
@@ -170,9 +168,8 @@ O botão só fica habilitado para eventos transmitidos em **2 – Produção Res
 
 Os eventos de 1 – Produção não são afetados.
 
-**🚨 Risco operacional**
-
-A remoção é permanente e não pode ser desfeita: todos os eventos de Produção Restrita da empresa são apagados, não apenas o evento selecionado.
+| **🚨 Risco operacional**  A remoção é permanente e não pode ser desfeita: todos os eventos de Produção Restrita da empresa são apagados, não apenas o evento selecionado. |
+| --- |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos#sumario)
 

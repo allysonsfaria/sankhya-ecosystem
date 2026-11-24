@@ -3,7 +3,7 @@ id: "42427310963095"
 titulo: "Como gerenciar coletores (dispositivos) e perfis de coletor"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427310963095-Como-gerenciar-coletores-dispositivos-e-perfis-de-coletor"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-07T16:17:41Z"
+atualizado_em: "2026-11-11T16:12:27Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e7282b247457090622", "sync_hash_e8a3b93a61aa"]
 ---
 
@@ -131,5 +131,3 @@ Os perfis de coletores permitem personalizar as regras e ajustes dos dispositivo
 ---
 
 Com a gestão de coletores é possível personalizar e otimizar o processo de registro de ponto, adaptando-o às necessidades específicas da sua empresa. Com opções de configuração avançadas, é possível criar um ambiente seguro e eficiente para os colaboradores, garantindo conformidade e facilidade no registro de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

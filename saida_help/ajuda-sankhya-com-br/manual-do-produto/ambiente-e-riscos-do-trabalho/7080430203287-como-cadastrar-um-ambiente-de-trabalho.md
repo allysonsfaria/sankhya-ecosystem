@@ -3,14 +3,14 @@ id: "7080430203287"
 titulo: "Como cadastrar um ambiente de trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/7080430203287-Como-cadastrar-um-ambiente-de-trabalho"
 trilha: "Manual do Produto > Pessoas+ > SST – Saúde e Segurança do Trabalho > Ambiente e Riscos do Trabalho"
-atualizado_em: "2026-09-27T19:42:59Z"
+atualizado_em: "2026-10-30T12:26:46Z"
 rotulos: ["SST", "Configuração", "Segurança", "eSocial", "br.com.sankhya.rh.AmbienteDeTrabalho", "Ambiente de Trabalho Saudável", "Cadastro e Preenchimento", "Registro de Condições Ambientais", "Pessoal+", "SESMT"]
 ---
 
 # Como cadastrar um ambiente de trabalho
 
 ```
- Módulo: Pessoal+ > Rotinas Folha > SESMT
+![Módulo 36x36 FINAL.png](https://ajuda.sankhya.com.br/hc/article_attachments/16373817193751) Módulo: Pessoal+ > Rotinas Folha > SESMT
 ```
 
 ---
@@ -36,8 +36,9 @@ As informações prestadas nesse evento compõem o Perfil Profissiográfico Prev
 
 As condições ambientais do trabalho são cadastradas na tela Ambiente de Trabalho. Para verificar as funcionalidades dessa tela, clique nos links abaixo:
 
-| Abas da tela |
+|  |
 | --- |
+| **Abas da tela** |
 | [Preenchimentos Iniciais](https://ajuda.sankhya.com.br/hc/pt-br/articles/7080430203287-Como-cadastrar-um-ambiente-de-trabalho#preenchimentosiniciais) |
 | [Aba Descrições, Observações e Metodologia](https://ajuda.sankhya.com.br/hc/pt-br/articles/7080430203287-Como-cadastrar-um-ambiente-de-trabalho#abadescri%C3%A7%C3%B5es,observa%C3%A7%C3%B5esemetodologia) |
 | [Aba Agentes Nocivos](https://ajuda.sankhya.com.br/hc/pt-br/articles/7080430203287-Como-cadastrar-um-ambiente-de-trabalho#abaagentesnocivos) |
@@ -50,9 +51,9 @@ As condições ambientais do trabalho são cadastradas na tela Ambiente de Traba
 
 ![Imagem 2: Preenchimentos Iniciais](https://ajuda.sankhya.com.br/hc/article_attachments/16921900423063)
 
-Para dar início no cadastro, clique no botão ![Imagem 3: Para dar início no cadastro, clique no botão "Cadastrar Ambiente de Trabalho Esocial" . Após isso, preencha os campos…](https://ajuda.sankhya.com.br/hc/article_attachments/16921938564375) **"Cadastrar Ambiente de Trabalho Esocial"**. Após isso, preencha os campos abaixo:
+Para dar início no cadastro, clique no botão ![Imagem 3: Para dar início no cadastro, clique no botão "Cadastrar Ambiente de Trabalho Esocial" . Após isso, preencha os campos…](https://ajuda.sankhya.com.br/hc/article_attachments/16921938564375) **"Cadastrar Ambiente de Trabalho Esocial"**. Após isso, preencha os campos abaixo:
 
-O campo **"Código"** é preenchido com a numeração que irá identificar o cadastro que está sendo realizado. Este preenchimento pode ser realizado automaticamente ou de forma manual; dependendo da configuração feita através do botão ![Imagem 4: O campo "Código" é preenchido com a numeração que irá identificar o cadastro que está sendo realizado. Este…](https://ajuda.sankhya.com.br/hc/article_attachments/20323328828439) **"Configuração da Tela"**, opção **"Numeração"**, localizado ao lado superior direito da tela.
+O campo **"Código"** é preenchido com a numeração que irá identificar o cadastro que está sendo realizado. Este preenchimento pode ser realizado automaticamente ou de forma manual; dependendo da configuração feita através do botão ![Imagem 4: O campo "Código" é preenchido com a numeração que irá identificar o cadastro que está sendo realizado. Este…](https://ajuda.sankhya.com.br/hc/article_attachments/20323328828439) \*\*"\*\***Configuração da Tela"**, opção \*\*"\*\***Numeração"**, localizado ao lado superior direito da tela.
 
 Informe o **"Nome do Ambiente"** e a **"Empresa"**.
 
@@ -118,11 +119,11 @@ No campo **"Utiliza EPI"** informe se o trabalhador utiliza equipamentos de prot
 
 Insira o **"Certificado de aprovação"** e o **"Código Equipamento"**.
 
-**Observação:** quando o Código Equipamento selecionado for do tipo de proteção EPI, o campo Certificado de aprovação será preenchido automaticamente com o mesmo **"Certificado de Aprovação do EPI"** cadastrado anteriormente para o [Equipamento de Proteção](https://ajuda.sankhya.com.br/hc/pt-br/articles/6672484671639-Equipamentos-de-Prote%C3%A7%C3%A3o).  
+**Observação:** quando o Código Equipamento selecionado for do tipo de proteção EPI, o campo Certificado de aprovação será preenchido automaticamente com o mesmo **"Certificado de Aprovação do EPI"** cadastrado anteriormente para o [Equipamento de Proteção](https://ajuda.sankhya.com.br/hc/pt-br/articles/6672484671639-Equipamentos-de-Prote%C3%A7%C3%A3o).
 
-![Imagem 8: Observação: quando o Código Equipamento selecionado for do tipo de proteção EPI , o campo Certificado de aprovação será…](https://ajuda.sankhya.com.br/hc/article_attachments/28586577895831)
+![Imagem 8: Observação: quando o Código Equipamento selecionado for do tipo de proteção EPI, o campo Certificado de aprovação será…](https://ajuda.sankhya.com.br/hc/article_attachments/28586577895831)
 
-Em seguida, realize as marcações correspondentes ao EPI ou EPC vinculado ao Ambiente de Trabalho, sendo elas: 
+Em seguida, realize as marcações correspondentes ao EPI ou EPC vinculado ao Ambiente de Trabalho, sendo elas:
 
 - É eficaz na neutralização do risco ao trabalhador;
 - Foram implementadas medidas coletiva, optando-se pelo EPI por inviabilidade técnica, insuficiência ou interinidade?;

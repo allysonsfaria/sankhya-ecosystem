@@ -3,7 +3,7 @@ id: "44010158354199"
 titulo: "[TMS] - Autorização de Frete Complementar via Portal do Transportador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010158354199--TMS-Autoriza%C3%A7%C3%A3o-de-Frete-Complementar-via-Portal-do-Transportador"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T18:31:27Z"
+atualizado_em: "2026-11-11T16:07:27Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433427", "sync_hash_76f8491cd602"]
 ---
 
@@ -81,7 +81,5 @@ Para disparar emails nesta rotina, é necessário habilitar os parâmetros, conf
 - enviarEmailAberturaSolicitacaoAutorizacaoFrete - envia e-mail para o usuário da transportadora que está criando a solicitação e para os prováveis aprovadores da alçada de aprovação do frete;
 - enviarEmailTranspDeferirSolicitacaoAutorizacaoFrete - envia e-mail para os usuários da filial da transportadora do conhecimento informando que o mesmo foi deferido;
 - enviarEmailTranspIndeferirSolicitacaoAutorizacaoFrete - envia e-mail para os usuários da filial da transportadora do conhecimento informando que o mesmo foi indeferido;
-
-**Obs.:** Para que estes parâmetros sejam habilitados, entrar em contato com o HelpDesk.
 
 "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos".

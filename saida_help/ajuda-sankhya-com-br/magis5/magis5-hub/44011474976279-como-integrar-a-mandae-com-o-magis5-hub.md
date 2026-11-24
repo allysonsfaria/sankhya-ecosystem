@@ -3,7 +3,7 @@ id: "44011474976279"
 titulo: "Como integrar a Mandaê com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011474976279-Como-integrar-a-Manda%C3%AA-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:04:45Z"
+atualizado_em: "2026-11-11T16:04:22Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048108419", "sync_hash_40fab792c3b7"]
 ---
 
@@ -19,8 +19,8 @@ Este manual é para clientes que já possuem uma conta na Mandaê. Caso ainda n�
 
 **Requisitos para começar**
 
-- Para a integração da Mandaê em seu canal de venda, orientamos realizar com o auxílio do nosso time de **Suporte**, pois algumas informações será necessário buscar códigos via API.
-  Por conta disso, [abra um chamado pelo chat](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) localizado no canto inferior direito do seu painel do Magis5 Hub ou pelo nosso [WhatsApp](https://wa.me/551191369439).
+- Para a integração da Mandaê em seu canal de venda, pois algumas informações será necessário buscar códigos via API.
+  Por conta disso.
 
 **Para essa integração, iremos dividir em 3 etapas:
 [1) Cadastro de logísticas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44011474976279-Como-integrar-a-Manda%C3%AA-com-o-Magis5-Hub#cadastro-logisticas)
@@ -156,7 +156,6 @@ Em seguida, clique na aba de**"Envio"**e clique em "**Novo Método de envio"**e 
 - **ID do método de envio:**Insira 'Econômico' ou 'Rápido' com base no que preencheu no campo anterior.
   Exemplo: Se no campo anterior preencheu **Mandaê Rápido,** nesse preencha como **Rápido** e vice-versa.
 - **Nome do método de envio no marketplace:**Insira o nome do método de envio que está vindo na API do canal de venda.
-  - Nessa etapa orientamos entrar em contato com o nosso time de Suporte conforme mencionado nos [requisitos](https://ajuda.sankhya.com.br/hc/pt-br/articles/44011474976279-Como-integrar-a-Manda%C3%AA-com-o-Magis5-Hub#requisitos).
 
 Após estes, não é necessário preencher outros campos da aba Envio.
 Feito o preenchimento de todos os campos indicados, finalize clicando no botão**'Salvar'**.

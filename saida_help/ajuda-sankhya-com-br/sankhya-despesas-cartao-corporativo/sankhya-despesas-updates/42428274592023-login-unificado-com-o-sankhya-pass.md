@@ -3,7 +3,7 @@ id: "42428274592023"
 titulo: "Login unificado com o Sankhya Pass!"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428274592023-Login-unificado-com-o-Sankhya-Pass"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Sankhya Despesas Updates > Sankhya Despesas Updates"
-atualizado_em: "2026-08-03T13:25:44Z"
+atualizado_em: "2026-11-11T16:09:11Z"
 rotulos: ["sync_hc", "espresso_despesas", "espresso_despesas_73000671929", "sync_hash_64f79c15dd8f"]
 ---
 
@@ -44,5 +44,3 @@ Sim: em vez de duas senhas separadas, um único acesso passa a valer para as dua
 Verifique se está digitando exatamente os mesmos dados cadastrados no ERP Sankhya. Se o problema continuar, fale com o suporte.
 
 ## Suporte e dúvidas
-
-Caso tenha dúvidas ou dificuldades, entre em contato com: suporte@espressoapp.com.br.

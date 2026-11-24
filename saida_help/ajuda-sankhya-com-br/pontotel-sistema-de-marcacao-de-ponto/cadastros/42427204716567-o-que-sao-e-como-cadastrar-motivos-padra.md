@@ -3,7 +3,7 @@ id: "42427204716567"
 titulo: "O que são e como cadastrar motivos padrão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427204716567-O-que-s%C3%A3o-e-como-cadastrar-motivos-padr%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:56Z"
+atualizado_em: "2026-11-11T16:13:37Z"
 rotulos: ["sync_hc", "pontotel_6a33284efaa893c373a9acaa", "sync_hash_629c563d85db", "pontotel"]
 ---
 
@@ -109,5 +109,3 @@ Para criar um novo campo customizável, clique em “Adicionar campo” e config
 ---
 
 Criar motivos padrão é uma maneira eficiente de garantir a uniformidade nos lançamentos, otimizando a gestão no sistema.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

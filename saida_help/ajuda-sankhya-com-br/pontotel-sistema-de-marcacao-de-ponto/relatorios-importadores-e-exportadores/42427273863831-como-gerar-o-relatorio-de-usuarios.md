@@ -3,7 +3,7 @@ id: "42427273863831"
 titulo: "Como gerar o relatório de usuários"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427273863831-Como-gerar-o-relat%C3%B3rio-de-usu%C3%A1rios"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:49Z"
+atualizado_em: "2026-11-11T16:13:10Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328df96ed9e69aa7edd2a", "sync_hash_5f994312b3a6"]
 ---
 
@@ -60,5 +60,3 @@ Ao abrir o arquivo, você encontrará diversas colunas que detalham as configura
 ---
 
 A planilha de usuários é uma ferramenta essencial para manter a **segurança** da sua conta e a organização do seu RH. Com ela, você tem um "raio-x" completo de todos os acessos em um único lugar, garantindo que as permissões estejam sempre alinhadas com as diretrizes da sua empresa e facilitando auditorias rápidas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

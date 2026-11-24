@@ -3,7 +3,7 @@ id: "44010435288087"
 titulo: "Como excluir um anúncio (remover vínculo) no Magis5 HUB"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010435288087-Como-excluir-um-an%C3%BAncio-remover-v%C3%ADnculo-no-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:37:21Z"
+atualizado_em: "2026-11-11T16:06:53Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_5d4c6f644a7b", "magis5_204055193462"]
 ---
 
@@ -19,7 +19,7 @@ Esse processo afeta apenas o registro interno do anúncio dentro do Magis5 HUB, 
 
 **⚠️Atualmente, a exclusão de anúncios no Magis5 HUB é realizada individualmente, um por vez.**
 
-Caso exista uma quantidade expressiva de anúncios para remoção em massa, é necessário acionar o [time de suporte](https://ajuda.sankhya.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) para avaliação e solicitação de exclusão
+Caso exista uma quantidade expressiva de anúncios para remoção em massa.
 
 ### Excluindo o Anuncio
 

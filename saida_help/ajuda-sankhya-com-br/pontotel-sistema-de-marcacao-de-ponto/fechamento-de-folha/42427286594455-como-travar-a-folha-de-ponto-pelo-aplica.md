@@ -3,7 +3,7 @@ id: "42427286594455"
 titulo: "Como travar a folha de ponto pelo aplicativo Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427286594455-Como-travar-a-folha-de-ponto-pelo-aplicativo-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-07T16:17:47Z"
+atualizado_em: "2026-11-11T16:12:55Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328ed684e006fbdf5dab5", "sync_hash_3d202f6b26b5"]
 ---
 
@@ -55,5 +55,3 @@ Na Pontotel, é fundamental acompanhar o status das folhas de ponto para garanti
 ---
 
 Acompanhar as folhas travadas e os travamentos pendentes no app Pontotel Gestão garante agilidade e segurança no fechamento do período. Isso evita inconsistências e facilita o trabalho do RH e dos gestores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

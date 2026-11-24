@@ -3,7 +3,7 @@ id: "44011210286231"
 titulo: "Como criar uma jornada de carrinho abandonado com o WhatsApp Web (Manual)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011210286231-Como-criar-uma-jornada-de-carrinho-abandonado-com-o-WhatsApp-Web-Manual"
 trilha: "Flowbiz > Jornadas"
-atualizado_em: "2026-10-05T18:58:43Z"
+atualizado_em: "2026-11-11T16:04:36Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_153", "sync_hash_e06ede113901"]
 ---
 
@@ -73,4 +73,4 @@ Esses filtros ajudam a criar estratégias mais segmentadas e eficazes para a rec
 
 Agora que você já sabe como criar uma jornada de carrinho abandonado com o WhatsApp Web na Flowbiz, coloque em prática essas etapas e aumente suas chances de recuperar vendas!
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para ajudar você pelo Chat. Entre em contato!
+Entre em contato!

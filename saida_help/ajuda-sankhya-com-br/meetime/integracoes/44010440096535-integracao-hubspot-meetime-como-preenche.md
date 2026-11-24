@@ -3,7 +3,7 @@ id: "44010440096535"
 titulo: "Integração HubSpot + Meetime: Como preencher a documentação?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010440096535-Integra%C3%A7%C3%A3o-HubSpot-Meetime-Como-preencher-a-documenta%C3%A7%C3%A3o"
 trilha: "Meetime > Integrações"
-atualizado_em: "2026-10-05T18:38:21Z"
+atualizado_em: "2026-11-11T16:06:46Z"
 rotulos: ["sync_hc", "meetime", "meetime_337", "sync_hash_2e76a12d94b6"]
 ---
 
@@ -15,7 +15,7 @@ A documentação faz parte do processo de integração entre o HubSpot e a Meeti
 
 O preenchimento dessa documentação corresponde à **etapa 3** do processo de integração. Você pode conferir todas as etapas detalhadamente nesse artigo: [Integração HubSpot + Meetime: Como ativar a integração?](https://suporte.meetime.com.br/hc/pt-br/articles/48792217971993/live_preview/01K1E6TC8RV5RJ0SW4X0AGAXTQ)
 
-Após realizar o primeiro passo da integração — a ativação dentro da sua conta Meetime — e o segundo passo, que consiste na definição dos fluxos e na criação das cadências e campos personalizados, o time de Suporte irá disponibilizar a documentação para preenchimento.
+Após realizar o primeiro passo da integração — a ativação dentro da sua conta Meetime — e o segundo passo, que consiste na definição dos fluxos e na criação das cadências e campos personalizados.
 
 ## Preenchimento da documentação:
 
@@ -103,7 +103,7 @@ Nessa aba, é feita a associação entre os campos da Meetime e os campos corres
 
 ![Imagem 11: Nessa aba, é feita a associação entre os campos da Meetime e os campos correspondentes no HubSpot — ou seja, você…](https://ajuda.sankhya.com.br/hc/article_attachments/44010489923735)
 
-Ao finalizar essa etapa, envie o link da planilha preenchida para o nosso time de Suporte, juntamente com as 5 perguntas respondidas. Em seguida, você receberá por e-mail as instruções para configurar os Webhooks na Meetime.
+Em seguida, você receberá por e-mail as instruções para configurar os Webhooks na Meetime.
 
 Você pode conferir o passo a passo para configurar os Webhooks neste artigo: [Integração HubSpot + Meetime: Como ativar a integração?](https://cloudchat2.cloudhumans.com/hc/meetime/articles/1768595752-integracao-hub_spot-meetime-como-ativar-a-integracao) — a partir do Tópico 3.
 

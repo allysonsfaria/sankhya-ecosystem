@@ -3,7 +3,7 @@ id: "42427309338135"
 titulo: "Onde acessar as imagens associadas ao registro de ponto no sistema"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427309338135-Onde-acessar-as-imagens-associadas-ao-registro-de-ponto-no-sistema"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:41Z"
+atualizado_em: "2026-11-11T16:12:43Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d6c1c96a8c469b1b3b", "sync_hash_8fb7d2a3a387"]
 ---
 
@@ -40,5 +40,3 @@ Por isso, neste artigo mostraremos como visualizar a foto associada diretamente 
 ---
 
 Visualizar as fotos associadas aos registros de ponto é uma forma prática de garantir mais segurança e transparência no controle de jornada. Pela folha de ponto, você consegue acessar tanto a imagem quanto todos os detalhes do registro, facilitando a conferência e auditoria.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

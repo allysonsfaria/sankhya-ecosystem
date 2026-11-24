@@ -3,8 +3,8 @@ id: "39374322788247"
 titulo: "Como funciona a diferença entre Saldo Real e Saldo do Banco?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39374322788247-Como-funciona-a-diferen%C3%A7a-entre-Saldo-Real-e-Saldo-do-Banco"
 trilha: "Dúvidas Frequentes > Financeiro"
-atualizado_em: "2026-08-17T20:29:08Z"
-rotulos: ["Configuração", "Financeiro", "Conciliação Bancária", "Artigo criado KCS", "Financeiro - KCS", "Saldo Real", "Saldo do Banco"]
+atualizado_em: "2026-11-08T19:38:51Z"
+rotulos: ["Configuração", "Financeiro", "Conciliação Bancária", "Artigo criado KCS", "Artigo atualizado KCS", "Financeiro - KCS", "Saldo Real", "Saldo do Banco"]
 ---
 
 # Como funciona a diferença entre Saldo Real e Saldo do Banco?
@@ -30,6 +30,8 @@ Neste cenário:
 
 Dessa forma, ao consultar a tela **"Conciliação Bancária"** na data de **"01/10/2025"**, haverá uma divergência de **"R$ 100,00"** entre os saldos devido à diferença entre as datas de baixa e conciliação.
 
+Esse comportamento é esperado, mesmo com baixa e conciliação realizadas diariamente, e **a diferença, por si só, não indica inconsistência nos valores da operação**. Contas em que a baixa e a conciliação ocorrem na **mesma data** apresentam **"Saldo Real"** e **"Saldo do Banco"** iguais na mesma referência. Já as contas conciliadas em D+1 apresentam valores distintos. Por isso, é possível que apenas algumas contas divirjam, inclusive quando utilizam a mesma operação.
+
 ### Campos de Saldo na tela Contas
 
 Na tela **"Contas"** (Configurações » Cadastros » Bancários » Contas), os campos **"Saldo Banco Referência"** e **"Saldo Real Referência"** estão relacionados ao saldo implantado inicialmente na conta bancária.
@@ -48,15 +50,22 @@ As divergências entre **"Saldo Real"** e **"Saldo do Banco"** podem ocorrer dev
 
 Para identificar e corrigir divergências entre os saldos, siga os passos abaixo:
 
-Acesse a tela **"Conciliação Bancária"** (Financeiro Movimentação Conciliação Bancária).
- Selecione a conta bancária e a data de referência desejada.
- Verifique os títulos que aparecem como não conciliados na listagem.
- Realize a conciliação dos títulos pendentes, marcando-os e confirmando a operação.
- Caso identifique títulos baixados em conta ou data incorreta, estorne a baixa e refaça na conta/data correta.
- Após as correções, verifique se o **"Saldo do Banco"** está de acordo com o extrato bancário.
+Acesse a tela **"Conciliação Bancária"** (Financeiro » Movimentação » Conciliação Bancária).
 
-Caso a divergência persista, será possível forçar a correção dos saldos. Para isso, acesse a tela **Contas**, vá até a aba **Saldos** e utilize as opções **“Corrigir Saldo Banco”** e **“Corrigir Saldo Real”**.
+Selecione a conta bancária e a data de referência desejada.
 
-![Imagem 1: Acesse a tela "Conciliação Bancária" (Financeiro Movimentação Conciliação Bancária). Selecione a conta bancária e a…](https://ajuda.sankhya.com.br/hc/article_attachments/42083841171223)
+Verifique os títulos que aparecem como não conciliados na listagem.
 
-Siga esses procedimentos para que os saldos sejam atualizados corretamente e a conciliação bancária reflita a situação real da conta.
+Realize a conciliação dos títulos pendentes, marcando-os e confirmando a operação.
+
+Caso identifique títulos baixados em conta ou data incorreta, estorne a baixa e refaça na conta/data correta.
+
+Após as correções, verifique se o **"Saldo do Banco"** está de acordo com o extrato bancário.
+
+Caso a divergência persista, será possível forçar a correção dos saldos. Para isso, acesse a tela **"Contas"**, vá até a aba **"Saldos"** e utilize as opções **"Corrigir Saldo Banco"** e **"Corrigir Saldo Real"**.
+
+![Imagem 1: Caso a divergência persista, será possível forçar a correção dos saldos. Para isso, acesse a tela "Contas" , vá até a…](https://ajuda.sankhya.com.br/hc/article_attachments/42083841171223)
+
+Siga as orientações apresentadas para garantir que os saldos sejam atualizados corretamente e que a conciliação bancária reflita a situação real da conta.
+
+Caso o procedimento não apresente o resultado esperado ou ocorra alguma dificuldade durante a execução, entre em contato com o suporte Sankhya para que possamos analisar o cenário e orientar quanto aos próximos passos.

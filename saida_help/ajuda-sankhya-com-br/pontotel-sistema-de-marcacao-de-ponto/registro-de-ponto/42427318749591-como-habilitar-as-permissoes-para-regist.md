@@ -3,7 +3,7 @@ id: "42427318749591"
 titulo: "Como habilitar as permissões para registrar ponto no site BatePonto (web)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427318749591-Como-habilitar-as-permiss%C3%B5es-para-registrar-ponto-no-site-BatePonto-web"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:54:25Z"
+atualizado_em: "2026-11-11T16:11:36Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f33f9da9f1c2caa437ed", "sync_hash_dbda46c9c8ef"]
 ---
 
@@ -34,4 +34,4 @@ Neste artigo, você aprende como liberar cada uma dessas permissões e garantir 
 
 Agora, sempre que o ponto for registrado, o sistema coletará automaticamente as informações de geolocalização e, foto ou biometria facial, além de emitir notificações, garantindo mais segurança e rastreabilidade no registro. Porém, é importante ressaltar que cada funcionalidade depende de configuração prévia no sistema.
 
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

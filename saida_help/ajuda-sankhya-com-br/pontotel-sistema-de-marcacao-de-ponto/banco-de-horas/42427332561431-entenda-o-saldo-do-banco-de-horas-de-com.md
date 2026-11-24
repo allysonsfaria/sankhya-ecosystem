@@ -3,7 +3,7 @@ id: "42427332561431"
 titulo: "Entenda o saldo do banco de horas de compensação geral na folha de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427332561431-Entenda-o-saldo-do-banco-de-horas-de-compensa%C3%A7%C3%A3o-geral-na-folha-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-07T16:17:34Z"
+atualizado_em: "2026-11-11T16:11:49Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2f426186cc8451f5a3a", "sync_hash_9d68bccc9d5a"]
 ---
 
@@ -63,6 +63,4 @@ O acumulado do banco de horas é uma funcionalidade que facilita o acompanhament
 
 Com esse recurso, acompanhar o saldo dos colaboradores se torna mais simples e eficiente. Essa funcionalidade permite visualizar com clareza as horas positivas e negativas, tanto do mês atual quanto de todo o ciclo, garantindo maior transparência na gestão de jornadas.
 
-Ao compreender como o acúmulo é calculado e registrado, sua empresa pode administrar o banco de horas de forma precisa, otimizando processos e assegurando o cumprimento das regras configuradas no sistema. Em caso de dúvidas ou para configurar o banco de horas, nossa equipe de suporte está sempre pronta para ajudar!
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).
+Ao compreender como o acúmulo é calculado e registrado, sua empresa pode administrar o banco de horas de forma precisa, otimizando processos e assegurando o cumprimento das regras configuradas no sistema.

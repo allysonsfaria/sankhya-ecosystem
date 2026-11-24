@@ -3,7 +3,7 @@ id: "42951114632855"
 titulo: "Centros de Distribuição"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951114632855-Centros-de-Distribui%C3%A7%C3%A3o"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:54:32Z"
+atualizado_em: "2026-11-11T16:08:43Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266014765", "sync_hash_e4422a52be24"]
 ---
 
@@ -42,8 +42,6 @@ Na tela inicial de Centros de distribuição, você encontrará várias funciona
 Após configurar ou editar os centros de distribuição necessários, não esqueça de salvar as alterações. Isso garantirá que seus estoques estejam corretamente vinculados aos centros de distribuição cadastrados, facilitando o controle e organização de sua operação.
 
 ---
-
-Para obter mais informações sobre o uso da tela de cadastro de locais ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

@@ -3,7 +3,7 @@ id: "42427287053463"
 titulo: "Como alterar a jornada na folha de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427287053463-Como-alterar-a-jornada-na-folha-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:43Z"
+atualizado_em: "2026-11-11T16:12:51Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328f05ccab7d1d3c9a00b", "sync_hash_1334c439838f"]
 ---
 
@@ -40,5 +40,3 @@ A Pontotel permite fazer essa alteração diretamente na folha de ponto de forma
 ---
 
 Essa alteração afeta apenas o dia ajustado, sem modificar a escala do colaborador ou impactar os outros dias do período. Utilize este recurso para ajustes pontuais ou necessidades excepcionais.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

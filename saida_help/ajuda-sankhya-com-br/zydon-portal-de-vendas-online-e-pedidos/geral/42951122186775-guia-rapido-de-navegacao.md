@@ -3,7 +3,7 @@ id: "42951122186775"
 titulo: "Guia Rápido de Navegação"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951122186775-Guia-R%C3%A1pido-de-Navega%C3%A7%C3%A3o"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:53:28Z"
+atualizado_em: "2026-11-11T16:08:45Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266014755", "sync_hash_6a1759a2fd04"]
 ---
 
@@ -96,8 +96,6 @@ Abra e gerencie sua conta Zydon Pay, nossa solução de [pagamento](https://www.
 Acesso rápido ao cadastro de novos aplicativos ou integrações no menu “Aplicativos”.
 
 **Dica:** clique em qualquer item para acessar o artigo detalhado com passo a passo, capturas de tela e melhores práticas!
-
-Para mais detalhes sobre como realizar as configurações ou para obter assistência técnica, entre em contato com nossa equipe de suporte.
 
 ## 🚀 Quer dominar o Zydon em minutos? Teste grátis por 15 dias!
 

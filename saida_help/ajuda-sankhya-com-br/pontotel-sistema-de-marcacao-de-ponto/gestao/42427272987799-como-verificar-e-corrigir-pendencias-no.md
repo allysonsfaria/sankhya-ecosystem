@@ -3,7 +3,7 @@ id: "42427272987799"
 titulo: "Como verificar e corrigir pendências no site Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427272987799-Como-verificar-e-corrigir-pend%C3%AAncias-no-site-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:51Z"
+atualizado_em: "2026-11-11T16:13:18Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328d8d5e120f02892ce49", "sync_hash_efa48b4a2e62"]
 ---
 
@@ -32,5 +32,3 @@ Manter o controle das pendências na Pontotel é essencial para garantir a regul
 ---
 
 Verificar e solucionar as pendências no sistema Pontotel garante uma gestão mais eficiente e transparente da jornada dos colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

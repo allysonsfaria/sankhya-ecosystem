@@ -3,7 +3,7 @@ id: "42427319097239"
 titulo: "Qual o impacto da redução ou adição de funcionários na fatura?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427319097239-Qual-o-impacto-da-redu%C3%A7%C3%A3o-ou-adi%C3%A7%C3%A3o-de-funcion%C3%A1rios-na-fatura"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Financeiro"
-atualizado_em: "2026-08-03T12:54:28Z"
+atualizado_em: "2026-11-11T16:11:35Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_a08794e66b68", "pontotel_6a33f34d57ac77f5ce8e2280"]
 ---
 
@@ -21,8 +21,6 @@ Se você deseja reduzir ou adicionar mais funcionários em seu sistema, confira 
    - Excedente: Se o número de funcionários ultrapassar o pacote contratado, haverá uma cobrança adicional referente aos funcionários excedentes.
    - Reajuste anual de contrato: Os contratos possuem reajuste anual, aplicado conforme previsto em contrato, com base no índice acordado entre as partes. O reajuste é comunicado previamente ao cliente.
 2. **Quer negociar os valores?**
-
-   Se você deseja ajustar sua quantidade de funcionários e verificar a possibilidade de negociação, entre em contato com nossa equipe de Sucesso do Cliente via nosso chat.
 
    🔹 Informe a nova quantidade de funcionários que registrarão pontos para que possamos analisar a possibilidade do envio de uma nova proposta de valores.
 

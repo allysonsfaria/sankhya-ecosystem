@@ -3,7 +3,7 @@ id: "42427349304855"
 titulo: "Como dar baixa no saldo do banco de horas de um colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427349304855-Como-dar-baixa-no-saldo-do-banco-de-horas-de-um-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T12:54:02Z"
+atualizado_em: "2026-11-11T16:11:50Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2ec099e98b28fbc8f95", "sync_hash_15886e240a6d"]
 ---
 
@@ -127,4 +127,4 @@ Portanto, é importante se atentar que o valor da baixa sempre terá um sinal co
 
 Ao compreender como realizar e interpretar as baixas no sistema, você garante um acompanhamento claro e eficiente dos ciclos de banco de horas dos colaboradores, evitando inconsistências e facilitando a leitura do histórico.
 
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

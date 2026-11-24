@@ -3,7 +3,7 @@ id: "42951084500759"
 titulo: "Múltiplos Portais"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951084500759-M%C3%BAltiplos-Portais"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:52:09Z"
+atualizado_em: "2026-11-11T16:08:48Z"
 rotulos: ["zydon", "sync_hc", "sync_hash_63547933f7b1", "zydon_213266005398"]
 ---
 
@@ -44,8 +44,6 @@ No entanto, em elementos como categorias, banners e formulários, você pode def
 
 **Posso ter configurações de checkout diferentes por portal?**
 Sim — cada portal pode ter suas próprias configurações de checkout, banners e formulários, mesmo compartilhando o mesmo catálogo de produtos.
-
-Para mais informações sobre Múltiplos Portais, entre em contato com nossa equipe de suporte.
 
 ---
 

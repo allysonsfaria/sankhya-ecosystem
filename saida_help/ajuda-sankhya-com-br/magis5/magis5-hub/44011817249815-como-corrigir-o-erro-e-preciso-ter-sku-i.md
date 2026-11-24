@@ -3,7 +3,7 @@ id: "44011817249815"
 titulo: "Como corrigir o erro \"É preciso ter SKU informado para ser importado\" no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011817249815-Como-corrigir-o-erro-%C3%89-preciso-ter-SKU-informado-para-ser-importado-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:12:09Z"
+atualizado_em: "2026-11-11T16:04:06Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051670445", "sync_hash_595c64390ee6"]
 ---
 
@@ -33,4 +33,4 @@ Certifique-se também de que os seguintes campos estão preenchidos:
 - **Quantidade KIT:** campo para informar se este produto é um kit de quantidade. Por exemplo: Se você possui o anúncio "2 x iPhone 7 Plus 32GB Preto Tela Retina, ele necessita ter o SKU do produto unitário e disposto a quantidade "2" no campo **"Quantidade kit"**.
 - **Marca:** marca do produto.
 
-Após isto, tente realizar a importação do mesmo anúncio novamente. **Se você está encontrando algum erro diferente do informado nesta página, [nos informe através do nosso chat de suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).**[![Universidade Magis5](https://ajuda.magis5.com.br/hs-fs/hubfs/Banner%20Universidade%20Magis5.png?width=688&height=68&name=Banner%20Universidade%20Magis5.png)](https://download.magis5.com.br/universidade-magis5?utm_source=central_de_ajuda&utm_medium=link&utm_campaign=central_de_ajuda&hsLang=pt-br)
+Após isto, tente realizar a importação do mesmo anúncio novamente.

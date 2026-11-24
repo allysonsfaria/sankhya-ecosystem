@@ -3,7 +3,7 @@ id: "42427295531415"
 titulo: "Como gerar um relatório com os dados dos Locais de Trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427295531415-Como-gerar-um-relat%C3%B3rio-com-os-dados-dos-Locais-de-Trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:19Z"
+atualizado_em: "2026-11-11T16:12:16Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329f867f5a4968480be40", "sync_hash_7903d6830f1e"]
 ---
 
@@ -28,5 +28,3 @@ No site Pontotel Gestão é possível gerar um relatório dos dados dos locais d
 ---
 
 Sabendo disso, você tm tem um **relatório** simples, **fácil** e direto que garante a **transparência** e a organização de toda a sua estrutura de locais de trabalho na plataforma Pontotel.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

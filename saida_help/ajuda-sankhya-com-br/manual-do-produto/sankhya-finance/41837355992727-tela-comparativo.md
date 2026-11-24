@@ -2,8 +2,8 @@
 id: "41837355992727"
 titulo: "Tela Comparativo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41837355992727-Tela-Comparativo"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Financeiro > Sankhya Finance"
-atualizado_em: "2026-09-25T20:02:52Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance"
+atualizado_em: "2026-11-19T17:31:22Z"
 rotulos: ["Relatórios", "Análise Financeira", "Financeiro", "Sankhya Cloud", "Comparativo"]
 ---
 
@@ -47,9 +47,9 @@ Acima dos filtros de período, o seletor **Dia** · **Semana** · **Mês** · **
 ### Períodos e demais filtros
 
 - **Período A** — intervalo de datas do primeiro período. É a base do cálculo de variação percentual.
-- **Período B** — intervalo de datas do segundo período, comparado contra o Período A.
+- **Período B** — intervalo de datas do segundo período, comparado contra o Período A. A diferença entre os dois períodos é de no máximo 36 meses.
 - **Naturezas** — seleção das naturezas (categorias) consideradas na comparação.
-- **Tipo de Data** — base de data usada para enquadrar os títulos em cada período. No print, está em **Caixa**.
+- **Tipo de Data** — Caixa considera só títulos reais; Competência considera títulos reais e provisões. Não muda a data usada: os períodos A e B são sempre aplicados pela data de negociação do título. No print, está em **Caixa**.
 - **Empresa** — seleção de empresas; consolida os valores das empresas escolhidas.
 
 ## Indicadores (KPIs)
@@ -69,8 +69,6 @@ Variação da despesa total entre os dois períodos, em R$, com o percentual no 
 Variação do resultado (receita menos despesa) entre os dois períodos, em R$, com o percentual no selo.
 
 ![Indicadores · 09/2026](https://ajuda.sankhya.com.br/hc/article_attachments/43561272932887)
-
-##
 
 ## Maiores diferenças
 

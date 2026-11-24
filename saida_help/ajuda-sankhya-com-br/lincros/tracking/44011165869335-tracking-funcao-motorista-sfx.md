@@ -3,7 +3,7 @@ id: "44011165869335"
 titulo: "[Tracking] - Função Motorista SFX"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011165869335--Tracking-Fun%C3%A7%C3%A3o-Motorista-SFX"
 trilha: "Lincros > Tracking"
-atualizado_em: "2026-10-05T18:57:09Z"
+atualizado_em: "2026-11-11T16:04:42Z"
 rotulos: ["sync_hc", "lincros", "lincros_13439276", "sync_hash_8d6a392ed1e1"]
 ---
 
@@ -14,7 +14,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13439276", "sync_hash_8d6a392ed1e1"]
 **Objetivo**: Orientar como cadastrar um motorista SFX e posteriormente como utilizá-lo no aplicativo.
 
 **Considerações**: A função motorista SFX permite o registro exclusivo de coletas no aplicativo. Para o usuário 'motorista SFX', ao realizar coletas, é necessário bipar os volumes coletados.
-É preciso habilitar o parâmetro '**Validar Login por CPF e senha no Mobile**'. Para isso, solicite ao time de Suporte Lincros que habilite essa opção. Caminho: Configurações > Parâmetros > Mobile.
+É preciso habilitar o parâmetro '**Validar Login por CPF e senha no Mobile**'. Caminho: Configurações > Parâmetros > Mobile.
  
 
 **Orientações para cadastro de um motorista SFX:**

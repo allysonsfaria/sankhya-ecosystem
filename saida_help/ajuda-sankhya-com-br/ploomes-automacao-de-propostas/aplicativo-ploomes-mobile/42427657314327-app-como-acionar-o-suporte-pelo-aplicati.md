@@ -3,15 +3,13 @@ id: "42427657314327"
 titulo: "APP: Como acionar o suporte pelo aplicativo (móvel)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427657314327-APP-Como-acionar-o-suporte-pelo-aplicativo-m%C3%B3vel"
 trilha: "PLOOMES: Automação de propostas  > Aplicativo Ploomes (Mobile)"
-atualizado_em: "2026-08-10T18:07:29Z"
+atualizado_em: "2026-11-11T16:09:21Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9521670", "sync_hash_9393643adbab"]
 ---
 
 # APP: Como acionar o suporte pelo aplicativo (móvel)
 
 ## Como acionar o suporte pelo aplicativo (móvel)
-
-Para iniciar um atendimento com nosso time de suporte pelo app, siga os passos abaixo:
 
 1. Toque no ícone de três traços (☰) no canto superior esquerdo da tela inicial.
 2. Em seguida, selecione **Central de Suporte**.

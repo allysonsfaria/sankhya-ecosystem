@@ -3,7 +3,7 @@ id: "42951241245463"
 titulo: "Sobre Chaves de API"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951241245463-Sobre-Chaves-de-API"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:58:43Z"
+atualizado_em: "2026-11-11T16:08:35Z"
 rotulos: ["zydon", "sync_hc", "zydon_213268989991", "sync_hash_cd9a12348bf2"]
 ---
 
@@ -40,8 +40,6 @@ A segurança de sua chave API é muito importante, pois ela dará acesso total a
    3. Se precisar compartilhar o acesso à sua conta, gere uma nova chave e nomeie-a para saber qual chave revogar, se necessário. Nunca envie uma chave de API por e-mail. Caso a conta de e-mail seja invadida por hackers, eles poderão acessar também a sua conta na plataforma Zydon.
 
 ---
-
-Para obter mais informações sobre como utilizar as Chaves API ou para assistência adicional, entre em contato com nossa equipe de suporte.
 
 ---
 

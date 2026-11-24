@@ -3,7 +3,7 @@ id: "42427217666967"
 titulo: "Como verificar e corrigir as folhas de ponto de forma centralizada (Verificar Folhas)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427217666967-Como-verificar-e-corrigir-as-folhas-de-ponto-de-forma-centralizada-Verificar-Folhas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-03T12:50:27Z"
+atualizado_em: "2026-11-11T16:13:49Z"
 rotulos: ["sync_hc", "pontotel_6a3328edbc9017b1459d81bb", "sync_hash_711aa543c470", "pontotel"]
 ---
 
@@ -79,5 +79,3 @@ Quando o colaborador trabalha em um horário que termina no dia seguinte, seleci
 ---
 
 Utilizar a funcionalidade Verificar Folhas é fundamental para identificar e corrigir pendências, assegurando registros de ponto precisos. A folha de pagamento só será travada e a jornada calculada corretamente se não houver inconsistências. Por isso, inclua essa verificação na rotina de conferência para garantir um fechamento de folha sem erros.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

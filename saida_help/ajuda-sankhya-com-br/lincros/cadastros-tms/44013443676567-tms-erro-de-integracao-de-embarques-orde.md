@@ -3,7 +3,7 @@ id: "44013443676567"
 titulo: "[TMS] - Erro de Integração de Embarques/Ordem de Coleta com o Tracking: \"Unidade sem código do depósito do Tracking\""
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013443676567--TMS-Erro-de-Integra%C3%A7%C3%A3o-de-Embarques-Ordem-de-Coleta-com-o-Tracking-Unidade-sem-c%C3%B3digo-do-dep%C3%B3sito-do-Tracking"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:57:31Z"
+atualizado_em: "2026-11-11T16:03:32Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_973d1e09bd9e", "lincros_13432504"]
 ---
 
@@ -36,6 +36,6 @@ Para resolver o erro de integração mencionado, siga os seguintes passos:
 
 ## Passo 3: Confirmação e Validação
 
-- Após os ajustes, confirme se o processo foi concluído com sucesso e sem a mensagem de erro. Caso o problema persista, revise novamente as informações de cadastro e, se necessário, entre em contato com o suporte técnico para verificar possíveis inconsistências no sistema.
+- Após os ajustes, confirme se o processo foi concluído com sucesso e sem a mensagem de erro.
 
 ---

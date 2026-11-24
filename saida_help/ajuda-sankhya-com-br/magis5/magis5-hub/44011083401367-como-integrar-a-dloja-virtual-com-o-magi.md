@@ -3,7 +3,7 @@ id: "44011083401367"
 titulo: "Como integrar a DLoja Virtual com o Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011083401367-Como-integrar-a-DLoja-Virtual-com-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:54:48Z"
+atualizado_em: "2026-11-11T16:05:01Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048360215", "sync_hash_4093ba316d7b"]
 ---
 
@@ -70,4 +70,4 @@ Finalize clicando em **"Realizar Integração"**.
 
 ![Imagem 9: Finalize clicando em "Realizar Integração" .](https://ajuda.sankhya.com.br/hc/article_attachments/44011103393047)
 
-Após isto, sua integração com a Loja Integrada será concluída. Caso encontrar quaisquer problemas, não hesite em [entrar em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
+Após isto, sua integração com a Loja Integrada será concluída.

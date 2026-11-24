@@ -2,8 +2,8 @@
 id: "26761456343831"
 titulo: "Boleto Rápido por API banco Itaú"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/26761456343831-Boleto-R%C3%A1pido-por-API-banco-Ita%C3%BA"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-08-07T19:27:04Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-29T17:34:05Z"
 rotulos: ["Configuração", "Boleto", "Financeiro", "API", "Banco Itáu", "API do Banco", "credenciais", "Boleto Rápido", "Itáu", "Itaú"]
 ---
 
@@ -26,7 +26,7 @@ Confira abaixo como configurar uma conta do banco **Itaú** no Boleto rápido.
 
 ## Configurações iniciais
 
-Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas)[**s**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas) e, em Configurações serviços Fintech › Boleto Rápido, na etapa "Selecionar conta", selecione a conta a ser credenciada. Clique em Avançar para iniciar a jornada de credenciamento. 
+Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas)[**s**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas) e, em Configurações serviços Fintech › Boleto Rápido, na etapa "Selecionar conta", selecione a conta a ser credenciada. Clique em Avançar para iniciar a jornada de credenciamento.
 
 ![Assistente de Melhores Práticas – Boleto Rápido, etapa Selecionar a conta para credenciar, com a lista de contas…](https://ajuda.sankhya.com.br/hc/article_attachments/42435205243287)
 
@@ -35,7 +35,7 @@ Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/p
 - agência: sem dígito;
 - conta: com dígito.
 
-### ![Imagem 4: Modalidade do serviço](https://ajuda.sankhya.com.br/hc/article_attachments/42309680577943) Modalidade do serviço
+### Imagem 4: Modalidade do serviço Modalidade do serviço
 
 Para escolher a Modalidade do serviço, selecione o **"Boleto simples"** ou o **"Boleto híbrido"**, que é o boleto tradicional, acrescido de um QRCode para pagamento por PIX.
 
@@ -43,7 +43,7 @@ Para escolher a Modalidade do serviço, selecione o **"Boleto simples"** ou o 
 
 ![Assistente de Melhores Práticas – Boleto Rápido, etapa Selecionar tipo de serviço, com as opções Boleto Simples e…](https://ajuda.sankhya.com.br/hc/article_attachments/42435205244823)
 
-### ![Imagem 6: Configuração de cobrança](https://ajuda.sankhya.com.br/hc/article_attachments/42309710709271) Configuração de cobrança
+### Imagem 6: Configuração de cobrança Configuração de cobrança
 
 Defina as regras de permanência do boleto após o vencimento, negativação ou protesto e insira as configurações de juros e multa.
 
@@ -52,7 +52,7 @@ Defina as regras de permanência do boleto após o vencimento, negativação ou 
 - No campo **"Instrução de protesto"**, pode-se indicar se o título deve ou não ser protestado. Caso configure a opção **"Protestar",** no campo **"Dias para protesto"**, informe a quantidade de dias depois do vencimento do boleto para o protesto automático. No campo **"Contabilizar dia útil ou dias corridos"**, escolha entre a contabilização para dias úteis ou dias corridos.
 - No campo **"Instrução de negativação"**, configure se o título deve ou não ser negativado. Se selecionada a opção **"Negativar",** do campo **"Dias para negativação"**, informe a quantidade de dias corridos depois do vencimento do boleto para a negativação automática.
 
-**Nota:** o campo Dias para protesto deve receber valores entre 1 e 99 dias. O campo Dias para negativação deve receber valores entre 2 e 99 dias. 
+**Nota:** o campo Dias para protesto deve receber valores entre 1 e 99 dias. O campo Dias para negativação deve receber valores entre 2 e 99 dias.
 
 **Nota:** para as contas do Banco Itaú não é possível negativar e protestar o título ao mesmo tempo.
 
@@ -97,7 +97,7 @@ Defina no campo **"Data da Multa"** a partir de qual data será cobrada a multa,
 
 Se for selecionada a opção Configurar quantidade de dias, o campo **"Dias para multa"**, deverá ser preenchido com um valor maior que zero e que não seja negativo.
 
-**Observação:** é obrigatório preenchimento de todos os campos que forem habilitados. 
+**Observação:** é obrigatório preenchimento de todos os campos que forem habilitados.
 
 **Nota:** os campos **"Dias para juros"** e **"Dias para multa"** devem ser preenchidos com um valor maior que zero e que não seja negativo.
 
@@ -107,7 +107,7 @@ Se for selecionada a opção Configurar quantidade de dias, o campo **"Dias para
 
 Ao concluir o credenciamento, os tópicos configurados corretamente serão marcados como finalizados, permitindo o avanço para a próxima etapa.
 
-### ![Imagem 10: Credenciamento de conta](https://ajuda.sankhya.com.br/hc/article_attachments/42309710710807) Credenciamento de conta
+### Imagem 10: Credenciamento de conta Credenciamento de conta
 
 Forneça os dados da conta, como convênio, carteira e modalidade, além das credenciais geradas no portal Developers da instituição bancária correspondente.
 
@@ -139,7 +139,7 @@ Na etapa Ações Automáticas do Assistente de Melhores Práticas, poderão ser 
 
 ### Baixa automática
 
-Defina a **"Baixa automática"** conforme as alternativas: 
+Defina a **"Baixa automática"** conforme as alternativas:
 
 - Não realizar;
 - Realizar na data de pagamento;
@@ -172,7 +172,7 @@ No campo **"TOP Baixa boleto"** informe uma TOP de lançamento ao título. Lembr
 
 ### Conciliação automática
 
-O campo **"Conciliação automática"** pode ser configurado apenas quando o campo Baixa Automática não estiver com a opção **"Não realizar"** selecionada. Nele, defina a forma da Conciliação Automática, conforme as opções: 
+O campo **"Conciliação automática"** pode ser configurado apenas quando o campo Baixa Automática não estiver com a opção **"Não realizar"** selecionada. Nele, defina a forma da Conciliação Automática, conforme as opções:
 
 - Não realizar;
 - Realizar na data de pagamento;

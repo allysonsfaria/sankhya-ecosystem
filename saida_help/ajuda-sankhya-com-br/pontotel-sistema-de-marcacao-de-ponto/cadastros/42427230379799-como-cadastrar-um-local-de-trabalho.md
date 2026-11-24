@@ -3,7 +3,7 @@ id: "42427230379799"
 titulo: "Como cadastrar um local de trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427230379799-Como-cadastrar-um-local-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:55Z"
+atualizado_em: "2026-11-11T16:13:34Z"
 rotulos: ["sync_hc", "pontotel_6a332851b083ccbe02cce336", "sync_hash_5d4aad9a999d", "pontotel"]
 ---
 
@@ -58,5 +58,3 @@ Por padrão, pode deixar esses campos em branco, mas há opções que permitem a
 ---
 
 Pronto! Seu novo local de trabalho foi configurado com sucesso e já está disponível na plataforma. Com essas definições ajustadas, você garantirá maior precisão no acompanhamento das jornadas e na gestão das folhas de ponto, tornando sua operação mais eficiente e organizada!
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

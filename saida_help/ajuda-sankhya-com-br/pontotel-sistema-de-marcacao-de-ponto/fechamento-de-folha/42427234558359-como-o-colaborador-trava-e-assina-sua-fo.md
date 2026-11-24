@@ -3,7 +3,7 @@ id: "42427234558359"
 titulo: "Como o colaborador trava e assina sua folha de ponto para o fechamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427234558359-Como-o-colaborador-trava-e-assina-sua-folha-de-ponto-para-o-fechamento"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-03T13:29:54Z"
+atualizado_em: "2026-11-11T16:13:32Z"
 rotulos: ["sync_hc", "pontotel_6a3328530971f31bce8f8b26", "sync_hash_626a2ed99a3b", "pontotel"]
 ---
 
@@ -12,7 +12,7 @@ rotulos: ["sync_hc", "pontotel_6a3328530971f31bce8f8b26", "sync_hash_626a2ed99a3
 A Pontotel oferece a funcionalidade de **travamento bilateral**, que permite ao próprio colaborador iniciar o processo de travamento da sua folha de ponto. Nesse fluxo, ele também realiza a **assinatura eletrônica**, formalizando o aceite das informações registradas.
 Essa abordagem garante que o colaborador revise e valide os dados antes da finalização, promovendo mais autonomia, segurança e transparência no gerenciamento das informações. Confira abaixo como realizar esse processo.
 
-> ⚠️ Atenção: Antes de iniciar o travamento e assinatura, é necessário que o colaborador tenha permissão para visualizar e travar sua folha de ponto. Caso não tenha acesso, entre em contato com o gestor, com o RH ou com a equipe de suporte da Pontotel para fazer os ajustes necessários na permissão de "funcionário".
+> ⚠️ Atenção: Antes de iniciar o travamento e assinatura, é necessário que o colaborador tenha permissão para visualizar e travar sua folha de ponto.
 
 ---
 
@@ -51,5 +51,3 @@ Essa abordagem garante que o colaborador revise e valide os dados antes da final
 > ⚠️ Atenção: a funcionalidade de travamento bilateral com assinatura eletrônica faz parte do módulo "**Gestão de Ponto Participativa"**. Caso sua empresa ainda não tenha esse recurso contratado, preencha [este formulário](https://forms.ploomes.com/form/70de62ee610b42bd82e4c0f9b6d2e195) e agende uma consultoria sem compromisso com nossa equipe.
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

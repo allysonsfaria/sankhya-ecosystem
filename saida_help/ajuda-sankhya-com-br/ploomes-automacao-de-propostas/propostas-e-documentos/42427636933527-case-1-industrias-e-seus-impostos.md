@@ -3,7 +3,7 @@ id: "42427636933527"
 titulo: "Case #1: Indústrias e seus impostos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427636933527-Case-1-Ind%C3%BAstrias-e-seus-impostos"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-11T16:14:12Z"
+atualizado_em: "2026-11-11T16:09:38Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452306", "sync_hash_4ec77d21f1d0"]
 ---
 
@@ -56,9 +56,9 @@ Para confirmar, vamos criar negócios com clientes de São Paulo e com clientes 
 
 Vemos que ao selecionar um cliente do RJ, o ICMS automaticamente resulta em 12%, e ao selecionar um cliente de SP, 18%.
 
-Agora, precisamos fazer com que o Ploomes calcule o VALOR do ICMS. Para isso, vamos criar um campo chamado "Valor ICMS" no seu modelo.
+Agora, precisamos fazer com que o Ploomes calcule o VALOR do ICMS.
 
-[![Imagem 4: Agora, precisamos fazer com que o Ploomes calcule o VALOR do ICMS. Para isso, vamos criar um campo chamado "Valor ICMS"…](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369329693/7a2b5720324fc6889e297067/image.png-expires%3D1619632800-signature%3D1c00ac111c96a408329bddda72045e623d5c76d6a76a8ada2793791fee0ecc6c?expires=1786536000&signature=7be9d9f4a3537711fe2adeca049a7adb6ef600e3bffbdf4c0f540b6487e9a3f5&req=dyYuFct3m4hcFb4V1XW4gXjV99ZqWkjMYgcAySIambqRGxHCKwTMvCIlQcmE%0AXo63rAJcYrkUiATqdIcuQhpD0g%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/69777977/5b041b01a9495f0604e424a4/image.png?expires=1619632800&signature=1c00ac111c96a408329bddda72045e623d5c76d6a76a8ada2793791fee0ecc6c)
+[![Imagem 4: Agora, precisamos fazer com que o Ploomes calcule o VALOR do ICMS.](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369329693/7a2b5720324fc6889e297067/image.png-expires%3D1619632800-signature%3D1c00ac111c96a408329bddda72045e623d5c76d6a76a8ada2793791fee0ecc6c?expires=1786536000&signature=7be9d9f4a3537711fe2adeca049a7adb6ef600e3bffbdf4c0f540b6487e9a3f5&req=dyYuFct3m4hcFb4V1XW4gXjV99ZqWkjMYgcAySIambqRGxHCKwTMvCIlQcmE%0AXo63rAJcYrkUiATqdIcuQhpD0g%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/69777977/5b041b01a9495f0604e424a4/image.png?expires=1619632800&signature=1c00ac111c96a408329bddda72045e623d5c76d6a76a8ada2793791fee0ecc6c)
 
 O valor do imposto é calculado através da multiplicação do valor da mercadoria pela alíquota do ICMS, por exemplo:
 
@@ -139,9 +139,7 @@ Valor da mercadoria: R$200,00
 Alíquota do IPI: 15%
 Valor do IPI: 200\*0,15 = R$30,00
 
-Vamos criar um campo chamado "Valor do IPI XX%" para cada seção da sua proposta:
-
-[![Imagem 15: Vamos criar um campo chamado "Valor do IPI XX%" para cada seção da sua proposta:](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369329764/1051b9b9af152766d1d47801/image.png-expires%3D1619632800-signature%3Dc7b5c19c6ebcd1e95d4f4e64837b82b560d25e22a4057b0aed3a1be67d1cddf9?expires=1786536000&signature=a34497db7cc22cc7467c198ef422d20555b2d38e9db0df07fc15a9195ded085d&req=dyYuFct3modbFb4V1XW4gffx0Cdlva3uNE5pmwBd%2Bk6JSZ8n1j%2BiTqZCSi%2FT%0AVnpK4HTmO2qqrEnLbPcdgW1nEA%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/69875373/246f71e1cc52ca296df34e07/image.png?expires=1619632800&signature=c7b5c19c6ebcd1e95d4f4e64837b82b560d25e22a4057b0aed3a1be67d1cddf9)
+[![Imagem 15: Valor da mercadoria : R$200,00 Alíquota do IPI : 15% Valor do IPI : 200*0,15 = R$30,00](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369329764/1051b9b9af152766d1d47801/image.png-expires%3D1619632800-signature%3Dc7b5c19c6ebcd1e95d4f4e64837b82b560d25e22a4057b0aed3a1be67d1cddf9?expires=1786536000&signature=a34497db7cc22cc7467c198ef422d20555b2d38e9db0df07fc15a9195ded085d&req=dyYuFct3modbFb4V1XW4gffx0Cdlva3uNE5pmwBd%2Bk6JSZ8n1j%2BiTqZCSi%2FT%0AVnpK4HTmO2qqrEnLbPcdgW1nEA%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/69875373/246f71e1cc52ca296df34e07/image.png?expires=1619632800&signature=c7b5c19c6ebcd1e95d4f4e64837b82b560d25e22a4057b0aed3a1be67d1cddf9)
 
 E em seguida, adicioná-lo dentro de cada uma das tabelas de produto, como na seguinte imagem:
 
@@ -161,9 +159,7 @@ Podemos observar que o IPI está sendo calculado corretamente de acordo com cada
 
 Vamos calcular agora o valor total do IPI na proposta, isto é, a soma de todos os totais até agora!
 
-O primeiro passo é criar um campo na proposta chamado "Valor IPI", como esse:
-
-[![Imagem 18: O primeiro passo é criar um campo na proposta chamado "Valor IPI", como esse:](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369329789/95e8b0c4f733f58bf5186564/image.png-expires%3D1619632800-signature%3D37adcfe2fd7134eb12789212772277d163c8dd7998405b6d111a4891a6b0cf67?expires=1786536000&signature=023c1e80969bf095878fc5cafd7bbc042ca1f8d0fcf19203da48f30e5e4e6f08&req=dyYuFct3molWFb4V1XW4gd0y%2FeHCSjk46tF00qIH2kngotgDnH%2BMKHHbnIZA%0Az6OMDI%2FXVJOlkpO4R%2BPuMeGrcA%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/69875430/14b207a2ce74b44abd2df847/image.png?expires=1619632800&signature=37adcfe2fd7134eb12789212772277d163c8dd7998405b6d111a4891a6b0cf67)
+[![Imagem 18: Vamos calcular agora o valor total do IPI na proposta, isto é, a soma de todos os totais até agora!](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369329789/95e8b0c4f733f58bf5186564/image.png-expires%3D1619632800-signature%3D37adcfe2fd7134eb12789212772277d163c8dd7998405b6d111a4891a6b0cf67?expires=1786536000&signature=023c1e80969bf095878fc5cafd7bbc042ca1f8d0fcf19203da48f30e5e4e6f08&req=dyYuFct3molWFb4V1XW4gd0y%2FeHCSjk46tF00qIH2kngotgDnH%2BMKHHbnIZA%0Az6OMDI%2FXVJOlkpO4R%2BPuMeGrcA%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/69875430/14b207a2ce74b44abd2df847/image.png?expires=1619632800&signature=37adcfe2fd7134eb12789212772277d163c8dd7998405b6d111a4891a6b0cf67)
 
 O segundo passo é configurar a fórmula, de maneira que o campo some todos os campos "Valor do IPI XX%" e traga o resultado desejado.
 

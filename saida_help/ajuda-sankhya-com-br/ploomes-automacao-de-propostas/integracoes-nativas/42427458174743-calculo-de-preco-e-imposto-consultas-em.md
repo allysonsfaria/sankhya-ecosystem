@@ -3,7 +3,7 @@ id: "42427458174743"
 titulo: "Cálculo de Preço e Imposto: consultas em tempo real pela integração Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427458174743-C%C3%A1lculo-de-Pre%C3%A7o-e-Imposto-consultas-em-tempo-real-pela-integra%C3%A7%C3%A3o-Sankhya"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:45Z"
+atualizado_em: "2026-11-11T16:10:16Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_11157483", "sync_hash_6c87a4e0517a"]
 ---
 
@@ -413,5 +413,3 @@ Sim. Os impostos CBS, IBS e IS da reforma tributária estão disponíveis na nov
 [Integração com o ERP Sankhya](https://sankhya.zendesk.com/hc/pt-br/articles/42427469505431#h_9ff0a01b90)
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

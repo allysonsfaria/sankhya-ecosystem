@@ -3,7 +3,7 @@ id: "42427480363927"
 titulo: "Quais são os campos obrigatórios para realizar importação em cada entidade?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427480363927-Quais-s%C3%A3o-os-campos-obrigat%C3%B3rios-para-realizar-importa%C3%A7%C3%A3o-em-cada-entidade"
 trilha: "PLOOMES: Automação de propostas  > Importações"
-atualizado_em: "2026-08-11T16:14:37Z"
+atualizado_em: "2026-11-11T16:09:54Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5724761", "sync_hash_ab3a5b792264"]
 ---
 
@@ -161,4 +161,4 @@ Abaixo você confere uma sugestão de conteúdo disponível em nossa plataforma 
 
 [![Imagem 2: Abaixo você confere uma sugestão de conteúdo disponível em nossa plataforma que se relaciona ao tema deste artigo.](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2048792473/5d46f57f658a8f3bb2a2f5c22999/Teste+01.png?expires=1786536000&signature=19c67ec2366e166762b798c50985c3878c1ea34ff95e17343f57aade1e8b13c5&req=diAjHs53n4VYWvMW3nq%2BgVrd0AwA4WD7R5XarSkp7JdgPr3zDPbeMNI51yKg%0AynjkO15UziZQkvMeC1mCENJiYzc%3D%0A)](https://universidade.ploomes.com/courses/boas-praticas-para-a-importacao-de-dados)
 
-Dúvidas, comentários ou sugestões? Entre em contato com nosso time de suporte! Nos vemos online.
+Dúvidas, comentários ou sugestões? Nos vemos online.

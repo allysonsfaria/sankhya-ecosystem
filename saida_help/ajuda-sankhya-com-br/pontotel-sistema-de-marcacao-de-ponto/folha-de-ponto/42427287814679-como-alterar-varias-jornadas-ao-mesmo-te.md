@@ -3,7 +3,7 @@ id: "42427287814679"
 titulo: "Como alterar várias jornadas ao mesmo tempo direto na folha do funcionário?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427287814679-Como-alterar-v%C3%A1rias-jornadas-ao-mesmo-tempo-direto-na-folha-do-funcion%C3%A1rio"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:41Z"
+atualizado_em: "2026-11-11T16:12:44Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d5957f01b05d0a2db7", "sync_hash_34fa1d418ab2"]
 ---
 
@@ -31,5 +31,3 @@ Veja como aproveitar esse recurso para otimizar sua rotina de gestão.
 ---
 
 Alterar jornadas em massa pela folha de ponto garante mais agilidade e precisão na gestão da equipe, reduzindo retrabalho e evitando erros manuais.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

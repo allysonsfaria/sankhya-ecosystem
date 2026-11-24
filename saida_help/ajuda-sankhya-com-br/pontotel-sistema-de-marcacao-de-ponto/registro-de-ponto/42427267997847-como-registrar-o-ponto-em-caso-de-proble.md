@@ -3,7 +3,7 @@ id: "42427267997847"
 titulo: "Como registrar o ponto em caso de problemas com o dispositivo habitual"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427267997847-Como-registrar-o-ponto-em-caso-de-problemas-com-o-dispositivo-habitual"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:57Z"
+atualizado_em: "2026-11-11T16:13:38Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a467db542cd9ce0e0711a97", "sync_hash_677bdae509cc"]
 ---
 
@@ -79,5 +79,3 @@ Também disponível para celulares e tablets. Além do registro de ponto, permit
 > ⚠️ Importante: o uso de uma plataforma alternativa depende de ela estar habilitada pela sua empresa. Caso não consiga acessar nenhuma das opções acima, entre em contato com o RH ou DP para verificar quais plataformas estão disponíveis para você.
 
 ---
-
-Se precisar de auxílio, entre em contato com o nosso time pelo Chat integrado na plataforma ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700)!

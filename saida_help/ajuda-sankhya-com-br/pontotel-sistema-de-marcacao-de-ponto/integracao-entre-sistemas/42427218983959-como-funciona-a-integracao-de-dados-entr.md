@@ -3,7 +3,7 @@ id: "42427218983959"
 titulo: "Como funciona a integração de dados entre Pontotel e Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427218983959-Como-funciona-a-integra%C3%A7%C3%A3o-de-dados-entre-Pontotel-e-Sankhya"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Integração entre sistemas"
-atualizado_em: "2026-08-03T13:29:58Z"
+atualizado_em: "2026-11-11T16:13:40Z"
 rotulos: ["sync_hc", "pontotel_6a3328db515a79b2c9b8c24d", "sync_hash_91fc38cd3234", "pontotel"]
 ---
 
@@ -82,5 +82,3 @@ A ativação da integração entre Pontotel e Sankhya segue um processo estrutur
 ---
 
 Essa integração bidirecional é a forma mais **fácil** de garantir a **evolução** dos seus processos. O Sankhya centraliza os cadastros de **pessoas**, e a Pontotel devolve os dados de ponto prontos para o fechamento da folha, garantindo uma **gestão** unificada e **simples**.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

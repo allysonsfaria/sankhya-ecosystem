@@ -3,7 +3,7 @@ id: "42427449437591"
 titulo: "Como iniciar uma conversa no WhatsApp a partir do cadastro do cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427449437591-Como-iniciar-uma-conversa-no-WhatsApp-a-partir-do-cadastro-do-cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:55Z"
+atualizado_em: "2026-11-11T16:10:48Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452131", "sync_hash_3ca62380e186"]
 ---
 
@@ -24,5 +24,3 @@ Ao clicar nesse botão, uma nova aba do WhatsApp Web será aberta com a conversa
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

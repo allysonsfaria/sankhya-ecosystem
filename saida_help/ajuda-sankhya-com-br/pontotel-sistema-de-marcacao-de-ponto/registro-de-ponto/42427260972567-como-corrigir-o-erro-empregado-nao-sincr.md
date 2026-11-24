@@ -3,7 +3,7 @@ id: "42427260972567"
 titulo: "Como corrigir o erro \"Empregado não sincronizado com o REP-P\" no registro de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427260972567-Como-corrigir-o-erro-Empregado-n%C3%A3o-sincronizado-com-o-REP-P-no-registro-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:36Z"
+atualizado_em: "2026-11-11T16:12:26Z"
 rotulos: ["sync_hc", "pontotel_6a3329e9a2c1fa6c53e65612", "sync_hash_b31a9b8991df", "pontotel"]
 ---
 
@@ -53,5 +53,3 @@ Caso o erro persista no App BatePonto, é necessário fazer uma sincronização 
 ---
 
 A sincronização com o REP-P entre a plataforma e os dispositivos é fundamental para garantir que todos os dados permaneçam atualizados e devidamente relacionados. Caso enfrente outros problemas de sincronização, confira [neste artigo](https://sankhya.zendesk.com/hc/pt-br/articles/42427311159191) como solicitar a sincronização de todos os empregados pelo site Gestão. Já [neste outro artigo](https://sankhya.zendesk.com/hc/pt-br/articles/42427348467991), você verá como realizar a sincronização dos locais de trabalho.
-
-Caso o aviso persista mesmo após esse ajuste, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

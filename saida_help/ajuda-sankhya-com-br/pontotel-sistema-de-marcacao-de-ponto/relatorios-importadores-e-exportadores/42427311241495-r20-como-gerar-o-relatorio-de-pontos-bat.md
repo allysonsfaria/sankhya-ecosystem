@@ -3,7 +3,7 @@ id: "42427311241495"
 titulo: "R20 - Como gerar o relatório de pontos batidos fora do local de trabalho cadastrado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427311241495-R20-Como-gerar-o-relat%C3%B3rio-de-pontos-batidos-fora-do-local-de-trabalho-cadastrado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:02Z"
+atualizado_em: "2026-11-11T16:12:24Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_56103ecc4469", "pontotel_6a3329ece24168b2410f476a"]
 ---
 
@@ -44,5 +44,3 @@ Entre as informações listadas no relatório, estão:
 ---
 
 O relatório R20 é uma ferramenta indispensável para a gestão do controle de ponto fora do local fixo, facilitando a auditoria de marcações externas e o acompanhamento detalhado da rotina dos colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

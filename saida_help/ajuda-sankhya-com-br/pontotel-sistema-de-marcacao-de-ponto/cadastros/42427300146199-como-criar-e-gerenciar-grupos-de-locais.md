@@ -3,7 +3,7 @@ id: "42427300146199"
 titulo: "Como criar e gerenciar Grupos de Locais"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427300146199-Como-criar-e-gerenciar-Grupos-de-Locais"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:53:51Z"
+atualizado_em: "2026-11-11T16:11:58Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_a5adb201f25e", "pontotel_6a33ee20c98cb287eb5718fa"]
 ---
 
@@ -43,5 +43,3 @@ Se você precisar adicionar ou remover locais de um grupo já existente, o proce
 
 Pronto! Seu grupo de locais está criado.
 Agora, ao gerar relatórios ou filtrar a folha de ponto, você poderá selecionar apenas o nome deste Grupo, facilitando a visualização e a **gestão** de múltiplas equipes de forma ágil e organizada.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

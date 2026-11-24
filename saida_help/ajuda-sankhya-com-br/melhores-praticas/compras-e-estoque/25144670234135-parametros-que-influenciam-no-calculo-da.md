@@ -3,7 +3,7 @@ id: "25144670234135"
 titulo: "Parâmetros que influenciam no cálculo da Data de Vencimento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/25144670234135-Par%C3%A2metros-que-influenciam-no-c%C3%A1lculo-da-Data-de-Vencimento"
 trilha: "Melhores Práticas > Compras e Estoque"
-atualizado_em: "2026-07-22T14:46:03Z"
+atualizado_em: "2026-10-29T16:10:02Z"
 rotulos: ["Configuração", "Movimentação Financeira", "Parâmetros", "Preferências", "Financeiro", "Parâmetros que influenciam no cálculo da Data de Vencimento"]
 ---
 
@@ -57,7 +57,10 @@ Quando o parâmetro "Utiliza regra de vencimento para dias fixos? - **USARDIAFIX
 
 (1)** MTDTVENAPRZO** - Manter venc. na cópia financeiros do faturamento?
 
-Quando ligado o sistema mantém a data de vencimento ao realizar a cópia de financeiros no faturamento. Quando desligado o vencimento será recalculado.
+- Nenhum: não mantém o vencimento em nenhum faturamento; os vencimentos são recalculados (padrão).
+- Venda: mantém o vencimento só no faturamento de pedidos de venda.
+- Compra: mantém o vencimento só no faturamento de pedidos de compra.
+- Ambos: mantém o vencimento no faturamento de pedidos de compra e de venda.
 
 **Observação:** para tratar o vencimento do novo financeiro de acordo com o pedido, é necessário que o sistema esteja tratando uma nota por pedido, seja uma nota a ser faturada de cada parceiro ou que a opção de **"Uma nota para cada"** esteja marcada.
 

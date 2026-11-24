@@ -3,7 +3,7 @@ id: "42427484858007"
 titulo: "Por que não consigo integrar o Gmail ao Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427484858007-Por-que-n%C3%A3o-consigo-integrar-o-Gmail-ao-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-10T18:02:59Z"
+atualizado_em: "2026-11-11T16:10:25Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452339", "sync_hash_6a0184b0a045"]
 ---
 
@@ -35,5 +35,3 @@ Com essa senha habilitada, podemos tentar realizar a integração de e-mail nova
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

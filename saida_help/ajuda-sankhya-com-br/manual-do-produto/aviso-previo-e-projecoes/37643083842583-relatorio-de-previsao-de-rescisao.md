@@ -3,7 +3,7 @@ id: "37643083842583"
 titulo: "Relatório de Previsão de Rescisão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37643083842583-Relat%C3%B3rio-de-Previs%C3%A3o-de-Rescis%C3%A3o"
 trilha: "Manual do Produto > Pessoas+ > Rescisão > Aviso Prévio e Projeções"
-atualizado_em: "2026-07-29T16:10:56Z"
+atualizado_em: "2026-10-30T12:26:16Z"
 rotulos: ["Configuração", "Relatórios", "Financeiro", "eSocial", "Aviso Prévio", "Pessoal+", "Previsão de rescisão", "ID: br.com.sankhya.mgepes.rh.DashControlePrevRescisao", "Simulação"]
 ---
 
@@ -45,7 +45,7 @@ O Relatório de **Previsão de Rescisão** permite visualizar, de forma segura e
 
 ######
 
-O Relatório de Previsão de Rescisão é um **dashboard de simulação**, que permite:
+O Relatório de Previsão de Rescisão é um **dashboard** **de simulação**, que permite:
 
 - visualizar uma **estimativa dos valores devidos em uma rescisão**;
 - analisar os custos de desligamento de **um ou mais colaboradores**;
@@ -68,7 +68,7 @@ Antes de utilizar o relatório, verifique:
 - folha de pagamento com dados atualizados (salários, eventos e vínculos);
 - configurações contábeis de provisão e de cálculo de provisão devidamente cadastradas e, preferencialmente, atualizadas para os colaboradores que terão a simulação dos valores.
 
-O relatório **não substitui** o cálculo oficial da rescisão. Ele serve exclusivamente para **análise e simulação**.
+![Imagem 1: O relatório não substitui o cálculo oficial da rescisão. Ele serve exclusivamente para análise e simulação .](https://ajuda.sankhya.com.br/hc/article_attachments/37647594224407) O relatório **não substitui** o cálculo oficial da rescisão. Ele serve exclusivamente para **análise e simulação**.
 
 #### Configurações relacionadas
 
@@ -81,7 +81,7 @@ Ao acioná-lo:
 3. Mova as colunas para o quadro **Colunas selecionadas**.
 4. Clique em **Salvar** para aplicar as alterações.
 
-   [GIF animado: Imagem 1: Clique em Salvar para aplicar as alterações.](https://ajuda.sankhya.com.br/hc/article_attachments/37664324685719)
+   [GIF animado: Imagem 2: Clique em Salvar para aplicar as alterações.](https://ajuda.sankhya.com.br/hc/article_attachments/37664324685719)
 
 ######
 
@@ -89,7 +89,7 @@ Ao acioná-lo:
 
 ######
 
-[GIF animado: Imagem 2: 3. Jornada de Uso](https://ajuda.sankhya.com.br/hc/article_attachments/37649543181079)
+[GIF animado: Imagem 3: 3. Jornada de Uso](https://ajuda.sankhya.com.br/hc/article_attachments/37649543181079)
 
 1. Acesse a tela **Previsão de Rescisão** (Pessoal+ > Consultas).
 2. Selecione os filtros:
@@ -115,7 +115,7 @@ Ao acioná-lo:
 
 6. Faça a exportação para Excel ou PDF para análises com grande volume de dados clicando no botão **Exportar grade** e escolhendo a opção desejada.
 
-![Imagem 3: 6. Faça a exportação para Excel ou PDF para análises com grande volume de dados clicando no botão Exportar grade e…](https://ajuda.sankhya.com.br/hc/article_attachments/37664503132055)
+![Imagem 4: Faça a exportação para Excel ou PDF para análises com grande volume de dados clicando no botão Exportar grade e…](https://ajuda.sankhya.com.br/hc/article_attachments/37664503132055)
 
 ######
 
@@ -137,7 +137,7 @@ Ao acioná-lo:
 - Utilize o relatório para **simulações prévias**, antes de efetivar desligamentos.
 - Compare diferentes datas ou tipos de rescisão para avaliar impactos financeiros.
 - Use o relatório como apoio em reuniões de planejamento com áreas financeiras ou de gestão.
-- Utilize a exportação para Excel em análises com grande volume de dados.
+- Utilizea exportação para Excel em análises com grande volume de dados.
 
 ######
 

@@ -3,7 +3,7 @@ id: "44010547422231"
 titulo: "Como integrar a Wake com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010547422231-Como-integrar-a-Wake-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:40:01Z"
+atualizado_em: "2026-11-11T16:06:33Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_105", "sync_hash_2fddb9e72a36"]
 ---
 
@@ -40,5 +40,3 @@ Ao criar ou editar o token, você poderá configurar as seguintes opções:
 **Visualizar o Token:** Após salvar, volte à tela de **Integrações > Tokens**, onde você poderá visualizar o token gerado. Esse token estará disponível para ser usado nas integrações, como a integração com a Flowbiz.
 
 **Pronto! Sua chave API foi criada automaticamente.**
-
-Basta encaminhar ao time de suporte técnico, pelo e-mail: [\*\*tokens@flowbiz.com.br \*\*](mailto:tokens@flowbiz.com.br)

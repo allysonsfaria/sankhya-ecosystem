@@ -3,7 +3,7 @@ id: "42427293229463"
 titulo: "Saiba por que ocorre o logoff automático no site BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427293229463-Saiba-por-que-ocorre-o-logoff-autom%C3%A1tico-no-site-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-07T16:17:43Z"
+atualizado_em: "2026-11-11T16:12:33Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e10fe6c320fc77abb5", "sync_hash_8739aff885d5"]
 ---
 
@@ -68,5 +68,3 @@ Processo no navegador Google Chrome:
 ---
 
 O descadastramento do coletor é uma medida de segurança para garantir que apenas equipamentos autorizados sejam usados para registro de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

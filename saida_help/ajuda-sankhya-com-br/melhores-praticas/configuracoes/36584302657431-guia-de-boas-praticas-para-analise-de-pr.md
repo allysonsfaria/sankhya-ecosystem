@@ -3,7 +3,7 @@ id: "36584302657431"
 titulo: "Guia de Boas Práticas para Análise de Problemas com Jobs"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/36584302657431-Guia-de-Boas-Pr%C3%A1ticas-para-An%C3%A1lise-de-Problemas-com-Jobs"
 trilha: "Melhores Práticas > Configurações"
-atualizado_em: "2026-07-22T14:22:45Z"
+atualizado_em: "2026-11-18T13:58:44Z"
 rotulos: ["Configuração", "Servidor", "Parâmetros", "Parâmetro", "SERVERHOSTSCHED", "Sankhya", "JOBs", "Resolução de Problemas"]
 ---
 
@@ -101,6 +101,14 @@ Define o intervalo, em minutos, para execução do job de envio de mensagens (Pa
 **(1)** Evite ativar todos os JOBs ao mesmo tempo.
 
 **(2)** Utilize o argumento `-Dsankhyaw.only.jobs` para liberar somente os JOBs necessários às suas validações.
+
+#### 7. Reinicie o sistema:
+
+**(1)** Caso as verificações anteriores não resolvam o problema, avalie a possibilidade de reiniciar a base de produção.
+
+**(2)** Após a reinicialização, verifique se os JOBs voltaram a ser executados normalmente.
+
+**OBSERVAÇÃO:** A reinicialização deve ser previamente alinhada com os responsáveis pelo ambiente, considerando os impactos na operação.
 
 ##### CAUSA:
 

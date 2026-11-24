@@ -3,7 +3,7 @@ id: "42427368195095"
 titulo: "Como fazer o cadastro de coletor ou login no Site BatePonto (web)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427368195095-Como-fazer-o-cadastro-de-coletor-ou-login-no-Site-BatePonto-web"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:18Z"
+atualizado_em: "2026-11-11T16:11:32Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f3644767e7bbb8ce4b63", "sync_hash_7d10504c8c86"]
 ---
 
@@ -68,4 +68,3 @@ Preencha as informações solicitadas:
 ---
 
 O Site BatePonto transforma seu computador ou notebook em um relógio de ponto seguro e prático, garantindo que sua jornada seja registrada com **transparência** e agilidade.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

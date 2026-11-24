@@ -3,7 +3,7 @@ id: "42427234483351"
 titulo: "Como consultar a folha e gerar o espelho de ponto de um colaborador demitido/desligado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427234483351-Como-consultar-a-folha-e-gerar-o-espelho-de-ponto-de-um-colaborador-demitido-desligado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:55Z"
+atualizado_em: "2026-11-11T16:13:34Z"
 rotulos: ["sync_hc", "pontotel_6a33285343befeb85350d45c", "pontotel", "sync_hash_cd6b91487d65"]
 ---
 
@@ -37,5 +37,3 @@ Veja como é simples:
 ---
 
 Ao fazer o filtro e seleção pela tela de cadastro de empregados, é possível acessar o cadastro, folha de ponto de histórico dos colaboradores demitidos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

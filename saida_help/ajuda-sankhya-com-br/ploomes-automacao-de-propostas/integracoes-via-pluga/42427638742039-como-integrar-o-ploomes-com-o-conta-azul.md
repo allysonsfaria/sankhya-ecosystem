@@ -3,7 +3,7 @@ id: "42427638742039"
 titulo: "Como integrar o Ploomes com o Conta Azul (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427638742039-Como-integrar-o-Ploomes-com-o-Conta-Azul-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:40Z"
+atualizado_em: "2026-11-11T16:09:29Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9011070", "sync_hash_ae89160d239c"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_9011070", "sync_hash_ae89160d239c"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o Conta Azul
 
@@ -87,4 +85,4 @@ Através do botão “**+ inserir infos do Conta Azul**” você consegue seleci
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.co](mailto:suporte@pluga.co)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.

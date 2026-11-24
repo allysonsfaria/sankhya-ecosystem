@@ -3,7 +3,7 @@ id: "42427411397015"
 titulo: "Como criar alertas por e-mail com automações genéricas para os principais eventos dos seus Negócios?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427411397015-Como-criar-alertas-por-e-mail-com-automa%C3%A7%C3%B5es-gen%C3%A9ricas-para-os-principais-eventos-dos-seus-Neg%C3%B3cios"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:22Z"
+atualizado_em: "2026-11-11T16:11:11Z"
 rotulos: ["sync_hc", "ploomes_5452246", "ploomes", "sync_hash_1ff545677902"]
 ---
 
@@ -150,5 +150,3 @@ Para utilizar os modelos de mensagem, basta copiar o código disponibilizado em 
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

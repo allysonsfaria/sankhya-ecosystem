@@ -3,15 +3,16 @@ id: "28240000315543"
 titulo: "PIS sobre a folha de pagamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento"
 trilha: "Manual do Produto > Pessoas+ > Encargos e Obrigações Legais > Regras de IRRF e Incidências"
-atualizado_em: "2026-09-26T00:35:08Z"
+atualizado_em: "2026-11-09T17:25:52Z"
 rotulos: ["Configuração", "PIS", "Impostos", "eSocial", "Folha de Pagamento", "Legislação"]
 ---
 
 # PIS sobre a folha de pagamento
 
-| O que é necessário saber? | |
+|  |  |
 | --- | --- |
-| [Legislações vigentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Legisla%C3%A7%C3%B5esvigentes)   - [Empresas que são enquadradas na regra](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Empresasques%C3%A3oenquadradasnaregra) - [Alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Al%C3%ADquota) - [Base de cálculo](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Basedec%C3%A1lculo) - [Prazo de pagamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Prazodepagamento) - [Fato gerador](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Fatorgerador) | [Parametrizações do sistema](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Parametriza%C3%A7%C3%B5esdosistema)   - [Tela Registro Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TelaRegistroFiscal) - [Tela de Eventos](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TeladeEventos) - [Tela de Processos](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TeladeProcessos) - [Tela de Cálculos](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TeladeC%C3%A1lculos) - [Resumo da Folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#ResumodaFolha) - [Integração com o Financeiro por Evento](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Integra%C3%A7%C3%A3ocomoFinanceiroporEvento) |
+| **O que é necessário saber?** |  |
+| [Legislações vigentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Legisla%C3%A7%C3%B5esvigentes) - [Empresas que são enquadradas na regra](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Empresasques%C3%A3oenquadradasnaregra) - [Alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Al%C3%ADquota) - [Base de cálculo](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Basedec%C3%A1lculo) - [Prazo de pagamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Prazodepagamento) - [Fato gerador](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Fatorgerador) | [Parametrizações do sistema](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Parametriza%C3%A7%C3%B5esdosistema) - [Tela Registro Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TelaRegistroFiscal) - [Tela de Eventos](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TeladeEventos) - [Tela de Processos](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TeladeProcessos) - [Tela de Cálculos](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#TeladeC%C3%A1lculos) - [Resumo da Folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#ResumodaFolha) - [Integração com o Financeiro por Evento](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#Integra%C3%A7%C3%A3ocomoFinanceiroporEvento) |
 
 ---
 
@@ -87,7 +88,7 @@ Pagamento dos salários.
 ## Parametrizações do sistema
 
 ```
- Estas funcionalidades das telas estarão disponíveis a partir das versões:
+![versão FINAL.png](https://ajuda.sankhya.com.br/hc/article_attachments/28392426680983) Estas funcionalidades das telas estarão disponíveis a partir das versões:
            Pessoal+ 5.21
            sanEsocial 3.8
 ```
@@ -318,12 +319,12 @@ Exemplo: mensal 13º com alíquota 1%
 
 Os eventos de desconto do PIS PASEP sobre a folha de pagamento calculados na referência deverão ser integrados com o financeiro.
 
-**(1)** **Pessoal+:** através da rotina **"Integração com financeiro por evento"**, conforme exemplo abaixo:
+**(1)** **Pessoal+\*\*\*\*:** através da rotina **"Integração com financeiro por evento"**, conforme exemplo abaixo:
 
-[GIF animado: Imagem 34: (1) Pessoal+ : através da rotina "Integração com financeiro por evento" , conforme exemplo abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/28249381111191)
+[GIF animado: Imagem 34: (1) Pessoal+\*\*\*\*: através da rotina "Integração com financeiro por evento" , conforme exemplo abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/28249381111191)
 
 **(1)** **MGE:** por meio da rotina **"Integração com o Financeiro"**, conforme ilustrado abaixo:
 
-[GIF animado: Imagem 35: (1) MGE : por meio da rotina "Integração com o Financeiro" , conforme ilustrado abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/28919391389847)
+[GIF animado: Imagem 35: (1) MGE: por meio da rotina "Integração com o Financeiro" , conforme ilustrado abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/28919391389847)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/28240000315543-PIS-sobre-a-folha-de-pagamento#top)

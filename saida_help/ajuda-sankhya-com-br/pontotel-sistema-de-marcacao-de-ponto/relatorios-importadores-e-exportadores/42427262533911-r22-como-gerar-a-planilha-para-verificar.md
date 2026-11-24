@@ -3,7 +3,7 @@ id: "42427262533911"
 titulo: "R22 - Como gerar a Planilha para Verificar Folhas (Checklist de Fechamento)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427262533911-R22-Como-gerar-a-Planilha-para-Verificar-Folhas-Checklist-de-Fechamento"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:22Z"
+atualizado_em: "2026-11-11T16:12:14Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_6867f8577c4a", "pontotel_6a3329fa6f1b95db73b0f3c7"]
 ---
 
@@ -64,5 +64,3 @@ O arquivo `r22-sucesso` é o seu checklist de fechamento. Ele é dividido em aba
 ---
 
 O R22 torna o fechamento de folha mais **fácil** e seguro. Ao utilizá-lo como um checklist antes de fechar o mês, você garante a **transparência** e a precisão dos dados de todos os colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

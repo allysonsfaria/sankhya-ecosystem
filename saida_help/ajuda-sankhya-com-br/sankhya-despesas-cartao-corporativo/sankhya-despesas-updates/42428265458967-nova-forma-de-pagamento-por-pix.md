@@ -3,7 +3,7 @@ id: "42428265458967"
 titulo: "Nova forma de pagamento por PIX!"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428265458967-Nova-forma-de-pagamento-por-PIX"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Sankhya Despesas Updates > Sankhya Despesas Updates"
-atualizado_em: "2026-08-03T13:25:40Z"
+atualizado_em: "2026-11-11T16:09:13Z"
 rotulos: ["sync_hc", "espresso_despesas", "sync_hash_1a8d69e0b74b", "espresso_despesas_73000671903"]
 ---
 
@@ -34,5 +34,3 @@ Cada Pix realizado tem uma taxa de 1,5% do valor da transação, com mínimo de 
 Os valores de Pix seguem os limites padrão de transação vigentes na plataforma. Caso precise ajustar esse limite, o administrador pode entrar em contato com a nossa equipe de suporte.
 
 ## Suporte e dúvidas
-
-Caso tenha dúvidas ou dificuldades, acesse em [Area Pix](https://suporte.sankhyadespesas.com.br/support/solutions/folders/73000577581) ou abra um chamado: suporte@espressoapp.com.br.

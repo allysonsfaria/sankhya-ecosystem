@@ -2,7 +2,7 @@
 id: "https://developer.sankhya.com.br/docs/marketplace"
 titulo: "Marketplace"
 url: "https://developer.sankhya.com.br/docs/marketplace"
-atualizado_em: "2026-04-10T10:39:07.000Z"
+trilha: "Docs > Marketplace"
 ---
 
 # Marketplace
@@ -11,10 +11,10 @@ O [Marketplace Sankhya](https://marketplace.sankhya.com.br/) é a vitrine digita
 
 ### Propósito do Marketplace
 
-* Centralizar em um só lugar todas as soluções que complementam o Sankhya ERP e demais produtos do grupo Sankhya.
-* Dar visibilidade para parceiros e fornecedores, permitindo que apresentem suas soluções.
-* Facilitar a contratação de serviços e produtos, com informações organizadas e transparentes.
-* Gerar oportunidades de negócio (leads) para a Sankhya e parceiros.
+- Centralizar em um só lugar todas as soluções que complementam o Sankhya ERP e demais produtos do grupo Sankhya.
+- Dar visibilidade para parceiros e fornecedores, permitindo que apresentem suas soluções.
+- Facilitar a contratação de serviços e produtos, com informações organizadas e transparentes.
+- Gerar oportunidades de negócio (leads) para a Sankhya e parceiros.
 
 ### Como anunciar uma solução no Marketplace
 
@@ -29,10 +29,10 @@ O [Marketplace Sankhya](https://marketplace.sankhya.com.br/) é a vitrine digita
 
 Para cadastrar e anunciar uma solução no Marketplace, o parceiro precisa ter acesso ao Portal do Desenvolvedor. Esse acesso pode ocorrer de duas formas:
 
-**Cadastro no Programa Sankhya Developer**\
+**Cadastro no Programa Sankhya Developer**
 O parceiro se inscreve no [programa Sankhya Developer](https://www.sankhya.com.br/developers/) e obtém acesso ao portal.
 
-**Solicitação de acesso/permissão pela empresa**\
+**Solicitação de acesso/permissão pela empresa**
 Caso a empresa já possua acesso ao [Portal do Desenvolvedor](https://areadev.sankhya.com.br/), o usuário precisará solicitar permissão interna para criar a solução e cadastrá-la no Marketplace.
 
 Para mais detalhes, veja a [documentação do Portal do Desenvolvedor](https://developer.sankhya.com.br/docs/portal-do-desenvolvedor) e o artigo sobre a [aba de anúncio no Marketplace dentro do Portal do Desenvolvedor](https://developer.sankhya.com.br/docs/como-cadastrar-uma-solucao-no-marketplace-via-portal-do-desenvolvedor).
@@ -47,7 +47,7 @@ Simples e sem necessidade de integração técnica.
 
 **Para soluções que se conectam ao Sankhya ERP (Sankhya Om)**
 
-Após negociação com o cliente, o parceiro deve adicionar o cliente na aba *Clientes* dentro da solução no [Portal do Desenvolvedor](https://areadev.sankhya.com.br/) para que esta fique disponível para download via tela Minhas Soluções no Sankhya OM do cliente ou para fazer a integração via tela Configurações Gateway no Sankhya OM do cliente.
+Após negociação com o cliente, o parceiro deve adicionar o cliente na aba Clientes dentro da solução no [Portal do Desenvolvedor](https://areadev.sankhya.com.br/) para que esta fique disponível para download via tela Minhas Soluções no Sankhya OM do cliente ou para fazer a integração via tela Configurações Gateway no Sankhya OM do cliente.
 
 Para saber mais sobre a instalação de soluções no Sankhya Om de um cliente, veja as documentações dedicadas para [add-ons](https://developer.sankhya.com.br/docs/minhas-solucoes) e [integrações](https://developer.sankhya.com.br/reference/gerando-tokens-de-integra%C3%A7%C3%A3o-no-sankhyaom).
 
@@ -64,3 +64,9 @@ Catálogo unificado de soluções complementares ao Sankhya ERP e ecossistema Sa
 Facilidade de contato com parceiros.
 
 Transparência e diversidade de escolhas.
+
+Updated 8 months ago
+
+---
+
+Did this page help you?

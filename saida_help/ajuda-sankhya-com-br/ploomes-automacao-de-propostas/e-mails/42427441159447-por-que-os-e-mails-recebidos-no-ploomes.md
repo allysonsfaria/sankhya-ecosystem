@@ -3,7 +3,7 @@ id: "42427441159447"
 titulo: "Por que os e-mails recebidos no Ploomes não estão sendo vinculados automaticamente aos clientes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427441159447-Por-que-os-e-mails-recebidos-no-Ploomes-n%C3%A3o-est%C3%A3o-sendo-vinculados-automaticamente-aos-clientes"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-10T18:02:49Z"
+atualizado_em: "2026-11-11T16:10:30Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452395", "sync_hash_80a77a4917f6"]
 ---
 
@@ -28,5 +28,3 @@ Após a ativação, os novos e-mails recebidos serão vinculados automaticamente
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

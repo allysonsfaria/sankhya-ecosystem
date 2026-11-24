@@ -3,7 +3,7 @@ id: "42427332808855"
 titulo: "Como verificar a data de vencimento do banco de horas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427332808855-Como-verificar-a-data-de-vencimento-do-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:22Z"
+atualizado_em: "2026-11-11T16:11:46Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_b48f36f13ef1", "pontotel_6a33f3053e726fae70a3ab5f"]
 ---
 
@@ -59,4 +59,3 @@ Habilite a opção abaixo:
 ---
 
 Agora que você aprendeu como verificar a data de vencimento do banco de horas do colaborador, poderá gerenciá-lo de forma mais eficiente e precisa, e auxiliará também quando for necessário dar uma [baixa de banco de horas](https://sankhya.zendesk.com/hc/pt-br/articles/42427349304855).
-Se precisar de mais informações ou tiver dúvidas, nossa equipe de suporte está à disposição para ajudar!

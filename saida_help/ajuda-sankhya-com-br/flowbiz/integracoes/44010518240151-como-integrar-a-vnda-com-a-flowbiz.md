@@ -3,7 +3,7 @@ id: "44010518240151"
 titulo: "Como integrar a VNDA com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010518240151-Como-integrar-a-VNDA-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:39:34Z"
+atualizado_em: "2026-11-11T16:06:37Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_104", "sync_hash_f40407952fc1"]
 ---
 
@@ -28,7 +28,5 @@ Siga este passo a passo para gerar um token de acesso para um usuário:
 8. **Salve o token:**
 
 Pronto! Sua chave API foi criada automaticamente.
-
-**Basta encaminhar ao time de suporte técnico**, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)
 
 Agora é só aguardar o desenvolvimento da integração pelo time técnico da Flowbiz.

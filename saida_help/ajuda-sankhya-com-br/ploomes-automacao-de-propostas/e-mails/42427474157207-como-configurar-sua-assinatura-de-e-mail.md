@@ -3,7 +3,7 @@ id: "42427474157207"
 titulo: "Como configurar sua assinatura de e-mail?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427474157207-Como-configurar-sua-assinatura-de-e-mail"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-10T18:03:01Z"
+atualizado_em: "2026-11-11T16:10:24Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452330", "sync_hash_268581000b77"]
 ---
 
@@ -28,5 +28,3 @@ Para configurar ou alterar sua assinatura, siga as instruções abaixo:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

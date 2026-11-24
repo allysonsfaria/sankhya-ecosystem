@@ -3,7 +3,7 @@ id: "42427312229271"
 titulo: "R21 - Como gerar a Planilha para Controle de Banco de Horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427312229271-R21-Como-gerar-a-Planilha-para-Controle-de-Banco-de-Horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:35Z"
+atualizado_em: "2026-11-11T16:12:20Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_148f27442a17", "pontotel_6a3329f584c5ab2970dcd801"]
 ---
 
@@ -65,5 +65,3 @@ O arquivo `r21-sucesso` é o seu extrato detalhado. Cada linha representa um dia
 ---
 
 O R21 é a principal ferramenta para a **evolução** da sua auditoria de banco de horas. Com ele, você tem total **transparência** sobre cada evento que compõe o saldo final dos seus colaboradores, facilitando a conferência e a **gestão** da folha de pagamento.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao site [Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

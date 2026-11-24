@@ -3,7 +3,7 @@ id: "32988307114903"
 titulo: "Gestão de Liderança: como definir líderes e liderados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/32988307114903-Gest%C3%A3o-de-Lideran%C3%A7a-como-definir-l%C3%ADderes-e-liderados"
 trilha: "Manual do Produto > Pessoas+ > Colaboradores > Manutenção Cadastral e Continuidade do Vínculo"
-atualizado_em: "2026-09-27T14:34:35Z"
+atualizado_em: "2026-10-30T12:26:18Z"
 rotulos: ["Configuração", "Funcionários", "Hierarquia", "Configuração Funcionários", "gestão de liderança", "Líder", "Líder Substituto", "Pessoa Jurídica", "Liderados", "Pessoal+", "RH", "Liderança"]
 ---
 
@@ -60,7 +60,7 @@ Para fazer a gestão de liderança, é necessário que as configurações abaixo
 - **Cadastro de usuários no Sankhya Om** **e vínculo com funcionário**: por meio da tela Usuários.
   1. Acesse a tela **Usuários** (Configurações > Controle de Acesso > Usuários).
   2. Crie ou edite um usuário e vincule o código do funcionário.
-     - O usuário PJ deve ser vinculado manualmente na tela Vínculo PJ por meio do campo **Incluir Usuário**.
+  - O usuário PJ deve ser vinculado manualmente na tela Vínculo PJ por meio do campo **Incluir Usuário**.
   3. Se o usuário criado já estiver vinculado a outro usuário, o sistema mostrará uma mensagem com opção de confirmar ou cancelar a substituição.
   4. Se confirmado, o novo vínculo será salvo e o anterior será removido.
 
@@ -80,7 +80,7 @@ Sempre que houver alterações na estrutura da empresa, como mudança de gestor 
 2. Selecione a **Empresa** e o **funcionário** (ou mais de um, se quiser fazer em grupo).
 3. Clique no botão **Outras Opções** e escolha **Gestão de Liderança**.
 
-   ![Imagem 1: Clique no botão Outras Opções e escolha Gestão de Liderança .](https://ajuda.sankhya.com.br/hc/article_attachments/33303149580183)
+![Imagem 1: Clique no botão Outras Opções e escolha Gestão de Liderança .](https://ajuda.sankhya.com.br/hc/article_attachments/33303149580183)
 
 #### Filtros rápidos de Liderança
 
@@ -95,7 +95,8 @@ Nos **Filtros rápidos**, selecione a **Empresa** e clique em **Aplicar.**
 1. **Para atribuir um líder**, clique no botão (**+**) para adicionar um líder.
 2. Escolha a **Empresa** e o **Líder** (funcionário ou Pessoa Jurídica).
 
-   **Nota:** após o cadastro, a coluna **Tipo** identifica se o líder é funcionário ou PJ.
+**Nota:** após o cadastro, a coluna **Tipo** identifica se o líder é funcionário ou PJ.
+
 3. **Salve** o cadastro e **confirme** a inclusão. O novo líder será vinculado apenas ao(s) funcionário(s) selecionado(s).
 
 [GIF animado: Imagem 2: Salve o cadastro e confirme a inclusão. O novo líder será vinculado apenas ao(s) funcionário(s) selecionado(s).](https://ajuda.sankhya.com.br/hc/article_attachments/32991167735319)
@@ -123,20 +124,21 @@ Essa configuração é especialmente importante para evitar que processos que de
 1. Na tela **Configuração Funcionários**, selecione o líder imediato.
 2. Na opção **Gestão de Liderança**, clique na aba **Líder Substituto** e depois no botão de adicionar (**+**) para incluir um líder substituto.
 
-   **Importante:** essa aba só será exibida se o funcionário selecionado já for um líder imediato. Caso selecione **mais de um funcionário** e **pelo menos um deles não seja líder**, a aba não será exibida.
+**Importante:** essa aba só será exibida se o funcionário selecionado já for um líder imediato. Caso selecione **mais de um funcionário** e **pelo menos um deles não seja líder**, a aba não será exibida.
+
 3. Escolha a **Empresa** e o **Líder Substituto** (funcionário ou PJ). **Salve** o cadastro e **confirme** a inclusão.
 
-   O novo líder substituto será vinculado ao líder selecionado. Além disso, após o cadastro, o sistema mostra na grade se o líder substituto é funcionário ou PJ na coluna **Tipo**.
+O novo líder substituto será vinculado ao líder selecionado. Além disso, após o cadastro, o sistema mostra na grade se o líder substituto é funcionário ou PJ na coluna **Tipo**.
 
 [GIF animado: Imagem 4: O novo líder substituto será vinculado ao líder selecionado. Além disso, após o cadastro, o sistema mostra na grade se…](https://ajuda.sankhya.com.br/hc/article_attachments/33249940781207)
 
-4. Para remover o líder substituto, selecione-o e clique no botão de **excluir**. Em seguida, clique em **Sim, deletar** e, por fim, no botão **Confirmar** para finalizar a exclusão.
+4. Para remover o líder substituto, selecione-o e clique no botão de ![Imagem 5: 4. Para remover o líder substituto, selecione-o e clique no botão de excluir . Em seguida, clique em Sim, deletar e,…](https://ajuda.sankhya.com.br/hc/article_attachments/33225150693015) **excluir**. Em seguida, clique em **Sim, deletar** e, por fim, no botão **Confirmar** para finalizar a exclusão.
 
 Após a atualização, as novas solicitações voltarão a considerar a estrutura de liderança configurada para o gestor titular.
 
 Lembrando que só é permitido um líder substituto por vez. Ou seja, em caso de alterações, deve-se excluir o líder cadastrado e realizar uma nova inclusão.
 
-[GIF animado: Imagem 5: Lembrando que só é permitido um líder substituto por vez. Ou seja, em caso de alterações, deve-se excluir o líder…](https://ajuda.sankhya.com.br/hc/article_attachments/33205816863383)
+[GIF animado: Imagem 6: Lembrando que só é permitido um líder substituto por vez. Ou seja, em caso de alterações, deve-se excluir o líder…](https://ajuda.sankhya.com.br/hc/article_attachments/33205816863383)
 
 | **⚠️** **Atenção**  Quando um líder estiver afastado e não houver um substituto configurado, o comportamento das solicitações dependerá das regras do processo de aprovação. Para entender como funciona o direcionamento das requisições nesses casos, consulte o artigo [**Aprovação e Rejeição de Requisições de Colaboradores**](https://ajuda.sankhya.com.br/hc/pt-br/articles/38740749961751). |
 | --- |
@@ -148,15 +150,15 @@ Lembrando que só é permitido um líder substituto por vez. Ou seja, em caso de
 3. Clique no botão de **adicionar (+)**.
 4. Informe a empresa e o novo liderado e clique em **Salvar**. Após inserir um ou mais liderados, confirme a inclusão.
 
-[GIF animado: Imagem 6: Informe a empresa e o novo liderado e clique em Salvar . Após inserir um ou mais liderados, confirme a inclusão.](https://ajuda.sankhya.com.br/hc/article_attachments/33250171405207)
+[GIF animado: Imagem 7: Informe a empresa e o novo liderado e clique em Salvar . Após inserir um ou mais liderados, confirme a inclusão.](https://ajuda.sankhya.com.br/hc/article_attachments/33250171405207)
 
 Com a tela em modo Grade, você também pode selecionar vários funcionários para serem liderados por um único líder. Depois, acesse a Gestão de Liderança e, na aba Líder, adicione o líder imediato.
 
-[GIF animado: Imagem 7: Com a tela em modo Grade, você também pode selecionar vários funcionários para serem liderados por um único líder.…](https://ajuda.sankhya.com.br/hc/article_attachments/33250277603223)
+[GIF animado: Imagem 8: Com a tela em modo Grade, você também pode selecionar vários funcionários para serem liderados por um único líder.…](https://ajuda.sankhya.com.br/hc/article_attachments/33250277603223)
 
 5. Para remover, nessa mesma aba, você pode selecionar um ou mais liderados.
 
-Em seguida, clique no botão de excluir, depois em **Sim, deletar** e para finalizar a exclusão, clique no botão **Confirmar**.
+Em seguida, clique no botão de ![Imagem 9: Em seguida, clique no botão de excluir, depois em Sim, deletar e para finalizar a exclusão, clique no botão Confirmar .](https://ajuda.sankhya.com.br/hc/article_attachments/33225150693015) excluir, depois em **Sim, deletar** e para finalizar a exclusão, clique no botão **Confirmar**.
 
 ### 4. Pontos de Atenção
 

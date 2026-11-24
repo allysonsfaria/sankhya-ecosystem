@@ -3,7 +3,7 @@ id: "44010341514647"
 titulo: "Como integrar a Kwai ao Magis5 HUB"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010341514647-Como-integrar-a-Kwai-ao-Magis5-HUB"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:36:30Z"
+atualizado_em: "2026-11-11T16:06:59Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_9629f189b3a5", "magis5_215369914630"]
 ---
 
@@ -67,9 +67,7 @@ Após isso, é necessário solicitar ao suporte do Sankhya , o ID desse vendedor
 
 **Loja Oficial:** essa flag deve ser marcada somente se a loja que esta integrando é considerada oficial no Kwai.
 
-Após marcar a flag, o campo "Código da sua Loja Oficial" será exibido. Para preenchê-lo corretamente, é necessário obter o código específico da sua loja através da API do Kwai. Entre em contato com o suporte do Magis5 para solicitar este código e siga as instruções fornecidas para inseri-lo no campo.
-
-**Código do vendedor:** Caso utilize o Magis ERP como principal você deverá cadastrar um novo usuário no empreendimento informado no campo Código ERP. Para isso basta seguir o passo a passo indicado no tutorial: [[Magis ERP] Como preencher o campo "Código do vendedor" utilizando o Magis ERP](https://ajuda.magis5.com.br/como-preencher-o-campo-c%C3%B3digo-do-vendedor-utilizando-o-magis-erp?hsLang=pt-br)
+Após marcar a flag, o campo "Código da sua Loja Oficial" será exibido. Para preenchê-lo corretamente, é necessário obter o código específico da sua loja através da API do Kwai. Para isso basta seguir o passo a passo indicado no tutorial: [[Magis ERP] Como preencher o campo "Código do vendedor" utilizando o Magis ERP](https://ajuda.magis5.com.br/como-preencher-o-campo-c%C3%B3digo-do-vendedor-utilizando-o-magis-erp?hsLang=pt-br)
 
 ### Como fazer o preenchimento da aba "Empresas"
 
@@ -163,7 +161,7 @@ Caso **não utilize** nossa ferramenta de precificação, os campos disponíveis
 
 ### Como fazer o preenchimento da aba "Depósitos"
 
-**Observação:** se para o marketplace que esta integrando você deseja efetuar a **configuração de baixa de estoque dos pedidos fulfillment dentro do ERP**, é necessário **acionar o time de Suporte da Magis5 para efetuar a configuração.**
+**Observação:** se para o marketplace que esta integrando você deseja efetuar a **configuração de baixa de estoque dos pedidos fulfillment dentro do ERP**.
 
 Caso **NÃO** tenha necessidade, os campos **"Código do depósito fulfillment"**, **"Código da sua loja ERP no fulfillment"** e "**Código do vendedor no fulfillment"** devem ficar vazios.
  ![Imagem 11: Caso NÃO tenha necessidade, os campos "Código do depósito fulfillment" , "Código da sua loja ERP no fulfillment" e "…](https://ajuda.sankhya.com.br/hc/article_attachments/44010342926871)
@@ -210,7 +208,7 @@ Os campos disponíveis nessa aba devem ficar vazios.
 
 ### Como fazer o preenchimento da aba "Logística"
 
-Se for utilizar alguma integração logística como: Correios, Intelipost ou Mandaê para a emissão de etiquetas de envio da loja que esta integrando, em primeiro momento deve deixar os campos "Integração Logística Correios" e "Dados da Transportadora" definidos como "Selecione" e após concluir a integração do marketplace, acione nosso time de suporte para lhe apoiar na configuração dessa aba.
+Se for utilizar alguma integração logística como: Correios, Intelipost ou Mandaê para a emissão de etiquetas de envio da loja que esta integrando, em primeiro momento deve deixar os campos "Integração Logística Correios" e "Dados da Transportadora" definidos como "Selecione" e após concluir a integração do marketplace.
 
 ### Como fazer o preenchimento da aba "Envio"
 

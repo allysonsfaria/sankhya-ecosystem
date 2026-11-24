@@ -3,14 +3,14 @@ id: "41695289710615"
 titulo: "Como cadastrar dependente para salário-família"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41695289710615-Como-cadastrar-dependente-para-sal%C3%A1rio-fam%C3%ADlia"
 trilha: "Manual do Produto > Pessoas+ > Colaboradores > Dependentes do Colaborador"
-atualizado_em: "2026-10-02T15:18:13Z"
+atualizado_em: "2026-10-30T12:26:19Z"
 rotulos: ["Dependentes", "eSocial", "Folha de Pagamento", "Configuração Funcionários", "Pessoal+", "Cadastro de Dependentes", "Salário-família", "Cadastro de Dependente de Salário-Família", "Lei nº 8.213/1991", "Decreto nº 3.048/1999", "Filho(a)/Enteado(a) Incapaz", "Tabela de Faixas de Salário-Família"]
 ---
 
 # Como cadastrar dependente para salário-família
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:**Pessoal+ > Cadastros > Configuração Funcionários > Aba Dependentes
+**Caminho de Acesso:** Pessoal+ > Cadastros > Configuração Funcionários > Aba Dependentes
 **ID da Tela:** br.com.sankhya.cadastro.funcionarios
 
 ---
@@ -68,18 +68,23 @@ Antes de realizar o cadastro, verifique se:
 
 O cálculo do salário-família utiliza um evento de folha específico responsável por lançar automaticamente o valor do benefício durante o processamento da folha. Antes de cadastrar os dependentes, confirme se esse evento está corretamente configurado.
 
-1. Acesse a tela **Eventos** (Pessoal+ > Cadastros) e crie ou verifique o**evento de provento** para **salário-família**;
+1. Acesse a tela **Eventos** (Pessoal+ > Cadastros) e crie ou verifique o **evento de provento** para **salário-família**;
 2. Na aba **Básico**:
-   - preencha o campo **Identificação do evento** com o código relacionado a **salário-família**;
-   - configure a **Unidade** como **Dias**;
-   - selecione no campo **Evento como regra em cálculo de** as folhas **Normal** e **Rescisão**;
-   - **Selecione a fórmula** correspondente.
+
+- preencha o campo **Identificação do evento** com o código relacionado a **salário-família**;
+- configure a **Unidade** como **Dias**;
+- selecione no campo **Evento como regra em cálculo de** as folhas **Normal** e **Rescisão**;
+- **Selecione a fórmula** correspondente.
+
 3. Na aba **Avançado**:
-   - defina **Base DIRF** como **salário-família**;
-   - não há incidência para **INSS** e **IRRF**.
+
+- defina **Base DIRF** como **salário-família**;
+- não há incidência para **INSS** e **IRRF**.
+
 4. Na aba **eSocial**:
-   - selecione a opção **1409 - Salário-família** no campo **Natureza da Rubrica**;
-   - em **Incidência p/ Previdência**, indique a opção **51 - Salário-família**.
+
+- selecione a opção **1409 - Salário-família** no campo **Natureza da Rubrica**;
+- em **Incidência p/ Previdência**, indique a opção **51 - Salário-família**.
 
 #### 3.2. Fórmula
 
@@ -95,17 +100,17 @@ A fórmula utilizada poderá variar conforme a parametrização da empresa. Caso
 
 1. Acesse a tela **Fórmulas** (Pessoal+ > Cadastros) e crie ou verifique a fórmula para **salário-família**.
 
-   [GIF animado: Imagem 2: Acesse a tela Fórmulas (Pessoal+ > Cadastros) e crie ou verifique a fórmula para salário-família .](https://ajuda.sankhya.com.br/hc/article_attachments/41768239528471)
+[GIF animado: Imagem 2: Acesse a tela Fórmulas (Pessoal+ > Cadastros) e crie ou verifique a fórmula para salário-família .](https://ajuda.sankhya.com.br/hc/article_attachments/41768239528471)
 
-   **Exemplo da fórmula padrão:**
+**Exemplo da fórmula padrão:**
 
-   IF((QueFuncionario.VINCULO <> 90), IF((&Folqui <> 1), IF(((QueFuncionario.SITUACAO = 1) AND (CTOI(PDESPARAM('COUNT(1)', 'TFPOCO O, TFPHIS H', 'O.CODHISTOCOR = H.CODHISTOCOR AND O.CODEMP = :INT\_CODEMP AND O.CODFUNC = :INT\_CODFUNC AND O.DTFINALOCOR >= :DAT\_DTINI AND O.DTFINALOCOR <= :DAT\_DTFIM AND H.AFASTAMENTO IN ('A', 'D') AND O.DTFINALOCOR IS NOT NULL', STR(QueFuncionario.CODEMP), STR(QueFuncionario.CODFUNC), DTOC(&Refere \* 1.0), DTOC((FSOMAMES(&Refere, 1) -1) \* 1.0))) <> 1)) OR ((((QueFuncionario.SITUACAO = 3) OR (QueFuncionario.SITUACAO = 6)) AND (&DIASTRA > 0)) OR (QueFuncionario.SITUACAO = 5)), FQD(queFuncionario.CODEMP, queFuncionario.CODFUNC, 'S', &Refere) \* FTF(3, 1, @F\_COMPOSICAOSALARIOFOLHA + &VLRINCORPORA + &VlrIncideMedias +@E\_MEDIAFERIASNACOMPETENCIA, &Refere, queFuncionario.TIPTAB), 0) / IF(((&TIPFOL = 'N') AND (MES(queFuncionario.DTADM) = &MESATU) AND (ANO(queFuncionario.DTADM) = &ANOATU)) OR (&TIPFOL = 'R'), IF(QueFuncionario.TIPSAL = '5', QueFuncionario.HORASSEM \* 5, &DiaDivSalBase), 1) \* IF(((&TIPFOL = 'N') AND (MES(queFuncionario.DTADM) = &MESATU) AND (ANO(queFuncionario.DTADM) = &ANOATU)) OR (&TIPFOL = 'R'), IF(&DIASTRA > 0, (&DIASTRA + @F\_DIASDEFERIASNAREFERENCIA + FDiasAfaMotivo(QueFuncionario.CODEMP,QueFuncionario.CODFUNC,&REFERE,'T', &TIPFOL)), &DiaDivSalBase), 1), 0), 0)
+IF((QueFuncionario.VINCULO <> 90), IF((&Folqui <> 1), IF(((QueFuncionario.SITUACAO = 1) AND (CTOI(PDESPARAM('COUNT(1)', 'TFPOCO O, TFPHIS H', 'O.CODHISTOCOR = H.CODHISTOCOR AND O.CODEMP = :INT\_CODEMP AND O.CODFUNC = :INT\_CODFUNC AND O.DTFINALOCOR >= :DAT\_DTINI AND O.DTFINALOCOR <= :DAT\_DTFIM AND H.AFASTAMENTO IN ('A', 'D') AND O.DTFINALOCOR IS NOT NULL', STR(QueFuncionario.CODEMP), STR(QueFuncionario.CODFUNC), DTOC(&Refere \* 1.0), DTOC((FSOMAMES(&Refere, 1) -1) \* 1.0))) <> 1)) OR ((((QueFuncionario.SITUACAO = 3) OR (QueFuncionario.SITUACAO = 6)) AND (&DIASTRA > 0)) OR (QueFuncionario.SITUACAO = 5)), FQD(queFuncionario.CODEMP, queFuncionario.CODFUNC, 'S', &Refere) \* FTF(3, 1, @F\_COMPOSICAOSALARIOFOLHA + &VLRINCORPORA + &VlrIncideMedias +@E\_MEDIAFERIASNACOMPETENCIA, &Refere, queFuncionario.TIPTAB), 0) / IF(((&TIPFOL = 'N') AND (MES(queFuncionario.DTADM) = &MESATU) AND (ANO(queFuncionario.DTADM) = &ANOATU)) OR (&TIPFOL = 'R'), IF(QueFuncionario.TIPSAL = '5', QueFuncionario.HORASSEM \* 5, &DiaDivSalBase), 1) \* IF(((&TIPFOL = 'N') AND (MES(queFuncionario.DTADM) = &MESATU) AND (ANO(queFuncionario.DTADM) = &ANOATU)) OR (&TIPFOL = 'R'), IF(&DIASTRA > 0, (&DIASTRA + @F\_DIASDEFERIASNAREFERENCIA + FDiasAfaMotivo(QueFuncionario.CODEMP,QueFuncionario.CODFUNC,&REFERE,'T', &TIPFOL)), &DiaDivSalBase), 1), 0), 0)
 
 #### 3.3. Tabela de Faixa para Salário-família
 
 1. Acesse a tela **Tabela de Faixas** (Pessoal+ > Cadastros) **Salário-família** e cadastre ou verifique se os limites de renda e valores do benefício estão atualizados conforme a tabela oficial do governo.
 
-   ![Imagem 3: Acesse a tela Tabela de Faixas (Pessoal+ > Cadastros) Salário-família e cadastre ou verifique se os limites de renda e…](https://ajuda.sankhya.com.br/hc/article_attachments/41768355068183)
+![Imagem 3: Acesse a tela Tabela de Faixas (Pessoal+ > Cadastros) Salário-família e cadastre ou verifique se os limites de renda e…](https://ajuda.sankhya.com.br/hc/article_attachments/41768355068183)
 
 #### 3.4. Cadastro de Dependente com Salário-família
 
@@ -116,34 +121,37 @@ A fórmula utilizada poderá variar conforme a parametrização da empresa. Caso
 3. Caso o dependente ainda não exista, clique em **+ Cadastrar Dependentes** para cadastrá-lo e preencha os dados obrigatórios.
 4. Na subaba **Geral**, marque a opção **Dependente de Salário-Família**. Essa opção informa ao sistema que o dependente poderá participar do cálculo do benefício, desde que os demais requisitos legais também sejam atendidos.
 
-   | **⚠️** **Atenção**  Apenas marcar essa opção não garante o pagamento do benefício. O cálculo também depende das regras legais e das configurações da folha. |
-   | --- |
+| **⚠️** **Atenção**  Apenas marcar essa opção não garante o pagamento do benefício. O cálculo também depende das regras legais e das configurações da folha. |
+| --- |
+
 5. Após preencher as informações, clique em **Salvar**.
 
-   O dependente ficará disponível para ser considerado no cálculo das próximas folhas de pagamento.
-6. Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e enviar o evento ao eSocial.
-   - **S-2200**: utilize quando o dependente for incluído junto com a admissão do colaborador;
-   - **S-2205**: use quando o dependente for incluído após a admissão.
+O dependente ficará disponível para ser considerado no cálculo das próximas folhas de pagamento.
 
-     | **⚠️** **Atenção**  O envio do evento ao eSocial mantém o cadastro do trabalhador atualizado perante o governo, porém **não é o envio do evento que determina o cálculo do salário-família**. O benefício é calculado com base nas configurações do cadastro, da folha e nas regras legais vigentes. |
-     | --- |
+6. Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e enviar o evento ao eSocial.
+
+- **S-2200**: utilize quando o dependente for incluído junto com a admissão do colaborador;
+- **S-2205**: use quando o dependente for incluído após a admissão.
+
+  | **⚠️** **Atenção**  O envio do evento ao eSocial mantém o cadastro do trabalhador atualizado perante o governo, porém **não é o envio do evento que determina o cálculo do salário-família**. O benefício é calculado com base nas configurações do cadastro, da folha e nas regras legais vigentes. |
+  | --- |
 
 #### 3.5. Cálculo da Folha
 
 1. Execute o cálculo da folha em que o desconto deve ser aplicado, acessando a tela **Cálculos** (Pessoal+ > Rotinas Folha), como, por exemplo, a folha mensal.
 
-   ![Imagem 5: Execute o cálculo da folha em que o desconto deve ser aplicado, acessando a tela Cálculos (Pessoal+ > Rotinas Folha),…](https://ajuda.sankhya.com.br/hc/article_attachments/41769886598423)
+![Imagem 5: Execute o cálculo da folha em que o desconto deve ser aplicado, acessando a tela Cálculos (Pessoal+ > Rotinas Folha),…](https://ajuda.sankhya.com.br/hc/article_attachments/41769886598423)
 
-   Durante o cálculo da folha, o sistema executa automaticamente a seguinte sequência:
+Durante o cálculo da folha, o sistema executa automaticamente a seguinte sequência:
 
-   - identifica os dependentes marcados como **Dependente de Salário-Família**;
-   - verifica se o trabalhador possui direito ao benefício;
-   - consulta a remuneração da competência;
-   - localiza a faixa correspondente na **Tabela de Faixas de Salário-Família**;
-   - calcula o valor integral ou proporcional;
-   - gera o evento de salário-família na folha.
+- identifica os dependentes marcados como **Dependente de Salário-Família**;
+- verifica se o trabalhador possui direito ao benefício;
+- consulta a remuneração da competência;
+- localiza a faixa correspondente na **Tabela de Faixas de Salário-Família**;
+- calcula o valor integral ou proporcional;
+- gera o evento de salário-família na folha.
 
-   Somente quando todas essas condições forem atendidas o benefício será calculado.
+Somente quando todas essas condições forem atendidas o benefício será calculado.
 
 ### 4. Pontos de Atenção
 
@@ -251,7 +259,7 @@ Verifique, nesta ordem:
 3. se a Tabela de Faixas está atualizada com o limite de remuneração e o valor da cota vigente para a competência da folha;
 4. se o evento de Salário-Família está ativo, possui as incidências corretas e não teve suas fórmulas de cálculo alteradas manualmente.
 
-   Após corrigir qualquer uma dessas informações, recalcule a folha de pagamento do colaborador para que o benefício seja recalculado.
+Após corrigir qualquer uma dessas informações, recalcule a folha de pagamento do colaborador para que o benefício seja recalculado.
 
 **16. O envio do S-2205 é obrigatório para calcular o salário-família?**
 

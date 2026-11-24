@@ -3,7 +3,7 @@ id: "42427268347671"
 titulo: "Como cadastrar uma jornada"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427268347671-Como-cadastrar-uma-jornada"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:56Z"
+atualizado_em: "2026-11-11T16:13:35Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_17667e38432f", "pontotel_6a332850f1db2abcec07a68e"]
 ---
 
@@ -50,7 +50,7 @@ Por padrão, você pode deixar esses campos em branco, mas há opções que perm
 - **Visível para:** Define em quais locais de trabalho, grupos ou perfis de usuário essa jornada ficará disponível para seleção e vinculação. Utilize essa opção para restringir a jornada apenas aos locais necessários ou mantenha como “todos os locais” para que ela possa ser utilizada em qualquer unidade, setor ou operação cadastrada na plataforma.
 - **Adicionar limite de acompanhamento de horas extras na jornada:** Ative essa opção para definir um limite de horas extras que poderá ser acompanhado durante a jornada. Ao atingir o tempo configurado, o sistema poderá utilizar esse parâmetro em funcionalidades de acompanhamento e notificações relacionadas às horas extras, ajudando gestores a monitorar excessos e agir de forma preventiva.
 
-> ⚠️ Atenção: A funcionalidade "adicionar limite de acompanhamento de horas extras na jornada" faz parte no módulo "Controle de Custos". Caso não tenha contratado e queira conhecer essa e outras funcionalidades, entre em contato com nossa equipe pelo e-mail
+> ⚠️ Atenção: A funcionalidade "adicionar limite de acompanhamento de horas extras na jornada" faz parte no módulo "Controle de Custos".
 
 5. **Salve o cadastro**
 
@@ -62,7 +62,7 @@ Além da pausa para refeição, a Pontotel também permite configurar múltiplas
 Com essa funcionalidade, é possível cadastrar quantas pausas forem necessárias na jornada, desde que os horários não se sobreponham. A primeira pausa cadastrada deve corresponder à pausa para refeição, enquanto as demais serão consideradas pausas de descanso.
 
 ![Imagem 4: Além da pausa para refeição, a Pontotel também permite configurar múltiplas pausas de descanso dentro da mesma jornada,…](https://storage.crisp.chat/users/helpdesk/website/-/c/e/8/7/ce87d16ae4000000/image-5_1dg4tqv.png)
-> ⚠️ Atenção: A funcionalidade de múltiplas pausas não está habilitada automaticamente em todos os ambientes. Caso sua empresa deseje utilizar esse recurso, entre em contato com o time de Suporte da Pontotel para solicitar a ativação da funcionalidade.
+> ⚠️ Atenção: A funcionalidade de múltiplas pausas não está habilitada automaticamente em todos os ambientes.
 
 ---
 
@@ -109,5 +109,3 @@ Por padrão, você pode deixar esses campos em branco, mas há opções que perm
 ---
 
 Pronto! Sua nova jornada foi cadastrada com sucesso. Com essas configurações, você terá um controle mais preciso sobre os horários de entrada, pausa e saída dos colaboradores, o que facilita a gestão das jornadas e melhora a organização das folhas de ponto. Agora, você está pronto para garantir o registro correto das horas trabalhadas, mantendo sua operação ainda mais eficiente e bem organizada!
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

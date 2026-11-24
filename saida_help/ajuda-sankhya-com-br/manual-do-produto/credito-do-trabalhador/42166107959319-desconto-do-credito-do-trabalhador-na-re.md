@@ -3,7 +3,7 @@ id: "42166107959319"
 titulo: "Desconto do Crédito do Trabalhador na rescisão (Portaria MTE nº 1.115/2026)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42166107959319-Desconto-do-Cr%C3%A9dito-do-Trabalhador-na-rescis%C3%A3o-Portaria-MTE-n%C2%BA-1-115-2026"
 trilha: "Manual do Produto > Pessoas+ > Crédito do Trabalhador"
-atualizado_em: "2026-10-08T14:58:48Z"
+atualizado_em: "2026-10-30T12:26:37Z"
 rotulos: ["br.com.sankhya.rh.MovimentacoesFolha", "Lançamento de Movimento", "Crédito do Trabalhador: Novas Regras para Desconto em Rescisões Contratuais (Portaria MTE nº 1.115/2026)", "Importação automática Crédito Trabalhador"]
 ---
 
@@ -84,38 +84,38 @@ Antes de realizar a rescisão, verifique se:
 6. Informe o **Código do Funcionário**;
 7. Clique em **Importar** e confirme para prosseguir com a importação automática.
 
-   Ao iniciar uma importação do tipo **Rescisão**, o sistema consulta a API da Dataprev utilizando o CPF do colaborador.
+Ao iniciar uma importação do tipo **Rescisão**, o sistema consulta a API da Dataprev utilizando o CPF do colaborador.
 
-   Após a consulta, o lançamento de movimento é preenchido automaticamente com:
+Após a consulta, o lançamento de movimento é preenchido automaticamente com:
 
-   - Tipo de Movimento: Rescisão;
-   - evento de desconto do Crédito do Trabalhador;
-   - número do contrato;
-   - saldo residual;
-   - percentual de garantia;
-   - instituição financeira.
+- Tipo de Movimento: Rescisão;
+- evento de desconto do Crédito do Trabalhador;
+- número do contrato;
+- saldo residual;
+- percentual de garantia;
+- instituição financeira.
 
-   Se existirem vários contratos ativos, todos serão importados e o cálculo será realizado individualmente para cada contrato.
+Se existirem vários contratos ativos, todos serão importados e o cálculo será realizado individualmente para cada contrato.
 
-   Caso o governo não retorne saldo ou percentual de garantia, esses campos serão preenchidos com valor **0**, mantendo a importação disponível para conferência.
+Caso o governo não retorne saldo ou percentual de garantia, esses campos serão preenchidos com valor **0**, mantendo a importação disponível para conferência.
 
-   | **⚠️** **Atenção**  A rescisão não pode ser calculada enquanto essas informações não forem disponibilizadas pela Dataprev, conforme as [Orientações adicionais sobre a funcionalidade de garantias no crédito do trabalhador](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/credito-do-trabalhador/empregador/comunicado-aos-empregadores/orientacoes-adicionais-sobre-a-funcionalidade-de-garantias-no-credito-do-trabalhador.pdf). |
-   | --- |
+| **⚠️** **Atenção**  A rescisão não pode ser calculada enquanto essas informações não forem disponibilizadas pela Dataprev, conforme as [Orientações adicionais sobre a funcionalidade de garantias no crédito do trabalhador](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/credito-do-trabalhador/empregador/comunicado-aos-empregadores/orientacoes-adicionais-sobre-a-funcionalidade-de-garantias-no-credito-do-trabalhador.pdf). |
+| --- |
 
 #### 3.2 Conferir os dados importados
 
 1. Após a importação, confira os dados preenchidos automaticamente pelo sistema.
 
-   Para desligamentos ocorridos a partir de **23/07/2026**, passam a integrar automaticamente a base da margem consignável as verbas rescisórias previstas na Portaria MTE nº 1.115/2026, quando existentes no cálculo.
+Para desligamentos ocorridos a partir de **23/07/2026**, passam a integrar automaticamente a base da margem consignável as verbas rescisórias previstas na Portaria MTE nº 1.115/2026, quando existentes no cálculo.
 
-   Entre elas:
+Entre elas:
 
-   - 6003 - Aviso prévio indenizado;
-   - 6004 - Férias em dobro indenizadas na rescisão;
-   - 6006 - Férias proporcionais;
-   - 6007 - Férias vencidas.
+- 6003 - Aviso prévio indenizado;
+- 6004 - Férias em dobro indenizadas na rescisão;
+- 6006 - Férias proporcionais;
+- 6007 - Férias vencidas.
 
-   Essas verbas são consideradas apenas nas rescisões. Elas **não são utilizadas na folha mensal**.
+Essas verbas são consideradas apenas nas rescisões. Elas **não são utilizadas na folha mensal**.
 
 #### 3.3 Calcular a rescisão
 
@@ -140,9 +140,9 @@ Antes de realizar a rescisão, verifique se:
 
   | Exemplo | Situação | Limite da garantia | Saldo devedor | Desconto aplicado | Resultado |
   | --- | --- | --- | --- | --- | --- |
-  | **1** | Base da margem consignável: **R$ 10.000,00**  Garantia: **10%** | R$ 10.000,00 × 10% = **R$ 1.000,00** | **R$ 1.000,00** | **R$ 1.000,00** | O desconto corresponde exatamente ao saldo devedor. O contrato é quitado integralmente. |
-  | **2** | Base da margem consignável: **R$ 10.000,00**  Garantia: **10%** | R$ 10.000,00 × 10% = **R$ 1.000,00** | **R$ 500,00** | **R$ 500,00** | Como o saldo devedor é menor que o limite da garantia, o sistema desconta apenas R$ 500,00 e quita o contrato. |
-  | **3** | Base da margem consignável: **R$ 10.000,00**  Garantia: **10%** | R$ 10.000,00 × 10% = **R$ 1.000,00** | **R$ 2.000,00** | **R$ 1.000,00** | Como o limite da garantia é menor que o saldo devedor, o sistema desconta R$ 1.000,00. O saldo restante deverá ser negociado diretamente entre o trabalhador e a instituição financeira. |
+  | **1** | Base da margem consignável: **R$ 10.000,00** Garantia: **10%** | R$ 10.000,00 × 10% = **R$ 1.000,00** | **R$ 1.000,00** | **R$ 1.000,00** | O desconto corresponde exatamente ao saldo devedor. O contrato é quitado integralmente. |
+  | **2** | Base da margem consignável: **R$ 10.000,00** Garantia: **10%** | R$ 10.000,00 × 10% = **R$ 1.000,00** | **R$ 500,00** | **R$ 500,00** | Como o saldo devedor é menor que o limite da garantia, o sistema desconta apenas R$ 500,00 e quita o contrato. |
+  | **3** | Base da margem consignável: **R$ 10.000,00** Garantia: **10%** | R$ 10.000,00 × 10% = **R$ 1.000,00** | **R$ 2.000,00** | **R$ 1.000,00** | Como o limite da garantia é menor que o saldo devedor, o sistema desconta R$ 1.000,00. O saldo restante deverá ser negociado diretamente entre o trabalhador e a instituição financeira. |
 
   | **⚠️** **Atenção**  O sistema sempre aplica o menor valor entre o limite calculado pela garantia rescisória e o saldo devedor atualizado do contrato, conforme previsto na Portaria MTE nº 1.115/2026. |
   | --- |
@@ -151,23 +151,23 @@ Antes de realizar a rescisão, verifique se:
 
 1. Após concluir o cálculo da rescisão, gere o TRCT.
 
-   O relatório apresentará as informações utilizadas para composição do desconto do Crédito do Trabalhador.
+O relatório apresentará as informações utilizadas para composição do desconto do Crédito do Trabalhador.
 
-   São apresentados:
+São apresentados:
 
-   - instituição financeira;
-   - número do contrato;
-   - saldo devedor;
-   - percentual de garantia;
-   - valor efetivamente descontado;
-   - saldo não descontado;
-   - mensagem explicativa conforme a situação do contrato:
+- instituição financeira;
+- número do contrato;
+- saldo devedor;
+- percentual de garantia;
+- valor efetivamente descontado;
+- saldo não descontado;
+- mensagem explicativa conforme a situação do contrato:
 
-     - Desconto integral: quando todo o saldo devedor puder ser descontado;
-     - Desconto parcial: quando o percentual de garantia limitar o desconto;
-     - Sem desconto: quando não existir garantia rescisória vinculada ao contrato.
+  - Desconto integral: quando todo o saldo devedor puder ser descontado;
+  - Desconto parcial: quando o percentual de garantia limitar o desconto;
+  - Sem desconto: quando não existir garantia rescisória vinculada ao contrato.
 
-     Caso o colaborador possua mais de um contrato ativo, cada contrato será apresentado separadamente.
+  Caso o colaborador possua mais de um contrato ativo, cada contrato será apresentado separadamente.
 
 ### 4. Pontos de Atenção
 
@@ -186,7 +186,7 @@ Antes de realizar a rescisão, verifique se:
 
 Para desligamentos ocorridos a partir de **23/07/2026**.
 
-**2. O que muda para rescisões anteriores a 23/07/2026?**
+**2. O que muda para rescisões anteriores a** **23/07/2026?**
 
 O sistema continua utilizando as regras anteriores do Crédito do Trabalhador.
 

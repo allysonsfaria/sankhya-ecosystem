@@ -3,7 +3,7 @@ id: "42427323674007"
 titulo: "Como funciona o reconhecimento facial no registro pelo app"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427323674007-Como-funciona-o-reconhecimento-facial-no-registro-pelo-app"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:35Z"
+atualizado_em: "2026-11-11T16:12:25Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_7466c5af566f", "pontotel_6a3329eb7990d448393c9dec"]
 ---
 
@@ -56,4 +56,4 @@ Este artigo é um complemento ao conteúdo de [como configurar e gerenciar o rec
 
 O reconhecimento facial traz mais segurança e confiabilidade ao registro de ponto, garantindo que apenas o próprio colaborador consiga validar sua jornada. Esse recurso é simples de usar, acontece de forma automática no momento da batida de ponto e pode ser configurado de acordo com a política de cada empresa.
 
-Se precisar de apoio para habilitar ou ajustar essa funcionalidade, consulte o artigo complementar de [configuração e gestão do reconhecimento facial](https://sankhya.zendesk.com/hc/pt-br/articles/42427252165271) ou fale com nosso time de suporte pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).
+Se precisar de apoio para habilitar ou ajustar essa funcionalidade.

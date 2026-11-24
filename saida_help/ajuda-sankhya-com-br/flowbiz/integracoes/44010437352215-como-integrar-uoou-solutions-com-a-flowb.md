@@ -3,7 +3,7 @@ id: "44010437352215"
 titulo: "Como integrar Uoou Solutions com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010437352215-Como-integrar-Uoou-Solutions-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:37:42Z"
+atualizado_em: "2026-11-11T16:06:50Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_100", "sync_hash_c70306bdb4b6"]
 ---
 
@@ -37,5 +37,3 @@ E na listagem de canais, você poderá verificar o "**Código**":
 ![Imagem 4: E na listagem de canais, você poderá verificar o " Código ":](https://ajuda.sankhya.com.br/hc/article_attachments/44010418439831)
 
 ## Prontinho! 👏
-
-Tendo em mãos o **Token** e o **Channel\_Code**, basta encaminhar ao time de **suporte técnico**, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)

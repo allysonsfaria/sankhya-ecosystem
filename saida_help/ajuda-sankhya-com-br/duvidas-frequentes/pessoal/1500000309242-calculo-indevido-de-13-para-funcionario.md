@@ -3,7 +3,7 @@ id: "1500000309242"
 titulo: "Cálculo indevido de 13° para funcionário afastado por auxilio doença"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/1500000309242-C%C3%A1lculo-indevido-de-13-para-funcion%C3%A1rio-afastado-por-auxilio-doen%C3%A7a"
 trilha: "Dúvidas Frequentes > Pessoal+"
-atualizado_em: "2026-07-29T13:25:39Z"
+atualizado_em: "2026-11-19T11:41:08Z"
 rotulos: ["#criadoRoger", "Configuração", "Funcionários", "Ocorrências", "Folha", "#validadoRayssa", "13° indevido para afastado", "Desmarcar opção 'Direito ao 13°'", "Recalcular Folha", "FGTS", "Pessoal+", "Artigo atualizado KCS", "Sankhya RH - KCS", "MGE Pessoal"]
 ---
 
@@ -36,10 +36,30 @@ Acesse o cadastro de afastamento do Pessoal+ em (Pessoal+ >> Cadastros >> Códig
 
 Certifique-se de que, no cadastro de afastamento, o campo **"Calcula 13º Salário"** esteja desmarcado para que o sistema não considere os meses de afastamento no cálculo dos avos.
 
-Após os ajustes, calcule novamente o 13º para o funcionário em questão. 
+Após os ajustes, calcule novamente o 13º para o funcionário em questão.
 
 **OBS: Esse processo acima precisa ser realizado para todos os afastamento que não da direito a 13º salário.**
+
+**Afastamento por doença superior a 15 dias**
+
+Se o código de afastamento e a ocorrência já estão configurados corretamente e o 13º ainda é calculado, **confira como o afastamento foi lançado** antes de alterar o cadastro. O afastamento por doença com INSS deve ter **dois lançamentos**:
+
+- **Primeiro lançamento:** os **15 primeiros dias**, de responsabilidade da empresa. Esse período **gera avo de 13º**.
+- **Segundo lançamento:** a partir do **16º dia**, com a ocorrência de auxílio-doença (INSS), cujo código está sem direito ao 13º. Esse período é coberto pelo INSS e **não gera avo de 13º pela empresa**. Ele é considerado no abono anual pago pelo INSS.
+
+Exemplo: colaboradora admitida em 17/11/2025, com atestado de 15 dias de 19/03/2026 a 02/04/2026 (empresa) e auxílio-doença de 03/04/2026 a 02/05/2026 (INSS). A contagem dos avos em 2026 fica:
+
+- Janeiro: 1/12
+- Fevereiro: 2/12
+- Março: 3/12
+- **Abril: não gera avo**
+- Maio: 4/12
+- Junho a dezembro: mais 7/12
+
+Nesse caso, o sistema está correto: a colaboradora tem direito a **11/12 avos de 13º pela empresa**.
 
 ### CAUSA
 
 O cálculo indevido ocorre porque o **código de afastamento** estava configurado com a opção **"Direito ao 13º"** marcada, fazendo com que o sistema considere os meses de afastamento como válidos para o cálculo dos avos do 13º salário, mesmo para colaboradores que não possuem tal direito. Adicionalmente, a ausência de preenchimento correto no campo **"Descrição FGTS"** pode impactar o reconhecimento da natureza do afastamento.
+
+Em afastamentos por doença com mais de 15 dias, o valor também pode parecer incorreto quando o cálculo considera os **15 primeiros dias**, que são pagos pela empresa e geram avo. Somente o período a partir do 16º dia, coberto pelo INSS, não gera avo de 13º pela empresa.

@@ -3,7 +3,7 @@ id: "42427477670167"
 titulo: "Integração Ploomes e DocuSign"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427477670167-Integra%C3%A7%C3%A3o-Ploomes-e-DocuSign"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:03:52Z"
+atualizado_em: "2026-11-11T16:10:07Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6087151", "sync_hash_dff1f999432a"]
 ---
 
@@ -210,5 +210,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com)

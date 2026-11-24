@@ -3,7 +3,7 @@ id: "42427322908823"
 titulo: "Coletor do site BatePonto desconfigura? Veja uma solução com a configuração de Cookies"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427322908823-Coletor-do-site-BatePonto-desconfigura-Veja-uma-solu%C3%A7%C3%A3o-com-a-configura%C3%A7%C3%A3o-de-Cookies"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:52:53Z"
+atualizado_em: "2026-11-11T16:12:30Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e4a7a6db7e7f9413a6", "sync_hash_307d827e6b3d"]
 ---
 
@@ -41,5 +41,3 @@ Veja como configurar no **Google Chrome**:
 ---
 
 Com essa configuração simples, você garante que o Chrome mantenha as informações do [BatePonto](https://bateponto.pontotel.com.br/#/marcacao) salvas, evitando o retrabalho de configurar o coletor.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

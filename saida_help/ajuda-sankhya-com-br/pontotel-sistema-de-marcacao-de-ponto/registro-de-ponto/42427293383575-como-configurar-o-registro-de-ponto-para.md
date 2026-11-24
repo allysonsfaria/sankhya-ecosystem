@@ -3,7 +3,7 @@ id: "42427293383575"
 titulo: "Como configurar o registro de ponto para colaboradores em Home Office"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427293383575-Como-configurar-o-registro-de-ponto-para-colaboradores-em-Home-Office"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:29:36Z"
+atualizado_em: "2026-11-11T16:12:31Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e3515a79b2c9b8c371", "sync_hash_f6fcb6965bb0"]
 ---
 
@@ -41,5 +41,3 @@ Escolha qual será o meio de registro do colaborador:
 ---
 
 Pronto! Após criar o usuário pessoal com a permissão adequada e ele realizar o primeiro login no App ou Site BatePonto, ele estará apto a registrar sua jornada em home office.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo WhatsApp!

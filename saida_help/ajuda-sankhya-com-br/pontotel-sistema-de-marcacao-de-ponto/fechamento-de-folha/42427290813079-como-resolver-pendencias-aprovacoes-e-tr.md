@@ -3,7 +3,7 @@ id: "42427290813079"
 titulo: "Como resolver pendências, aprovações e travar a folha pelo App Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427290813079-Como-resolver-pend%C3%AAncias-aprova%C3%A7%C3%B5es-e-travar-a-folha-pelo-App-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-03T13:29:44Z"
+atualizado_em: "2026-11-11T16:12:54Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328ee49b5ccd179c38ffa", "sync_hash_5163a8317756"]
 ---
 
@@ -63,5 +63,3 @@ Este cartão indica quantas folhas de ponto do período ainda não foram travada
 ---
 
 Ao zerar esses três cartões, você garante que sua equipe está com a jornada em dia, as solicitações respondidas e as folhas prontas para a folha de pagamento.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

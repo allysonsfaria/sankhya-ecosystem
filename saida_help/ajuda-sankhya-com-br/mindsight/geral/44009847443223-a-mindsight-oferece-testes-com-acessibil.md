@@ -3,7 +3,7 @@ id: "44009847443223"
 titulo: "A Mindsight oferece testes com acessibilidade?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009847443223-A-Mindsight-oferece-testes-com-acessibilidade"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:23:45Z"
+atualizado_em: "2026-11-11T16:07:49Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_209476305522", "sync_hash_804cfc99c175"]
 ---
 
@@ -83,7 +83,5 @@ A sinalização tem como objetivo:
 ---
 
 ### Precisa de ajuda?
-
-Se tiver dúvidas sobre essa funcionalidade ou sobre a visualização no Mindmatch, nosso time de suporte está à disposição:
 
 👉 https://suporte.mindsight.com.br/kb-tickets/new

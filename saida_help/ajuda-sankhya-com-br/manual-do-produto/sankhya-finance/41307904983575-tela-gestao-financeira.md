@@ -2,30 +2,29 @@
 id: "41307904983575"
 titulo: "Tela Gestão financeira"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Financeiro > Sankhya Finance"
-atualizado_em: "2026-09-25T20:03:50Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance"
+atualizado_em: "2026-11-19T17:31:20Z"
 rotulos: ["Relatórios", "Contas", "Parceiro", "Movimentação Financeira", "Financeiro"]
 ---
 
 # Tela Gestão financeira
 
 **Módulo:** Financeiro
-**Caminho de acesso:** Menu Principal › Sankhya Finance › Gestão financeira
+**Caminho de acesso:** Menu Principal › Sankhya Finance › Gestão Financeira
 
 **Você encontra neste artigo:**
 
-| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#oque) [Filtros disponíveis](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#filtros) [Cards de resumo](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#cards) [Lista de títulos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#lista)    ↳ [Botões](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#botoes)    ↳ [Colunas](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#colunas) | [Situação dos títulos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#situacoes) [Detalhes do título](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#detalhes) [Rateio](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#rateio) |
+|  |  |
 | --- | --- |
+| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#oque) [Filtros disponíveis](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#filtros) [Cards de resumo](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#cards) [Lista de títulos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#lista)    ↳ [Botões](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#botoes)    ↳ [Colunas](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#colunas) | [Situação dos títulos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#situacoes) [Detalhes do título](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#detalhes) [Rateio](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307904983575-Tela-Gest%C3%A3o-financeira#rateio) |
 
 ---
 
 ## O que é e para que serve
 
-Quando a pergunta é sobre um título específico — qual é a situação, houve renegociação, o valor foi antecipado, como está distribuído entre áreas —, a tela **Gestão financeira** é o lugar certo. Ela faz parte do **Sankhya Finance** e exibe a lista completa de todos os títulos financeiros da empresa, tanto entradas quanto saídas, com acesso ao detalhe de cada lançamento. É a tela operacional da solução: ideal para consultar, auditar e acompanhar contas a pagar e a receber.
+Quando a pergunta é sobre um título específico — qual é a situação, houve renegociação, o valor foi antecipado, como está distribuído entre áreas —, a tela **Gestão Financeira** é o lugar certo. Ela faz parte do **Sankhya Finance** e exibe a lista completa de todos os títulos financeiros da empresa, tanto entradas quanto saídas, com acesso ao detalhe de cada lançamento. É a tela operacional da solução: ideal para consultar, auditar e acompanhar contas a pagar e a receber.
 
 Para ver como esta tela se conecta às demais telas do Sankhya Finance, consulte o [Guia Sankhya Finance](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance).
-
-![Imagem 1: Para ver como esta tela se conecta às demais telas do Sankhya Finance, consulte o Guia Sankhya Finance .](https://ajuda.sankhya.com.br/hc/article_attachments/41307904981911)
 
 ## Filtros disponíveis
 
@@ -43,12 +42,18 @@ Use os filtros para localizar títulos por empresa, parceiro, situação ou per�
 
 ## Cards de resumo
 
-Quatro cards no topo da tela mostram a posição financeira atual e funcionam também como filtros rápidos: clicar em um card filtra a lista para aquela categoria. Clicar novamente volta a exibir todos os títulos.
+Seis cards no topo da tela — Total recebido, Total a receber, Recebimentos em atraso, Total pago, Total a pagar e Pagamentos em atraso — seguem os filtros da tela, inclusive os de data. Os cards de atraso mostram os títulos em aberto com vencimento antes de hoje.
+
+Os cards funcionam também como filtros rápidos: clicar em um card filtra a lista para aquela categoria. Clicar novamente volta a exibir todos os títulos.
+
+![Cards de resumo · 11/2026](https://ajuda.sankhya.com.br/hc/article_attachments/45158146724887)
 
 | Card | Cor | O que mostra | Ao clicar, a lista mostra... |
 | --- | --- | --- | --- |
+| **Total Recebido** | Verde | Soma das entradas baixadas no período | Todas as receitas com data da baixa no período |
 | **Total a Receber** | Verde | Soma das entradas em aberto no período | Todas as receitas em aberto |
 | **Recebimentos em Atraso** | Amarelo | Entradas vencidas e ainda não recebidas, com o total de juros acumulados | Todas as receitas vencidas em aberto |
+| **Total Pago** | Vermelho | Soma das saídas baixadas no período | Todas as despesas com data da baixa no período |
 | **Total a Pagar** | Vermelho | Soma das saídas em aberto no período | Todas as despesas em aberto |
 | **Pagamentos em Atraso** | Vermelho | Saídas vencidas e ainda não pagas, com o total de juros acumulados | Todas as despesas em aberto atrasadas |
 

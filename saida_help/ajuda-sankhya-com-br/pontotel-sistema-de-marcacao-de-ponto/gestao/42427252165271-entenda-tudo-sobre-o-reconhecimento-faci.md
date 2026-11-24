@@ -3,7 +3,7 @@ id: "42427252165271"
 titulo: "Entenda tudo sobre o Reconhecimento Facial e cadastro de Biometrias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427252165271-Entenda-tudo-sobre-o-Reconhecimento-Facial-e-cadastro-de-Biometrias"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:57Z"
+atualizado_em: "2026-11-11T16:13:38Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a332850ae39c0b9a3cedd0a", "sync_hash_e7cb896bca02"]
 ---
 
@@ -12,7 +12,7 @@ rotulos: ["sync_hc", "pontotel", "pontotel_6a332850ae39c0b9a3cedd0a", "sync_hash
 O reconhecimento facial é uma funcionalidade de segurança da Pontotel que valida a identidade do colaborador durante o registro de ponto por meio da comparação entre a foto capturada no momento da marcação e as biometrias armazenadas no sistema.
 Esse processo aumenta a confiabilidade dos registros, reduz riscos de fraudes e garante mais segurança para a gestão da jornada.
 
-> ⚠️ Atenção: O reconhecimento facial faz parte do módulo Redução de Riscos no Registro. Caso sua empresa ainda não possua esse módulo contratado, entre em contato com nossa equipe para conhecer a solução.
+> ⚠️ Atenção: O reconhecimento facial faz parte do módulo Redução de Riscos no Registro.
 
 ---
 
@@ -215,11 +215,9 @@ Atualmente, ele não possui acesso pelo menu do site Gestão, nem pelos aplicati
 
 O acesso deve ser realizado pelo navegador do smartphone, através do link: [<https://gestao.pontotel.com.br/#/biometria/autenticar](https://gestao.pontotel.com.br/#/biometria/autenticar>)
 
-> ⚠️ Importante: A funcionalidade é controlada por uma liberação específica. Caso tenha interesse em utilizar o recurso, entre em contato com o time de Suporte para solicitar a habilitação.
+> ⚠️ Importante: A funcionalidade é controlada por uma liberação específica.
 
 ---
 
 O reconhecimento facial da Pontotel oferece uma camada adicional de segurança para os registros de ponto, reduzindo inconsistências e aumentando a confiabilidade das marcações.
 Ao manter as biometrias atualizadas e utilizar recursos como o Cadastro de Biometria Fácil, sua empresa garante uma base biométrica mais confiável, melhora a taxa de reconhecimento e proporciona uma experiência mais segura para colaboradores, gestores e equipes de RH.
-
-Caso tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao[site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo[WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

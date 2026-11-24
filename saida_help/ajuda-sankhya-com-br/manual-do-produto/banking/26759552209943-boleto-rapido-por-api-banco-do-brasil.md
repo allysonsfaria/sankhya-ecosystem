@@ -2,8 +2,8 @@
 id: "26759552209943"
 titulo: "Boleto Rápido por API Banco do Brasil"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/26759552209943-Boleto-R%C3%A1pido-por-API-Banco-do-Brasil"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-08-10T19:05:27Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-29T17:34:04Z"
 rotulos: ["Configuração", "Boleto", "Financeiro", "Boleto Híbrido", "Banco do Brasil", "Boleto Simples", "API", "Credenciamento de conta", "Configuração de cobrança", "Modalidade do serviço"]
 ---
 
@@ -26,13 +26,13 @@ Confira abaixo como configurar uma conta do banco **do Brasil** no Boleto ráp
 
 ## Configurações iniciais
 
-Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas)[**s**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas) e, em Configurações serviços Fintech › Boleto Rápido, na etapa "Selecionar conta", selecione a conta a ser credenciada. Clique em Avançar para iniciar a jornada de credenciamento. 
+Acesse o [**Assistente de Melhores Prática**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas)[**s**](https://ajuda.sankhya.com.br/hc/pt-br/articles/26322304673943-Assistente-de-Melhores-Pr%C3%A1ticas) e, em Configurações serviços Fintech › Boleto Rápido, na etapa "Selecionar conta", selecione a conta a ser credenciada. Clique em Avançar para iniciar a jornada de credenciamento.
 
 ![Assistente de Melhores Práticas – Boleto Rápido, etapa Selecionar a conta para credenciar, com a lista de contas…](https://ajuda.sankhya.com.br/hc/article_attachments/42431720409367)
 
 O credenciamento do Boleto Rápido é composto por três etapas:
 
-### ![Imagem 3: Modalidade do serviço](https://ajuda.sankhya.com.br/hc/article_attachments/42309650842007) Modalidade do serviço
+### Imagem 3: Modalidade do serviço Modalidade do serviço
 
 Para escolher a Modalidade do serviço, selecione o **"Boleto simples"** ou o **"Boleto híbrido"**, que é o boleto tradicional, acrescido de um QRCode para pagamento por PIX.
 
@@ -40,9 +40,9 @@ Para escolher a Modalidade do serviço, selecione o **"Boleto simples"** ou o **
 
 ![Assistente de Melhores Práticas – Boleto Rápido, etapa Selecionar tipo de serviço, com as opções Boleto Simples e…](https://ajuda.sankhya.com.br/hc/article_attachments/42431744522519)
 
-### ![Imagem 5: Configuração de cobrança](https://ajuda.sankhya.com.br/hc/article_attachments/42309644872471) Configuração de cobrança
+### Imagem 5: Configuração de cobrança Configuração de cobrança
 
-Defina as regras de permanência do boleto após o vencimento, negativação ou protesto e insira as configurações de juros e multa. 
+Defina as regras de permanência do boleto após o vencimento, negativação ou protesto e insira as configurações de juros e multa.
 
 #### Configurar ações após o vencimento do título:
 
@@ -85,11 +85,11 @@ Defina no campo **"Data da Multa"** a partir de qual data será cobrada a multa,
 
 Se for selecionada a opção Configurar quantidade de dias, o campo **"Dias para multa"**, deverá ser preenchido com um valor maior que zero e que não seja negativo.
 
-**Observação:** é obrigatório preenchimento de todos os campos que forem habilitados. 
+**Observação:** é obrigatório preenchimento de todos os campos que forem habilitados.
 
 Ao concluir o credenciamento, os tópicos configurados corretamente serão marcados como finalizados, permitindo o avanço para a próxima etapa.
 
-### ![Imagem 9: Credenciamento de conta](https://ajuda.sankhya.com.br/hc/article_attachments/42309650843415) Credenciamento de conta
+### Imagem 9: Credenciamento de conta Credenciamento de conta
 
 Forneça os dados da conta, como convênio, carteira e modalidade, além das credenciais geradas no portal Developers da instituição bancária correspondente.
 
@@ -114,7 +114,7 @@ Por meio do campo **"Modalidade"**, será identificada a característica dos bol
 
 Com as credenciais geradas em mãos, informe o **"Client ID"** e **"Client Secret".**
 
-**![Assistente de Melhores Práticas – Boleto Rápido, etapa Credenciais (via API), com os campos ClientID e Client Secret.](https://ajuda.sankhya.com.br/hc/article_attachments/42431720412183)t"**.  
+**![Assistente de Melhores Práticas – Boleto Rápido, etapa Credenciais (via API), com os campos ClientID e Client Secret.](https://ajuda.sankhya.com.br/hc/article_attachments/42431720412183)t"**.
 
 Clique em **"Instalar"** para concluir a configuração e validação dos dados informados. Caso seja concluída com sucesso, o sistema exibirá uma mensagem confirmando a conclusão.
 
@@ -124,7 +124,7 @@ Clique em **"Instalar"** para concluir a configuração e validação dos dados 
 
 **"As credenciais inseridas apresentaram erro no teste de integração. Por favor, tente novamente."**
 
-Nesse caso, corrija as informações inseridas e realize uma nova tentativa. 
+Nesse caso, corrija as informações inseridas e realize uma nova tentativa.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/26759552209943-Boleto-R%C3%A1pido-por-API-Banco-do-Brasil#top)
 
@@ -138,7 +138,7 @@ Na etapa Ações Automáticas do Assistente de Melhores Práticas, poderão ser 
 
 ### Baixa automática
 
-Defina a **"Baixa automática"** conforme as alternativas: 
+Defina a **"Baixa automática"** conforme as alternativas:
 
 - Não realizar;
 - Realizar na data de pagamento;
@@ -171,7 +171,7 @@ No campo **"TOP Baixa boleto"** informe uma TOP de lançamento ao título. Lembr
 
 ### Conciliação automática
 
-O campo **"Conciliação automática"** pode ser configurado apenas quando o campo Baixa Automática não estiver com a opção **"Não realizar"** selecionada. Nele, defina a forma da Conciliação Automática, conforme as opções: 
+O campo **"Conciliação automática"** pode ser configurado apenas quando o campo Baixa Automática não estiver com a opção **"Não realizar"** selecionada. Nele, defina a forma da Conciliação Automática, conforme as opções:
 
 - Não realizar;
 - Realizar na data de pagamento;
@@ -179,7 +179,7 @@ O campo **"Conciliação automática"** pode ser configurado apenas quando o cam
 
 ### Tela Contas> aba Boleto/Duplicata
 
-No campo **"Modelo Cobrança"** busque e selecione:
+No campo **"Modelo Cobrança"**  busque e selecione:
 
 - O modelo de boleto cadastrado na tela [Modelos de Nota Fiscal/Duplicatas/Boletos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109913-Modelos-de-Nota-Fiscal-Duplicatas-Boleto-s-).
 - Informe a **"Impressora"** que será utilizada para impressão do boleto.

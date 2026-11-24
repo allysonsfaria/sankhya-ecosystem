@@ -3,7 +3,7 @@ id: "42951145454743"
 titulo: "Como identificar e resolver erros no Webhook?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951145454743-Como-identificar-e-resolver-erros-no-Webhook"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:54:58Z"
+atualizado_em: "2026-11-11T16:08:41Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266014768", "sync_hash_c33e11880dbf"]
 ---
 
@@ -41,17 +41,12 @@ Se você receber uma notificação de erro no webhook, siga os passos abaixo par
    - Se o erro persistir, pode haver um problema na configuração do webhook. Certifique-se de que os endpoints configurados estão corretos e operacionais.
 
      Para uma analise tecnica mais detalhada, um administrador pode acessar Configuracoes > Webhooks > Pedidos e clicar em Ultimas requisicoes no card do evento correspondente. Essa tela mostra o historico de chamadas (status Enviado ou Falhou, tempo de resposta) e permite abrir cada requisicao para ver os Headers e o Payload completo enviados, alem da Resposta recebida do sistema externo.
-5. **Entre em contato com o suporte**
-
-   - Caso o problema continue mesmo após a revisão, entre em contato com o suporte técnico ou com o consultor responsável pela implantação.
 
 ## Exemplo de erro: Erro interno #1001
 
-Esse erro pode indicar um problema interno no processamento do webhook. Caso ele ocorra, siga as etapas acima para tentar resolvê-lo e, se necessário, acione o suporte técnico para uma análise mais aprofundada. Outro exemplo real e Unauthorized - token refreshed, que geralmente indica que a credencial de acesso ao sistema externo expirou ou foi renovada e precisa ser reconfigurada.
+Esse erro pode indicar um problema interno no processamento do webhook. Outro exemplo real e Unauthorized - token refreshed, que geralmente indica que a credencial de acesso ao sistema externo expirou ou foi renovada e precisa ser reconfigurada.
 
 ---
-
-Para mais informações ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

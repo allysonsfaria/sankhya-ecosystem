@@ -3,7 +3,7 @@ id: "44010352367639"
 titulo: "Como integrar a WooCommerce com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010352367639-Como-integrar-a-WooCommerce-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:36:36Z"
+atualizado_em: "2026-11-11T16:06:57Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_98", "sync_hash_dc0c11aeab0b"]
 ---
 
@@ -30,7 +30,5 @@ Em seguida, irá ser gerada uma chave, que basta você **copiar o Consumer Key 
 ![Imagem 4: Em seguida, irá ser gerada uma chave, que basta você copiar o Consumer Key e o Consumer Secret.](https://ajuda.sankhya.com.br/hc/article_attachments/44010343857943)
 
 Prontinho!
-
-Basta encaminhar ao time de suporte técnico, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)
 
 Em caso de dúvidas, não hesite em nos acionar pelo chat da ferramenta.

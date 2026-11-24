@@ -3,7 +3,7 @@ id: "42427428682519"
 titulo: "Integração com Zapier"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427428682519-Integra%C3%A7%C3%A3o-com-Zapier"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:38Z"
+atualizado_em: "2026-11-11T16:10:46Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452452", "sync_hash_7c501eace99d"]
 ---
 
@@ -50,7 +50,7 @@ Você vai precisar escolher uma conta.
 
 Permita o acesso ao Zapier, teste e continue.
 
-A partir de agora, a configuração depende do app que você vai integrar. Para dúvidas nesse ponto, contate o [suporte do Zapier.](https://zapier.com/help)
+A partir de agora, a configuração depende do app que você vai integrar.
 
 ### FAQ
 

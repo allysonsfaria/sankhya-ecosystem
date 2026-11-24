@@ -2,7 +2,7 @@
 id: "https://developer.sankhya.com.br/docs/conhecendo-o-portal"
 titulo: "Conhecendo o portal Sankhya Developer"
 url: "https://developer.sankhya.com.br/docs/conhecendo-o-portal"
-atualizado_em: "2025-11-10T23:34:27.000Z"
+trilha: "Docs > Conhecendo O Portal"
 ---
 
 # Conhecendo o portal Sankhya Developer
@@ -17,19 +17,19 @@ O portal Sankhya Developer é uma base de conhecimento técnico, que concentra a
 
 O portal visa fortalecer o ecossistema de desenvolvimento da Sankhya, promovendo a disponibilidade de conhecimento técnico. Além do portal, várias iniciativas têm sido realizadas para disseminar informações sobre as APIs, frameworks e ferramentas de desenvolvimento oficiais da Sankhya, oferecendo recursos de capacitação técnica e fomentar a comunidade de profissionais de desenvolvimento.
 
-<Image title="[Tech Academy] Sankhya Dev Talks Março - Desenvolvendo integrações na prática (2).jpg" alt={960} align="center" width="1000px" border={true} src="https://files.readme.io/3f69f5e-Tech_Academy_Sankhya_Dev_Talks_Maro_-_Desenvolvendo_integraes_na_prtica_2.jpg">
-  Ecossistema de desenvolvimento da plataforma Sankhya
-</Image>
+![Imagem 1: O portal visa fortalecer o ecossistema de desenvolvimento da Sankhya, promovendo a disponibilidade de conhecimento…](https://files.readme.io/3f69f5e-Tech_Academy_Sankhya_Dev_Talks_Maro_-_Desenvolvendo_integraes_na_prtica_2.jpg "[Tech Academy] Sankhya Dev Talks Março - Desenvolvendo integrações na prática (2).jpg")
+
+Ecossistema de desenvolvimento da plataforma Sankhya
 
 ## O que você vai encontrar no portal?
 
 Aqui você encontra informações para te ajudar a realizar suas tarefas de desenvolvimento com sucesso, incluindo detalhes sobre:
 
-* **[Comunidade Sankhya Developer](https://developer.sankhya.com.br/docs/comunidade)**
-* **[Certificação Sankhya Developer](https://developer.sankhya.com.br/docs/certifica%C3%A7%C3%A3o-sankhya-developer)**
-* **[API de Serviços (Integração)](https://developer.sankhya.com.br/docs/api-de-servi%C3%A7os)**
-* **[SankhyaJS (HTML5)](https://developer.sankhya.com.br/docs/sankhya-js)**
-* **[SDK Sankhya](https://developer.sankhya.com.br/docs/sdk-sankhya)**
+- **[Comunidade Sankhya Developer](https://developer.sankhya.com.br/docs/comunidade)**
+- **[Certificação Sankhya Developer](https://developer.sankhya.com.br/docs/certifica%C3%A7%C3%A3o-sankhya-developer)**
+- **[API de Serviços (Integração)](https://developer.sankhya.com.br/docs/api-de-servi%C3%A7os)**
+- **[SankhyaJS (HTML5)](https://developer.sankhya.com.br/docs/sankhya-js)**
+- **[SDK Sankhya](https://developer.sankhya.com.br/docs/sdk-sankhya)**
 
 ## Compartilhe seu conhecimento
 
@@ -41,4 +41,14 @@ Dê também seu feedback através do formulário: [Feedback portal Sankhya Devel
 
 ## Estamos aqui para ajudar
 
-Você tem alguma dúvida sobre como usar o portal Sankhya Developer? Se sim, nos envie um e-mail: **<techacademy@sankhya.com.br>**.
+Você tem alguma dúvida sobre como usar o portal Sankhya Developer? Se sim, nos envie um e-mail: **[[email protected]](https://developer.sankhya.com.br/cdn-cgi/l/email-protection#a8dccdcbc0c9cbc9cccdc5d1e8dbc9c6c3c0d1c986cbc7c586cada)**.
+
+Updated about 1 year ago
+
+---
+
+### Próxima página
+
+- [Participando do ecossistema de desenvolvimento Sankhya](https://developer.sankhya.com.br/docs/como-participar-do-ecossistema-de-desenvolvimento-sankhya)
+
+Did this page help you?

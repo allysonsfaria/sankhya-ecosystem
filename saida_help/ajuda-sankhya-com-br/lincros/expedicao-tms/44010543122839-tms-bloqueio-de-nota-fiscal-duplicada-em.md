@@ -3,7 +3,7 @@ id: "44010543122839"
 titulo: "[TMS] - Bloqueio de Nota Fiscal Duplicada em Ordem de Coleta (permitirMultiplasOrdensNota)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010543122839--TMS-Bloqueio-de-Nota-Fiscal-Duplicada-em-Ordem-de-Coleta-permitirMultiplasOrdensNota"
 trilha: "Lincros > TMS > Expedição - TMS"
-atualizado_em: "2026-10-05T18:40:43Z"
+atualizado_em: "2026-11-11T16:06:28Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_0c1edbaa0e8e", "lincros_15293365"]
 ---
 
@@ -53,8 +53,6 @@ Essa configuração é recomendada para empresas que:
 - Desejam ter maior controle e rastreabilidade sobre as notas vinculadas a cada coleta.
 
 ## Como solicitar a configuração
-
-A ativação ou desativação do parâmetro **permitirMultiplasOrdensNota** é realizada pelo time de Suporte da Lincros. Para solicitar, basta abrir um chamado informando:
 
 - A empresa/unidade na qual deseja aplicar a configuração;
 - O valor desejado: **false** (bloquear duplicidade) ou **true** (permitir múltiplos vínculos).

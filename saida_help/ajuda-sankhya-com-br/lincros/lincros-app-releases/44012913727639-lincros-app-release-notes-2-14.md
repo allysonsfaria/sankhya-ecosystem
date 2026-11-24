@@ -3,7 +3,7 @@ id: "44012913727639"
 titulo: "[Lincros APP] - Release Notes 2.14"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012913727639--Lincros-APP-Release-Notes-2-14"
 trilha: "Lincros > Releases (Atualizações) > Lincros APP (Releases)"
-atualizado_em: "2026-10-05T19:42:33Z"
+atualizado_em: "2026-11-11T16:03:46Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433122", "sync_hash_43ffb15b2848"]
 ---
 
@@ -35,7 +35,7 @@ Adicionamos essa melhoria para que o motorista possa visualizar na tela do app d
 
 ## [Criar mensagem informativa para quando motorista estiver sem conexão com a internet](https://transpobrasil.atlassian.net/browse/APP-178)
 
-Adicionamos esse recurso para que os motoristas possam visualizar na tela de visitas concluídas ou acessando os detalhes de uma entrega, uma mensagem alertando o mesmo esta sem conexão com a internet, também criamos um ícone sinalizando que determinada entrega apontada como concluída ainda não foi enviada para central. Com base nessa melhoria o nosso suporte poderá auxiliar o cliente se necessário de forma mais eficaz e também o próprio motorista passa ter uma mensagem mais clara e objetiva sobre sua conectividade com a internet no momento.
+Adicionamos esse recurso para que os motoristas possam visualizar na tela de visitas concluídas ou acessando os detalhes de uma entrega, uma mensagem alertando o mesmo esta sem conexão com a internet, também criamos um ícone sinalizando que determinada entrega apontada como concluída ainda não foi enviada para central.
 
 ![Imagem 3: Adicionamos esse recurso para que os motoristas possam visualizar na tela de visitas concluídas ou acessando os…](https://ajuda.sankhya.com.br/hc/article_attachments/44012914178583)
 

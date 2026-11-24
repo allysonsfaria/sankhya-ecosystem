@@ -3,7 +3,7 @@ id: "42427413878295"
 titulo: "Como configurar a chave de acesso da integração com Power BI"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427413878295-Como-configurar-a-chave-de-acesso-da-integra%C3%A7%C3%A3o-com-Power-BI"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:58Z"
+atualizado_em: "2026-11-11T16:10:56Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_11138008", "sync_hash_759b74c41f1e"]
 ---
 
@@ -165,5 +165,3 @@ Não. Após ativar a autenticação por chave, qualquer integração ou consulta
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "37361211258647"
 titulo: "Nova DIRF no eSocial: o que mudou"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37361211258647-Nova-DIRF-no-eSocial-o-que-mudou"
 trilha: "Manual do Produto > Pessoas+ > Encargos e Obrigações Legais > Nova DIRF e Informe de Rendimentos > Visão geral e atualização legal"
-atualizado_em: "2026-09-27T18:54:01Z"
+atualizado_em: "2026-10-30T12:26:12Z"
 rotulos: ["Atualização", "Impostos", "DIRF", "eSocial", "Nova DIRF/eSocial", "Departamento Pessoal"]
 ---
 
@@ -56,7 +56,7 @@ Principais responsabilidades:
 
 ######
 
-#### **(1)** Rendimentos Tributáveis e Isentos
+#### Marcador 1 FINAL.png Rendimentos Tributáveis e Isentos
 
 ######
 
@@ -68,7 +68,7 @@ Os rendimentos informados na nova DIRF são aqueles pagos ao trabalhador e decla
 
 ######
 
-#### **(1)** Retenção do Imposto de Renda
+#### Marcador 1 FINAL.png Retenção do Imposto de Renda
 
 ####
 
@@ -82,7 +82,7 @@ Essas informações são consolidadas a partir dos eventos enviados ao eSocial.
 
 ######
 
-#### **(1)** Dependentes
+#### Marcador 1 FINAL.png Dependentes
 
 ######
 
@@ -95,7 +95,7 @@ Pontos de atenção:
 
 ######
 
-#### **(1)** Eventos do eSocial Relacionados à Nova DIRF
+#### Marcador 1 FINAL.png Eventos do eSocial Relacionados à Nova DIRF
 
 ######
 
@@ -216,15 +216,13 @@ Para clientes que utilizam MGE Pessoal com acesso ao Sankhya OM, é fundament
 
 **(1)** **Validação de acessos**
 
-[Vídeo: tutorial do artigo](https://www.loom.com/embed/2934a13ca8bd47d385248753389af0fe)
-
 1. Solicite ao usuário administrador do sistema (SUP) a verificação dos seus acessos.
 2. Acesse:
 
    **Painel de Configurações > Grupo de Decisores > Grupo de Acessos > Usuários > Empresas**
 
    Confirme se você possui acesso à empresa que fará o envio da DIRF.
-3. Verifique também o acesso às telas do módulo **Pessoal+**, por meio da tela **Acessos > Módulo Pessoal+ > Consultas**
+3. Verifique também o acesso às telas do módulo **Pessoal+**, por meio da tela **Acessos > Módulo Pessoal+ >** **Consultas**
 
    - S-5002 – Conferência IRRF
    - S-5012 – Informações do IRRF consolidadas por contribuinte

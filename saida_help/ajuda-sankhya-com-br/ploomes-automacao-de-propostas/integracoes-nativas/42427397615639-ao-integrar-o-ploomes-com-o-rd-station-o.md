@@ -3,7 +3,7 @@ id: "42427397615639"
 titulo: "Ao integrar o Ploomes com o RD Station, os leads entram como clientes. Cometi algum erro durante a integração?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427397615639-Ao-integrar-o-Ploomes-com-o-RD-Station-os-leads-entram-como-clientes-Cometi-algum-erro-durante-a-integra%C3%A7%C3%A3o"
 trilha: "PLOOMES: Automação de propostas  > Integrações > Integrações nativas"
-atualizado_em: "2026-08-03T12:57:48Z"
+atualizado_em: "2026-11-11T16:11:00Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452404", "sync_hash_bdaa758f3a33"]
 ---
 
@@ -18,5 +18,3 @@ Não há nenhum erro, na verdade esse é um comportamento esperado entre os sist
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail suporte@ploomes.com.

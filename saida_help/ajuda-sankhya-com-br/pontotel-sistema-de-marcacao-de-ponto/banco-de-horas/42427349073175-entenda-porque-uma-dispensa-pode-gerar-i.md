@@ -3,7 +3,7 @@ id: "42427349073175"
 titulo: "Entenda porque uma dispensa pode gerar inconsistências nos apontamentos e no banco de horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427349073175-Entenda-porque-uma-dispensa-pode-gerar-inconsist%C3%AAncias-nos-apontamentos-e-no-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T12:53:58Z"
+atualizado_em: "2026-11-11T16:11:52Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2dec7fe2cfee5d551d5", "sync_hash_e9347ed1b0da"]
 ---
 
@@ -52,10 +52,8 @@ Veja que, caso haja a pausa, e ela não for informada no campo "duração espera
 
 O saldo do banco de horas do dia, basicamente é um cálculo de apontamentos positivos e/ou negativos que estão sendo convertido para banco, dessa forma, é preciso rever o cálculo dos apontamentos. Consequente, o saldo do banco também será ajustado.
 
-Se, mesmo após essas verificações, o problema persistir, entre em contato com nossa equipe de suporte pelo e-mail [suporte@pontotel.com.br](mailto:suporte@pontotel.com.br) para assistência.
-
 Garantir que os lançamentos estejam configurados corretamente evita problemas no banco de horas e mantém os cálculos precisos.
 
 Para mais orientações, consulte os artigos relacionados abaixo ou acesse nosso [site de suporte](https://suporte.pontotel.com.br/).
 
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

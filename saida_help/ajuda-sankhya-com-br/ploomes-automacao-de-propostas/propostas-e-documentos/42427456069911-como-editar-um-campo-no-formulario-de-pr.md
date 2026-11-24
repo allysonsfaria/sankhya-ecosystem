@@ -3,7 +3,7 @@ id: "42427456069911"
 titulo: "Como editar um campo no formulário de propostas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427456069911-Como-editar-um-campo-no-formul%C3%A1rio-de-propostas"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:07Z"
+atualizado_em: "2026-11-11T16:10:22Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452282", "sync_hash_9b8fdae46a74"]
 ---
 
@@ -26,5 +26,3 @@ Após realizar a edição, clique em **Salvar** e as alterações serão refleti
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

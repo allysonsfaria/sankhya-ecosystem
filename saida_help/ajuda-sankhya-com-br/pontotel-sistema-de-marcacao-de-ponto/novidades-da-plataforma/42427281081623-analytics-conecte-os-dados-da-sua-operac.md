@@ -3,7 +3,7 @@ id: "42427281081623"
 titulo: "Analytics: conecte os dados da sua operação às ferramentas de BI e crie análises personalizadas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427281081623-Analytics-conecte-os-dados-da-sua-opera%C3%A7%C3%A3o-%C3%A0s-ferramentas-de-BI-e-crie-an%C3%A1lises-personalizadas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-03T13:29:53Z"
+atualizado_em: "2026-11-11T16:13:31Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328550971f31bce8f8b2b", "sync_hash_f5db2ee9bf0f"]
 ---
 
@@ -290,5 +290,3 @@ As informações disponibilizadas incluem indicadores relacionados à geolocaliz
 O Analytics é a solução ideal para empresas que desejam transformar os dados da jornada de trabalho em uma fonte estratégica de informação para toda a organização.
 Se você deseja entender como integrar os dados da Pontotel ao seu ambiente de BI e explorar novas possibilidades de análise, agende uma apresentação sem compromisso com nossos especialistas.
 🔗 [Apresentação - Analytics](https://zcal.co/i/0A20jXfP)
-
-Para mais orientações, acesse nossa [Central de Ajuda](https://sankhya.zendesk.com/hc/pt-br) ou entre em contato com nosso time de Suporte pelo chat integrado ao site Gestão ou pelo [Whatsapp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

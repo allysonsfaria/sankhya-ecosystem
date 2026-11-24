@@ -3,7 +3,7 @@ id: "42427266191383"
 titulo: "Como desativar o registro de ponto com foto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427266191383-Como-desativar-o-registro-de-ponto-com-foto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T13:30:00Z"
+atualizado_em: "2026-11-11T16:13:46Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329ea3f062fae360b12a6", "sync_hash_afff00ddfdf5"]
 ---
 
@@ -53,5 +53,3 @@ Para tornar a **gestão** mais ágil, você pode usar a ferramenta de **Alteraç
 ---
 
 Pronto! Seja de forma individual ou em massa, a partir do próximo login dos colaboradores no aplicativo, o sistema não solicitará mais o anexo de foto e/ou áudio no momento do registro de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "34973663307031"
 titulo: "Integração de Funcionários Sankhya x Empregados Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34973663307031-Integra%C3%A7%C3%A3o-de-Funcion%C3%A1rios-Sankhya-x-Empregados-Pontotel"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:09Z"
+atualizado_em: "2026-10-30T12:26:02Z"
 rotulos: ["Configuração", "Integração", "ID: br.com.sankhya.cadastro.funcionarios", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "Pessoas+"]
 ---
 
@@ -36,7 +36,7 @@ rotulos: ["Configuração", "Integração", "ID: br.com.sankhya.cadastro.funcion
 
 ### 1. Descrição da Funcionalidade
 
-A **integração de colaboradores entre Sankhya e Pontotel** automatiza o cadastro, atualização, transferência e demissão de funcionários, garantindo que as informações estejam sincronizadas entre os sistemas. 
+A **integração de colaboradores entre Sankhya e Pontotel** automatiza o cadastro, atualização, transferência e demissão de funcionários, garantindo que as informações estejam sincronizadas entre os sistemas.
 
 O processo identifica funcionários não dispensados de ponto na Sankhya e cria ou atualiza os respectivos empregados na Pontotel, utilizando o código composto (CODEMP+CODFUNC) como referência. Isso elimina retrabalho manual, reduz inconsistências e agiliza a gestão de pessoal.
 
@@ -69,21 +69,22 @@ O processo identifica funcionários não dispensados de ponto na Sankhya e cria 
 
 **4.6.** Campos integrados: funcionário (Sankhya) → empregado (Pontotel)
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabelas consultadas no Sankhya: TFPFUNC, TFPFHO, TFPEMP, TFPFCO e TSICID | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabelas consultadas no Sankhya: TFPFUNC, TFPFHO, TFPEMP, TFPFCO e TSICID |  |  |
 | Nome Funcionário | Nome | Nome cadastrado na folha |
 | Dia apura ponto (Empresa) | Dia de início da folha | Dia de apuração do ponto do cadastro da Empresa |
 | CPF | Senha Registro | CPF do cadastro. Pode ser alterado após a admissão. |
 | Departamento | Local de Trabalho | Concatenação da informação do departamento + cidade de trabalho do empregado |
-| Cidade de Trabalho |
+| Cidade de Trabalho |  |  |
 | Empresa | Empregador | Empresa |
 | Sindicato | Regra de Cálculo | Código do sindicato |
 | Data admissão | Admissão | Data de admissão |
 | Carga Horária | Escala | Código da carga horária |
 | Dia de início da Carga Horária | Dia início da Escala | Dia de início da escala |
 | Código da Empresa | Código | Concatenação do código da empresa (CODEMP) com o código do funcionário (CODFUNC) |
-| Código do Funcionário |
+| Código do Funcionário |  |  |
 | PIS | PIS | PIS válido (opcional) |
 | RG | Identidade | RG válido (opcional) |
 | CTPS | CTPS | CTPS válida (opcional) |
@@ -110,11 +111,11 @@ O processo identifica funcionários não dispensados de ponto na Sankhya e cria 
 
 ### 7. Casos de Uso
 
-✅ **Exemplo Real:** 
+✅ **Exemplo Real:**
 
 Cadastro de novo funcionário no Sankhya Om com todos os dados obrigatórios preenchidos, integração automática e criação do empregado na Pontotel.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Alteração manual do código do empregado na Pontotel, causando perda de referência e duplicidade de cadastro.
 

@@ -3,7 +3,7 @@ id: "42427510906263"
 titulo: "Como integrar o Ploomes com o Asaas (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427510906263-Como-integrar-o-Ploomes-com-o-Asaas-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:04:21Z"
+atualizado_em: "2026-11-11T16:09:56Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9011057", "sync_hash_0df3bf0c478b"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_9011057", "sync_hash_0df3bf0c478b"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o Asaas
 
@@ -75,4 +73,4 @@ Através do botão “**+ inserir infos do Asaas**” você consegue selecionar 
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.com](mailto:suporte@pluga.com)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.

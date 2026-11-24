@@ -3,7 +3,7 @@ id: "42427307983639"
 titulo: "FAQ | Dúvidas frequentes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427307983639-FAQ-D%C3%BAvidas-frequentes"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Dúvidas frequentes"
-atualizado_em: "2026-08-03T13:29:45Z"
+atualizado_em: "2026-11-11T16:12:56Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328ed4a1d5a613e7bb47a", "sync_hash_b2fe92c8cd27"]
 ---
 
@@ -23,9 +23,7 @@ O cadastro de férias coletivas pode ser feito diretamente na plataforma Pontote
 
 ## Como faço compensação de horas para que meus colaboradores folguem no final do ano?
 
-Se sua empresa já utiliza o banco de horas, é importante verificar primeiro como a regra de banco está configurada. Isso porque cada regra define quais apontamentos são convertidos automaticamente para banco.
-Por exemplo: se as horas extras entram como crédito, o colaborador pode acumular saldo positivo trabalhando um pouco além da jornada esperada em alguns dias. Da mesma forma, se a ausência for convertida para banco, o sistema descontará desse saldo positivo quando o colaborador folgar no fim de ano.
-Para isso funcionar corretamente, confirme na sua regra de banco de horas quais apontamentos estão sendo convertidos. Caso tenha dúvida sobre como consultar essa configuração, entre em contato com nosso [time de Suporte](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0), que poderá orientar.
+Se sua empresa já utiliza o banco de horas, é importante verificar primeiro como a regra de banco está configurada. Isso porque cada regra define quais apontamentos são convertidos automaticamente para banco. Por exemplo: se as horas extras entram como crédito, o colaborador pode acumular saldo positivo trabalhando um pouco além da jornada esperada em alguns dias. Da mesma forma, se a ausência for convertida para banco, o sistema descontará desse saldo positivo quando o colaborador folgar no fim de ano. Para isso funcionar corretamente, confirme na sua regra de banco de horas quais apontamentos estão sendo convertidos.
 
 Outro ponto de atenção é o ciclo do banco de horas. Se ele vencer antes do fim do ano, será necessário [realizar uma baixa](https://sankhya.zendesk.com/hc/pt-br/articles/42427349304855) para abrir um novo ciclo. Mas, se o objetivo for manter o saldo positivo para compensação no recesso, em vez de pagar em folha o saldo acumulado, é possível [lançar esse valor como crédito](https://sankhya.zendesk.com/hc/pt-br/articles/42427365968663) no novo ciclo, garantindo que as folgas no fim de ano sejam devidamente compensadas.
 

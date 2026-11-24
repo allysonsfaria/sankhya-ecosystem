@@ -3,7 +3,7 @@ id: "42428248143383"
 titulo: "Como funciona o fechamento de relatórios em múltiplas moedas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42428248143383-Como-funciona-o-fechamento-de-relat%C3%B3rios-em-m%C3%BAltiplas-moedas"
 trilha: "SANKHYA DESPESAS: Cartão corporativo > Sankhya Despesas: Manual do aprovador > Manual do aprovador"
-atualizado_em: "2026-08-03T13:25:17Z"
+atualizado_em: "2026-11-11T16:09:15Z"
 rotulos: ["sync_hc", "espresso_despesas", "espresso_despesas_73000672065", "sync_hash_f6abca5079d5"]
 ---
 
@@ -39,8 +39,6 @@ Com essa funcionalidade ativada, cada moeda é tratada de forma independente dur
 **Atenção:** Se os colaboradores da sua empresa sempre convertem suas despesas para Real (BRL) e não solicitam adiantamentos em outras moedas, recomendamos que essa funcionalidade não seja ativada.
 
 ## Como ativar a funcionalidade
-
-A ativação do **Fechamento de Relatórios em Múltiplas Moedas** é realizada pela equipe de suporte.
 
 Para solicitar a ativação, entre em contato pelos canais oficiais de atendimento. Para clientes Sankhya Despesas, a ativação dessa funcionalidade não gera custos adicionais. 
 

@@ -3,7 +3,7 @@ id: "44011142820119"
 titulo: "Como solicitar Pop-Up ou Botão de WhatsApp"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011142820119-Como-solicitar-Pop-Up-ou-Bot%C3%A3o-de-WhatsApp"
 trilha: "Flowbiz > Dúvidas Frequentes"
-atualizado_em: "2026-10-05T18:55:40Z"
+atualizado_em: "2026-11-11T16:04:51Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_299", "sync_hash_ceb2a3d2518e"]
 ---
 
@@ -16,7 +16,7 @@ Os modais já estão inclusos nos planos **Pro, Corp, Scale, Premium e Flow**. P
 
 ⚠️Caso você possua o plano **Recover** ou **Essencial**, é possível contratar os modais separadamente, no valor de **R$ 280,00 cada**.
 
-Se precisar realizar ajustes no seu pop-up ou no botão de WhatsApp, nossa equipe é responsável por toda a configuração, garantindo o perfeito funcionamento das suas ferramentas de captação. Atualmente, todas as alterações em pop-ups e no botão de WhatsApp são realizadas exclusivamente pelo nosso **Suporte Especializado**.
+Se precisar realizar ajustes no seu pop-up ou no botão de WhatsApp, nossa equipe é responsável por toda a configuração, garantindo o perfeito funcionamento das suas ferramentas de captação.
 
 ## Confira abaixo como proceder para atualizar o seu modelo:
 

@@ -3,7 +3,7 @@ id: "44008826237719"
 titulo: "📎 Integração com o CareerJet – Como divulgar vagas automaticamente"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008826237719--Integra%C3%A7%C3%A3o-com-o-CareerJet-Como-divulgar-vagas-automaticamente"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:58:13Z"
+atualizado_em: "2026-11-11T16:08:08Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_4ddbc4d42bb2", "mindsight_200941612078"]
 ---
 
@@ -25,7 +25,6 @@ A ativação é feita de forma interna e rápida!
 
 Basta solicitar:
 
-- **Ao nosso time de Suporte ao Cliente**, ou
 - **Diretamente com o seu Gerente de Conta**
 
 Após a ativação, você poderá selecionar a opção **CareerJet** dentro da aba **Publicação** da vaga e acompanhar tudo diretamente no seu ATS.
@@ -38,6 +37,3 @@ Após a ativação, você poderá selecionar a opção **CareerJet** dentro da a
 - Os mesmos campos obrigatórios exigidos para o LinkedIn também são considerados aqui, pois utilizamos o mesmo modelo de integração XML.
 
 ### 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

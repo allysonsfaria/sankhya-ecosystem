@@ -3,7 +3,7 @@ id: "42427283685527"
 titulo: "Como consultar a localização dos pontos na Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427283685527-Como-consultar-a-localiza%C3%A7%C3%A3o-dos-pontos-na-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-07T16:17:52Z"
+atualizado_em: "2026-11-11T16:13:19Z"
 rotulos: ["sync_hc", "pontotel_6a3328d86f1b95db73b0f32a", "sync_hash_1260b56a9866", "pontotel"]
 ---
 
@@ -71,5 +71,3 @@ Entenda como a localização é coletada e consultada na plataforma.
 ---
 
 A funcionalidade de localização traz mais segurança para a empresa e tranquilidade para colaboradores e gestores, validando cada registro de ponto onde quer que a jornada aconteça.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

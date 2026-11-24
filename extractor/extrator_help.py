@@ -31,6 +31,8 @@ ARQUIVO_TRAVA = ".trava"
 MAX_PAGINAS_PADRAO = 10_000  # teto da varredura genérica: protege contra sites com páginas infinitas
 INTERVALO_PADRAO_S = 0.5     # pausa entre páginas de sites genéricos, para não sobrecarregar o servidor
 PAGINAS_POR_PROGRESSO = 100
+# Cloudflare ofusca e-mails com uma chave nova a cada requisição (/cdn-cgi/l/email-protection#<hex>)
+PADRAO_EMAIL_OFUSCADO = re.compile(r"email-protection#[0-9a-f]+")
 
 
 # ---------- arquivos ----------
@@ -152,7 +154,7 @@ class Extracao:
 
     def gravar(self, pagina: Pagina):
         corpo = pagina.markdown if pagina.markdown is not None else converter_corpo(pagina.html, pagina.url)
-        resumo = hashlib.sha1(corpo.encode()).hexdigest()
+        resumo = hashlib.sha1(PADRAO_EMAIL_OFUSCADO.sub("email-protection", corpo).encode()).hexdigest()  # só o hash ignora a chave
         relativo = f"{pagina.pasta}/{pagina.nome}.md"
         anterior = self.estado["paginas"].get(pagina.chave)
 

@@ -3,7 +3,7 @@ id: "42427431787671"
 titulo: "Por que meus clientes não estão indo para o RD Station?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427431787671-Por-que-meus-clientes-n%C3%A3o-est%C3%A3o-indo-para-o-RD-Station"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:00:55Z"
+atualizado_em: "2026-11-11T16:10:59Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452433", "sync_hash_902d2cbf3b69"]
 ---
 
@@ -20,5 +20,3 @@ Os clientes do tipo **Empresa** não são sincronizados com a plataforma - por i
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

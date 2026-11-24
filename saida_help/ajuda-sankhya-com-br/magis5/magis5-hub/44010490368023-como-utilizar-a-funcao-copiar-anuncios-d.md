@@ -3,7 +3,7 @@ id: "44010490368023"
 titulo: "Como utilizar a função \"Copiar anúncios\" disponível para o Mercado Livre no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010490368023-Como-utilizar-a-fun%C3%A7%C3%A3o-Copiar-an%C3%BAncios-dispon%C3%ADvel-para-o-Mercado-Livre-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:38:30Z"
+atualizado_em: "2026-11-11T16:06:44Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055258244", "sync_hash_336ec8991894"]
 ---
 
@@ -46,5 +46,3 @@ Clique em **"Copiar"** ao concluir. Após isso , o anúncio será criado **diret
 **Não se esqueça de ajustar o SKU e fazer a importação!** Anúncios não importados não terão seu conteúdo (preço, estoque, etc...) controlado ou disponibilizado pelo Magis5 Hub. [Confira aqui como importar anúncios.](https://ajuda.magis5.com.br/an%C3%BAncios/como-importar-an%C3%BAncios?hsLang=pt-br)
 
 Com a importação do anúncio feita dentro do Magis5 Hub, o produto incluído no anúncio também será cadastrado de forma automática dentro de seu sistema e, subsequentemente, dentro de seu ERP integrado (se você possuir um).
-
-Caso encontrar algum erro crítico neste processo, não hesite em [entrar em contato com nosso suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)

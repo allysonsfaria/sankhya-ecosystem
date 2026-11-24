@@ -2,12 +2,10 @@
 id: "https://developer.sankhya.com.br/docs/iniciando"
 titulo: "🚀 Getting Started: Seu Primeiro Serviço com o SDK"
 url: "https://developer.sankhya.com.br/docs/iniciando"
-atualizado_em: "2026-09-08T19:11:04.000Z"
+trilha: "Docs > Iniciando"
 ---
 
 # 🚀 Getting Started: Seu Primeiro Serviço com o SDK
-
-<br />
 
 # 🚀 Getting Started: Seu Primeiro Serviço com o SDK
 
@@ -17,7 +15,7 @@ Este guia prático demonstra como construir um serviço "Hello, World!" utilizan
 
 Garanta que seu projeto esteja configurado para usar a versão `2.0.0` ou superior do plugin do Add-on Studio. Verifique seu arquivo `build.gradle`:
 
-```groovy
+```
 // build.gradle
 buildscript {
     // ...
@@ -36,11 +34,11 @@ Vamos construir um serviço para gerenciar uma entidade `Veiculo`.
 
 As entidades agora são **POJOs (Plain Old Java Objects)** anotados, de forma muito similar ao padrão **JPA**. Isso substitui o `DynamicVO` por classes Java modernas e fortemente tipadas.
 
-<Callout icon="📘" theme="info">
-  ### **Importante:** Lembre-se que a entidade (`TGFVEI` neste caso) ainda precisa ser definida no **[Dicionário de Dados](https://developer.sankhya.com.br/docs/dicionario-de-dados)** para que a plataforma a reconheça.
-</Callout>
+> 📘
+>
+> ### Importante: Lembre-se que a entidade (`TGFVEI` neste caso) ainda precisa ser definida no [Dicionário de Dados](https://developer.sankhya.com.br/docs/dicionario-de-dados) para que a plataforma a reconheça.
 
-```java
+```
 // src/main/java/br/com/meuaddon/model/Veiculo.java
 package br.com.meuaddon.model;
 
@@ -68,18 +66,18 @@ public class Veiculo {
 **Tipos de Dados Suportados:**
 O SDK suporta uma vasta gama de tipos modernos, incluindo:
 
-* Primitivos: `long`, `int`, `boolean`, `float`, `double`
-* Wrappers: `Long`, `Integer`, `Boolean`, etc.
-* Números de alta precisão: `BigDecimal`, `BigInteger`
-* Texto: `String`
-* Datas e Horas: `Timestamp`, `LocalDate`, `LocalDateTime`
-* Enums
+- Primitivos: `long`, `int`, `boolean`, `float`, `double`
+- Wrappers: `Long`, `Integer`, `Boolean`, etc.
+- Números de alta precisão: `BigDecimal`, `BigInteger`
+- Texto: `String`
+- Datas e Horas: `Timestamp`, `LocalDate`, `LocalDateTime`
+- Enums
 
 ### 2. O Repositório (`VeiculoRepository.java`)
 
 O repositório é a camada de acesso a dados. Crie uma interface que estenda `JapeRepository`, e o SDK cuidará da implementação dos métodos de CRUD (`save`, `findByPK`, `delete`, etc.) e de busca que você definir.
 
-```java
+```
 // src/main/java/br/com/meuaddon/repository/VeiculoRepository.java
 package br.com.meuaddon.repository;
 
@@ -115,13 +113,13 @@ public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
 }
 ```
 
-* **Retornos Flexíveis:** Métodos podem retornar `Optional<T>`, um único `POJO` ou uma `List<T>`.
+- **Retornos Flexíveis:** Métodos podem retornar `Optional<T>`, um único `POJO` ou uma `List<T>`.
 
 ### 3. O DTO (`VeiculoDTO.java`)
 
 DTOs (Data Transfer Objects) são usados para transportar dados entre as camadas (ex: da requisição do serviço para a lógica de negócio). O SDK integra o **Bean Validation** para validações automáticas.
 
-```java
+```
 // src/main/java/br/com/meuaddon/dto/VeiculoDTO.java
 package br.com.meuaddon.dto;
 
@@ -144,7 +142,7 @@ public class VeiculoDTO {
 
 Esta é a camada que contém a lógica de negócio. Ela usa **injeção de dependências** para obter o repositório e `@Transactional` para garantir a consistência dos dados.
 
-```java
+```
 // src/main/java/br/com/meuaddon/service/VeiculoService.java
 package br.com.meuaddon.service;
 
@@ -227,13 +225,19 @@ Adotar esta arquitetura moderniza o desenvolvimento e traz benefícios significa
 
 ### Injeção de Dependências (ID)
 
-* **O que é?** Em vez de uma classe criar suas próprias dependências (ex: `new VeiculoRepository()`), elas são "injetadas" de fora (pelo construtor, por exemplo).
-* **Legibilidade e Clean Code:** O construtor de uma classe declara explicitamente tudo o que ela precisa para funcionar. Isso torna as dependências claras e o código mais fácil de entender.
-* **Princípio da Inversão de Dependência (SOLID):** A `VeiculoService` não depende da implementação concreta do `VeiculoRepository`, mas sim de sua interface (abstração). Isso desacopla o código, permitindo que a implementação do repositório seja trocada sem impactar a lógica de negócio.
-* **Testabilidade:** Facilita a criação de testes unitários. É possível "mockar" (simular) o `VeiculoRepository` para testar a `VeiculoService` de forma isolada, sem a necessidade de uma conexão real com o banco de dados.
+- **O que é?** Em vez de uma classe criar suas próprias dependências (ex: `new VeiculoRepository()`), elas são "injetadas" de fora (pelo construtor, por exemplo).
+- **Legibilidade e Clean Code:** O construtor de uma classe declara explicitamente tudo o que ela precisa para funcionar. Isso torna as dependências claras e o código mais fácil de entender.
+- **Princípio da Inversão de Dependência (SOLID):** A `VeiculoService` não depende da implementação concreta do `VeiculoRepository`, mas sim de sua interface (abstração). Isso desacopla o código, permitindo que a implementação do repositório seja trocada sem impactar a lógica de negócio.
+- **Testabilidade:** Facilita a criação de testes unitários. É possível "mockar" (simular) o `VeiculoRepository` para testar a `VeiculoService` de forma isolada, sem a necessidade de uma conexão real com o banco de dados.
 
 ## Definição de Repositórios
 
-* **O que é?** O Padrão de Repositório abstrai a camada de acesso a dados, tratando a fonte de dados como uma coleção de objetos.
-* **Legibilidade e Clean Code:** Centraliza toda a lógica de acesso a dados em um único lugar (a interface do repositório). A camada de serviço (`VeiculoService`) apenas utiliza métodos como `findByPlaca`, sem precisar se preocupar com a construção de queries SQL ou com a forma como os dados são persistidos.
-* **Princípio da Responsabilidade Única (SOLID):** O repositório tem uma única responsabilidade: gerenciar a persistência da entidade `Veiculo`. A classe de serviço tem outra: orquestrar a lógica de negócio. Essa **separação de preocupações** é a base de uma arquitetura limpa e organizada, tornando o código mais fácil de manter e escalar.
+- **O que é?** O Padrão de Repositório abstrai a camada de acesso a dados, tratando a fonte de dados como uma coleção de objetos.
+- **Legibilidade e Clean Code:** Centraliza toda a lógica de acesso a dados em um único lugar (a interface do repositório). A camada de serviço (`VeiculoService`) apenas utiliza métodos como `findByPlaca`, sem precisar se preocupar com a construção de queries SQL ou com a forma como os dados são persistidos.
+- **Princípio da Responsabilidade Única (SOLID):** O repositório tem uma única responsabilidade: gerenciar a persistência da entidade `Veiculo`. A classe de serviço tem outra: orquestrar a lógica de negócio. Essa **separação de preocupações** é a base de uma arquitetura limpa e organizada, tornando o código mais fácil de manter e escalar.
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

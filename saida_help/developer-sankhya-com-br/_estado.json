@@ -1,1379 +1,2510 @@
 {
  "paginas": {
   "https://developer.sankhya.com.br/docs/conhecendo-o-portal": {
-   "versao": "2025-11-10T23:34:27.000Z",
-   "hash": "eb908a588f62a84ac5b69b6d18559dfd03333bde",
-   "arquivo": "docs/conhecendo-o-portal-0191f460.md"
+   "versao": null,
+   "hash": "46db4aff1f377162c74575d5765254ca5dc6a804",
+   "arquivo": "docs/conhecendo-o-portal-0191f460.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/comunidade": {
-   "versao": "2025-11-10T23:34:36.000Z",
-   "hash": "fc00525cb312864621038d141befbd7ffb704dd8",
-   "arquivo": "docs/comunidade-4da564ba.md"
+   "versao": null,
+   "hash": "a1bb0232b2411e8f6a25088f91305686927be828",
+   "arquivo": "docs/comunidade-4da564ba.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/portal-do-desenvolvedor": {
-   "versao": "2025-11-10T23:34:41.000Z",
-   "hash": "c96b70ebf770ba221acbe9da69ae95662abc3f76",
-   "arquivo": "docs/portal-do-desenvolvedor-25cc02f8.md"
+   "versao": null,
+   "hash": "cb5a6b635db8ec38ed996cc495e5883cd7f82a67",
+   "arquivo": "docs/portal-do-desenvolvedor-25cc02f8.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/como-obter-acesso-como-desenvolvedor-externo": {
-   "versao": "2025-11-21T17:44:31.000Z",
-   "hash": "d92c0829aa5e3281ba28dea5d9a0cb8c54e2c516",
-   "arquivo": "docs/como-obter-acesso-como-desenvolvedor-ext-20cfbe70.md"
+   "versao": null,
+   "hash": "3c9b8119e5dfc18e49fbde9b96d8785a7b967785",
+   "arquivo": "docs/como-obter-acesso-como-desenvolvedor-ext-20cfbe70.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/cliente-sankhya-como-obter-acesso-ao-portal-do-desenvolvedor": {
-   "versao": "2026-02-11T20:20:52.000Z",
-   "hash": "6eb319c9077c731952507e532592490418368d1e",
-   "arquivo": "docs/cliente-sankhya-como-obter-acesso-ao-por-174ecdcc.md"
+   "versao": null,
+   "hash": "9bb102824fa754b428813fbf0d87e729130ebb28",
+   "arquivo": "docs/cliente-sankhya-como-obter-acesso-ao-por-174ecdcc.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/criar-uma-solucao-de-uso-exclusivo-do-cliente": {
-   "versao": "2026-03-06T14:31:17.000Z",
-   "hash": "a55c6a14b86c89b324aded45c06943604390d3cf",
-   "arquivo": "docs/criar-uma-solucao-de-uso-exclusivo-do-cl-9584fa32.md"
+   "versao": null,
+   "hash": "b43764d0a8f11a10d8c1984636c68d8963b9dda6",
+   "arquivo": "docs/criar-uma-solucao-de-uso-exclusivo-do-cl-9584fa32.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/versoes-de-um-add-on": {
-   "versao": "2025-11-10T23:34:45.000Z",
-   "hash": "8fe7f369aea3129eb28f6d851b8e5cd87952518d",
-   "arquivo": "docs/versoes-de-um-add-on-04cae780.md"
+   "versao": null,
+   "hash": "0e0c7edb2ad5335d6a948902ca5da6891167d70a",
+   "arquivo": "docs/versoes-de-um-add-on-04cae780.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/minhas-solucoes": {
-   "versao": "2025-11-21T17:41:07.000Z",
-   "hash": "a003da2536f3a88f7c3da31fa13f4f98ec6e3d8e",
-   "arquivo": "docs/minhas-solucoes-f91c5dac.md"
+   "versao": null,
+   "hash": "96f464df0d5d5cf5beca30231bddcbe9d22a9e95",
+   "arquivo": "docs/minhas-solucoes-f91c5dac.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/marketplace": {
-   "versao": "2026-04-10T10:39:07.000Z",
-   "hash": "7ac6c7e5abc2db79d7a237009a84a39d82db4681",
-   "arquivo": "docs/marketplace-ea479492.md"
+   "versao": null,
+   "hash": "13299b3a8da46a6325610ee61ea7f9f1832c3cb1",
+   "arquivo": "docs/marketplace-ea479492.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/como-cadastrar-uma-solucao-no-marketplace-via-portal-do-desenvolvedor": {
-   "versao": "2025-11-10T23:34:49.000Z",
-   "hash": "d630a090cfedbe89533a6d9432ef5453d94dfb4a",
-   "arquivo": "docs/como-cadastrar-uma-solucao-no-marketplac-e8980560.md"
+   "versao": null,
+   "hash": "9f93fe2b76a71a8d352bae7a7b54ef6d7f8021e4",
+   "arquivo": "docs/como-cadastrar-uma-solucao-no-marketplac-e8980560.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/specialist-extensões": {
-   "versao": "2026-01-12T20:17:27.000Z",
-   "hash": "7ed8db1b26e2ced5ba35ebc6354501cb360e29ba",
-   "arquivo": "docs/specialist-extensoes-5b8d9310.md"
+   "versao": null,
+   "hash": "07727cb30a0c3deb1ce9f752607a5da146e1052b",
+   "arquivo": "docs/specialist-extensoes-5b8d9310.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/specialist-relatorios-formatados": {
-   "versao": "2025-11-10T23:34:57.000Z",
-   "hash": "cc77747134d0e962d695a98c17ea70aebd7484fa",
-   "arquivo": "docs/specialist-relatorios-formatados-3cb26af2.md"
+   "versao": null,
+   "hash": "ae94d81efd4a3bc64a1b0f7ad65228182f3d65bb",
+   "arquivo": "docs/specialist-relatorios-formatados-3cb26af2.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/specialist-dashboards": {
-   "versao": "2025-11-10T23:34:58.000Z",
-   "hash": "a79863820217f65d35290c8da8ae5b01aa11a778",
-   "arquivo": "docs/specialist-dashboards-6d94762b.md"
+   "versao": null,
+   "hash": "f0175c44476ed13f10612eeb4f9c48dc8cbca2fa",
+   "arquivo": "docs/specialist-dashboards-6d94762b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/specialist-plataforma-de-personalizacoes": {
-   "versao": "2025-11-10T23:34:59.000Z",
-   "hash": "003b49358a4b8964537ef69a9e7dff3a88bf741c",
-   "arquivo": "docs/specialist-plataforma-de-personalizacoes-d6507769.md"
+   "versao": null,
+   "hash": "344cc15e7ac7625a8ea6f5e8f5881c3a4fad5dd0",
+   "arquivo": "docs/specialist-plataforma-de-personalizacoes-d6507769.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/add-on-studio": {
-   "versao": "2025-11-10T23:35:43.000Z",
-   "hash": "596d76ec08f41bbc4087807784e777d0637ed01d",
-   "arquivo": "docs/add-on-studio-c4ed43c1.md"
+   "versao": null,
+   "hash": "4e54ffa95224386cfe525047eda47d3afdcf146a",
+   "arquivo": "docs/add-on-studio-c4ed43c1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/configuracao-inicial": {
-   "versao": "2025-11-10T23:35:47.000Z",
-   "hash": "d0c2c02ad4593bc24b868bb678b0b4fc58296964",
-   "arquivo": "docs/configuracao-inicial-1c4159a6.md"
+   "versao": null,
+   "hash": "b816b4eb9e126353f946619d9dcf2c00e16d11cc",
+   "arquivo": "docs/configuracao-inicial-1c4159a6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/01_ambiente": {
-   "versao": "2025-11-10T23:35:47.000Z",
-   "hash": "b378d226284cd2cc92b38225c5d8606733018fed",
-   "arquivo": "docs/01-ambiente-e9845560.md"
+   "versao": null,
+   "hash": "a770cdfd759550352393821bdd0bbd7d5123b963",
+   "arquivo": "docs/01-ambiente-e9845560.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/03_conf_addonstudio": {
-   "versao": "2025-11-17T19:17:01.000Z",
-   "hash": "a0cc6b661d02c105780fc0bfaad9e44fb60dca39",
-   "arquivo": "docs/03-conf-addonstudio-eb1b02c6.md"
+   "versao": null,
+   "hash": "6bf37f6688867edf9e31f8b4ff75e14f751b10a4",
+   "arquivo": "docs/03-conf-addonstudio-eb1b02c6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/04_deploy_testes_locais": {
-   "versao": "2025-11-10T23:35:51.000Z",
-   "hash": "138440ad897e13735496eae8af7d6948e634d80e",
-   "arquivo": "docs/04-deploy-testes-locais-f85dcaa6.md"
+   "versao": null,
+   "hash": "03e792063d64c3d416d31b4068007517c589c624",
+   "arquivo": "docs/04-deploy-testes-locais-f85dcaa6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/03_estrutura-do-projeto": {
-   "versao": "2025-11-10T23:35:52.000Z",
-   "hash": "993c74285aa6cb09a5251145f65cfc36e090d8c8",
-   "arquivo": "docs/03-estrutura-do-projeto-d9517408.md"
+   "versao": null,
+   "hash": "8b1a73157eb52f2c321bfc949c753e40496c90fd",
+   "arquivo": "docs/03-estrutura-do-projeto-d9517408.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/01_dicionario-de-dados": {
-   "versao": "2026-09-28T16:20:11.000Z",
-   "hash": "63a94fd95304923732ac33f7300aa00ad8c05cf6",
-   "arquivo": "docs/01-dicionario-de-dados-34244cf4.md"
+   "versao": null,
+   "hash": "12487a6464581d9c385ddca4a723f1c04b38d922",
+   "arquivo": "docs/01-dicionario-de-dados-34244cf4.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/02_autoddl": {
-   "versao": "2026-09-28T16:20:50.000Z",
-   "hash": "0b4204868a264eb2962da907cd8874226e253fdd",
-   "arquivo": "docs/02-autoddl-7d1e3077.md"
+   "versao": null,
+   "hash": "dc4cbb1c5b59fc6476c293ec55e900e2a2ae70cb",
+   "arquivo": "docs/02-autoddl-7d1e3077.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/03_dynamicform": {
-   "versao": "2025-11-10T23:35:57.000Z",
-   "hash": "8f57a2728bc8414fb60f63468988344272403ec9",
-   "arquivo": "docs/03-dynamicform-21c8b17d.md"
+   "versao": null,
+   "hash": "9a679905b701faabb678156f0fc1ff3206ad6c6e",
+   "arquivo": "docs/03-dynamicform-21c8b17d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/04_tabela_hierarquica": {
-   "versao": "2025-11-10T23:35:58.000Z",
-   "hash": "f854fd49a5da48c65331df6a123bf79fa29e410c",
-   "arquivo": "docs/04-tabela-hierarquica-1ef78600.md"
+   "versao": null,
+   "hash": "149e57566264548fe3f7c082f9207421984b17ff",
+   "arquivo": "docs/04-tabela-hierarquica-1ef78600.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/05_filtros": {
-   "versao": "2025-11-10T23:35:59.000Z",
-   "hash": "5c8cfc1e08f6c726db6019da4a4e4576371131df",
-   "arquivo": "docs/05-filtros-7da33adf.md"
+   "versao": null,
+   "hash": "0f65b29fb2f4b95faf8a9fe0936c44732d8fe747",
+   "arquivo": "docs/05-filtros-7da33adf.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/06_menu": {
-   "versao": "2025-11-10T23:36:01.000Z",
-   "hash": "f1e91c217b2051b7386a7e3c318eb6e2f574c785",
-   "arquivo": "docs/06-menu-670c0121.md"
+   "versao": null,
+   "hash": "fa4abc9d90b4d79ca850ae2b850e90952b6596ac",
+   "arquivo": "docs/06-menu-670c0121.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/07_telas": {
-   "versao": "2025-11-10T23:36:02.000Z",
-   "hash": "70f631601495e156b99a49a6347f772b7bb2f33d",
-   "arquivo": "docs/07-telas-80caf7ed.md"
+   "versao": null,
+   "hash": "bf28226f949ada74aacd40459a39b34a58b457c7",
+   "arquivo": "docs/07-telas-80caf7ed.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/02_scripts": {
-   "versao": "2026-09-28T16:22:38.000Z",
-   "hash": "bd6f939a4897a84d4790710bc942546cf250c396",
-   "arquivo": "docs/02-scripts-0e494c8e.md"
+   "versao": null,
+   "hash": "a0e09152c35a8492abcf17ace3c80369c2b628e9",
+   "arquivo": "docs/02-scripts-0e494c8e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/03_parameter": {
-   "versao": "2025-11-10T23:36:18.000Z",
-   "hash": "e0d9914999b5c42c43425940f19bbe47e4372d31",
-   "arquivo": "docs/03-parameter-80774cd9.md"
+   "versao": null,
+   "hash": "7938cb30c3e16390f60c8a3d138ef52fbd5065cf",
+   "arquivo": "docs/03-parameter-80774cd9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/04_dashboard": {
-   "versao": "2025-11-10T23:36:28.000Z",
-   "hash": "e41f6d0d4df7beaf57807516e5dddb328df03a8f",
-   "arquivo": "docs/04-dashboard-23cd8d5d.md"
+   "versao": null,
+   "hash": "9247603826cd97161b1080ee88f85932e7815c8b",
+   "arquivo": "docs/04-dashboard-23cd8d5d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/05_action_button": {
-   "versao": "2025-11-10T23:36:29.000Z",
-   "hash": "6b8b2b08eddd46b127121794f23ed75a12cece0e",
-   "arquivo": "docs/05-action-button-87bcb63f.md"
+   "versao": null,
+   "hash": "5178ff1b82cb95c1044a5af41ddb856be8d9c432",
+   "arquivo": "docs/05-action-button-87bcb63f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/06_business_rules": {
-   "versao": "2025-11-10T23:36:30.000Z",
-   "hash": "5341e5c10ab45f966c1ac124370aee225e092d5c",
-   "arquivo": "docs/06-business-rules-e45844eb.md"
+   "versao": null,
+   "hash": "8b6af341248feb2b4a4533cb618b5b5d588840d0",
+   "arquivo": "docs/06-business-rules-e45844eb.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/07_listeners": {
-   "versao": "2025-11-10T23:36:31.000Z",
-   "hash": "627c3828e3447488b99c5fc503045a92befde122",
-   "arquivo": "docs/07-listeners-0ba3ecd1.md"
+   "versao": null,
+   "hash": "1cea51c713617323fe97961c1932fecdb65cf013",
+   "arquivo": "docs/07-listeners-0ba3ecd1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/08_callback": {
-   "versao": "2025-11-17T19:28:15.000Z",
-   "hash": "682feb7dbfc617957cfb2dadc9ce727e8acd585f",
-   "arquivo": "docs/08-callback-a0cc0e44.md"
+   "versao": null,
+   "hash": "4d1cf50d867e54b4e04db5c41af8c573fd3f52d8",
+   "arquivo": "docs/08-callback-a0cc0e44.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/09_service": {
-   "versao": "2026-04-15T02:01:03.000Z",
-   "hash": "e17f1fb1c24826357d181b02a6fa3017d37b3e2e",
-   "arquivo": "docs/09-service-7184c733.md"
+   "versao": null,
+   "hash": "666ec74212494fdb0adac3713454c21d54b0e17b",
+   "arquivo": "docs/09-service-7184c733.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/jobs-agendados-com-job": {
-   "versao": "2026-02-24T20:34:37.000Z",
-   "hash": "b1792ee56cbf0fce30abd45ef2e0b34c1b5ef9f1",
-   "arquivo": "docs/jobs-agendados-com-job-5b9bcb92.md"
+   "versao": null,
+   "hash": "b459bdc2bf1e735e0e753cc31a99beb65a1d65dc",
+   "arquivo": "docs/jobs-agendados-com-job-5b9bcb92.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/introducao-sdk-sankhya": {
-   "versao": "2026-09-08T19:10:41.000Z",
-   "hash": "5d8fa20ec1f66c23b3e27c6ff62181540cc88fe3",
-   "arquivo": "docs/introducao-sdk-sankhya-2758e633.md"
+   "versao": null,
+   "hash": "5dd11c1714452072f906bd577143cc1143eea88a",
+   "arquivo": "docs/introducao-sdk-sankhya-2758e633.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/conceitos-fundamentais": {
-   "versao": "2026-09-08T19:10:52.000Z",
-   "hash": "5d99ef3a6dd944c5ab96aeba9274773a3892a06c",
-   "arquivo": "docs/conceitos-fundamentais-756af592.md"
+   "versao": null,
+   "hash": "3121a4795589a0e3a0a1a8f63b617204aecf14d3",
+   "arquivo": "docs/conceitos-fundamentais-756af592.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/iniciando": {
-   "versao": "2026-09-08T19:11:04.000Z",
-   "hash": "b09994a5cc7f6e402ce783e63bd603d0f031eb7c",
-   "arquivo": "docs/iniciando-a0f76d32.md"
+   "versao": null,
+   "hash": "128a6eae58a89a0e85d88556a18ffb7d9016603e",
+   "arquivo": "docs/iniciando-a0f76d32.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/camada-de-controller-controller": {
-   "versao": "2026-09-08T19:11:32.000Z",
-   "hash": "41088c8dfad5115adcf194b2430ec56ec240a927",
-   "arquivo": "docs/camada-de-controller-controller-079a029b.md"
+   "versao": null,
+   "hash": "08717809c8ec6bc8edd4932784ad3c8a303222d8",
+   "arquivo": "docs/camada-de-controller-controller-079a029b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/job": {
-   "versao": "2026-09-08T19:12:07.000Z",
-   "hash": "0eac1ed8f4f1106dce15acc32c60b30f0840af1c",
-   "arquivo": "docs/job-6845309a.md"
+   "versao": null,
+   "hash": "cd35d98d40ff0f45d8dc427cacc8b2bef2896670",
+   "arquivo": "docs/job-6845309a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/bean-validation": {
-   "versao": "2026-09-08T19:12:38.000Z",
-   "hash": "ea9f09da7e958dacda02c847ca732b871a704a92",
-   "arquivo": "docs/bean-validation-cdb54f87.md"
+   "versao": null,
+   "hash": "3494c145296b64cc483cce3c2591834f45a2a84b",
+   "arquivo": "docs/bean-validation-cdb54f87.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/injecao-de-dependencias": {
-   "versao": "2026-09-08T19:13:16.000Z",
-   "hash": "23771a02032af2ac1860362932a6dfd6a118a9a0",
-   "arquivo": "docs/injecao-de-dependencias-317e2860.md"
+   "versao": null,
+   "hash": "6ef260bb229239dbddbaa268f8ef28302829d9e1",
+   "arquivo": "docs/injecao-de-dependencias-317e2860.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/controle-transacional": {
-   "versao": "2026-09-08T19:13:34.000Z",
-   "hash": "fb719fd1851055019fda88be944401223366a2aa",
-   "arquivo": "docs/controle-transacional-54ae539e.md"
+   "versao": null,
+   "hash": "4f68742934507cad0b5aa6ac4c18e7237441d88a",
+   "arquivo": "docs/controle-transacional-54ae539e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/mapeamento-relacional": {
-   "versao": "2026-09-08T19:13:49.000Z",
-   "hash": "cbc6c0d5e89ca07f1e2c8ddef560670f6aa46e20",
-   "arquivo": "docs/mapeamento-relacional-305284cc.md"
+   "versao": null,
+   "hash": "7e93d8b2d5577a5ba8bdb7259cdd04cebddc2667",
+   "arquivo": "docs/mapeamento-relacional-305284cc.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/repositorio-dados": {
-   "versao": "2026-09-08T19:13:48.000Z",
-   "hash": "90465298cba425e481c5c67cb7a9d72d5f16e4ce",
-   "arquivo": "docs/repositorio-dados-8af7fb73.md"
+   "versao": null,
+   "hash": "a409c63d4e97e1a90eed235dc297dfd5bedb4e36",
+   "arquivo": "docs/repositorio-dados-8af7fb73.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/️mapeamento-de-objetos-com-mapstruct": {
-   "versao": "2026-09-08T19:13:40.000Z",
-   "hash": "f93b928cdbd172dbe3e8dd43c4b85aa1ec0fcede",
-   "arquivo": "docs/mapeamento-de-objetos-com-mapstruct-0c2c755b.md"
+   "versao": null,
+   "hash": "7fbe5811dc37458431cb73803c450e7f6d79e807",
+   "arquivo": "docs/mapeamento-de-objetos-com-mapstruct-0c2c755b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/️-adaptadores-de-tipos": {
-   "versao": "2026-09-08T19:13:33.000Z",
-   "hash": "ce46aed5025e2f04f40d221509e4632fa6de86c0",
-   "arquivo": "docs/adaptadores-de-tipos-7bb2be5c.md"
+   "versao": null,
+   "hash": "cee6a75a6722366b56c55b1312d14f8825314020",
+   "arquivo": "docs/adaptadores-de-tipos-7bb2be5c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/serviço-de-logs-remotos": {
-   "versao": "2026-02-24T18:50:41.000Z",
-   "hash": "d1725f9d120f2ba355297c09dd95a0c2871cc209",
-   "arquivo": "docs/servico-de-logs-remotos-5e607859.md"
+   "versao": null,
+   "hash": "7dd70a44985d3e6297ee760218a7d1778dda2937",
+   "arquivo": "docs/servico-de-logs-remotos-5e607859.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/injeção-de-valores-value": {
-   "versao": "2026-09-08T19:13:15.000Z",
-   "hash": "815300a4fef307920f9b842448a8a9275087d14f",
-   "arquivo": "docs/injecao-de-valores-value-bd92a837.md"
+   "versao": null,
+   "hash": "ff099a5df274d000b5b8a781024d974d38ddb290",
+   "arquivo": "docs/injecao-de-valores-value-bd92a837.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/11_controller_advice": {
-   "versao": "2026-09-08T19:13:08.000Z",
-   "hash": "a2c4aa56560a2a3c719a4ea33e0afe3d1eb5ea0c",
-   "arquivo": "docs/11-controller-advice-af0aaad0.md"
+   "versao": null,
+   "hash": "6c2f7da4b06a9102e5f7532d3ffaa9df931341f4",
+   "arquivo": "docs/11-controller-advice-af0aaad0.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/autodd-geração-automática-do-dicionário-de-dados-data-dictionary": {
-   "versao": "2026-09-28T16:24:06.000Z",
-   "hash": "dcd3207e14cbc784692bb78bd52c809edabeb9c5",
-   "arquivo": "docs/autodd-geracao-automatica-do-dicionario-19c61360.md"
+   "versao": null,
+   "hash": "693f4ff867756f61470b500433cd80f79dc0ebcc",
+   "arquivo": "docs/autodd-geracao-automatica-do-dicionario-19c61360.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/foreign-keys-compostas": {
-   "versao": "2026-09-08T19:12:52.000Z",
-   "hash": "1a4cc42d60d55a903904eb0a69b826a5e229dbde",
-   "arquivo": "docs/foreign-keys-compostas-2d4a9c3c.md"
+   "versao": null,
+   "hash": "30c6ae4163c23f36e05dcb15b9148e7ae87475e5",
+   "arquivo": "docs/foreign-keys-compostas-2d4a9c3c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/macrotranslator-documentação-de-macros-sankhya": {
-   "versao": "2026-02-24T18:48:54.000Z",
-   "hash": "38c6bb42ce9bc84eafc7ebb1e207837c8b50851f",
-   "arquivo": "docs/macrotranslator-documentacao-de-macros-s-17be160a.md"
+   "versao": null,
+   "hash": "209b66838ce26df66b084342f21bb0501608960b",
+   "arquivo": "docs/macrotranslator-documentacao-de-macros-s-17be160a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/interceptando-buscas-com-beforeloadlistener": {
-   "versao": "2026-09-08T19:12:29.000Z",
-   "hash": "3d08ce19774cb79250a6f19645c0dd837801c191",
-   "arquivo": "docs/interceptando-buscas-com-beforeloadliste-3d40bc8b.md"
+   "versao": null,
+   "hash": "f3a9f15604824490310d5736a3869a84ce34661a",
+   "arquivo": "docs/interceptando-buscas-com-beforeloadliste-3d40bc8b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/merge-on-root-estendendo-uma-tabela-sem-adicionar-campos-nela": {
-   "versao": "2026-09-28T16:17:10.000Z",
-   "hash": "062736c52b56a89115d061b248603411a6a72f77",
-   "arquivo": "docs/merge-on-root-estendendo-uma-tabela-sem-320e1f11.md"
+   "versao": null,
+   "hash": "f8ecdb92d8e12e78d6fd76fa3f27205c24d5ccde",
+   "arquivo": "docs/merge-on-root-estendendo-uma-tabela-sem-320e1f11.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/boas-práticas-de-logging": {
-   "versao": "2026-04-04T00:01:39.000Z",
-   "hash": "4a1293cbefbba392407804323284797e459caa5a",
-   "arquivo": "docs/boas-praticas-de-logging-c0f1f86a.md"
+   "versao": null,
+   "hash": "e18e1f40195ac3d84a6bcacee28074dbcd817baf",
+   "arquivo": "docs/boas-praticas-de-logging-c0f1f86a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/migrando-extensoes-que-usam-o-dwf-para-o-add-on-studio": {
-   "versao": "2026-03-09T12:03:12.000Z",
-   "hash": "af4d6e67f64f8b4609b99069f0c897181d7ba373",
-   "arquivo": "docs/migrando-extensoes-que-usam-o-dwf-para-o-4fd816b7.md"
+   "versao": null,
+   "hash": "ad3ac1823ebf4472d4204ce92c3df94b6ff3c091",
+   "arquivo": "docs/migrando-extensoes-que-usam-o-dwf-para-o-4fd816b7.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/guia-de-boas-praticas": {
-   "versao": "2026-04-15T01:55:39.000Z",
-   "hash": "5503fdbc66a35f2cfa0793f41e3003f110484756",
-   "arquivo": "docs/guia-de-boas-praticas-3cb22a24.md"
+   "versao": null,
+   "hash": "1c0be9f9847a166f1e6a88a942500362022a85a4",
+   "arquivo": "docs/guia-de-boas-praticas-3cb22a24.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/faq": {
-   "versao": "2025-11-10T23:37:04.000Z",
-   "hash": "ed949a0a45b29cb6ba7f92c5fd7ca42b14218736",
-   "arquivo": "docs/faq-f04c5fad.md"
+   "versao": null,
+   "hash": "7d9b142b95380b7a4fcd6e5ed86df6e39e03d618",
+   "arquivo": "docs/faq-f04c5fad.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/tipos_de_personalizacao": {
-   "versao": "2025-11-10T23:37:22.000Z",
-   "hash": "0978e0c74fcca16c6a9f9494ddf58cc3e196749b",
-   "arquivo": "docs/tipos-de-personalizacao-8e527192.md"
+   "versao": null,
+   "hash": "2ba0ac7048e19adf34a876326a4a94d15264ff9e",
+   "arquivo": "docs/tipos-de-personalizacao-8e527192.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/propriedades-de-parametros-do-ireport": {
-   "versao": "2025-11-10T23:37:34.000Z",
-   "hash": "940fe2cf4ebb310ee23b9c14d4b2cbed7fcf066e",
-   "arquivo": "docs/propriedades-de-parametros-do-ireport-b3ce9412.md"
+   "versao": null,
+   "hash": "f97508539f09f05437cb1c0a78ffb006d0ffa2aa",
+   "arquivo": "docs/propriedades-de-parametros-do-ireport-b3ce9412.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/dicionário-de-dados": {
-   "versao": "2025-11-10T23:37:42.000Z",
-   "hash": "2b37308c5ab05cd216ead9ddb1f2b3c5f61e10c7",
-   "arquivo": "docs/dicionario-de-dados-062886d2.md"
+   "versao": null,
+   "hash": "73cf25353e7d2f19689482345dca48e21a754b39",
+   "arquivo": "docs/dicionario-de-dados-062886d2.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/sankhya-js": {
-   "versao": "2025-11-10T23:37:47.000Z",
-   "hash": "831776d8f165f7e80e60b49e9ee756f9b7b61173",
-   "arquivo": "docs/sankhya-js-bfe05cbb.md"
+   "versao": null,
+   "hash": "04267f9a6580f884c32334e095866025af4ca2e4",
+   "arquivo": "docs/sankhya-js-bfe05cbb.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/operacoes-comerciais": {
-   "versao": "2025-11-10T23:38:23.000Z",
-   "hash": "f343f347727a38ab86eb28d6873361e1d9a9d7c2",
-   "arquivo": "docs/operacoes-comerciais-f9754a7c.md"
+   "versao": null,
+   "hash": "e209da8e89d1de1d03e8a0f44a6bb67f4502b4eb",
+   "arquivo": "docs/operacoes-comerciais-f9754a7c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/guia-integracao": {
-   "versao": "2025-11-10T23:38:53.000Z",
-   "hash": "4b770c0ef8690eb6bb732ee33dbe7164a343669d",
-   "arquivo": "reference/guia-integracao-b80aa828.md"
+   "versao": null,
+   "hash": "f1bae6ca51059f5bc9a6e79b83329957e63299b3",
+   "arquivo": "reference/guia-integracao-b80aa828.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/api-de-integrações-sankhya": {
-   "versao": "2025-11-10T23:38:54.000Z",
-   "hash": "72c4f0ae60df0d31e42c9c234fb5a4e428ab6105",
-   "arquivo": "reference/api-de-integracoes-sankhya-fa55e9f9.md"
+   "versao": null,
+   "hash": "84d4060d6395c26f3f2e1734cc5381e4a70a9e9f",
+   "arquivo": "reference/api-de-integracoes-sankhya-fa55e9f9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/camada-de-autorização-para-api": {
-   "versao": "2025-11-10T23:38:59.000Z",
-   "hash": "00850843c188d8429f8db697ab7b3017406d800a",
-   "arquivo": "reference/camada-de-autorizacao-para-api-b9e6ae8b.md"
+   "versao": null,
+   "hash": "5f6391fcbc1da845fc0e01a3c056c71285fd0bd7",
+   "arquivo": "reference/camada-de-autorizacao-para-api-b9e6ae8b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/requisições-via-gateway": {
-   "versao": "2025-11-10T23:39:00.000Z",
-   "hash": "69400063585e204a18065ac1cf28f86694d34896",
-   "arquivo": "reference/requisicoes-via-gateway-9093461f.md"
+   "versao": null,
+   "hash": "4e77825ebeed1b8600cbb738534ab66da14a27ba",
+   "arquivo": "reference/requisicoes-via-gateway-9093461f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/mapeamento-de-serviço": {
-   "versao": "2025-11-10T23:39:01.000Z",
-   "hash": "249a8f93aec985cd70b862b8a62cd0595c6447e7",
-   "arquivo": "reference/mapeamento-de-servico-c0470773.md"
+   "versao": null,
+   "hash": "f1e125e8b6fb81dad6c10dc561c20722cb9f2fbd",
+   "arquivo": "reference/mapeamento-de-servico-c0470773.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/boas-práticas-para-integração": {
-   "versao": "2025-11-10T23:39:02.000Z",
-   "hash": "6c3c0b8439106f21fe30baafa8b3fc072b3b6661",
-   "arquivo": "reference/boas-praticas-para-integracao-b7de0df6.md"
+   "versao": null,
+   "hash": "8cf476dbe0f59096bf481891206da76671eb3d0b",
+   "arquivo": "reference/boas-praticas-para-integracao-b7de0df6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/códigos-de-retorno-da-api": {
-   "versao": "2025-11-10T23:39:03.000Z",
-   "hash": "ccd5b348702d6cbc886007250d26f81928410c0d",
-   "arquivo": "reference/codigos-de-retorno-da-api-6f9edc1d.md"
+   "versao": null,
+   "hash": "b079492e312a8a5a9546315b72fafd0e6a748cde",
+   "arquivo": "reference/codigos-de-retorno-da-api-6f9edc1d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/faq-1": {
-   "versao": "2026-09-23T14:59:43.000Z",
-   "hash": "27b1bf3e9d1ee89b6c5ed815a7983b531b04feee",
-   "arquivo": "reference/faq-1-d81fb740.md"
+   "versao": null,
+   "hash": "d5d4a50157beacf13dcaeec566953ded59d2da47",
+   "arquivo": "reference/faq-1-d81fb740.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/como-iniciar-uma-integracao-com-a-sankhya": {
-   "versao": "2025-11-10T23:39:07.000Z",
-   "hash": "8a5327fcfa09d1d0b7352c890bd3fcffcc4b418d",
-   "arquivo": "reference/como-iniciar-uma-integracao-com-a-sankhy-2d890bb6.md"
+   "versao": null,
+   "hash": "77e769f80ea9b5d192903d7764ea21f14ce6b908",
+   "arquivo": "reference/como-iniciar-uma-integracao-com-a-sankhy-2d890bb6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/concedendo-acesso-a-colaboradores": {
-   "versao": "2025-11-10T23:39:08.000Z",
-   "hash": "f23d1ab1bbbe3df6cbc8c9171fe4724b66a6850c",
-   "arquivo": "reference/concedendo-acesso-a-colaboradores-115a1d94.md"
+   "versao": null,
+   "hash": "96297a8324f45dda44812367c9ccbd3eee40f748",
+   "arquivo": "reference/concedendo-acesso-a-colaboradores-115a1d94.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/gerando-tokens-de-integração-no-sankhyaom": {
-   "versao": "2025-11-10T23:39:09.000Z",
-   "hash": "9f9f8d949ac39bbb258dcc438432c9ca07ca25a1",
-   "arquivo": "reference/gerando-tokens-de-integracao-no-sankhyao-5efb2aef.md"
+   "versao": null,
+   "hash": "c12af9945cb298d00659fabac1887c04d7d423de",
+   "arquivo": "reference/gerando-tokens-de-integracao-no-sankhyao-5efb2aef.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/guia-de-conversao-do-componente-de-integracao-appkey-oauth2": {
-   "versao": "2026-03-02T13:55:44.000Z",
-   "hash": "d8419982332f4b21b65179f116df92908b4b2cc0",
-   "arquivo": "reference/guia-de-conversao-do-componente-de-integ-2c3bfc5f.md"
+   "versao": null,
+   "hash": "1ba6d124c7e1fd45109bad38c9c931807f3720b9",
+   "arquivo": "reference/guia-de-conversao-do-componente-de-integ-2c3bfc5f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_login-1": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "48778c31881f2eb95489bf523127687bc3023aa1",
-   "arquivo": "reference/post-login-1-9e39ac11.md"
+   "versao": null,
+   "hash": "a3a87313221608097d4483716bac9d2456c3bb02",
+   "arquivo": "reference/post-login-1-9e39ac11.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_authenticate": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "3e5ba3095702041c3c974fd6dc01bbb2bdecec45",
-   "arquivo": "reference/post-authenticate-7facbc3e.md"
+   "versao": null,
+   "hash": "a16d597ad27b57760597c43b967635fab591f7ff",
+   "arquivo": "reference/post-authenticate-7facbc3e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-naturezas": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "c640b7bfc6ff96cd34be7768e45bef6bc80ddb96",
-   "arquivo": "reference/get-v1-naturezas-71a0110d.md"
+   "versao": null,
+   "hash": "f283e7bac3761b9be4e628aae2810d8784457175",
+   "arquivo": "reference/get-v1-naturezas-71a0110d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-centros-resultado": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "3f42e47a19c297591c73efd7053fcae9f607f33d",
-   "arquivo": "reference/get-v1-centros-resultado-a083486e.md"
+   "versao": null,
+   "hash": "b79b8b899a9dc4b119f34b6c0b253f4c97b3f95a",
+   "arquivo": "reference/get-v1-centros-resultado-a083486e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-naturezas-codigonatureza": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d08a2a58c5a228c0d96bf48cf3129c5765688e26",
-   "arquivo": "reference/get-v1-naturezas-codigonatureza-88459f7f.md"
+   "versao": null,
+   "hash": "8594ea3cd36869ea937b81892affef94612562c8",
+   "arquivo": "reference/get-v1-naturezas-codigonatureza-88459f7f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-tipos-operacao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "b5ca851490ee835cfaf4c5bcd49e5b826a69f8e3",
-   "arquivo": "reference/get-v1-tipos-operacao-964c5bca.md"
+   "versao": null,
+   "hash": "eb96b4d55cbc9019b713da52c0317318f06ed16f",
+   "arquivo": "reference/get-v1-tipos-operacao-964c5bca.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-centros-resultado-codigocentroresultado": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "3f2bdd12361106c3f2ea1d04cdbc670157042282",
-   "arquivo": "reference/get-v1-centros-resultado-codigocentrores-d977e780.md"
+   "versao": null,
+   "hash": "e6c00bebe00e9ffb3cdf2acc8154f862aa5e5c28",
+   "arquivo": "reference/get-v1-centros-resultado-codigocentrores-d977e780.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-projetos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "29126e7df1d7e75c529752091b195055039a49d3",
-   "arquivo": "reference/get-v1-projetos-157d67d5.md"
+   "versao": null,
+   "hash": "0bc18e651cff941ed4bbe7cd744b60a40028a4c7",
+   "arquivo": "reference/get-v1-projetos-157d67d5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-projetos-codigoprojeto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d255d17e43051ff159599bf69346dec7a6ab2427",
-   "arquivo": "reference/get-v1-projetos-codigoprojeto-81a16ad6.md"
+   "versao": null,
+   "hash": "03e85c84c403083e0bf4ad724efb5bf16e6f0679",
+   "arquivo": "reference/get-v1-projetos-codigoprojeto-81a16ad6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-tipos-operacao-codigotipooperacao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f4fa8cc3abb2b4059532c6cbaa38966fcad18326",
-   "arquivo": "reference/get-v1-tipos-operacao-codigotipooperacao-dbeadffd.md"
+   "versao": null,
+   "hash": "7a62573956ff6852b80eaf03b4cb868d898b56ac",
+   "arquivo": "reference/get-v1-tipos-operacao-codigotipooperacao-dbeadffd.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-vendedores": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "76eb784f753bc775b8d65c513e72f9f486e10dd6",
-   "arquivo": "reference/get-v1-vendedores-e519d81a.md"
+   "versao": null,
+   "hash": "fa718e10f38ba72acbe077ebceb78a787c0c8130",
+   "arquivo": "reference/get-v1-vendedores-e519d81a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-vendedores-codigovendedor": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "f3d75f7a02faf19d574230d9e2618289d2531074",
-   "arquivo": "reference/get-v1-vendedores-codigovendedor-412918f9.md"
+   "versao": null,
+   "hash": "2952882f309466567c15c00ac20d4f367c1a6e88",
+   "arquivo": "reference/get-v1-vendedores-codigovendedor-412918f9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-usuarios": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "773c8b3bef8725f8bf8b439c775caacd73c82fdc",
-   "arquivo": "reference/get-v1-usuarios-47284df7.md"
+   "versao": null,
+   "hash": "89748255a8958aab252ad95aeb508bc7941166e6",
+   "arquivo": "reference/get-v1-usuarios-47284df7.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-usuarios-codigousuario": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "f7c32775b0421ec349430c7d674757c0d2ff47d1",
-   "arquivo": "reference/get-v1-usuarios-codigousuario-efeac154.md"
+   "versao": null,
+   "hash": "a10a04efe2d9e363090425bd447a6f830630517f",
+   "arquivo": "reference/get-v1-usuarios-codigousuario-efeac154.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-regioes": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "45ffd149d969c8eca8c4a44309cb219e820e08b1",
-   "arquivo": "reference/get-v1-regioes-ea928ee9.md"
+   "versao": null,
+   "hash": "e1147e219d08ddbd7028a481da6fa9cc5e0e1acb",
+   "arquivo": "reference/get-v1-regioes-ea928ee9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-regioes-codigoregiao": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "16b95ccccebe87b10a7b95e843419543fe187c26",
-   "arquivo": "reference/get-v1-regioes-codigoregiao-347063b4.md"
+   "versao": null,
+   "hash": "2ccc7d01a676931bac5fec586e2ca3968939a6d3",
+   "arquivo": "reference/get-v1-regioes-codigoregiao-347063b4.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-cidades": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "51439959f0baeea09c07753aa36c2dd67dfb248b",
-   "arquivo": "reference/get-v1-cidades-f3c6d54c.md"
+   "versao": null,
+   "hash": "95cace142216e47636634c6a0e83ca5d45d3a3ef",
+   "arquivo": "reference/get-v1-cidades-f3c6d54c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-cidades-codigocidade": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "f326dc38304690b54abda6411c30059ffe67f28e",
-   "arquivo": "reference/get-v1-cidades-codigocidade-ba1413c5.md"
+   "versao": null,
+   "hash": "5b6f7a6b2c7658f72d9e70d88a8db945e746b348",
+   "arquivo": "reference/get-v1-cidades-codigocidade-ba1413c5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-logradouros": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "3371f32a524f845b761a6ac3ebb15251088acbf1",
-   "arquivo": "reference/get-v1-logradouros-2896d7f5.md"
+   "versao": null,
+   "hash": "602781af28bffca805117f0814c68a678f698b90",
+   "arquivo": "reference/get-v1-logradouros-2896d7f5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-logradouros-codigologradouro": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "fc09f5064f3ed59bf254003ef324b23ddbc79b9b",
-   "arquivo": "reference/get-v1-logradouros-codigologradouro-86ea4c32.md"
+   "versao": null,
+   "hash": "66959ff96b2548761addb6f46c335fcc6f85e981",
+   "arquivo": "reference/get-v1-logradouros-codigologradouro-86ea4c32.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-bairros": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "bda235eb6b7f9aa70ad2c32bc71aafe1b46593c1",
-   "arquivo": "reference/get-v1-bairros-de462d96.md"
+   "versao": null,
+   "hash": "16c33ac5a82f63dce7c9d95bc76b17434d75fe1d",
+   "arquivo": "reference/get-v1-bairros-de462d96.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-bairros-codigobairro": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "f5198c3d909969632909663122bbcaf3b9de8de2",
-   "arquivo": "reference/get-v1-bairros-codigobairro-8f9e0df7.md"
+   "versao": null,
+   "hash": "16a6c18063f65b403e8332fc17b218843f0fa45a",
+   "arquivo": "reference/get-v1-bairros-codigobairro-8f9e0df7.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-veiculos": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "55e8e19454df34e43e87b080e60825ce7bbf4e60",
-   "arquivo": "reference/get-v1-veiculos-a9429381.md"
+   "versao": null,
+   "hash": "0bf72634fa4ec920341a67a9611c630b8d0d894b",
+   "arquivo": "reference/get-v1-veiculos-a9429381.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-veiculos-codigoveiculo": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "9ce506eab13e3efddb88ca877acc226374981cde",
-   "arquivo": "reference/get-v1-veiculos-codigoveiculo-deb4b95d.md"
+   "versao": null,
+   "hash": "1ebf92871d4269ee009f4631d852ef6d1c47e02c",
+   "arquivo": "reference/get-v1-veiculos-codigoveiculo-deb4b95d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-empresas": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "06f4dd6a124ea06c5c499db0bfce93b2797fd57c",
-   "arquivo": "reference/get-v1-empresas-ed320993.md"
+   "versao": null,
+   "hash": "7a4b4f0a32a889cdb3817c3647e2e554ca18be42",
+   "arquivo": "reference/get-v1-empresas-ed320993.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-empresas-codigoempresa": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "4dbf6d84d72d3bfd80b8668ffcd28fc6dd06076b",
-   "arquivo": "reference/get-v1-empresas-codigoempresa-a5504274.md"
+   "versao": null,
+   "hash": "e0ded61411afaef93970def354c78bd99a08e5ef",
+   "arquivo": "reference/get-v1-empresas-codigoempresa-a5504274.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getcliente": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "2d8be2e242b618bb7981b7474f69dfcc89585ca2",
-   "arquivo": "reference/getcliente-5c624893.md"
+   "versao": null,
+   "hash": "91fbe754ca4a173c3235253f9c9b9386e611138c",
+   "arquivo": "reference/getcliente-5c624893.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postcliente": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "79123b6fe82714bbb98f31ff6ac8e6a35f5bcb41",
-   "arquivo": "reference/postcliente-a6b58055.md"
+   "versao": null,
+   "hash": "be19b3795eafef1c67e11b8453b8299f93b19046",
+   "arquivo": "reference/postcliente-a6b58055.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postcontato": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "8afecf50e201e9e34c89dfc32b40addb24bbd3c6",
-   "arquivo": "reference/postcontato-85b3e5ab.md"
+   "versao": null,
+   "hash": "d15084209ea3a89237ffeed2272e4d5bf061da65",
+   "arquivo": "reference/postcontato-85b3e5ab.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/putcliente": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f4d834799d25e059b0a09b1e9365a56bd7b68b2b",
-   "arquivo": "reference/putcliente-df3533e5.md"
+   "versao": null,
+   "hash": "b045ff29b188ff932365c8133c35424f48e139d6",
+   "arquivo": "reference/putcliente-df3533e5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/putcontatocliente": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "36c7400018fddd41bed00ba4a710962802c24708",
-   "arquivo": "reference/putcontatocliente-8981ad30.md"
+   "versao": null,
+   "hash": "997ca2a077fdc2e7d272a8b2d64e8e25161bcbe7",
+   "arquivo": "reference/putcontatocliente-8981ad30.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getestoqueporproduto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f0278ffeeb228c6ad44cfb3dce6cad29e0343356",
-   "arquivo": "reference/getestoqueporproduto-983db0b1.md"
+   "versao": null,
+   "hash": "6575b91d30b0a0ed7e1a92c440316f40f4a109da",
+   "arquivo": "reference/getestoqueporproduto-983db0b1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getestoqueprodutos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "569dde5eefe3adc2e9de6cc80715a9f01b2d0437",
-   "arquivo": "reference/getestoqueprodutos-88392693.md"
+   "versao": null,
+   "hash": "5bda05dd501af9a53b1b54147046f13e563d15f8",
+   "arquivo": "reference/getestoqueprodutos-88392693.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-estoque-locais": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "d9d3aba75bec135e63ee84c50151808314b41e66",
-   "arquivo": "reference/get-v1-estoque-locais-c8946002.md"
+   "versao": null,
+   "hash": "c93c99b48b499d6d12eb9defa1658664e904c9ef",
+   "arquivo": "reference/get-v1-estoque-locais-c8946002.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-estoque-locais-codigolocal": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "47507bc2c738a92e9f3ea7ef7cbb13cda04041de",
-   "arquivo": "reference/get-v1-estoque-locais-codigolocal-b2fae501.md"
+   "versao": null,
+   "hash": "7cacb20be186ec25d57dfa2ba9e140678e7bd497",
+   "arquivo": "reference/get-v1-estoque-locais-codigolocal-b2fae501.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-tipos-pagamento": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "9bfa9547041968b9002ae707fb563400e69e0b07",
-   "arquivo": "reference/get-v1-financeiros-tipos-pagamento-aa922e2a.md"
+   "versao": null,
+   "hash": "378a4f986d51ec4ec872fdc88caf18434b4ad06f",
+   "arquivo": "reference/get-v1-financeiros-tipos-pagamento-aa922e2a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-tipos-pagamento-codigotipopagamento": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "7f146337096e51d9f92a474e98bf3e7174b8307e",
-   "arquivo": "reference/get-v1-financeiros-tipos-pagamento-codig-dbd30d9d.md"
+   "versao": null,
+   "hash": "8d8f33c3d4dacd42cfde092b2109e3c06a04db03",
+   "arquivo": "reference/get-v1-financeiros-tipos-pagamento-codig-dbd30d9d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-moedas": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f963a3399f70bbf7fbdae5ad73a4bb0f7b95bf6e",
-   "arquivo": "reference/get-v1-financeiros-moedas-c3cce352.md"
+   "versao": null,
+   "hash": "41a4ec660cc4b00e5ca958a30961e8b8697590a6",
+   "arquivo": "reference/get-v1-financeiros-moedas-c3cce352.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-moedas-codigomoeda": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "58d530bb4c2ad0727a5f3c9356acab903217733a",
-   "arquivo": "reference/get-v1-financeiros-moedas-codigomoeda-14f92d04.md"
+   "versao": null,
+   "hash": "0d06cc8715b452116280f91871768f992d694afb",
+   "arquivo": "reference/get-v1-financeiros-moedas-codigomoeda-14f92d04.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-moedas-codigomoeda-cotacoes": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "5455feaa47d92a2e56a92b96fef0ea1c774c89b0",
-   "arquivo": "reference/get-v1-financeiros-moedas-codigomoeda-co-9d7f6d0b.md"
+   "versao": null,
+   "hash": "fa1cf78c246a8ce4cd82ac20a97ffa6e6fc25dc1",
+   "arquivo": "reference/get-v1-financeiros-moedas-codigomoeda-co-9d7f6d0b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-bandeiras-tef": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "8639f653df3ddb83336074a432b4f338be980ce2",
-   "arquivo": "reference/get-v1-financeiros-bandeiras-tef-729c5350.md"
+   "versao": null,
+   "hash": "701f16f28b65869f948ec4f5e60b996f9ace2f2a",
+   "arquivo": "reference/get-v1-financeiros-bandeiras-tef-729c5350.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-redes-tef": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "275563e2d6d02467af1ef2901b9be8d68f4f0d27",
-   "arquivo": "reference/get-v1-financeiros-redes-tef-3fdb4115.md"
+   "versao": null,
+   "hash": "df5140ff475a11b14769ff5db07152c72b1748aa",
+   "arquivo": "reference/get-v1-financeiros-redes-tef-3fdb4115.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-contas-bancaria": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "473d8827ff3138fab373de7c266935860467819d",
-   "arquivo": "reference/get-v1-financeiros-contas-bancaria-eeff587d.md"
+   "versao": null,
+   "hash": "9a9df9b482b8c944af0837619cdc2ad65a62d461",
+   "arquivo": "reference/get-v1-financeiros-contas-bancaria-eeff587d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-financeiros-contas-bancaria-codigocontabancaria": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "67295bbd8226ccd7cf4374a33d03632ba2272b16",
-   "arquivo": "reference/get-v1-financeiros-contas-bancaria-codig-ca14de67.md"
+   "versao": null,
+   "hash": "5657e294ba740c779a3b11e4ff5c5e9ea6a309e5",
+   "arquivo": "reference/get-v1-financeiros-contas-bancaria-codig-ca14de67.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getfinanceiros": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "da9cf6193c0864d614b177447305f035efd5aada",
-   "arquivo": "reference/getfinanceiros-813bd501.md"
+   "versao": null,
+   "hash": "cb5f82fe0eaa30290f5b10a9d72e582807eab808",
+   "arquivo": "reference/getfinanceiros-813bd501.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/incluirfinanceiroreceita": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "2cbe7b04a53f6a25e0fa0dcf4c280d1f94879557",
-   "arquivo": "reference/incluirfinanceiroreceita-72820ab9.md"
+   "versao": null,
+   "hash": "68d0f1a9490d2b25aa8dd557f56620394bac4559",
+   "arquivo": "reference/incluirfinanceiroreceita-72820ab9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/atualizarfinanceiroreceita": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "a84519b746c938ea98432747109eccf93af7a73e",
-   "arquivo": "reference/atualizarfinanceiroreceita-7cfa569a.md"
+   "versao": null,
+   "hash": "72f0906f9072b116cc51202c043aaea9413936f1",
+   "arquivo": "reference/atualizarfinanceiroreceita-7cfa569a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/baixarfinanceiroreceita": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "290dcce58f8566181f08923dda5b7d8cde216fe9",
-   "arquivo": "reference/baixarfinanceiroreceita-e649809b.md"
+   "versao": null,
+   "hash": "9330275f7625521f948539431e81c4dddcf88db7",
+   "arquivo": "reference/baixarfinanceiroreceita-e649809b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getfinanceirosdespesas": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "94f4030b11aa70634cd51a294033182d57b4082e",
-   "arquivo": "reference/getfinanceirosdespesas-5ceef9c1.md"
+   "versao": null,
+   "hash": "4b098254d285f8f6a2eced388ce2651a3f6ea882",
+   "arquivo": "reference/getfinanceirosdespesas-5ceef9c1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/incluirfinanceirodespesa": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "f267cf70ccd72422a0003bceced082caa4732765",
-   "arquivo": "reference/incluirfinanceirodespesa-1e4c29ed.md"
+   "versao": null,
+   "hash": "d4d566c28462b477a8fcb1477754ef806e2e9514",
+   "arquivo": "reference/incluirfinanceirodespesa-1e4c29ed.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/atualizarfinanceirodespesa": {
-   "versao": "2026-05-27T21:17:01.000Z",
-   "hash": "296f4f5fde5000176809e2402d5f19c5493309b1",
-   "arquivo": "reference/atualizarfinanceirodespesa-a4b60eaa.md"
+   "versao": null,
+   "hash": "aa0e40afe0629ee135e29500e3704b4c33508107",
+   "arquivo": "reference/atualizarfinanceirodespesa-a4b60eaa.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/baixarfinanceirodespesa": {
-   "versao": "2026-05-27T21:14:04.000Z",
-   "hash": "907f1d7172d0f01d7993a1a4252e58fd51ea585c",
-   "arquivo": "reference/baixarfinanceirodespesa-cc59b8e3.md"
+   "versao": null,
+   "hash": "a31e07c2d2bd4dcc518c3a14ee1a18d6ff7d3fa5",
+   "arquivo": "reference/baixarfinanceirodespesa-cc59b8e3.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/downloadarquivofinanceiro": {
-   "versao": "2026-06-22T19:53:08.000Z",
-   "hash": "30c460a285bf378aa08fd8f62e6ebb884eb30333",
-   "arquivo": "reference/downloadarquivofinanceiro-e7400d37.md"
+   "versao": null,
+   "hash": "1942ead929c5faf2c4a116451ee9518102c6ef52",
+   "arquivo": "reference/downloadarquivofinanceiro-e7400d37.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v1-fiscal-servicos-tomados-nfse": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "4b2fdc2d885209e677a623f2753089a8e5f64506",
-   "arquivo": "reference/post-v1-fiscal-servicos-tomados-nfse-6ef7e501.md"
+   "versao": null,
+   "hash": "d29cdc284a59fab001a24cb174673c3869b35a10",
+   "arquivo": "reference/post-v1-fiscal-servicos-tomados-nfse-6ef7e501.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v1-fiscal-impostos-calculo": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "957b9a36bf93660074c374d84cff5cf6af8b9c0e",
-   "arquivo": "reference/post-v1-fiscal-impostos-calculo-2763b6c2.md"
+   "versao": null,
+   "hash": "6272aa3a51b79c565b2e76e859ed2156605448fa",
+   "arquivo": "reference/post-v1-fiscal-impostos-calculo-2763b6c2.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-cargos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "bbd3ff611b1b814a03b93dc8c0b3b9c81b10e683",
-   "arquivo": "reference/get-v1-pessoal-cargos-f947e3f6.md"
+   "versao": null,
+   "hash": "a394347a282b679af4556410aaa55afce632f253",
+   "arquivo": "reference/get-v1-pessoal-cargos-f947e3f6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-sindicatos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f88a96b26eef74165da2e6960df489bb407f0dc0",
-   "arquivo": "reference/get-v1-pessoal-sindicatos-31739bfa.md"
+   "versao": null,
+   "hash": "ed3103ce0c44f5d3a6af8ec7913be2f42187551c",
+   "arquivo": "reference/get-v1-pessoal-sindicatos-31739bfa.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-identificacao-carga-horaria": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "fe4f6fdd7d3b8c990159fc2ce745552ac576b5b2",
-   "arquivo": "reference/get-v1-pessoal-identificacao-carga-horar-f4b033c6.md"
+   "versao": null,
+   "hash": "192cbb36563b5bde95d7a617b0ffbc5fabf43172",
+   "arquivo": "reference/get-v1-pessoal-identificacao-carga-horar-f4b033c6.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v2-funcionarios-admissao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "fc6e076d6c9460f7415d7a629221072ec0306182",
-   "arquivo": "reference/post-v2-funcionarios-admissao-d816997f.md"
+   "versao": null,
+   "hash": "1fbfbcf182138d8193163eeb3d868a11bce56fc3",
+   "arquivo": "reference/post-v2-funcionarios-admissao-d816997f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-cargos-codigocargo": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "939237cf813a1800a49085f919b08a91d035ae2c",
-   "arquivo": "reference/get-v1-pessoal-cargos-codigocargo-4a7332ad.md"
+   "versao": null,
+   "hash": "9a810f9f81872b4a8f1924c3286cfa94c70beb51",
+   "arquivo": "reference/get-v1-pessoal-cargos-codigocargo-4a7332ad.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v2-funcionarios-admissao-codigorequisicaoadmissao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "fb9249e635ca95bc1985418833b1b8b65f0b8bb6",
-   "arquivo": "reference/get-v2-funcionarios-admissao-codigorequi-d100359c.md"
+   "versao": null,
+   "hash": "606892dacf7b1c09ce9283e2658538a011b83522",
+   "arquivo": "reference/get-v2-funcionarios-admissao-codigorequi-d100359c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-sindicatos-codigosindicato": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "692f6e2fa0875a7700d7499fa5956fffdf644982",
-   "arquivo": "reference/get-v1-pessoal-sindicatos-codigosindicat-7190475f.md"
+   "versao": null,
+   "hash": "27ca129f66c2163d9e3785718089e6c38d24fbae",
+   "arquivo": "reference/get-v1-pessoal-sindicatos-codigosindicat-7190475f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcoes": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d1516cbe7a4061a7fc6095bc851315b7759d9b56",
-   "arquivo": "reference/get-v1-pessoal-funcoes-e80a3192.md"
+   "versao": null,
+   "hash": "04a2e2b33d6d1f02425620ef0419b514ed059548",
+   "arquivo": "reference/get-v1-pessoal-funcoes-e80a3192.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-faltas": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "a59f3409af27c731ed23cc29224f89c1a5d8b1f6",
-   "arquivo": "reference/get-v1-pessoal-faltas-feddcef0.md"
+   "versao": null,
+   "hash": "19652e91b94d2ef059fa7d2f52beb0ba7b61f093",
+   "arquivo": "reference/get-v1-pessoal-faltas-feddcef0.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcoes-codigofuncao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f9ae30b198fce1f9804d9958d3f847caa8d40425",
-   "arquivo": "reference/get-v1-pessoal-funcoes-codigofuncao-928508be.md"
+   "versao": null,
+   "hash": "83190006d0e52c71c28c7e49a55d811f55dffcad",
+   "arquivo": "reference/get-v1-pessoal-funcoes-codigofuncao-928508be.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-departamentos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d4b9d4243e0b82789253426da122cdaaace0c445",
-   "arquivo": "reference/get-v1-pessoal-departamentos-f04c4b02.md"
+   "versao": null,
+   "hash": "5e404bec188b7d30cf188bdd14826813dd7b144b",
+   "arquivo": "reference/get-v1-pessoal-departamentos-f04c4b02.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-atrasos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "9c271d37b4000929fc7b3aee98e356cb748ffa5d",
-   "arquivo": "reference/get-v1-pessoal-atrasos-b0dc04f7.md"
+   "versao": null,
+   "hash": "0fbafca7db6a1cfcd3b0e3e6caa1b95d61be4f57",
+   "arquivo": "reference/get-v1-pessoal-atrasos-b0dc04f7.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-departamentos-codigodepartamento": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "7f3ae2a21fd652ed400e717b56191cb4673775b2",
-   "arquivo": "reference/get-v1-pessoal-departamentos-codigodepar-87352336.md"
+   "versao": null,
+   "hash": "d0265ac8d3c9bc6020698a363d4d559af7d4dc43",
+   "arquivo": "reference/get-v1-pessoal-departamentos-codigodepar-87352336.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-locais-ponto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "1f7047dd08405781b2ce9d7606ca8cd0a8a8c560",
-   "arquivo": "reference/get-v1-pessoal-locais-ponto-33247b68.md"
+   "versao": null,
+   "hash": "50330c911d2b33476e81a3c9c71895b28f4be233",
+   "arquivo": "reference/get-v1-pessoal-locais-ponto-33247b68.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-carga-horaria": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "5eff3eff2464d92cac75e5e25194c872f1270771",
-   "arquivo": "reference/get-v1-pessoal-carga-horaria-f94c2393.md"
+   "versao": null,
+   "hash": "78511aec24b03d272aacfb0c518927a4f2a66ff0",
+   "arquivo": "reference/get-v1-pessoal-carga-horaria-f94c2393.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-locais-ponto-codigolocalponto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "b1e440639ce5def13e8e091757996b1569817751",
-   "arquivo": "reference/get-v1-pessoal-locais-ponto-codigolocalp-8158f5e5.md"
+   "versao": null,
+   "hash": "955670b655f24a021e3b8e0b88da29a9f96279f6",
+   "arquivo": "reference/get-v1-pessoal-locais-ponto-codigolocalp-8158f5e5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-carga-horaria-historica": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "eda43870500aecc85becc7ec5682eb7afbfe2a22",
-   "arquivo": "reference/get-v1-pessoal-carga-horaria-historica-30833767.md"
+   "versao": null,
+   "hash": "ae336b403cfa067507d75c82c6bbfb168fff9b22",
+   "arquivo": "reference/get-v1-pessoal-carga-horaria-historica-30833767.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-historicos-ocorrencia": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "52625ccc02fa761aa1272eefd3ad40d4e313dec4",
-   "arquivo": "reference/get-v1-pessoal-historicos-ocorrencia-e0ff90f9.md"
+   "versao": null,
+   "hash": "b2935bef3c4c0c5f9cdc5070ece71b8179968458",
+   "arquivo": "reference/get-v1-pessoal-historicos-ocorrencia-e0ff90f9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-historicos-ocorrencia-codigohistoricoocorrencia": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "72194ef29a065da37b5c8e1a7b6b36c5d69e7346",
-   "arquivo": "reference/get-v1-pessoal-historicos-ocorrencia-cod-872cfb8d.md"
+   "versao": null,
+   "hash": "00190e7d97c216bffbf3f072eb81a6ffa0fb9f53",
+   "arquivo": "reference/get-v1-pessoal-historicos-ocorrencia-cod-872cfb8d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-identificacao-carga-horaria-codigocargahoraria": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "0635047eb8b7db1d14ebaac54eaafdfd0ef3802a",
-   "arquivo": "reference/get-v1-pessoal-identificacao-carga-horar-e7f8c144.md"
+   "versao": null,
+   "hash": "190fa572047e814039c6f0de70dbff6aa65c9390",
+   "arquivo": "reference/get-v1-pessoal-identificacao-carga-horar-e7f8c144.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-ferias": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "21f0b283fa393fd99de25ad85a599dc5eadc5d9f",
-   "arquivo": "reference/get-v1-pessoal-ferias-35666396.md"
+   "versao": null,
+   "hash": "e490d19b2bbf83f816d59f21f6e626da54d6d812",
+   "arquivo": "reference/get-v1-pessoal-ferias-35666396.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-ocorrencias": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f02d591b9cac255a78440b31e1c3aa4fb138d8e0",
-   "arquivo": "reference/get-v1-pessoal-ocorrencias-d22258c1.md"
+   "versao": null,
+   "hash": "cc50769f286fbacf2500d418faca2a78147a2ef5",
+   "arquivo": "reference/get-v1-pessoal-ocorrencias-d22258c1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-movimentos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "9859c864a4d73cf3a72249f719bfbb162a1569ec",
-   "arquivo": "reference/get-v1-pessoal-movimentos-820a18df.md"
+   "versao": null,
+   "hash": "0d4e6c1ba3f625d0a26066de1cd94b3f64a523af",
+   "arquivo": "reference/get-v1-pessoal-movimentos-820a18df.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-empresas": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d67a7ec4d1398023e970fd8867c9dd0b7780e120",
-   "arquivo": "reference/get-v1-pessoal-empresas-980ca480.md"
+   "versao": null,
+   "hash": "ea7fa20bd6be61cf71c0d0b899eaeb64178c1c6a",
+   "arquivo": "reference/get-v1-pessoal-empresas-980ca480.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-empresas-codigoempresa": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d9f211c03a40e411db6b6ba664d7cebb8123e548",
-   "arquivo": "reference/get-v1-pessoal-empresas-codigoempresa-44114d17.md"
+   "versao": null,
+   "hash": "d67f6aba90e48542e3bc1a79b9e824eb93c63918",
+   "arquivo": "reference/get-v1-pessoal-empresas-codigoempresa-44114d17.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-tomadores": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f34dbd39b632bb6270a7c9b3ea0195d73c76b5ad",
-   "arquivo": "reference/get-v1-pessoal-tomadores-d1093888.md"
+   "versao": null,
+   "hash": "c01a6041788c7574a11f954aeda5659f59af9907",
+   "arquivo": "reference/get-v1-pessoal-tomadores-d1093888.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v1-pessoal-funcionarios-requisicoes-ferias": {
-   "versao": "2026-06-30T15:07:56.000Z",
-   "hash": "d81eee9d1e9be7dd8ad9899510f80a4f61ed777f",
-   "arquivo": "reference/post-v1-pessoal-funcionarios-requisicoes-d1eb5066.md"
+   "versao": null,
+   "hash": "4e4f695e6dd85f16d2932a7dc10ebbe9d14d644e",
+   "arquivo": "reference/post-v1-pessoal-funcionarios-requisicoes-d1eb5066.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-requisicoes-ferias-codigosolicitacao": {
-   "versao": "2026-06-30T15:07:56.000Z",
-   "hash": "87d24c80874e7f4fa0d50ac536950fa1c767acb0",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-requisicoes-ef05b82d.md"
+   "versao": null,
+   "hash": "8a7081d89c9b787a579fe526c7ba8a2e2d022b41",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-requisicoes-ef05b82d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-periodos-aquisitivos-ferias": {
-   "versao": "2026-06-30T15:07:56.000Z",
-   "hash": "c11f6c3333b1653c3afd4514a2147e54df0adb54",
-   "arquivo": "reference/get-v1-pessoal-periodos-aquisitivos-feri-b1ee5402.md"
+   "versao": null,
+   "hash": "c8b49e292fa40af8bee20f922453a2fd00f5b004",
+   "arquivo": "reference/get-v1-pessoal-periodos-aquisitivos-feri-b1ee5402.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-funcionarios-metadados-campos-adicionais": {
-   "versao": "2026-08-18T12:42:37.000Z",
-   "hash": "8dc138add63b0abc0d09afc6d28dd1ce5ae690a5",
-   "arquivo": "reference/get-v1-funcionarios-metadados-campos-adi-5195f258.md"
+   "versao": null,
+   "hash": "6c542bd329c4f4a9b030509c54d35052a0aba70f",
+   "arquivo": "reference/get-v1-funcionarios-metadados-campos-adi-5195f258.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v1-funcionarios-admissao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "70e6f91ca417278104b1f536c83e0e8c7a8ef00e",
-   "arquivo": "reference/post-v1-funcionarios-admissao-805676e0.md"
+   "versao": null,
+   "hash": "65447ccc4885fe8fc40fe85bf7ba3332a677184f",
+   "arquivo": "reference/post-v1-funcionarios-admissao-805676e0.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "c7a1f1786cb67e9c815ff70530a75c3c9b4cd2bf",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-f94d318e.md"
+   "versao": null,
+   "hash": "163b40e4a3411545d76d295e2b5dd6719a322dac",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-f94d318e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-funcionarios-admissao-codigorequisicaoadmissao": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "d47d6e5a55b17d56331d8cf5918759e378b33143",
-   "arquivo": "reference/get-v1-funcionarios-admissao-codigorequi-a9704eb5.md"
+   "versao": null,
+   "hash": "87093a9950dd17396efb8c0e3f900845c1a0b031",
+   "arquivo": "reference/get-v1-funcionarios-admissao-codigorequi-a9704eb5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresa-codigoempresa": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f0d81de2d64302569fb8e5ad1c61d5d3317685e8",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-3a05916d.md"
+   "versao": null,
+   "hash": "14da16b14a7f0937d0d7fddefe7aa8ac3737b519",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-3a05916d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-faltas": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "e27b27af515db15a7b599e77731ee8ef71783962",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-15b2fa8e.md"
+   "versao": null,
+   "hash": "2a99d6c0beb946a75ad09aa69de7ce15fdfd2c5f",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-15b2fa8e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-atrasos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "ecc4be6f66eaacc44f2e7c14c83451dffee5d3f0",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-e5de9fea.md"
+   "versao": null,
+   "hash": "7bde1924ad0cdcb294eecb14e294b7b476a137b4",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-e5de9fea.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-tomadores": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "ad41fc3bac73995685462cef1e4fd71a19aa5c5a",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-e0ba37c1.md"
+   "versao": null,
+   "hash": "ac1c9afaf8df0a33bdc9a6a5b4cc1db1ea8a9c8f",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-e0ba37c1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-carga-horaria-historica": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "09b910054528b8d36bb812eeb29cd52f4c3521e0",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-9b9018db.md"
+   "versao": null,
+   "hash": "5f0f55de6242b0cd990e25e9054db7219bd7d155",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-9b9018db.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-ocorrencias": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "1976993bbedc7ba9c28130658cdab6ccd0849648",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-caa9dada.md"
+   "versao": null,
+   "hash": "72f3128e25ef62593098348003fcb163450c5ef4",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-caa9dada.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-ferias": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "a9b208cb1c0e63fe85090211913f42e8840a5c0c",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-63c663a1.md"
+   "versao": null,
+   "hash": "e63f4d5cd074697a48573de84bb61240ccd1e519",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-63c663a1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-codigofuncionario-empresas-codigoempresa-movimentos": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "f0e1e56abce5adde198b0f757b39f496fae42f64",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-6ae270cc.md"
+   "versao": null,
+   "hash": "1fe2e1d68d254ab195e9935c4730adfc037b3bd7",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-codigofuncio-6ae270cc.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/put_v1-pessoal-funcionarios-codigofuncionario-empresa-codigoempresa-recibos-esocial": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "0500be624722b02616f505f13140e1b1ed709c07",
-   "arquivo": "reference/put-v1-pessoal-funcionarios-codigofuncio-cd196442.md"
+   "versao": null,
+   "hash": "cb5d1f6c51a94da91c510c7b3c82ed817c78fc92",
+   "arquivo": "reference/put-v1-pessoal-funcionarios-codigofuncio-cd196442.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v1-pessoal-funcionarios": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "1112e680ae2a548bb9f14f9cbba56534ef7e16fa",
-   "arquivo": "reference/post-v1-pessoal-funcionarios-ea4c1367.md"
+   "versao": null,
+   "hash": "aabc3f6045ebcfc81eefda6dfb2017cbf34accf6",
+   "arquivo": "reference/post-v1-pessoal-funcionarios-ea4c1367.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-funcionarios-detalhados": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "b34740a8b68faa21592e106dc5004d8d8fdef86f",
-   "arquivo": "reference/get-v1-pessoal-funcionarios-detalhados-51191276.md"
+   "versao": null,
+   "hash": "470116ba3eb10a5cd19002d48a24c0c9db732c0c",
+   "arquivo": "reference/get-v1-pessoal-funcionarios-detalhados-51191276.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-pessoal-inconsistencias": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "1da8cbe27890af34ccca74bfc6c30fc17b244268",
-   "arquivo": "reference/get-v1-pessoal-inconsistencias-d9bb7792.md"
+   "versao": null,
+   "hash": "7bdbb37602c78635d51ab4c573a6ce3606f01b05",
+   "arquivo": "reference/get-v1-pessoal-inconsistencias-d9bb7792.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getmotoristas": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "a346759c9790b28c3b8effaa5356cbe399a2cdec",
-   "arquivo": "reference/getmotoristas-d652edb8.md"
+   "versao": null,
+   "hash": "cb22d3295373e2c5dd968ece824ab88e256694c5",
+   "arquivo": "reference/getmotoristas-d652edb8.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postmotorista": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "d6f84de892e375c586c0ea9a3a84f2d51fc44f93",
-   "arquivo": "reference/postmotorista-d64bd220.md"
+   "versao": null,
+   "hash": "761f4d1f1c89ad29aa00aeec5e55d5ea050bf796",
+   "arquivo": "reference/postmotorista-d64bd220.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getmotoristabyid": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "c953cd6aae8a0c872de666b02642f6082c1e1908",
-   "arquivo": "reference/getmotoristabyid-4890a196.md"
+   "versao": null,
+   "hash": "3ab156e57c1e493ec6e4cf5ca8aac426f52ff110",
+   "arquivo": "reference/getmotoristabyid-4890a196.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/putmotorista": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "e29caa88f8d33e4c98fe02779f886bba1d96db26",
-   "arquivo": "reference/putmotorista-1c495734.md"
+   "versao": null,
+   "hash": "241a636e1e30bb4fda296d2a016c8aaf2d733e46",
+   "arquivo": "reference/putmotorista-1c495734.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getordenscarga": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "e1ae9f032c1815e3c9b53306596b11a294097649",
-   "arquivo": "reference/getordenscarga-cf792daf.md"
+   "versao": null,
+   "hash": "af715e01337de90424631edcc552d2b66a651836",
+   "arquivo": "reference/getordenscarga-cf792daf.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postordemcarga": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "2a0c99a733ac69f423bf685da52e2b43803a9a4f",
-   "arquivo": "reference/postordemcarga-961cfab5.md"
+   "versao": null,
+   "hash": "93690983d08d572325ebe3ee32d019751662b44d",
+   "arquivo": "reference/postordemcarga-961cfab5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getordemcargaporcodigo": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "820111fab18ba0ac9435314e3f4fe6217e1204f8",
-   "arquivo": "reference/getordemcargaporcodigo-045fb990.md"
+   "versao": null,
+   "hash": "3de710a2075f63d0e4f5124740a07da385b78a37",
+   "arquivo": "reference/getordemcargaporcodigo-045fb990.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/putordemcarga": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "8b6c520e36dff6e24844e61bd31bd66fd35d3a77",
-   "arquivo": "reference/putordemcarga-86298a83.md"
+   "versao": null,
+   "hash": "d290d1742e79b9e79733b3e2e1ba2d308996c231",
+   "arquivo": "reference/putordemcarga-86298a83.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/gettransportadoras": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "0000871f4694820f321c1b6fe4acbe8b8a4443a8",
-   "arquivo": "reference/gettransportadoras-ae156a61.md"
+   "versao": null,
+   "hash": "5d59ade3e184ebf0bf4ee427986c6d253e51bfd1",
+   "arquivo": "reference/gettransportadoras-ae156a61.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/posttransportadora": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "8f1b6286e6b3b976c70f7b08c324046b16a78700",
-   "arquivo": "reference/posttransportadora-8bbcf461.md"
+   "versao": null,
+   "hash": "abce6679ef99eb25c797f1430774189a26548474",
+   "arquivo": "reference/posttransportadora-8bbcf461.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/gettransportadorabyid": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "0bb34b6203e1808365618cc3d6ab3a0cf7c28e53",
-   "arquivo": "reference/gettransportadorabyid-c3c03d78.md"
+   "versao": null,
+   "hash": "b03426111269f10815b2f34f08759df501c3e94e",
+   "arquivo": "reference/gettransportadorabyid-c3c03d78.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/puttransportadora": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "d20903761a3a8ec52c9ebafa590f1902cbf38786",
-   "arquivo": "reference/puttransportadora-78cf863f.md"
+   "versao": null,
+   "hash": "1b9559a7387795a6c7309a909c15b0cdbbeaac30",
+   "arquivo": "reference/puttransportadora-78cf863f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getpedidosbyordemcarga": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "48fa6217c50d3bc0a34bda79975c0765e2b71887",
-   "arquivo": "reference/getpedidosbyordemcarga-eb882f0a.md"
+   "versao": null,
+   "hash": "a9125b4acc18c29e128b0551c37c145bed0183ad",
+   "arquivo": "reference/getpedidosbyordemcarga-eb882f0a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addpedidostoordemcarga": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "6ae3e769afc7bd9739cdf5b57fb0ce7e83a1f435",
-   "arquivo": "reference/addpedidostoordemcarga-7333e53d.md"
+   "versao": null,
+   "hash": "634b301a28e815d40f20aba76d6235817f5db247",
+   "arquivo": "reference/addpedidostoordemcarga-7333e53d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/removepedidofromordemcarga": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "731d73673f553c40f4eba5c51bb4da03091e6598",
-   "arquivo": "reference/removepedidofromordemcarga-b770f018.md"
+   "versao": null,
+   "hash": "7c321c94bd7802f820f80a096c46a1e69285783f",
+   "arquivo": "reference/removepedidofromordemcarga-b770f018.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnotasordemcarga": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "a2c95ecf5f317d31ff27592a251e2fbb22423b94",
-   "arquivo": "reference/getnotasordemcarga-802d0df2.md"
+   "versao": null,
+   "hash": "de6546dfff1214b99fb1fe35f25262b0101eac6a",
+   "arquivo": "reference/getnotasordemcarga-802d0df2.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getprecoprodutotabela": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "2fb7f6290f36b087de023435888e6d4b6895cd06",
-   "arquivo": "reference/getprecoprodutotabela-91bdafae.md"
+   "versao": null,
+   "hash": "5324082f52262a6c458da70395367f659195441a",
+   "arquivo": "reference/getprecoprodutotabela-91bdafae.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getprecoproduto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "3525709bdb26ac053ca3559063828e0eb13541e1",
-   "arquivo": "reference/getprecoproduto-e3b97262.md"
+   "versao": null,
+   "hash": "b14f6f42a9685922ec540a942afe56993dd33119",
+   "arquivo": "reference/getprecoproduto-e3b97262.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getprecotabela": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "cf6930ff3b26aa420d6e00ad4737d370da80a8af",
-   "arquivo": "reference/getprecotabela-03871c06.md"
+   "versao": null,
+   "hash": "e6a428c1005001d6cdd26b971dc13f20cff50f6d",
+   "arquivo": "reference/getprecotabela-03871c06.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getprecocontexto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "dfa7dc032757ee1a2d092e081bf785f1f504b0f1",
-   "arquivo": "reference/getprecocontexto-2785c102.md"
+   "versao": null,
+   "hash": "8f584bb1aedd1b35ec2d2f3625d3e420f99a85b1",
+   "arquivo": "reference/getprecocontexto-2785c102.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-produtos": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "7ed8a3a6490400b1aa28a97a6f5ef4a8a77a59bd",
-   "arquivo": "reference/get-v1-produtos-a45776e3.md"
+   "versao": null,
+   "hash": "af9b8ae54700a24e4b837ed0c83db06c0854844b",
+   "arquivo": "reference/get-v1-produtos-a45776e3.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-produtos-codigoproduto": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "9460bd5afc9d717aa1c4ecfff31db17b544f817c",
-   "arquivo": "reference/get-v1-produtos-codigoproduto-a4ca89e3.md"
+   "versao": null,
+   "hash": "1037823bc5b695706b1ab846c1ae46f72da31b34",
+   "arquivo": "reference/get-v1-produtos-codigoproduto-a4ca89e3.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-produtos-codigoproduto-componentes": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "1fdd3eeffd7ab243dcd6a1ac4e1d49aaa9840cfd",
-   "arquivo": "reference/get-v1-produtos-codigoproduto-componente-7013972c.md"
+   "versao": null,
+   "hash": "43951a343492db0f32aef7e1d8a4e8802fbfc651",
+   "arquivo": "reference/get-v1-produtos-codigoproduto-componente-7013972c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-produtos-codigoproduto-volumes": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "4710a3471385f6aa243fade7d2619a34f9962ce6",
-   "arquivo": "reference/get-v1-produtos-codigoproduto-volumes-b9625bac.md"
+   "versao": null,
+   "hash": "76b93798441b6338a118c84c84d0f96d4089c000",
+   "arquivo": "reference/get-v1-produtos-codigoproduto-volumes-b9625bac.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-produtos-codigoproduto-alternativos": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "8448a4742e024f18752fae0fcb822f83ae7c9e7e",
-   "arquivo": "reference/get-v1-produtos-codigoproduto-alternativ-6220d867.md"
+   "versao": null,
+   "hash": "c12b4a6e8264ca38336b427df4087f6eebf34b2e",
+   "arquivo": "reference/get-v1-produtos-codigoproduto-alternativ-6220d867.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-grupos-produto": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "fb238b2a111b381f342a441d85de199755a70d3a",
-   "arquivo": "reference/get-v1-grupos-produto-a51a397a.md"
+   "versao": null,
+   "hash": "ea101b61d39af792227b913970400e30fecc8a4a",
+   "arquivo": "reference/get-v1-grupos-produto-a51a397a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-grupos-produto-codigogrupoproduto": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "a609c1bad56eeb9671b70813c75ee6ccfd9f57bc",
-   "arquivo": "reference/get-v1-grupos-produto-codigogrupoproduto-706a52e8.md"
+   "versao": null,
+   "hash": "7e788161c0f64a7051a74eea09fc9172356a7af2",
+   "arquivo": "reference/get-v1-grupos-produto-codigogrupoproduto-706a52e8.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-volumes-produtos": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "1d1c5778a1fb73d28bbc94ae6380829287d87b8c",
-   "arquivo": "reference/get-v1-volumes-produtos-06807899.md"
+   "versao": null,
+   "hash": "68e05144a3a8b9d14c514e5311a627a36eca1c4f",
+   "arquivo": "reference/get-v1-volumes-produtos-06807899.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_v1-volumes-produtos-codigovolume": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "02677ab4556fe5420d0e280f5f7fae79494e7eb6",
-   "arquivo": "reference/get-v1-volumes-produtos-codigovolume-cc7310cf.md"
+   "versao": null,
+   "hash": "93c7c63be652fe11bf250dfd8023b99a8c1cf961",
+   "arquivo": "reference/get-v1-volumes-produtos-codigovolume-cc7310cf.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/buscarrecomendacoesmarketbasket": {
-   "versao": "2026-06-22T19:53:08.000Z",
-   "hash": "c4ae0ed6924a978e1d6019086fc3740daa8a41b0",
-   "arquivo": "reference/buscarrecomendacoesmarketbasket-a3fb2dfa.md"
+   "versao": null,
+   "hash": "df67e313ce496c9a6ccca490fdc9a4d1e6df042c",
+   "arquivo": "reference/buscarrecomendacoesmarketbasket-a3fb2dfa.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/buscarrecomendacoesperfilcliente": {
-   "versao": "2026-06-22T19:53:08.000Z",
-   "hash": "193f484559d4089c3316444b2b363a2175b99e14",
-   "arquivo": "reference/buscarrecomendacoesperfilcliente-f675d1ff.md"
+   "versao": null,
+   "hash": "072f28c66a324b36380477bc42a293398ff954bf",
+   "arquivo": "reference/buscarrecomendacoesperfilcliente-f675d1ff.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addpedido": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "2e6a8fa75682f07e45296455909f780f11032871",
-   "arquivo": "reference/addpedido-2eb20045.md"
+   "versao": null,
+   "hash": "090618956f9574de9dd60727014fa67f39d02aea",
+   "arquivo": "reference/addpedido-2eb20045.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/putpedido": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "bd3c02df4089ee79bb0fc2733ccd4afac780792c",
-   "arquivo": "reference/putpedido-3bcce7ea.md"
+   "versao": null,
+   "hash": "b62624d557a9d8554d138d19762ac24d4a983cf7",
+   "arquivo": "reference/putpedido-3bcce7ea.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postcancelapedido": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "7e10980823c3d587238ecdcbaf190160c325a174",
-   "arquivo": "reference/postcancelapedido-c65e4879.md"
+   "versao": null,
+   "hash": "1f72c8583e59fa9a0f84db2bebd34bbfb64dcd1e",
+   "arquivo": "reference/postcancelapedido-c65e4879.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getpedidos": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "823fbfe6045768c3a5ae2b8ea5d98e022249d310",
-   "arquivo": "reference/getpedidos-1d55f702.md"
+   "versao": null,
+   "hash": "e557efd8ad1ff779478196211d76c05bd9304427",
+   "arquivo": "reference/getpedidos-1d55f702.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getpedidovendaporcodigo": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "e88ceb47300a040921ea036ecc71060e84900be4",
-   "arquivo": "reference/getpedidovendaporcodigo-cbad6111.md"
+   "versao": null,
+   "hash": "191e873fabec7b5bda7e5f850a79089379162e50",
+   "arquivo": "reference/getpedidovendaporcodigo-cbad6111.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addcfesat": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "4a93619bd42e0872640f3c40b82141cf6a59d605",
-   "arquivo": "reference/addcfesat-464a2838.md"
+   "versao": null,
+   "hash": "5219e1d55141f4d6e2861201fb00168c26b3d602",
+   "arquivo": "reference/addcfesat-464a2838.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/cancelacfesat": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "55b6c6256a8c158dfbebfdb9163063eb4d792aa9",
-   "arquivo": "reference/cancelacfesat-2e34c1e5.md"
+   "versao": null,
+   "hash": "e190129564afa6d9b6d321e855e0bbda3a80a96c",
+   "arquivo": "reference/cancelacfesat-2e34c1e5.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/inutilizacfesat": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "8a3360a3f7d8f83d11dc8bab3c81f0c7a740e6af",
-   "arquivo": "reference/inutilizacfesat-5ef14892.md"
+   "versao": null,
+   "hash": "c0d4ff0a844c169da77b5f02fa4f44d37ed59026",
+   "arquivo": "reference/inutilizacfesat-5ef14892.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addnfce": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "e4a0545035d111780c590c0c0468b4538fa2dfa7",
-   "arquivo": "reference/addnfce-3f869d03.md"
+   "versao": null,
+   "hash": "7177a73cdc8884dfdd03e4481b8b491e73a561e1",
+   "arquivo": "reference/addnfce-3f869d03.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/autorizacfesat": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "04e768658f7bba3390f79e673451091e2d3379aa",
-   "arquivo": "reference/autorizacfesat-1034bbf4.md"
+   "versao": null,
+   "hash": "1a500234c3e02834086243d452bf3ffd1ca79621",
+   "arquivo": "reference/autorizacfesat-1034bbf4.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/cancelanfce": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "a74d181fe06d791638040a4dc096bc08ad90bed1",
-   "arquivo": "reference/cancelanfce-f69ae8f9.md"
+   "versao": null,
+   "hash": "97fb2a062f02ecb33e5e16726ef15bc4718df02f",
+   "arquivo": "reference/cancelanfce-f69ae8f9.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/inutilizanfce": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "e2a61c58bf865db19568c50eeb37e61a67267fbe",
-   "arquivo": "reference/inutilizanfce-164b0e0e.md"
+   "versao": null,
+   "hash": "338413aac0ae4b6e49d2e57e5e8c14f6d5e9a2ae",
+   "arquivo": "reference/inutilizanfce-164b0e0e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addabrecaixapdv": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "aaa1b7602877de85163b04f2f3cc6c6e4da3dc41",
-   "arquivo": "reference/addabrecaixapdv-14d9a60a.md"
+   "versao": null,
+   "hash": "86a0a4463b6ccd5f040b65977683c3af5e675f89",
+   "arquivo": "reference/addabrecaixapdv-14d9a60a.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getcaixaaberto": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "e2b2c3f60ac82dc90da335bd22fad508508bd438",
-   "arquivo": "reference/getcaixaaberto-9eb48521.md"
+   "versao": null,
+   "hash": "5c8de8fa9007de1900a03f228fb04a0abb647c3c",
+   "arquivo": "reference/getcaixaaberto-9eb48521.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addfechacaixapdv": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "c835285b910415bd04a7ade88452ea0381091c95",
-   "arquivo": "reference/addfechacaixapdv-d4cc56da.md"
+   "versao": null,
+   "hash": "bac6063a1cbce9ebe1a9d510bb5c3070a112a5bb",
+   "arquivo": "reference/addfechacaixapdv-d4cc56da.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addsangriacaixapdv": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "35584a8a68c2e7cefe1107da4f6e1a7997be58fe",
-   "arquivo": "reference/addsangriacaixapdv-3fe0542b.md"
+   "versao": null,
+   "hash": "4c8cd1bcb09e3b736127d547426aaca8d877b4e3",
+   "arquivo": "reference/addsangriacaixapdv-3fe0542b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addsuprimentocaixapdv": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "ee30b58c7490fd6923bc5fe8a134777c2192974f",
-   "arquivo": "reference/addsuprimentocaixapdv-8fb671d0.md"
+   "versao": null,
+   "hash": "30ab8b6afe3ea28b455551dcf23e019fc22bbcd5",
+   "arquivo": "reference/addsuprimentocaixapdv-8fb671d0.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addrecebimentocaixapdvinc": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "11003b021d7e04be4bdec1c0136c87e707e52730",
-   "arquivo": "reference/addrecebimentocaixapdvinc-4ea1b3b8.md"
+   "versao": null,
+   "hash": "f8ff1f74a3849f984ffea8004c68ac89bc0eafe1",
+   "arquivo": "reference/addrecebimentocaixapdvinc-4ea1b3b8.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/addrecebimentocaixapdvbaixa": {
-   "versao": "2026-05-27T21:06:58.000Z",
-   "hash": "52277d98adc85b0a03018dcd358145f94b2b8496",
-   "arquivo": "reference/addrecebimentocaixapdvbaixa-656866fd.md"
+   "versao": null,
+   "hash": "daccb0f72d466dcfc62c488848f7e81e0178c695",
+   "arquivo": "reference/addrecebimentocaixapdvbaixa-656866fd.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnfe": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "9ca7bff199a3afef0f00e67a25de6828f28bf2f9",
-   "arquivo": "reference/getnfe-f6cf9a55.md"
+   "versao": null,
+   "hash": "e271fbb4794fb3334185183b04638dbbabb82a49",
+   "arquivo": "reference/getnfe-f6cf9a55.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnfebycodigo": {
-   "versao": "2026-05-13T12:41:23.000Z",
-   "hash": "b8f076dd657de7f0c693a6859632beb77a103b60",
-   "arquivo": "reference/getnfebycodigo-9b115a55.md"
+   "versao": null,
+   "hash": "5a31beea6d070a2472d4056e6ff0109bef2dfbe2",
+   "arquivo": "reference/getnfebycodigo-9b115a55.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getdanfebycodigonota": {
-   "versao": "2026-08-20T20:02:33.000Z",
-   "hash": "a2eaddb3d2ee2f3225dec1e22ea3c5c3b98f39cb",
-   "arquivo": "reference/getdanfebycodigonota-0b8e8d9d.md"
+   "versao": null,
+   "hash": "711e6300d050353b71d9a5e340bcbc109b11d54f",
+   "arquivo": "reference/getdanfebycodigonota-0b8e8d9d.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postnfe": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "970bb4d145680f2c745285b0fc741eab0b6e86ad",
-   "arquivo": "reference/postnfe-81e87197.md"
+   "versao": null,
+   "hash": "299f9855762a6e5280c42f1ab5eb9da4efd89901",
+   "arquivo": "reference/postnfe-81e87197.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnfedevolucoes": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "4cacf949950cf86d84be0379b17e02db620fc94c",
-   "arquivo": "reference/getnfedevolucoes-e6251d0b.md"
+   "versao": null,
+   "hash": "0d56cf4624f734627f030381dc5f04e7d54d76b8",
+   "arquivo": "reference/getnfedevolucoes-e6251d0b.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnferetornos": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "d2b342c6c250a19a16e078c9bb47d36fbd96fa3d",
-   "arquivo": "reference/getnferetornos-48459993.md"
+   "versao": null,
+   "hash": "1dda9745a176064f3908a63983be26d89fcad264",
+   "arquivo": "reference/getnferetornos-48459993.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnferemessas": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "286d146a7a9177996a8d612d9cfe9603e2c48657",
-   "arquivo": "reference/getnferemessas-4ea11243.md"
+   "versao": null,
+   "hash": "fe0930b7fa9399fb4742852070fbcd93569836c4",
+   "arquivo": "reference/getnferemessas-4ea11243.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getnfecanceladas": {
-   "versao": "2026-10-22T11:38:21.000Z",
-   "hash": "002ea7a4c2fea80a10f26d0a24c5615aef8615d3",
-   "arquivo": "reference/getnfecanceladas-c8b83056.md"
+   "versao": null,
+   "hash": "f40a20bacca926e642f0c0c4bf70e96c803263e1",
+   "arquivo": "reference/getnfecanceladas-c8b83056.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_loadrecords": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "656dd7f725b0d2e1f9181fae0453a91592ebfb3b",
-   "arquivo": "reference/get-loadrecords-9433a4fb.md"
+   "versao": null,
+   "hash": "8baff2498d8b9a827774822a5bc17a202899b882",
+   "arquivo": "reference/get-loadrecords-9433a4fb.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_loadrecord": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "dd67b221732aef6ffdac0b301f7843536706782b",
-   "arquivo": "reference/get-loadrecord-a329baf4.md"
+   "versao": null,
+   "hash": "218436343d1f660382aa78208dbce4edb596d854",
+   "arquivo": "reference/get-loadrecord-a329baf4.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_criteriosloadrecords": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "5206058114b8fa0633468183aa4769624f154c5a",
-   "arquivo": "reference/get-criteriosloadrecords-055f34f4.md"
+   "versao": null,
+   "hash": "e8e38151ada161724dd239652765cded5c3db688",
+   "arquivo": "reference/get-criteriosloadrecords-055f34f4.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_loadview": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "7c2d5301aa1f055a875d52b2da1f8c40e3d82341",
-   "arquivo": "reference/get-loadview-d087bef1.md"
+   "versao": null,
+   "hash": "2d55f928f609b4e2a19ab6fab08dd1b385d84aa3",
+   "arquivo": "reference/get-loadview-d087bef1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_salve": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "d7141a6fb6bb5598510723fc34ad1bb4535324a1",
-   "arquivo": "reference/post-salve-74122405.md"
+   "versao": null,
+   "hash": "2a684564a645ff3effd5f04b549933f96c92422c",
+   "arquivo": "reference/post-salve-74122405.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_logalteracoestabelas": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "53cfa1975b529e48a58aeb34df8e88da5405ced8",
-   "arquivo": "reference/get-logalteracoestabelas-96996864.md"
+   "versao": null,
+   "hash": "bcde23887c8090b3489239cb4ad0895c8f7b44e2",
+   "arquivo": "reference/get-logalteracoestabelas-96996864.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_incluimovimentos": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "02b14f5481a64dc6a5359ad8f6a901266c3943e4",
-   "arquivo": "reference/post-incluimovimentos-8a5e1cdf.md"
+   "versao": null,
+   "hash": "4c6e72bd27492fe890dd7382486cca6740942a04",
+   "arquivo": "reference/post-incluimovimentos-8a5e1cdf.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_incaltitemmovimento": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "1c5613a9391e70e267b9424b7ac97f52dbae1443",
-   "arquivo": "reference/post-incaltitemmovimento-1f1610a1.md"
+   "versao": null,
+   "hash": "b2d9b922c0c52df5dc1641b05dc8932c7d43fa22",
+   "arquivo": "reference/post-incaltitemmovimento-1f1610a1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_excluiitemmovimento": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "35f07297e7be98805621e294ca272267de459269",
-   "arquivo": "reference/post-excluiitemmovimento-61a598b1.md"
+   "versao": null,
+   "hash": "5f3626c103c42c72c08c8c0c30710ef32b66f11d",
+   "arquivo": "reference/post-excluiitemmovimento-61a598b1.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_cancelamovimento": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "7caa9d5729b8f72fa0c48128718787bee65d83b7",
-   "arquivo": "reference/post-cancelamovimento-785611d4.md"
+   "versao": null,
+   "hash": "398ae55a5de1eb9ad7bac90b93b7525d52830d7e",
+   "arquivo": "reference/post-cancelamovimento-785611d4.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_faturamovimento": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "f53365a667b88c150c5ba320b8bb1ca49ebff4ce",
-   "arquivo": "reference/post-faturamovimento-407da56e.md"
+   "versao": null,
+   "hash": "c23a52db4ba380292b57837b7201c26cb88d7041",
+   "arquivo": "reference/post-faturamovimento-407da56e.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_precoproduto": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "ac5e6c6bd0a47b178ff91bc6f26caff2aa92a3c8",
-   "arquivo": "reference/get-precoproduto-a9540c22.md"
+   "versao": null,
+   "hash": "b54acbd4133309fe4b6db2582f6bb7c0e206c93c",
+   "arquivo": "reference/get-precoproduto-a9540c22.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/get_anexaarquivos": {
-   "versao": "2026-05-13T15:12:48.000Z",
-   "hash": "50f10b53b4b75d901b9f77b76d55c4101c4aba82",
-   "arquivo": "reference/get-anexaarquivos-d62d5006.md"
-  },
-  "https://developer.sankhya.com.br/recipes/api-gateway-login": {
-   "versao": "2025-11-10T23:38:32.000Z",
-   "hash": "ed8bdcd926ea87850e05c9b9bbe772e9169de152",
-   "arquivo": "recipes/api-gateway-login-10c9c5f7.md"
-  },
-  "https://developer.sankhya.com.br/recipes/api-gateway-logout": {
-   "versao": "2025-11-10T23:38:47.000Z",
-   "hash": "7094b43ce8450e82e3f6a2d635487872af054eb4",
-   "arquivo": "recipes/api-gateway-logout-681d5172.md"
-  },
-  "https://developer.sankhya.com.br/recipes/customizações-confirmar-nota": {
-   "versao": "2025-11-10T23:38:47.000Z",
-   "hash": "52e12964c8b7325cd3b0a459bbe2014ba610d0be",
-   "arquivo": "recipes/customizacoes-confirmar-nota-1ec61cf6.md"
-  },
-  "https://developer.sankhya.com.br/recipes/customizações-faturar-nota": {
-   "versao": "2025-11-10T23:38:48.000Z",
-   "hash": "44d1c93b09853092e7c453803849f3310aae8605",
-   "arquivo": "recipes/customizacoes-faturar-nota-b8c8c2f5.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-buscar-coleção-pelo-finder": {
-   "versao": "2025-11-10T23:38:33.000Z",
-   "hash": "9ec199176afddc9b92713ba0f5692ea5bd4c798b",
-   "arquivo": "recipes/jape-buscar-colecao-pelo-finder-dd7dfe3d.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-date-to-string": {
-   "versao": "2025-11-10T23:38:33.000Z",
-   "hash": "28680cce951283668016b30855f6c27656b8f04f",
-   "arquivo": "recipes/jape-date-to-string-a6b0092c.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-nativesql": {
-   "versao": "2025-11-10T23:38:33.000Z",
-   "hash": "fdd1e68b90be58b1d4176a7356fe9f7f6d6773b9",
-   "arquivo": "recipes/jape-nativesql-69557cc7.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-nativesqlwithbatch-1": {
-   "versao": "2025-11-10T23:38:32.000Z",
-   "hash": "39b3987e617c76f64151650ed6791caecfa51a69",
-   "arquivo": "recipes/jape-nativesqlwithbatch-1-6cc79009.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-string-to-timestamp": {
-   "versao": "2025-11-10T23:38:33.000Z",
-   "hash": "13db5d10fc187fafc52b5a58ed928f28734945f2",
-   "arquivo": "recipes/jape-string-to-timestamp-7d61e218.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-transação-automática": {
-   "versao": "2025-11-10T23:38:34.000Z",
-   "hash": "485152a2172560ca9218a5d1ce8cf7c346ce52e6",
-   "arquivo": "recipes/jape-transacao-automatica-7794b6bd.md"
-  },
-  "https://developer.sankhya.com.br/recipes/jape-transação-manual": {
-   "versao": "2025-11-10T23:38:34.000Z",
-   "hash": "9b6ab3c9f9ec19dfe2cd731a5510916c84f03a5a",
-   "arquivo": "recipes/jape-transacao-manual-4f592056.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-atualizar-um-registro-pk": {
-   "versao": "2025-11-10T23:38:35.000Z",
-   "hash": "50c6df857e5ef152c6de2ad1dcb98b54ac8e3de7",
-   "arquivo": "recipes/japewrapper-atualizar-um-registro-pk-26ddd998.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-buscar-coleção-pelo-find": {
-   "versao": "2025-11-10T23:38:34.000Z",
-   "hash": "baeebc542f15d561533d8aa8566c3f55a6d2fdb9",
-   "arquivo": "recipes/japewrapper-buscar-colecao-pelo-find-3be51fe6.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-buscar-um-registro-pela-pk": {
-   "versao": "2025-11-10T23:38:34.000Z",
-   "hash": "7dd22f5079e1d5917361ad98ec0be55778fa75e5",
-   "arquivo": "recipes/japewrapper-buscar-um-registro-pela-pk-f547dd18.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-buscar-um-registro-pelo-find": {
-   "versao": "2025-11-10T23:38:34.000Z",
-   "hash": "fe01e1f1c45b0ad6a7f655a16d0ed14b279c8fd2",
-   "arquivo": "recipes/japewrapper-buscar-um-registro-pelo-find-155f12c5.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-remover-um-registro-pela-pk": {
-   "versao": "2025-11-10T23:38:35.000Z",
-   "hash": "14103713a9381e3e28c71a11975815ecd43e1f5b",
-   "arquivo": "recipes/japewrapper-remover-um-registro-pela-pk-673d08ae.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-remover-um-registro-pelo-finder": {
-   "versao": "2025-11-10T23:38:35.000Z",
-   "hash": "24dd144f83457cf9c348010686cb6aef39bf2784",
-   "arquivo": "recipes/japewrapper-remover-um-registro-pelo-fin-4a936c6a.md"
-  },
-  "https://developer.sankhya.com.br/recipes/japewrapper-salvar-um-registro": {
-   "versao": "2025-11-10T23:38:35.000Z",
-   "hash": "3d94fd1ec9a6691b3e92b8722596a9e104eaac8a",
-   "arquivo": "recipes/japewrapper-salvar-um-registro-f543f180.md"
-  },
-  "https://developer.sankhya.com.br/recipes/snippet-java-chamando-uma-procedure-do-java": {
-   "versao": "2025-11-10T23:38:36.000Z",
-   "hash": "8ee1d6eb19fedf551a95a4ca96e319b220ccb1b1",
-   "arquivo": "recipes/snippet-java-chamando-uma-procedure-do-j-2a061996.md"
-  },
-  "https://developer.sankhya.com.br/recipes/snippet-java-gerar-log-exception": {
-   "versao": "2025-11-10T23:38:36.000Z",
-   "hash": "9142e2ccd65328a9982b64dfadbea7b9a7865d26",
-   "arquivo": "recipes/snippet-java-gerar-log-exception-3151a3ca.md"
+   "versao": null,
+   "hash": "1a05224ed290b532731c6482f12a268911d31183",
+   "arquivo": "reference/get-anexaarquivos-d62d5006.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/lançada-nova-versão-do-sdk-230": {
    "versao": null,
-   "hash": "053cc9c2600bcfd84f7360e8daf97fa904237326",
-   "arquivo": "changelog/lancada-nova-versao-do-sdk-230-26cdb1cb.md"
+   "hash": "ed83891bd056f2c71a36628406bdd6aa093cfd06",
+   "arquivo": "changelog/lancada-nova-versao-do-sdk-230-26cdb1cb.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/novas-apis": {
    "versao": null,
-   "hash": "b22329e9c87423d50ca615b647d8a0bd6b1afdfd",
-   "arquivo": "changelog/novas-apis-9fec8a51.md"
+   "hash": "a9b6756d752e26337ecc923dafdb01ccaadd51cc",
+   "arquivo": "changelog/novas-apis-9fec8a51.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/lancado-nova-versao-do-sdk": {
    "versao": null,
-   "hash": "7e08d3115645cca429404279fc92c3181964163e",
-   "arquivo": "changelog/lancado-nova-versao-do-sdk-a721b1ca.md"
+   "hash": "accc149d31614c8db1071b5d1274c8b2f0cc15a0",
+   "arquivo": "changelog/lancado-nova-versao-do-sdk-a721b1ca.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/novo-fluxo-de-autenticacao-com-oauth-20": {
    "versao": null,
-   "hash": "209a355b271a203639c306220c35033892e8b599",
-   "arquivo": "changelog/novo-fluxo-de-autenticacao-com-oauth-20-d76e2541.md"
+   "hash": "b61441323b03b78f74d73460e24c26066707b0f6",
+   "arquivo": "changelog/novo-fluxo-de-autenticacao-com-oauth-20-d76e2541.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/melhoria-na-experiência-de-gestão-de-versões-de-add-ons": {
    "versao": null,
-   "hash": "c280175e72a518ccfadbb708cd83cc3a668d3621",
-   "arquivo": "changelog/melhoria-na-experiencia-de-gestao-de-ver-7dc4867c.md"
+   "hash": "3a332121b40d4aedda3547dacd8da86b04be7bef",
+   "arquivo": "changelog/melhoria-na-experiencia-de-gestao-de-ver-7dc4867c.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/lancamento-versao-20": {
    "versao": null,
-   "hash": "ecc0442a3540770beea0024b5cd1efcb4cda630d",
-   "arquivo": "changelog/lancamento-versao-20-216ef70f.md"
+   "hash": "31c78c5b4aa73e0813efc494b761c0f7e3f55bed",
+   "arquivo": "changelog/lancamento-versao-20-216ef70f.md",
+   "etag": null,
+   "last_modified": null
   },
   "https://developer.sankhya.com.br/changelog/revisao-documentacao-addon-studio": {
    "versao": null,
-   "hash": "bb8f48e336d372f02e6ee94cf762ba272961eaed",
-   "arquivo": "changelog/revisao-documentacao-addon-studio-2e87e7c1.md"
+   "hash": "b78404ecf5143844ab2ef56674e154908def713e",
+   "arquivo": "changelog/revisao-documentacao-addon-studio-2e87e7c1.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/": {
+   "versao": null,
+   "hash": "144fbaa6a5a90675f08c826af5c01afe6df04720",
+   "arquivo": "inicio/index-6f1ca580.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs": {
+   "versao": null,
+   "hash": "46db4aff1f377162c74575d5765254ca5dc6a804",
+   "arquivo": "docs/docs-9e648157.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/recipes": {
+   "versao": null,
+   "hash": "9f2d81f59e6b5c672e0f09e8040cae8f673b4201",
+   "arquivo": "recipes/recipes-536ed25c.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference": {
+   "versao": null,
+   "hash": "f1bae6ca51059f5bc9a6e79b83329957e63299b3",
+   "arquivo": "reference/reference-62e8a585.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/changelog": {
+   "versao": null,
+   "hash": "94c19763c61f4b8eab4133fceb60137e1ca11d84",
+   "arquivo": "changelog/changelog-1183e1a2.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/api-de-servi%C3%A7os": {
+   "versao": null,
+   "hash": "84d4060d6395c26f3f2e1734cc5381e4a70a9e9f",
+   "arquivo": "docs/api-de-servicos-e03b0f74.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/como-contribuir": {
+   "versao": null,
+   "hash": "c1e3a08005cf50cfc274ea623c836ba7f4770bea",
+   "arquivo": "docs/como-contribuir-dc026b16.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/certificação-sankhya-developer": {
+   "versao": null,
+   "hash": "02e572d438aab4b5261026f4977603fbc1ad8fb1",
+   "arquivo": "docs/certificacao-sankhya-developer-90f2dfca.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/certified-associate-sankhya-developer-java-web": {
+   "versao": null,
+   "hash": "c1a340272374e3610fa9533873e27dd231e0e9af",
+   "arquivo": "docs/certified-associate-sankhya-developer-ja-229772cb.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/associate-front-end": {
+   "versao": null,
+   "hash": "fa24246a0dada7bba4ca23017318ab63b9aa4b93",
+   "arquivo": "docs/associate-front-end-04d8935f.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/associate-framework-dicionário-de-dados": {
+   "versao": null,
+   "hash": "3873c5ed1113aa00648b1f280abc194ec72e7f3a",
+   "arquivo": "docs/associate-framework-dicionario-de-dados-64024319.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/tech-academy-sankhya": {
+   "versao": null,
+   "hash": "3c9f890e3d09ac7e2a1747572de78729199625f0",
+   "arquivo": "docs/tech-academy-sankhya-db980844.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/módulo-java-para-regras-da-central": {
+   "versao": null,
+   "hash": "b72478b77c02c4f6fd6c085fbd217a52f05eb87d",
+   "arquivo": "docs/modulo-java-para-regras-da-central-59be60e7.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/botoes-de-acao": {
+   "versao": null,
+   "hash": "48d979345f535b31834f58f5382e4d2202fbb8a5",
+   "arquivo": "docs/botoes-de-acao-45eeae0f.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/rotina-lançador": {
+   "versao": null,
+   "hash": "a19113024520ecf7887f211ee32e210dd7183b95",
+   "arquivo": "docs/rotina-lancador-7ab40156.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/rotina-banco-de-dados": {
+   "versao": null,
+   "hash": "076dc6cb675e72a309b7d4915baca0f53fd32355",
+   "arquivo": "docs/rotina-banco-de-dados-da87a7f0.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/scripts": {
+   "versao": null,
+   "hash": "cddb3ed961be0bba5991a36229b1e091483c8472",
+   "arquivo": "docs/scripts-e4307bdd.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/rotina-java": {
+   "versao": null,
+   "hash": "e95ebe52092ddc5ef2b09bc34b44891aa153d45c",
+   "arquivo": "docs/rotina-java-b5d07b59.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/transação-manual-para-ações": {
+   "versao": null,
+   "hash": "856aa0fcf6110bcfd48a4b0866d7ed1378c09fcd",
+   "arquivo": "docs/transacao-manual-para-acoes-0ebe44b4.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/botões-de-ação-na-fap": {
+   "versao": null,
+   "hash": "de7f8aed9f0455bee283f6da7323b672a14c3938",
+   "arquivo": "docs/botoes-de-acao-na-fap-cfd97169.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/instalacao-e-configuracao-ireport": {
+   "versao": null,
+   "hash": "16c60f3b9302bacffe58ce373c913e59ad900834",
+   "arquivo": "docs/instalacao-e-configuracao-ireport-c51fc2b7.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/plugin-ireport": {
+   "versao": null,
+   "hash": "d0d1295b25e38e83a34d8b7e111773b13120727b",
+   "arquivo": "docs/plugin-ireport-f712c0cf.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/boas-praticas-ireport": {
+   "versao": null,
+   "hash": "6ef42d608ca82844fc2b30e614d67530a92166fc",
+   "arquivo": "docs/boas-praticas-ireport-832416be.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/funções-utilitárias-em-relatórios-ireport-1": {
+   "versao": null,
+   "hash": "cbf38ecc7e50e09d81bc208f8fd94b18ab899969",
+   "arquivo": "docs/funcoes-utilitarias-em-relatorios-irepor-ffaa0f6f.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/qr-code-no-ireport": {
+   "versao": null,
+   "hash": "90559a0e3db043c4f36b6650a2165ee65bd11af6",
+   "arquivo": "docs/qr-code-no-ireport-a16559ff.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/eventos-de-click-no-ireport": {
+   "versao": null,
+   "hash": "20ebb9ab4aeb80a42cba3b53f2b5344e99289198",
+   "arquivo": "docs/eventos-de-click-no-ireport-72a0025f.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/recursos-avançados": {
+   "versao": null,
+   "hash": "69ab7f17c0a444fa66d2041a5077080666b94732",
+   "arquivo": "docs/recursos-avancados-539b73be.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/jape": {
+   "versao": null,
+   "hash": "2c412018a0c501086a791ee506ad70aef1c29058",
+   "arquivo": "docs/jape-bdd72f32.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/generator-sankhya": {
+   "versao": null,
+   "hash": "ad00c2c341befbee402a8f73572785bcfdc9111e",
+   "arquivo": "docs/generator-sankhya-14d4ae38.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/sankhyautil": {
+   "versao": null,
+   "hash": "6cefec8c5f3190cd51920a3b5214d6addb4674d2",
+   "arquivo": "docs/sankhyautil-84c389d3.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/api-de-integra%C3%A7%C3%B5es-sankhya": {
+   "versao": null,
+   "hash": "84d4060d6395c26f3f2e1734cc5381e4a70a9e9f",
+   "arquivo": "reference/api-de-integracoes-sankhya-f29b7911.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/debug-de-aplicações-java-remotamente": {
+   "versao": null,
+   "hash": "93490d21cf1c4a9e8e293a0aca9b93e015cd2f8d",
+   "arquivo": "docs/debug-de-aplicacoes-java-remotamente-6eee94d4.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/configuração-java_opts": {
+   "versao": null,
+   "hash": "1c2075cd367c66c906f5ca3978b28b450b6932ab",
+   "arquivo": "docs/configuracao-java-opts-457ea0fb.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/certifica%C3%A7%C3%A3o-sankhya-developer": {
+   "versao": null,
+   "hash": "02e572d438aab4b5261026f4977603fbc1ad8fb1",
+   "arquivo": "docs/certificacao-sankhya-developer-7ce3c76c.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/sdk-sankhya": {
+   "versao": null,
+   "hash": "7d11a065a06fea574b4949139d2ba7b80a130d81",
+   "arquivo": "docs/sdk-sankhya-e62025ce.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/como-participar-do-ecossistema-de-desenvolvimento-sankhya": {
+   "versao": null,
+   "hash": "c4e4bee119143428800a3a785865e906d838018a",
+   "arquivo": "docs/como-participar-do-ecossistema-de-desenv-da097b56.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/postveiculo": {
+   "versao": null,
+   "hash": "875f0a59ce0f9799dab28798a74a834c2e91a59e",
+   "arquivo": "reference/postveiculo-dbaf7bdc.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/postempresasveiculo": {
+   "versao": null,
+   "hash": "831199b868adf51fca8d1ed1ca6ef77130f085c3",
+   "arquivo": "reference/postempresasveiculo-fec4db4b.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/deleteempresaveiculo": {
+   "versao": null,
+   "hash": "f057f14df8a8bd5cfb1765a173ce5cce512c129e",
+   "arquivo": "reference/deleteempresaveiculo-9de691ac.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/post_v1-pessoal-movimentos": {
+   "versao": null,
+   "hash": "4e075078b1c3397dfd1255490da0419a7d0450c4",
+   "arquivo": "reference/post-v1-pessoal-movimentos-654f149c.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/getempresasmotorista": {
+   "versao": null,
+   "hash": "1c1bfb970ee36a9c4d9439df1128642325e78850",
+   "arquivo": "reference/getempresasmotorista-0dd2ca48.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/putempresasmotorista": {
+   "versao": null,
+   "hash": "3d54352fe263d44c9d5d272c99889abb483e7f02",
+   "arquivo": "reference/putempresasmotorista-b9eef267.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/listarmanifestostransporte": {
+   "versao": null,
+   "hash": "0746b704de79d847c4039fd8028d8f6bcb1b67df",
+   "arquivo": "reference/listarmanifestostransporte-6fcb6319.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/incluirmanifestotransporte": {
+   "versao": null,
+   "hash": "58290997dce0ca4e9702d22bf41c86a8656b81e5",
+   "arquivo": "reference/incluirmanifestotransporte-80285d56.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/detalharmanifestotransporte": {
+   "versao": null,
+   "hash": "4b295941e69458b6ce1fd3361efe4c34f0ea0f9a",
+   "arquivo": "reference/detalharmanifestotransporte-52214b17.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/atualizarmanifestotransporte": {
+   "versao": null,
+   "hash": "7e3a27831aa43f432bda194a4168c31ecbeffeba",
+   "arquivo": "reference/atualizarmanifestotransporte-287340b5.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vinculardocumentosmanifestotransporte": {
+   "versao": null,
+   "hash": "812f319b07ed0196add1a59d0eb2d6d7536c47c5",
+   "arquivo": "reference/vinculardocumentosmanifestotransporte-87eea778.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/desvinculardocumentosmanifestotransporte": {
+   "versao": null,
+   "hash": "65a53c4eeea1ffce8b7e11f11098146de88b07aa",
+   "arquivo": "reference/desvinculardocumentosmanifestotransporte-dd1c0d4e.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/ordenardocumentosmanifestotransporte": {
+   "versao": null,
+   "hash": "27b42c4f413f824065b2507853929ae6f23bdde9",
+   "arquivo": "reference/ordenardocumentosmanifestotransporte-a414a42b.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/alterarsituacaomanifestotransporte": {
+   "versao": null,
+   "hash": "7186833b4d59b4f64859dc97e9542012dc772b3f",
+   "arquivo": "reference/alterarsituacaomanifestotransporte-84ea8097.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/excluirmanifestotransporte": {
+   "versao": null,
+   "hash": "b2456bf7d1426cfb5142647a2c1da3215ac1db41",
+   "arquivo": "reference/excluirmanifestotransporte-07424aca.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/listarimagensalternativasproduto": {
+   "versao": null,
+   "hash": "a9091a213433f9b7d071d1f26c8e5d7ea990fddb",
+   "arquivo": "reference/listarimagensalternativasproduto-2d47b046.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/baixarimagemalternativaproduto": {
+   "versao": null,
+   "hash": "7c86197772964ab4572d335912d17a249a182cff",
+   "arquivo": "reference/baixarimagemalternativaproduto-8d01faf2.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/mapeamento-de-servi%C3%A7o": {
+   "versao": null,
+   "hash": "f1e125e8b6fb81dad6c10dc561c20722cb9f2fbd",
+   "arquivo": "reference/mapeamento-de-servico-acfcb313.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/boas-pr%C3%A1ticas-para-integra%C3%A7%C3%A3o": {
+   "versao": null,
+   "hash": "8cf476dbe0f59096bf481891206da76671eb3d0b",
+   "arquivo": "reference/boas-praticas-para-integracao-1b4d633f.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/configurando-acessos-iniciais-integra%C3%A7%C3%A3o": {
+   "versao": null,
+   "hash": "77e769f80ea9b5d192903d7764ea21f14ce6b908",
+   "arquivo": "reference/configurando-acessos-iniciais-integracao-8d5daaa2.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/gerando-tokens-de-integra%C3%A7%C3%A3o-no-sankhyaom": {
+   "versao": null,
+   "hash": "c12af9945cb298d00659fabac1887c04d7d423de",
+   "arquivo": "reference/gerando-tokens-de-integracao-no-sankhyao-5f15e5bb.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/specialist-extens%C3%B5es": {
+   "versao": null,
+   "hash": "07727cb30a0c3deb1ce9f752607a5da146e1052b",
+   "arquivo": "docs/specialist-extensoes-6871324e.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/api-de-integra%C3%A7%C3%A3o": {
+   "versao": null,
+   "hash": "ef5dbe429e8ecef6af291a444ad343b8d4c9a406",
+   "arquivo": "docs/api-de-integracao-2bc883a7.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/02_registro_addon": {
+   "versao": null,
+   "hash": "85bee963a34a9cd6918e3d4900ce9b434fbb63f1",
+   "arquivo": "docs/02-registro-addon-b8a446e8.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/desenvolvendo-utilizando-add-on-studio": {
+   "versao": null,
+   "hash": "c67873a3cbd518c1b193ad8dacf8f1953cb3285b",
+   "arquivo": "docs/desenvolvendo-utilizando-add-on-studio-c7bbe7e5.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/ts": {
+   "versao": null,
+   "hash": "12487a6464581d9c385ddca4a723f1c04b38d922",
+   "arquivo": "docs/ts-6063189a.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/migrando-addons-legados": {
+   "versao": null,
+   "hash": "ad3ac1823ebf4472d4204ce92c3df94b6ff3c091",
+   "arquivo": "docs/migrando-addons-legados-1d1a1b9d.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/rotina-lan%C3%A7ador": {
+   "versao": null,
+   "hash": "a19113024520ecf7887f211ee32e210dd7183b95",
+   "arquivo": "docs/rotina-lancador-9be73e56.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/ireport": {
+   "versao": null,
+   "hash": "16c60f3b9302bacffe58ce373c913e59ad900834",
+   "arquivo": "docs/ireport-7233ccdc.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/recursos-avan%C3%A7ados": {
+   "versao": null,
+   "hash": "69ab7f17c0a444fa66d2041a5077080666b94732",
+   "arquivo": "docs/recursos-avancados-96346246.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/recursos-em-extens%C3%B5es": {
+   "versao": null,
+   "hash": "2a7e1e9b2fb5cc2c16fc2157226a764524e94f8d",
+   "arquivo": "docs/recursos-em-extensoes-87b655ce.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/configura%C3%A7%C3%A3o-java_opts": {
+   "versao": null,
+   "hash": "1c2075cd367c66c906f5ca3978b28b450b6932ab",
+   "arquivo": "docs/configuracao-java-opts-49d8ddc9.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/requisi%C3%A7%C3%B5es-via-gateway": {
+   "versao": null,
+   "hash": "4e77825ebeed1b8600cbb738534ab66da14a27ba",
+   "arquivo": "reference/requisicoes-via-gateway-41ed3667.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/post_login": {
+   "versao": null,
+   "hash": "a16d597ad27b57760597c43b967635fab591f7ff",
+   "arquivo": "reference/post-login-c7f91238.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/autenticação": {
+   "versao": null,
+   "hash": "a3a87313221608097d4483716bac9d2456c3bb02",
+   "arquivo": "reference/autenticacao-e958f7c0.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/cadastros-básicos": {
+   "versao": null,
+   "hash": "f283e7bac3761b9be4e628aae2810d8784457175",
+   "arquivo": "reference/cadastros-basicos-50e8fb0c.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/clientes": {
+   "versao": null,
+   "hash": "91fbe754ca4a173c3235253f9c9b9386e611138c",
+   "arquivo": "reference/clientes-51a30520.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/c%C3%B3digos-de-retorno-da-api": {
+   "versao": null,
+   "hash": "b079492e312a8a5a9546315b72fafd0e6a748cde",
+   "arquivo": "reference/codigos-de-retorno-da-api-ce0c1499.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/estoque": {
+   "versao": null,
+   "hash": "6575b91d30b0a0ed7e1a92c440316f40f4a109da",
+   "arquivo": "reference/estoque-aa4312d0.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/financeiros-cadastros": {
+   "versao": null,
+   "hash": "378a4f986d51ec4ec872fdc88caf18434b4ad06f",
+   "arquivo": "reference/financeiros-cadastros-a8b1d194.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/financeiros-movimentos": {
+   "versao": null,
+   "hash": "cb5f82fe0eaa30290f5b10a9d72e582807eab808",
+   "arquivo": "reference/financeiros-movimentos-536c2dab.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/fiscal-1": {
+   "versao": null,
+   "hash": "d29cdc284a59fab001a24cb174673c3869b35a10",
+   "arquivo": "reference/fiscal-1-15287cd4.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/hcm-cadastros": {
+   "versao": null,
+   "hash": "a394347a282b679af4556410aaa55afce632f253",
+   "arquivo": "reference/hcm-cadastros-643f56f2.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/hcm-funcionários": {
+   "versao": null,
+   "hash": "65447ccc4885fe8fc40fe85bf7ba3332a677184f",
+   "arquivo": "reference/hcm-funcionarios-ff7a919d.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/hcm-integrações": {
+   "versao": null,
+   "hash": "7bdbb37602c78635d51ab4c573a6ce3606f01b05",
+   "arquivo": "reference/hcm-integracoes-dd9832fb.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/logística": {
+   "versao": null,
+   "hash": "cb22d3295373e2c5dd968ece824ab88e256694c5",
+   "arquivo": "reference/logistica-9647fb1b.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/preços": {
+   "versao": null,
+   "hash": "5324082f52262a6c458da70395367f659195441a",
+   "arquivo": "reference/precos-b6fc0e62.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/produtos": {
+   "versao": null,
+   "hash": "af9b8ae54700a24e4b837ed0c83db06c0854844b",
+   "arquivo": "reference/produtos-0e0c40bd.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/sugestões-de-vendas": {
+   "versao": null,
+   "hash": "df67e313ce496c9a6ccca490fdc9a4d1e6df042c",
+   "arquivo": "reference/sugestoes-de-vendas-986e165e.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vendas-pedidos": {
+   "versao": null,
+   "hash": "090618956f9574de9dd60727014fa67f39d02aea",
+   "arquivo": "reference/vendas-pedidos-f48a273b.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vendas-cf-esat": {
+   "versao": null,
+   "hash": "5219e1d55141f4d6e2861201fb00168c26b3d602",
+   "arquivo": "reference/vendas-cf-esat-455855ab.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vendas-nfc-e": {
+   "versao": null,
+   "hash": "7177a73cdc8884dfdd03e4481b8b491e73a561e1",
+   "arquivo": "reference/vendas-nfc-e-a5db11af.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vendas-gestão-de-caixa": {
+   "versao": null,
+   "hash": "86a0a4463b6ccd5f040b65977683c3af5e675f89",
+   "arquivo": "reference/vendas-gestao-de-caixa-5824b42d.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vendas-nf-e": {
+   "versao": null,
+   "hash": "e271fbb4794fb3334185183b04638dbbabb82a49",
+   "arquivo": "reference/vendas-nf-e-96d6ed56.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/vendas-produtos": {
+   "versao": null,
+   "hash": "a9091a213433f9b7d071d1f26c8e5d7ea990fddb",
+   "arquivo": "reference/vendas-produtos-f128f62a.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/como-consultar-dados": {
+   "versao": null,
+   "hash": "8baff2498d8b9a827774822a5bc17a202899b882",
+   "arquivo": "reference/como-consultar-dados-913b2e6d.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/como-incluiralterar-dados": {
+   "versao": null,
+   "hash": "2a684564a645ff3effd5f04b549933f96c92422c",
+   "arquivo": "reference/como-incluiralterar-dados-32c6542e.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/log-de-alterações": {
+   "versao": null,
+   "hash": "bcde23887c8090b3489239cb4ad0895c8f7b44e2",
+   "arquivo": "reference/log-de-alteracoes-18818e5c.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/entidades-para-log-de-altera%C3%A7%C3%A3o": {
+   "versao": null,
+   "hash": "d28c35951f4038b62e8e9c9688e0ff652d80ee59",
+   "arquivo": "reference/entidades-para-log-de-alteracao-d3b87772.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/reference/serviços-especialistas": {
+   "versao": null,
+   "hash": "4c6e72bd27492fe890dd7382486cca6740942a04",
+   "arquivo": "reference/servicos-especialistas-cc5ecaa0.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/busca-parceiro": {
+   "versao": null,
+   "hash": "a844901e3fb283ef8cfa7fc5c7339a0101f9f4ca",
+   "arquivo": "docs/busca-parceiro-ce0723a3.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/busca-estoque": {
+   "versao": null,
+   "hash": "aef1c4af2e1309194aa18f08fb9a9e88e690ba3c",
+   "arquivo": "docs/busca-estoque-309d2456.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/busca-preços-de-produtos": {
+   "versao": null,
+   "hash": "da46d04060393d6bf0ad03f692e23145fb3decda",
+   "arquivo": "docs/busca-precos-de-produtos-9a0bb739.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/busca-utilizando-views-do-bd": {
+   "versao": null,
+   "hash": "6bcafc5efaeac76067678c24fd5a0e11e033e99e",
+   "arquivo": "docs/busca-utilizando-views-do-bd-870641ee.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/exclusão-de-registros": {
+   "versao": null,
+   "hash": "2a07517bfb748e4201113a91b6d7236dcd0afd1e",
+   "arquivo": "docs/exclusao-de-registros-57bfb901.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/inclusão-de-financeiros": {
+   "versao": null,
+   "hash": "518d3f843e1a3981c04e97d40c98bebb26cada24",
+   "arquivo": "docs/inclusao-de-financeiros-d9e4b429.md",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://developer.sankhya.com.br/docs/dicion%C3%A1rio-de-dados": {
+   "versao": null,
+   "hash": "73cf25353e7d2f19689482345dca48e21a754b39",
+   "arquivo": "docs/dicionario-de-dados-5cdecc58.md",
+   "etag": null,
+   "last_modified": null
   }
  }
 }

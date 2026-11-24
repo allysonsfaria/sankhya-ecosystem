@@ -3,7 +3,8 @@ id: "44410252261527"
 titulo: "Processo Configuração de Notas de Débito IBS/CBS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS"
 trilha: "Manual do Produto > Fiscal e Contábil > Reforma Tributária > Comece por aqui > Processos do Portal da Reforma Tributária"
-atualizado_em: "2026-10-21T12:58:13Z"
+atualizado_em: "2026-10-29T12:00:59Z"
+rotulos: ["br.com.sankhya.mgeliv.reforma.portal"]
 ---
 
 # Processo Configuração de Notas de Débito IBS/CBS
@@ -14,7 +15,7 @@ atualizado_em: "2026-10-21T12:58:13Z"
 
 **Você encontra neste artigo:**
 
-| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#oque) [Painel de subtipos](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#painel) [Etapa 1: Tipo de Operação (TOP)](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa1) [Etapa 2: Empresas e séries](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa2) | [Etapa 3: Exceção de alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa3) [Etapa 4: Resumo e conclusão](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa4) [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#pontos) [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#faq) |
+| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#o-que-%C3%A9-e-para-que-serve) [Painel de subtipos](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#painel-de-subtipos) [Etapa 1: Tipo de Operação (TOP)](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa-1-tipo-de-opera%C3%A7%C3%A3o-top) [Etapa 2: Empresas e séries](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa-2-empresas-e-s%C3%A9ries) | [Etapa 3: Exceção de alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa-3-exce%C3%A7%C3%A3o-de-al%C3%ADquota) [Etapa 4: Resumo e conclusão](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#etapa-4-resumo-e-conclus%C3%A3o) [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#pontos-de-aten%C3%A7%C3%A3o) [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#perguntas-frequentes) |
 | --- | --- |
 
 ## O que é e para que serve
@@ -55,9 +56,8 @@ Os botões da linha mudam conforme o status do subtipo.
 
 ![Imagem 2: Encerrar — encerra a configuração de um subtipo Configurado . O assistente abre o pop-up Encerrar configuração , e você…](https://ajuda.sankhya.com.br/hc/article_attachments/44410252255255)
 
-**⚠️ Atenção**
-
-Ao confirmar, o assistente encerra por vigência a alíquota de IBS/CBS ativa do subtipo e o devolve ao início da configuração, com o status **Pendente**. O Tipo de Operação não é apagado e poderá ser vinculado novamente. O assistente não altera o cadastro das empresas. Para voltar a usar o subtipo, clique em **Iniciar configuração**.
+| **⚠️ Atenção**  Ao confirmar, o assistente encerra por vigência a alíquota de IBS/CBS ativa do subtipo e o devolve ao início da configuração, com o status **Pendente**. O Tipo de Operação não é apagado e poderá ser vinculado novamente. O assistente não altera o cadastro das empresas. Para voltar a usar o subtipo, clique em **Iniciar configuração**. |
+| --- |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#sumario)
 
@@ -101,9 +101,8 @@ Use esta opção quando ainda não existe uma TOP para a nota de débito. Você 
 - **Finalidade da Operação** — opcional. Selecione uma das finalidades cadastradas no Sankhya Om.
 - **Preenchido automaticamente** — campos que o assistente define e que você não edita: `finNFe` igual a 6 (Nota de débito), `tpNFDebito` conforme o subtipo (por exemplo, 06 — Pagamento antecipado), Movimenta estoque igual a **Não**, Gera financeiro igual a **Não** e Numeração somente automática igual a **Sim**.
 
-**⚠️ Atenção**
-
-O assistente gera a TOP com um padrão pré-definido para a emissão de Notas de Débito IBS/CBS. Ajustes adicionais, como partidas contábeis, Livros Fiscais, comissões e integrações, precisam ser feitos diretamente no Cadastro da TOP.
+| **⚠️ Atenção**  O assistente gera a TOP com um padrão pré-definido para a emissão de Notas de Débito IBS/CBS. Ajustes adicionais, como partidas contábeis, Livros Fiscais, comissões e integrações, precisam ser feitos diretamente no Cadastro da TOP. |
+| --- |
 
 #### Código
 
@@ -158,9 +157,8 @@ Se você marca uma empresa que não tem nenhuma série de NF-e cadastrada, a lin
 **Impacto no sistema**
 O controle de numeração da TOP é definido por empresa e série. Quando empresas com o mesmo CNPJ usam a mesma série, as faixas de numeração dessa série podem se misturar entre as empresas e quebrar a sequência. Por isso o assistente não permite a duplicidade: use uma série diferente para cada empresa.
 
-**⚠️ Atenção**
-
-A empresa sem série de NF-e cadastrada fica de fora da configuração. Para incluí-la, cadastre a numeração no Controle de Numeração e reconfigure o subtipo depois. Para cadastrar a numeração, você precisa ter permissão de acesso a essa opção no Controle de Acessos. Para saber mais, acesse [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#controledenumeracao).
+| **⚠️ Atenção**  A empresa sem série de NF-e cadastrada fica de fora da configuração. Para incluí-la, cadastre a numeração no Controle de Numeração e reconfigure o subtipo depois. Para cadastrar a numeração, você precisa ter permissão de acesso a essa opção no Controle de Acessos. Para saber mais, acesse [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#controledenumeracao). |
+| --- |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#sumario)
 
@@ -170,9 +168,8 @@ A empresa sem série de NF-e cadastrada fica de fora da configuração. Para inc
 
 Nesta etapa você define a exceção de alíquota IBS/CBS da TOP: a classificação tributária (CST e cClassTrib), as alíquotas de IBS e CBS e o início da vigência. O botão **Próximo** só é habilitado quando todos os campos estão preenchidos. Se faltar algum, o assistente destaca o campo em vermelho e exibe um aviso em amarelo com os campos que faltam, como "Preencha os campos obrigatórios para continuar: IBS do Município (%), Início da vigência."
 
-**⚠️ Atenção**
-
-Um aviso fixo no rodapé da etapa informa: "Esta exceção vale por Tipo de Operação e pode ser sobreposta por regra mais específica de alíquota. Ela só é aplicada quando os dados de imposto da nota de origem não puderem ser recuperados — quando existem, os dados da nota de origem prevalecem." O mesmo aviso reaparece no resumo da Etapa 4.
+| **⚠️ Atenção**  Um aviso fixo no rodapé da etapa informa: "Esta exceção vale por Tipo de Operação e pode ser sobreposta por regra mais específica de alíquota. Ela só é aplicada quando os dados de imposto da nota de origem não puderem ser recuperados — quando existem, os dados da nota de origem prevalecem." O mesmo aviso reaparece no resumo da Etapa 4. |
+| --- |
 
 ![Imagem 6: Um aviso fixo no rodapé da etapa informa: "Esta exceção vale por Tipo de Operação e pode ser sobreposta por regra mais…](https://ajuda.sankhya.com.br/hc/article_attachments/44410275618327)
 
@@ -255,9 +252,8 @@ O assistente prepara a configuração. O que acontece depois, na emissão das no
 - O assistente não configura a contabilidade nem a escrituração das TOPs no SPED (Sistema Público de Escrituração Digital).
 - O assistente não atende Simples Nacional e MEI (Microempreendedor Individual).
 
-**⚠️ Atenção**
-
-O subtipo 06 (Pagamento antecipado) já pode ser configurado, mas ainda não oferece suporte à emissão: a tela específica para as notas desse subtipo está em desenvolvimento.
+| **⚠️ Atenção**  O subtipo 06 (Pagamento antecipado) já pode ser configurado, mas ainda não oferece suporte à emissão: a tela específica para as notas desse subtipo está em desenvolvimento. |
+| --- |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS#sumario)
 
@@ -284,3 +280,11 @@ Não. A exceção só é aplicada quando os dados de imposto da nota de origem n
 ### O que fazer se emiti uma nota com CST ou cClassTrib incorreto?
 
 Cancele o documento no Portal de Vendas. Em seguida, clique em **Editar** no painel, corrija o CST e o cClassTrib na Etapa 3 e finalize. A nova configuração substitui a anterior, e o assistente não guarda as configurações anteriores: o reflexo delas fica nos documentos emitidos. Depois, gere o documento novamente na tela **Multa e Juros** e transmita a nota no Portal de Vendas.
+
+### Na Etapa 3 apareceu que as tabelas não estão carregadas?
+
+A atualização das informações é feita automaticamente pelos Jobs (agendadores) do Sankhya Om. Para o correto funcionamento da Reforma Tributária, certifique-se de que o Job -22005 (**Agendador Update Tabelas Reforma**) esteja ativo e sem falhas recentes. Para saber mais sobre os Jobs, suas funções e como acompanhar a execução, acesse [Controle de Jobs](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594634-Controle-de-Jobs).
+
+O Job -22005 se comunica com o CFF/SVRS via mTLS e exige um certificado digital válido (e-CNPJ/e-NF) cadastrado no Console NFe. Antes de iniciar, confirme no Console NFe que o certificado da empresa responsável está válido, dentro do prazo de validade e com senha correta.
+
+O CNPJ usado pelo Job -22005 na comunicação com o CFF/SVRS é determinado automaticamente pelo Sankhya Om: o sistema busca no cadastro de empresas (TSIEMP) a empresa configurada como matriz (CODEMPMATRIZ nulo ou igual ao próprio CODEMP). Se houver mais de uma matriz, usa a empresa definida no parâmetro Empresa padrão para utilização do certificado digital (EMPPADCERTDIG).

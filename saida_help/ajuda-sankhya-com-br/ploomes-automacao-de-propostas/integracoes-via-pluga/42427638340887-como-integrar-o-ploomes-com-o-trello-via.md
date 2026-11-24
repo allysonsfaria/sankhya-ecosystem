@@ -3,7 +3,7 @@ id: "42427638340887"
 titulo: "Como integrar o Ploomes com o Trello (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427638340887-Como-integrar-o-Ploomes-com-o-Trello-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:34Z"
+atualizado_em: "2026-11-11T16:09:33Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9011082", "sync_hash_8ae2c5ecd1b2"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_9011082", "sync_hash_8ae2c5ecd1b2"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o Trello
 
@@ -82,4 +80,4 @@ Através do botão “**+ inserir infos do Trello**” você consegue selecionar
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.co](mailto:suporte@pluga.co)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.

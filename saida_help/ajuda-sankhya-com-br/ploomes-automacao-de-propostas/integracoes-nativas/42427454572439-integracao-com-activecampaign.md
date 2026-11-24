@@ -3,7 +3,7 @@ id: "42427454572439"
 titulo: "Integração com ActiveCampaign"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427454572439-Integra%C3%A7%C3%A3o-com-ActiveCampaign"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:02:44Z"
+atualizado_em: "2026-11-11T16:10:32Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6592686", "sync_hash_405f2e924426"]
 ---
 
@@ -179,5 +179,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com)

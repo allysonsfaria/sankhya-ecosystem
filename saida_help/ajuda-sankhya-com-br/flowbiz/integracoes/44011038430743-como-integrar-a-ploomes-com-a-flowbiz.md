@@ -3,7 +3,7 @@ id: "44011038430743"
 titulo: "Como integrar a Ploomes com a Flowbiz"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011038430743-Como-integrar-a-Ploomes-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:54:55Z"
+atualizado_em: "2026-11-11T16:05:04Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_281", "sync_hash_96fee82c04c1"]
 ---
 
@@ -247,5 +247,3 @@ Para remover um contato do CRM, a exclusão deve ser feita diretamente na Ploome
 - **Como resolver problemas com opções de campos que não aparecem corretamente na Flowbiz?**
 
 Basta **atualizar a integração**. Durante a atualização, a Ploomes sincroniza automaticamente as **opções de campos do tipo lista ou seletor**, criando na Flowbiz aquelas que estiverem faltando.
-
-Caso fique com dúvidas, entre em contato com nosso time de suporte via chat da ferramenta.

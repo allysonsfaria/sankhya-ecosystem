@@ -3,7 +3,7 @@ id: "42427522295319"
 titulo: "Qual a diferença entre campo dinâmico e campo nativo?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427522295319-Qual-a-diferen%C3%A7a-entre-campo-din%C3%A2mico-e-campo-nativo"
 trilha: "PLOOMES: Automação de propostas  > Campos e formulários"
-atualizado_em: "2026-08-10T18:05:07Z"
+atualizado_em: "2026-11-11T16:09:48Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452412", "sync_hash_bf901a025af3"]
 ---
 
@@ -43,5 +43,3 @@ Os campos nativos e dinâmicos desempenham papéis complementares dentro do Ploo
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

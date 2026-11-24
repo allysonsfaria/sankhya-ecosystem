@@ -3,7 +3,7 @@ id: "42427275086103"
 titulo: "Como funcionam as notificações da Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427275086103-Como-funcionam-as-notifica%C3%A7%C3%B5es-da-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:52:09Z"
+atualizado_em: "2026-11-11T16:12:58Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e83f062fae360b11da", "sync_hash_e9d25ad4a059"]
 ---
 
@@ -83,7 +83,6 @@ Exemplos de eventos notificados aos colaboradores:
 
 > ⚠️ Atenção:
 
-- Para **ativar as notificações** no sistema, entre em contato conosco! Para efetuar essa solicitação, formalize um e-mail para **suporte@pontotel.com.br**, ou entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).
 - As **notificações** (padrão) estão disponíveis no módulo **"Cálculos e Tratamento"**.
 - As notificações relacionadas à **limite de horas extras** estão disponíveis no módulo "**Controle de Custos**".
 - As notificações relacionadas a **férias** estão disponíveis no módulo "**Gestão de Férias**".
@@ -91,5 +90,4 @@ Exemplos de eventos notificados aos colaboradores:
 
 ---
 
-Personalize as notificações da Pontotel conforme as necessidades da sua empresa, garantindo que gestores e colaboradores recebam os alertas necessários para uma gestão eficiente e transparente.
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Personalize as notificações da Pontotel conforme as necessidades da sua empresa, garantindo que gestores e colaboradores recebam os alertas necessários para uma gestão eficiente e transparente. Estamos prontos para te ajudar!

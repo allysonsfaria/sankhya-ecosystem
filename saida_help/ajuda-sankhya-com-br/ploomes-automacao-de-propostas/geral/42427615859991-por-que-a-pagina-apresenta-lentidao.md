@@ -3,7 +3,7 @@ id: "42427615859991"
 titulo: "Por que a página apresenta lentidão?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427615859991-Por-que-a-p%C3%A1gina-apresenta-lentid%C3%A3o"
 trilha: "PLOOMES: Automação de propostas  > Geral"
-atualizado_em: "2026-08-10T18:05:57Z"
+atualizado_em: "2026-11-11T16:09:42Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452403", "sync_hash_8821b9d93641"]
 ---
 
@@ -28,5 +28,3 @@ Pronto, em seguida é só logar novamente na Ploomes:
 Outra coisa que pode acontecer é os plug-ins e cookies estarem prejudicando a performance da página, neste caso tente acessar a Ploomes por uma guia anônima de seu navegador preferido e verifique se o problema persiste.
 
 Se mesmo assim você notar que a lentidão persiste, faça um [teste de velocidade](https://fast.com/pt/).
-
-Caso você identifique que a internet está com a velocidade esperada, por favor grave um vídeo e entre em contato com nossa equipe de suporte.

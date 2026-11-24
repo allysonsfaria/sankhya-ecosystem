@@ -3,7 +3,7 @@ id: "44011376979607"
 titulo: "Como preencher o campo \"Código da sua loja no ERP\" utilizando o Bling!"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011376979607-Como-preencher-o-campo-C%C3%B3digo-da-sua-loja-no-ERP-utilizando-o-Bling"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:03:02Z"
+atualizado_em: "2026-11-11T16:04:26Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051670199", "sync_hash_9c17d40224d1"]
 ---
 
@@ -127,5 +127,3 @@ Após isso, encontre na lista exibida o marketplace desejado que você criou no 
 Insira o código copiado anteriormente em **Código da sua loja no ERP** e depois clique em **Salvar**
 
 ![Imagem 22: Insira o código copiado anteriormente em Código da sua loja no ERP e depois clique em Salvar](https://ajuda.magis5.com.br/hs-fs/hubfs/image-png-Jan-16-2024-05-53-40-8291-PM.png?width=688&height=225&name=image-png-Jan-16-2024-05-53-40-8291-PM.png)
-
-Se encontrar algum problema ou erro, [saiba aqui](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) como entrar em contato com nosso suporte.

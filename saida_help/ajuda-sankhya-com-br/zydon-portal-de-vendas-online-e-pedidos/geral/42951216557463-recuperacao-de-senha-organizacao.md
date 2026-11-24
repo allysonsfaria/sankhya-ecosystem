@@ -3,7 +3,7 @@ id: "42951216557463"
 titulo: "Recuperação de Senha - Organização"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951216557463-Recupera%C3%A7%C3%A3o-de-Senha-Organiza%C3%A7%C3%A3o"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:55:57Z"
+atualizado_em: "2026-11-23T23:48:13Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266016589", "sync_hash_7c0238e352b0"]
 ---
 
@@ -28,8 +28,6 @@ Em seguida, um **e-mail com um botão** será enviado para o endereço informado
 Na página de alteração de senha, siga as **regras de segurança** para criar sua nova senha e finalize o processo.
 
 Após alterar, realize o login normalmente com a nova senha. 
-
-Se precisar de assistência ou tiver qualquer dúvida sobre como recuperar sua senha, nossa equipe de suporte está à disposição.
 
 > Oriente os usuários a alterarem a senha após o primeiro acesso�.
 

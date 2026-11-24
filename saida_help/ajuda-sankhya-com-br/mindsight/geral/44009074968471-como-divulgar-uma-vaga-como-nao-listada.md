@@ -3,7 +3,7 @@ id: "44009074968471"
 titulo: "🔒 Como divulgar uma vaga como “Não Listada”?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009074968471--Como-divulgar-uma-vaga-como-N%C3%A3o-Listada"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:03:25Z"
+atualizado_em: "2026-11-11T16:08:01Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200945853343", "sync_hash_f9536b2fa201"]
 ---
 
@@ -73,6 +73,3 @@ Essa opção é ideal quando:
   - Um **ícone com tooltip explicativo** ajuda na identificação rápida.
 
 ## 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

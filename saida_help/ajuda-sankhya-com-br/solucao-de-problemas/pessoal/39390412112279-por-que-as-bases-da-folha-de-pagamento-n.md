@@ -3,8 +3,8 @@ id: "39390412112279"
 titulo: "Por que as bases da folha de pagamento não batem com o eSocial?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39390412112279-Por-que-as-bases-da-folha-de-pagamento-n%C3%A3o-batem-com-o-eSocial"
 trilha: "Solução de Problemas > Pessoal+"
-atualizado_em: "2026-07-29T13:23:38Z"
-rotulos: ["Configuração", "Impostos", "INSS", "DIRF", "eSocial", "Folha de Pagamento", "FGTS", "Artigo criado KCS", "Sankhya RH - KCS"]
+atualizado_em: "2026-11-18T14:19:51Z"
+rotulos: ["Configuração", "Impostos", "INSS", "DIRF", "eSocial", "Folha de Pagamento", "FGTS", "Artigo criado KCS", "Artigo atualizado KCS", "Sankhya RH - KCS"]
 ---
 
 # Por que as bases da folha de pagamento não batem com o eSocial?
@@ -30,9 +30,13 @@ Outra causa comum de divergência ocorre quando os **eventos de base** estão de
 Para corrigir essa situação, siga os passos abaixo:
 
 **(1)** Identifique os eventos que estão apontando a diferença dentro da folha (por exemplo, o evento **"10191 - Complemento 13º Reaj. Salarial"**).
+
 **(2)** Acesse a tela **"Eventos"** (Pessoal+ » Cadastros » Eventos) e selecione os eventos identificados.
+
 **(3)** Navegue até a aba **"Bases de Cálculo"**.
+
 **(4)** Inclua manualmente as bases **"Base INSS 13º Salário"** e **"Base FGTS 13º Salário"** para os eventos que não as possuem.
+
 **(5)** Recalcule a folha de pagamento e verifique se a diferença em relação ao eSocial foi eliminada.
 
 ### Incidências fiscais configuradas incorretamente
@@ -40,6 +44,8 @@ Para corrigir essa situação, siga os passos abaixo:
 Configurações incorretas nas **incidências fiscais** das rubricas também podem causar divergências. Um exemplo comum é quando o evento de **"FGTS Normal"** está configurado com **Incidência de IR** (CODINCIRRF) código 79, o que é indevido, pois o FGTS é isento de Imposto de Renda.
 
 Essa parametrização incorreta faz com que os valores de FGTS sejam levados ao **Informe de Rendimentos**, impactando a geração da **DIRF**.
+
+Outro exemplo ocorre quando o valor de **FGTS** apresentado na aba **"eSocial"** da tela de cálculo da folha diverge do valor do eSocial. Verifique, nesse caso, os eventos **240 – Aviso Prévio Lei 12.506** e **244 – Médias API – Lei 12.506**: se estiverem com **natureza da rubrica 6129** e **incidência de FGTS 11**, altere a **natureza da rubrica para 6003** e a **incidência de FGTS para 21**. Após o ajuste, o valor passa a ser calculado corretamente, de acordo com a folha.
 
 Para corrigir:
 
@@ -51,7 +57,7 @@ Para corrigir:
 
 ![Imagem 2: (2) Verifique a configuração do campo "Incidência de IR" (CODINCIRRF) encontrado na tela: "Eventos" (Pessoal+ »…](https://ajuda.sankhya.com.br/hc/article_attachments/41185577143959)
 
-**(3)** Revise as demais rubricas vinculadas a eventos personalizados do sistema para garantir que as incidências estejam corretas.
+**(3)** Revise as demais rubricas vinculadas a eventos personalizados do sistema para garantir que as incidências estejam corretas, incluindo a **natureza da rubrica** e a **incidência de FGTS** dos eventos **240** e **244**.
 
 **Para tal conferência é sugerido utilizar como referência o manual atual do eSocial (leiaute 1.3).**
 
@@ -69,8 +75,8 @@ Para realizar a **conferência adequada** entre a folha de pagamento e o eSocial
 
 **• Composição das Bases:** certifique-se de que todos os eventos estão compondo corretamente as bases de INSS e FGTS.
 
-**• Incidências Fiscais:** valide se as configurações de incidências (IR, INSS, FGTS) estão corretas para cada evento.
+**• Incidências Fiscais:** valide se as configurações de incidências (IR, INSS, FGTS) e a natureza da rubrica estão corretas para cada evento.
 
-**• Eventos Específicos:** fique atento a eventos como adiantamento de 13º salário, férias, complementos salariais e reajustes, que podem ter tratamentos diferenciados.
+**• Eventos Específicos:** fique atento a eventos como adiantamento de 13º salário, férias, complementos salariais, reajustes e aviso prévio (Lei 12.506), que podem ter tratamentos diferenciados.
 
 Seguindo essas orientações, identifique e corrija as divergências, garantindo a **consistência das informações** entre o sistema de folha de pagamento e o eSocial.

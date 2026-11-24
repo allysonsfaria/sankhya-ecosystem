@@ -3,7 +3,7 @@ id: "42427509603607"
 titulo: "Como baixar a Nota Fiscal de seus pagamentos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427509603607-Como-baixar-a-Nota-Fiscal-de-seus-pagamentos"
 trilha: "PLOOMES: Automação de propostas  > Financeiro"
-atualizado_em: "2026-08-10T18:04:08Z"
+atualizado_em: "2026-11-11T16:10:00Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452374", "sync_hash_8258f44ce995"]
 ---
 
@@ -62,10 +62,7 @@ Nessa tela também é possível fazer **Download do boleto**.
 
 - A nota fiscal fica disponível para download após a emissão da cobrança.
 - Caso o botão de download não esteja disponível, verifique se a fatura já foi emitida.
-- Se houver qualquer divergência nas informações da nota fiscal, entre em contato com o time Financeiro pelo e-mail contasareceber@ploomes.com.
 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Entre em contato com o time financeiro pelo e-mail [contasareceber@ploomes.com](mailto:contasareceber@ploomes.com).

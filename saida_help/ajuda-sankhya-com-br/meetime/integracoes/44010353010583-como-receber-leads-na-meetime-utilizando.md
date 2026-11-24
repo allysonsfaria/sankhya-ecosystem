@@ -3,7 +3,7 @@ id: "44010353010583"
 titulo: "Como receber leads na Meetime utilizando o Make"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010353010583-Como-receber-leads-na-Meetime-utilizando-o-Make"
 trilha: "Meetime > Integrações"
-atualizado_em: "2026-10-05T18:37:01Z"
+atualizado_em: "2026-11-11T16:06:54Z"
 rotulos: ["sync_hc", "meetime", "sync_hash_ff55d7b79565", "meetime_335"]
 ---
 
@@ -29,9 +29,7 @@ Existem duas formas de receber leads na Meetime usando o Make, e isso depende do
 
 1. Será necessário dar sequência integrando a conta da Meetime que você desejará utilizar em **“Connection”** através da **API Key** que fica disponível para usuários **Gestores e Administradores** na tela da Meetime (link [aqui](https://meetime.com.br/dashboard/integrations/api)).
 
-Obs.: caso a chave/token de API não apareça na sua tela, basta solicitar a habilitação ao nosso Suporte através do e-mail [suporte@meetime.com.br](mailto:suporte@meetime.com.br).
-
-![Imagem 4: Obs.: caso a chave/token de API não apareça na sua tela, basta solicitar a habilitação ao nosso Suporte através do…](https://ajuda.sankhya.com.br/hc/article_attachments/44010404744599)
+![Imagem 4: Será necessário dar sequência integrando a conta da Meetime que você desejará utilizar em “Connection” através da API…](https://ajuda.sankhya.com.br/hc/article_attachments/44010404744599)
 
 1. Nos campos seguintes, os parâmetros da entrada do lead na Meetime devem ser mapeados:
 2. Em qual **cadência** ele deve entrar;

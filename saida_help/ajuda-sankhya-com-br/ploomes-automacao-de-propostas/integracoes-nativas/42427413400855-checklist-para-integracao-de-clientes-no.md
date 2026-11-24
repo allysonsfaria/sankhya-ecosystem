@@ -3,7 +3,7 @@ id: "42427413400855"
 titulo: "Checklist para integração de clientes no Omie"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427413400855-Checklist-para-integra%C3%A7%C3%A3o-de-clientes-no-Omie"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:00:53Z"
+atualizado_em: "2026-11-11T16:11:02Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7984480", "sync_hash_4266e79079ac"]
 ---
 
@@ -54,5 +54,3 @@ As entidades de Clientes/Fornecedor (Omie) e Contatos (Ploomes) estão sincroniz
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

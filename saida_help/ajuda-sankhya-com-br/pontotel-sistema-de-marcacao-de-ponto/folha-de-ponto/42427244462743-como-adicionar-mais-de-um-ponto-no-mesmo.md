@@ -3,7 +3,7 @@ id: "42427244462743"
 titulo: "Como adicionar mais de um ponto no mesmo local na folha"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427244462743-Como-adicionar-mais-de-um-ponto-no-mesmo-local-na-folha"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:33Z"
+atualizado_em: "2026-11-11T16:12:44Z"
 rotulos: ["sync_hc", "sync_hash_20f6f5fb8746", "pontotel", "pontotel_6a3329d6a7da025a81731378"]
 ---
 
@@ -71,5 +71,3 @@ Para permitir que sejam registrados múltiplos pontos do mesmo tipo (como mais d
 ---
 
 Permitir múltiplos registros do mesmo tipo na folha oferece mais flexibilidade para lidar com jornadas fracionadas, imprevistos ou necessidades específicas do colaborador. Ao seguir as orientações acima, você garante que todos os eventos sejam corretamente contabilizados e evita pendências no fechamento da folha.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

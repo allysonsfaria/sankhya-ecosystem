@@ -3,7 +3,7 @@ id: "44011093931799"
 titulo: "Ativação Meta (Validação do Telefone)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011093931799-Ativa%C3%A7%C3%A3o-Meta-Valida%C3%A7%C3%A3o-do-Telefone"
 trilha: "Flowbiz > Meta"
-atualizado_em: "2026-10-05T18:55:39Z"
+atualizado_em: "2026-11-11T16:04:56Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_157", "sync_hash_97001763c687"]
 ---
 
@@ -48,5 +48,3 @@ Acesse o menu WhatsApp → Configuração e clique no botão “Criar conta”
 ![Imagem 13: 3.1.4 Caso queira ativar uma resposta automática, você pode fazer isso nesta mesma página. Basta ativá-la e…](https://ajuda.sankhya.com.br/hc/article_attachments/44011125575063) **3.1.4** Caso queira ativar uma resposta automática, você pode fazer isso nesta mesma página. Basta ativá-la e configurá-la. Recomendamos incluir o link do WhatsApp para facilitar o contato
 
 ![Imagem 14: Prontinho! Configuração realizada com sucesso. Você já pode começar a utilizar nossos recursos.](https://ajuda.sankhya.com.br/hc/article_attachments/44011115672727) Prontinho! Configuração realizada com sucesso. Você já pode começar a utilizar nossos recursos.
-
-Quaisquer dúvidas adicionais ou se ocorrerem problemas no processo, acione nosso time de suporte técnico no chat da plataforma, iremos lhe auxiliar rapidamente!

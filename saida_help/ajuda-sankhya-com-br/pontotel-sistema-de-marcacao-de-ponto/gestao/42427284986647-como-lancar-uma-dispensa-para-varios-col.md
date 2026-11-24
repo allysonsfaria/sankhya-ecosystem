@@ -3,7 +3,7 @@ id: "42427284986647"
 titulo: "Como lançar uma dispensa para vários colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427284986647-Como-lan%C3%A7ar-uma-dispensa-para-v%C3%A1rios-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-07T16:17:50Z"
+atualizado_em: "2026-11-11T16:13:08Z"
 rotulos: ["sync_hc", "sync_hash_d01fc91ae293", "pontotel", "pontotel_6a3328e0d1b94c2d57e9fbf2"]
 ---
 
@@ -51,5 +51,3 @@ Após preencher todos os campos, clique em **adicionar** para registrar a dispen
 ---
 
 Lançar dispensas coletivas corretamente assegura que os registros sejam precisos e evita inconsistências na folha de pagamento. Caso precise lançar dispensas de forma individual, consulte os artigos relacionados abaixo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

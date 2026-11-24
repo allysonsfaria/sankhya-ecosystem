@@ -3,16 +3,16 @@ id: "41658641524503"
 titulo: "Audita+  — Auditoria de inconsistências da Folha e do eSocial"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41658641524503-Audita-Auditoria-de-inconsist%C3%AAncias-da-Folha-e-do-eSocial"
 trilha: "Manual do Produto > Pessoas+ > Audita+"
-atualizado_em: "2026-09-29T13:38:20Z"
+atualizado_em: "2026-10-30T12:26:46Z"
 rotulos: ["Configuração", "eSocial", "Folha de Pagamento", "Central do eSocial", "Pessoal+", "Auditoria", "Audita+", "Rubrica do eSocial calculada na folha e pendente de envio (S-1010)", "Afastamento de férias não informado (S-2230)", "Ausência de envio do evento de pagamento (S-1210)", "Auditoria de inconsistências da Folha e do eSocial", "br.com.sankhya.mgepes.TFPAuditaMais", "Admissão pendente de envio (S-2200)", "Dependente cadastrado sem envio do evento S-2205", "Ausência de envio dos eventos remuneratórios (S-1200 S-2299 e S-2399)", "Histórico de Validações"]
 ---
 
 # Audita+  — Auditoria de inconsistências da Folha e do eSocial
 
 **Módulo:** Pessoal+
-**Versão Mínima:**5.107
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha
-**ID da Tela:**br.com.sankhya.mgepes.TFPAuditaMais
+**Versão Mínima:** 5.107
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
+**ID da Tela:** br.com.sankhya.mgepes.TFPAuditaMais
 
 ---
 
@@ -90,53 +90,58 @@ O **Audita+** foi desenvolvido para concentrar em uma única tela a identificaç
 
 1. Acesse a tela **Audita+** (Pessoal+ > Rotinas Folha).
 
-   Por padrão, a tela apresenta as inconsistências de todas as empresas cadastradas no sistema.
-2. Utilize os **filtros disponíveis** em conjunto para localizar auditorias específicas:
-   - **Empresa(s)**;
-   - **Severidade**:
-     - Crítica;
-     - Alta;
-     - Média;
-     - Baixa.
-   - **Tipo**:
-     - eSocial;
-     - Cadastro;
-     - Cálculo.
+Por padrão, a tela apresenta as inconsistências de todas as empresas cadastradas no sistema.
 
-       | **⚠️** **Atenção**  Só as auditorias do **Tipo eSocial** vão ter envio para o eSocial, as demais serão correções cadastrais e ajustes nas informações do cálculo. |
-       | --- |
+2. Utilize os **filtros disponíveis** em conjunto para localizar auditorias específicas:
+
+- **Empresa(s)**;
+- **Severidade**:
+  - Crítica;
+  - Alta;
+  - Média;
+  - Baixa.
+- **Tipo**:
+  - eSocial;
+  - Cadastro;
+  - Cálculo.
+
+    | **⚠️** **Atenção**  Só as auditorias do **Tipo eSocial** vão ter envio para o eSocial, as demais serão correções cadastrais e ajustes nas informações do cálculo. |
+    | --- |
+
 3. Aguarde a execução automática das auditorias ou realize o [**Reprocessamento**](https://ajuda.sankhya.com.br/hc/pt-br/articles/41658641524503-Audita-Auditoria-de-inconsist%C3%AAncias-da-Folha-e-do-eSocial#h_01KWHRKPEJRNNV2X6WN0BE12XS), quando necessário.
 4. Consulte os indicadores **(Big Numbers)** da parte superior da tela para acompanhar a quantidade de auditorias encontradas, correções realizadas e envios ao eSocial.
 5. Analise as inconsistências apresentadas na aba **Auditor de Validações**.
 
-   Os status disponíveis são:
+Os status disponíveis são:
 
-   - **Enviando ao eSocial:** indica que o evento está sendo gerado e transmitido ao eSocial. Aguarde a conclusão do processamento para visualizar o resultado do envio.
-   - **Erro ao Enviar:** indica que o evento foi gerado, mas não foi recepcionado com sucesso pelo eSocial. Clique sobre o status para consultar o código e a descrição do erro retornado pelo eSocial. Após identificar e corrigir a causa do erro, realize um novo envio.
-   - **Erro de Geração:** indica que o evento não foi gerado para envio ao eSocial devido a alguma inconsistência nas informações ou configurações. Clique sobre o status para consultar os detalhes do erro e as orientações para regularização.
-   - **Não enviado:** indica que a inconsistência foi identificada pelo Audita+, mas o evento ainda não foi enviado ao eSocial. O envio poderá ser realizado manualmente, por meio do botão **Enviar ao eSocial**, ou automaticamente, caso a opção **Envio Automático Inicial** esteja habilitada nas **Configurações do Audita+**.
+- **Enviando ao eSocial:** indica que o evento está sendo gerado e transmitido ao eSocial. Aguarde a conclusão do processamento para visualizar o resultado do envio.
+- **Erro ao Enviar:** indica que o evento foi gerado, mas não foi recepcionado com sucesso pelo eSocial. Clique sobre o status para consultar o código e a descrição do erro retornado pelo eSocial. Após identificar e corrigir a causa do erro, realize um novo envio.
+- **Erro de Geração:** indica que o evento não foi gerado para envio ao eSocial devido a alguma inconsistência nas informações ou configurações. Clique sobre o status para consultar os detalhes do erro e as orientações para regularização.
+- **Não enviado:** indica que a inconsistência foi identificada pelo Audita+, mas o evento ainda não foi enviado ao eSocial. O envio poderá ser realizado manualmente, por meio do botão **Enviar ao eSocial**, ou automaticamente, caso a opção **Envio Automático Inicial** esteja habilitada nas **Configurações do Audita+**.
+
 6. Clique sobre a linha de uma auditoria para visualizar seu detalhamento.
 
-   O **detalhamento será aberto em um segundo nível dentro do Audita+**, ocupando uma área própria da tela e sem as limitações de largura da grade principal.
+O **detalhamento será aberto em um segundo nível dentro do Audita+**, ocupando uma área própria da tela e sem as limitações de largura da grade principal.
 
-   Quando a auditoria possuir **Referência**, o sistema apresenta primeiro as ocorrências agrupadas por **mês/ano de competência**. Ao selecionar uma referência, são exibidas as inconsistências correspondentes no detalhamento da auditoria.
+Quando a auditoria possuir **Referência**, o sistema apresenta primeiro as ocorrências agrupadas por **mês/ano de competência**. Ao selecionar uma referência, são exibidas as inconsistências correspondentes no detalhamento da auditoria.
 
-   Para retornar à lista de auditorias, clique em **Voltar**. Os filtros, a paginação, a ordenação e a posição da tela serão preservados.
+Para retornar à lista de auditorias, clique em **Voltar**. Os filtros, a paginação, a ordenação e a posição da tela serão preservados.
+
 7. No detalhamento da auditoria, selecione os registros desejados.
 8. Quando a auditoria for do **Tipo eSocial**, clique em **Enviar ao eSocial**.
 
-   O processamento da correção ocorre no próprio detalhamento, sem sair da tela. O status do processamento é apresentado nessa mesma tela.
+O processamento da correção ocorre no próprio detalhamento, sem sair da tela. O status do processamento é apresentado nessa mesma tela.
 
-   Quando o processamento resultar em **Erro ao Enviar** ou **Erro de Geração**, clique sobre o status para abrir o pop-up **Detalhes do erro** e consultar as informações disponíveis para identificar a causa do problema.
-9. Após o envio com sucesso, acompanhe o resultado na aba **Histórico de Validações**, onde recebem o status **Resolvido** ou **Cancelado**, conforme o resultado da regularização.
+Quando o processamento resultar em **Erro ao Enviar** ou **Erro de Geração**, clique sobre o status para abrir o pop-up **Detalhes do erro** e consultar as informações disponíveis para identificar a causa do problema.
+
+9. Após o envio com sucesso, acompanhe o resultado na aba **Histórico** **de Validações**, onde recebem o status **Resolvido** ou **Cancelado**, conforme o resultado da regularização.
 10. **Após a correção, o Audita+ reavalia automaticamente a inconsistência.**
+11. Se a inconsistência for resolvida, ela será enviada para a aba **Histórico de Validações**.
+12. Se ainda houver outras ocorrências da mesma auditoria, elas continuarão disponíveis no detalhamento.
+13. Se não houver mais ocorrências, o sistema retornará para a primeira página da lista de auditorias.
 
-    1. Se a inconsistência for resolvida, ela será enviada para a aba **Histórico de Validações**.
-    2. Se ainda houver outras ocorrências da mesma auditoria, elas continuarão disponíveis no detalhamento.
-    3. Se não houver mais ocorrências, o sistema retornará para a primeira página da lista de auditorias.
-
-    | ℹ️ **Nota**  Caso a configuração **Envio Automático Inicial** esteja habilitada, o  o **Audita+** poderá gerar e enviar automaticamente os eventos compatíveis ao eSocial durante o processamento das auditorias, sem a necessidade de seleção manual dos registros.  Para habilitar essa opção, clique no botão **Configurações Audita+** na própria tela do Audita+ e marque a opção **Envio Automático Inicial**. |
-    | --- |
+| ℹ️ **Nota**  Caso a configuração **Envio Automático Inicial** esteja habilitada, o  o **Audita+** poderá gerar e enviar automaticamente os eventos compatíveis ao eSocial durante o processamento das auditorias, sem a necessidade de seleção manual dos registros.  Para habilitar essa opção, clique no botão **Configurações Audita+** na própria tela do Audita+ e marque a opção **Envio Automático Inicial**. |
+| --- |
 
 #### 3.2 Auditoria das Validações
 
@@ -786,6 +791,7 @@ No pop-up, estão disponíveis as seguintes configurações:
 
   Quando a empresa possuir uma **Data de Virada** cadastrada (tela Empresas (Pessoal+ > Cadastros), o Audita+ não apura nem apresenta inconsistências com referência anterior a essa data, mesmo que o período configurado em **Meses de Corte** alcance competências anteriores a ela.
 - **Envio Automático Inicial**
+
   - Quando esta opção estiver marcada, o **Audita+** realiza automaticamente a geração e o envio ao eSocial das auditorias de inclusão ou retificação compatíveis, sem a necessidade de selecionar os registros e clicar em **Enviar ao eSocial**.
 
     Nesse caso, durante o processamento ou reprocessamento das auditorias, o sistema:

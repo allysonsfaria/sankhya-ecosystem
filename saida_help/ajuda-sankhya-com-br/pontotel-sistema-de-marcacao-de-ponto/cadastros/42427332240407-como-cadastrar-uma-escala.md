@@ -3,7 +3,7 @@ id: "42427332240407"
 titulo: "Como cadastrar uma escala"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427332240407-Como-cadastrar-uma-escala"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:24Z"
+atualizado_em: "2026-11-11T16:11:51Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f2e511057908e36576aa", "sync_hash_9a9388e2d28e"]
 ---
 
@@ -108,5 +108,3 @@ Esses são apenas alguns exemplos de escalas, mas você pode configurar uma esca
 ---
 
 Pronto! Com a nova escala configurada, você está preparado para otimizar a gestão dos horários de trabalho e folgas dos colaboradores. Ao definir cada detalhe de acordo com a rotina da sua equipe, a plataforma Pontotel assegura um controle de jornada mais preciso e personalizado, facilitando a organização e o acompanhamento das escalas. Aproveite essa estrutura para garantir um fluxo de trabalho bem ajustado e uma operação ainda mais eficiente!
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

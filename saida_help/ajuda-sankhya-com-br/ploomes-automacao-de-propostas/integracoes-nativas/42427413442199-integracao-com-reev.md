@@ -3,7 +3,7 @@ id: "42427413442199"
 titulo: "Integração com Reev"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427413442199-Integra%C3%A7%C3%A3o-com-Reev"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:00:54Z"
+atualizado_em: "2026-11-11T16:11:01Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5617305", "sync_hash_5fee8ffdb821"]
 ---
 
@@ -40,5 +40,3 @@ Para mais informações sobre o Reev, [clique aqui.](https://reev.co/plataforma/
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "44010518429719"
 titulo: "Como acompanhar, atualizar/editar e alterar status de anúncios no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010518429719-Como-acompanhar-atualizar-editar-e-alterar-status-de-an%C3%BAncios-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:39:44Z"
+atualizado_em: "2026-11-11T16:06:35Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_c83f0c398618", "magis5_204055206977"]
 ---
 
@@ -42,7 +42,7 @@ Após ter feito as modificações desejadas, clique em **"Atualizar".**
 ![Imagem 5: Após ter feito as modificações desejadas, clique em "Atualizar".](https://ajuda.sankhya.com.br/hc/article_attachments/44010503343895)
 
 É importante lembrar que em alguns canais de venda não permitem alterar algumas informações específicas. Para esses casos, qualquer alteração feita pelo Magis5 Hub não refletirá no marketplace.
-**Exemplo:** Mercado Livre não permite alteração de categoria de anúncio com vendas; Americanas/B2W não permite alteração de título ou fotos a não ser através da abertura de chamado; etc.
+**Exemplo:** Mercado Livre não permite alteração de categoria de anúncio com vendas; etc.
 
 ---
 

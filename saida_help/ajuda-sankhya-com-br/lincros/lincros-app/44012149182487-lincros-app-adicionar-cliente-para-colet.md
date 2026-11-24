@@ -3,7 +3,7 @@ id: "44012149182487"
 titulo: "[Lincros APP] - Adicionar Cliente para Coleta de ativos/Retirada de Cestos via App Lincros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012149182487--Lincros-APP-Adicionar-Cliente-para-Coleta-de-ativos-Retirada-de-Cestos-via-App-Lincros"
 trilha: "Lincros > Lincros APP"
-atualizado_em: "2026-10-05T19:20:01Z"
+atualizado_em: "2026-11-11T16:04:01Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434548", "sync_hash_44bce64b5a8f"]
 ---
 
@@ -13,9 +13,8 @@ rotulos: ["sync_hc", "lincros", "lincros_13434548", "sync_hash_44bce64b5a8f"]
  **Objetivo**: Permitir e orientar ao motorista como adicionar um cliente para coleta de ativos via aplicativo.
  
 **Considerações**: 
-Para poder utilizar essa funcionalidade é necessário que os parâmetros abaixo estejam ativados em sua base, lembrando que a ativação dos parâmetros é efetuada pelo time de suporte.
-Verificar ser o parâmetro ‘**Habilitar Gestão de Ativos**’ se encontra ativo. Caminho: Configurações > Parâmetros > Mobile> Habilitar Gestão de Ativos;
-Verificar se o parâmetro ‘**Permitir ao motorista adicionar um cliente à rota para coletar ativos**’ se encontra ativo. Caminho: Cadastros > Unidade de Negócio > Configurações para o Smartphone> Permitir ao motorista adicionar um cliente à rota para coletar ativos;
+Para poder utilizar essa funcionalidade é necessário que os parâmetros abaixo estejam ativados em sua base. Caminho: Configurações > Parâmetros > Mobile> Habilitar Gestão de Ativos;
+Verificar se o parâmetro ‘**Permitir ao motorista adicionar um cliente à rota para coletar ativos**’ se encontra ativo. Caminho: Cadastros > Unidade de Negócio > Configurações para o Smartphone> Permitir ao motorista adicionar um cliente à rota para coletar ativos;
 
 **Abaixo segue os procedimentos:** 1º Passo: Ao iniciar a rota você deverá procurar pelo ícone Adicionar Cliente;
 

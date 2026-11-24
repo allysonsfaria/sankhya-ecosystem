@@ -3,7 +3,7 @@ id: "42427299314583"
 titulo: "Como cadastrar uma escala de sábados alternados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427299314583-Como-cadastrar-uma-escala-de-s%C3%A1bados-alternados"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:30Z"
+atualizado_em: "2026-11-11T16:12:04Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee0384544de8ba1f0724", "sync_hash_dc050b759725"]
 ---
 
@@ -86,7 +86,5 @@ Como preencher a escala
 ---
 
 A escala de sábados alternados ajuda a equilibrar a rotina de trabalho e descanso, proporcionando flexibilidade necessária para muitas equipes. Seguindo os passos acima, você garante que o padrão seja aplicado corretamente pela plataforma Pontotel, evitando confusões nos sábados trabalhados ou folgas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).
 
 ---

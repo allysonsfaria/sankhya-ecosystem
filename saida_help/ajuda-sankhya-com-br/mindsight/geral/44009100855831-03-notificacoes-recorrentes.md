@@ -3,7 +3,7 @@ id: "44009100855831"
 titulo: "03. Notificações Recorrentes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009100855831-03-Notifica%C3%A7%C3%B5es-Recorrentes"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:03:31Z"
+atualizado_em: "2026-11-11T16:08:01Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200945853351", "sync_hash_771913041a89"]
 ---
 
@@ -29,4 +29,4 @@ Abaixo, você terá uma caixa onde poderá personalizar o corpo do e-mail, poden
 
 Tendo finalizado, clique em “**Salvar template**” para guardar aquele template realizado.
 
-Se tiver dúvidas ou precisar de ajuda durante esse processo, **[entre em contato com o time de suporte](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**. Estamos aqui para ajudar! 💜
+Estamos aqui para ajudar! 💜

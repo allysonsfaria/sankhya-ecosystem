@@ -3,7 +3,7 @@ id: "35039187052951"
 titulo: "Integração de Usuários (Sankhya) x Usuários (Pontotel)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/35039187052951-Integra%C3%A7%C3%A3o-de-Usu%C3%A1rios-Sankhya-x-Usu%C3%A1rios-Pontotel"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:14Z"
+atualizado_em: "2026-10-30T12:26:04Z"
 rotulos: ["Configuração", "Usuários", "Relacionamento entre Usuários", "Integração", "Cadastro de Usuários", "Cadastro de Funcionário", "LOGTABOPER", "Pontotel", "Integração Sankhya <> Pontotel", "Log de Alterações do Gateway", "ID: br.com.sankhya.core.cad.usuarios", "ID: br.com.sankhya.core.cad.RelacionamentoUsuarios", "Pessoas+", "RH"]
 ---
 
@@ -37,7 +37,7 @@ rotulos: ["Configuração", "Usuários", "Relacionamento entre Usuários", "Inte
 
 ### 1. Descrição da Funcionalidade
 
-A **integração de usuários entre Sankhya e Pontotel permite que cadastros de usuários sejam sincronizados** automaticamente, refletindo permissões, dados pessoais e vínculo de liderança direta. 
+A **integração de usuários entre Sankhya e Pontotel permite que cadastros de usuários sejam sincronizados** automaticamente, refletindo permissões, dados pessoais e vínculo de liderança direta.
 
 O processo elimina a espera de 12 horas entre execuções, tornando a atualização praticamente instantânea.
 
@@ -84,20 +84,21 @@ O líder direto do funcionário é associado conforme cadastro no Sankhya Om.
 
 **4.2.** Campos integrados: usuários (Sankhya) → usuários (Pontotel)
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabela consultada no Sankhya: TFPFUN, TSIUSU e TCSRUS | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabela consultada no Sankhya: TFPFUN, TSIUSU e TCSRUS |  |  |
 | NOMEUSU | Nome | Nome do usuário |
-| EMAIL | E-mail | Caso o colaborador não tenha um e-mail válido, é possível criar um endereço pela integração para criar o usuário. Ex: 118-demonst000@criarusuariopontotel.com.br |
+| EMAIL | E-mail | Caso o colaborador não tenha um e-mail válido, é possível criar um endereço pela integração para criar o usuário. Ex: [118-demonst000@criarusuariopontotel.com.br](mailto:118-demonst000@criarusuariopontotel.com.br) |
 | CPF | CPF | CPF válido |
 | PERTENCEDP | Permissão | Com o CODEMP e CODFUNC do cadastro, a integração busca na tabela TFPFUN o cadastro   do funcionário relacionado a esse usuário:   1. Consulta na TFPFUN o campo PERTENCEDP do cadastro do funcionário:   1.1 se estiver com PERTENCEDP = "S", envia a permissão como "RH".   2. Consulta na TCSRUS (tabela de relacionamento de usuários), pelo CODUSU, se o colaborador possui liderados (campo CODUSUREL):   2.1 se tiver colaborador(s) liderados, a permissão é "Supervisor".   3. Se não tiver colaborador relacionado, verifica na TFPFUN se está dispensado de ponto (DISPENSAPONTO):   3.1 se, DISPENSAPONTO = N, a permissão é de "Funcionário".   4. Se na TFPFUN, PERTENCEDP = N e na TCSRUS não possui dados no campo CODUSUREL e DISPENSAPONTO = S, não cria usuário. |
-| DISPENSAPONTO |
-| CODUSUREL |
+| DISPENSAPONTO |  |  |
+| CODUSUREL |  |  |
 | CODUSU | Código | Código do usuário |
 | CODEMP | Empregado | O empregado relacionado é identificado pelo CODEMP e CODFUNC |
-| CODFUNC |
+| CODFUNC |  |  |
 | CODEMPLIDER | Líder direto | Se o colaborador não está dispensado de ponto, é integrado com o líder direto associado a ele. |
-| CODFUNCLIDER |
+| CODFUNCLIDER |  |  |
 | CPF | Senha | Senha padrão na criação é o CPF, que pode ser alterada. |
 
 ### 5. Pontos de Atenção
@@ -119,11 +120,11 @@ O líder direto do funcionário é associado conforme cadastro no Sankhya Om.
 
 ### 7. Casos de Uso
 
-✅ **Exemplo Real:** 
+✅ **Exemplo Real:**
 
 Usuário cadastrado no Sankhya como DP, com CPF e funcionário vinculado, recebe permissão RH na Pontotel automaticamente.
 
-❌ **Erro Comum:** 
+❌ **Erro Comum:**
 
 Usuário sem CPF ou dispensado de ponto não é integrado, gerando ausência de acesso na Pontotel.
 

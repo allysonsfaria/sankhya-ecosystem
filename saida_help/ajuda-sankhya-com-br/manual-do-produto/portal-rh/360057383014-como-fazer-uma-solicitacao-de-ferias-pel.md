@@ -3,7 +3,7 @@ id: "360057383014"
 titulo: "Como fazer uma solicitação de férias pelo Portal RH"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360057383014-Como-fazer-uma-solicita%C3%A7%C3%A3o-de-f%C3%A9rias-pelo-Portal-RH"
 trilha: "Manual do Produto > Pessoas+ > Autoatendimento: Portal RH, App e Requisições > Portal RH"
-atualizado_em: "2026-10-02T17:53:03Z"
+atualizado_em: "2026-11-03T18:02:29Z"
 rotulos: ["Requisições", "Portal RH", "#roteirouniversidade", "Férias", "Configuração Funcionários", "Requisição de Férias no Portal RH", "RH"]
 ---
 
@@ -46,5 +46,8 @@ Ao acionar o botão “Timeline”, o portal exibirá a solicitação feita pelo
 ![Imagem 9: Ao acionar o botão “Timeline”, o portal exibirá a solicitação feita pelo colaborador, para acompanhamento do seu…](https://ajuda.sankhya.com.br/hc/article_attachments/14600299187863)
 
 Se for necessária qualquer alteração na solicitação de férias, ela poderá ser feita da mesma forma que apresentamos, desde que a requisição ainda esteja Pendente.
+
+| **⚠️ Atenção**  O cancelamento segue uma regra diferente da alteração: o colaborador que fez a solicitação pode cancelá-la mesmo depois da aprovação do líder imediato e/ou do Departamento Pessoal, desde que as férias ainda não tenham sido calculadas.   - Com as férias já calculadas, o sistema bloqueia o cancelamento. - Ao cancelar uma requisição já aprovada, a programação de férias volta a ser como era antes da solicitação. |
+| --- |
 
 Posteriormente, ao realizar a aprovação das férias, o sistema emitirá uma mensagem informando que as mesmas foram agendadas com sucesso.

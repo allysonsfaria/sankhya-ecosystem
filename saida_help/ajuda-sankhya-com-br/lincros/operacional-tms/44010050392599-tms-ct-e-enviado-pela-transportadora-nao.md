@@ -3,7 +3,7 @@ id: "44010050392599"
 titulo: "[TMS] - CT-e enviado pela transportadora não aparece no TMS e não há registro no log de importação"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010050392599--TMS-CT-e-enviado-pela-transportadora-n%C3%A3o-aparece-no-TMS-e-n%C3%A3o-h%C3%A1-registro-no-log-de-importa%C3%A7%C3%A3o"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T18:29:24Z"
+atualizado_em: "2026-11-11T16:07:41Z"
 rotulos: ["sync_hc", "lincros_17269556", "sync_hash_ef838e3db202", "lincros"]
 ---
 
@@ -51,9 +51,7 @@ O log de importação só registra arquivos que chegaram até a rotina de import
 6. Para regularizar os documentos pendentes, solicite o reenvio dos XMLs (muitos sistemas de emissão permitem o reenvio retroativo por período) ou importe os XMLs manualmente em Operacional > Importação > CT-e > Importação;
 7. Se a transportadora não conseguir usar o e-mail, avalie o envio por FTP. Veja o artigo "Envio de CT-e e EDI pela transportadora via pasta FTP".
 
-**Observação**: nem toda nota fiscal sem CT-e indica falha de envio. Notas canceladas ou operações em que o CT-e ainda não foi emitido também aparecem sem CT-e vinculado. Valide esses casos antes de abrir o chamado.
-
-**Como solicitar suporte**: Se o endereço de destino estiver correto e a transportadora comprovar o envio, abra um chamado informando:
+**Observação**: nem toda nota fiscal sem CT-e indica falha de envio. Notas canceladas ou operações em que o CT-e ainda não foi emitido também aparecem sem CT-e vinculado.
 
 - Chave de acesso e número do CT-e de exemplo, com data e hora do envio;
 - Endereço de destino utilizado pela transportadora;

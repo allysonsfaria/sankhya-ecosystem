@@ -3,7 +3,7 @@ id: "44012753656343"
 titulo: "[TMS] - Erro na Importação de XML: ERROR: value too long for type character varying(7)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012753656343--TMS-Erro-na-Importa%C3%A7%C3%A3o-de-XML-ERROR-value-too-long-for-type-character-varying-7"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T19:37:44Z"
+atualizado_em: "2026-11-11T16:03:49Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_57aa1a89083a", "lincros_13433276"]
 ---
 
@@ -35,4 +35,3 @@ O cliente reportou erro na importação de arquivos XML de notas fiscais no port
 
    - Após corrigir o campo de placa no XML, tente realizar a importação novamente.
    - Caso o problema persista, verifique se há outros campos que podem estar ultrapassando limites de caracteres.
-   - Se necessário, entre em contato com o suporte técnico para uma análise mais detalhada.

@@ -3,7 +3,7 @@ id: "44011470994199"
 titulo: "[Tracking] - Gestão de ativos integrada com o Lincros Management"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011470994199--Tracking-Gest%C3%A3o-de-ativos-integrada-com-o-Lincros-Management"
 trilha: "Lincros > Tracking > Cadastros - Tracking"
-atualizado_em: "2026-10-05T19:04:05Z"
+atualizado_em: "2026-11-11T16:04:24Z"
 rotulos: ["sync_hc", "lincros", "lincros_13438319", "sync_hash_34e987d5e21e"]
 ---
 
@@ -97,8 +97,6 @@ Abaixo segue algumas limitações dessa funcionalidade:
 5. Para consultar se a ocorrência foi integrada corretamente, verifique os logs das integrações 'Serviço de enriquecimento e propagação de ocorrências' e 'Serviço de envio de requisições para ambiente de terceiros';
 
 Também é possível verificar o saldo de ativos no Lincros Management, em Operacional > Gestão de Ativos.
-
-**Obs:** Caso não possua acesso para realizar as configurações necessárias, entre em contato com nossa equipe de suporte.
 
 "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos"
 

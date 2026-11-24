@@ -3,7 +3,7 @@ id: "44013102009239"
 titulo: "[TMS] - Erro de Importação de EDI DOCCOB: Fatura Já Aceita, Conferida ou Paga"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013102009239--TMS-Erro-de-Importa%C3%A7%C3%A3o-de-EDI-DOCCOB-Fatura-J%C3%A1-Aceita-Conferida-ou-Paga"
 trilha: "Lincros > TMS > Financeiro - TMS"
-atualizado_em: "2026-10-05T19:48:15Z"
+atualizado_em: "2026-11-11T16:03:41Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432943", "sync_hash_35e7c8d649d2"]
 ---
 
@@ -39,7 +39,7 @@ Veja como analisar e resolver a situação:
 
    - A transportadora pode querer enviar novamente o DOCCOB da mesma fatura para corrigir/ajustar alguma informação da fatura, como o Valor Faturado, ou informações de Desconto, por exemplo.
    - Para que o DOCCOB possa ser importado novamente, reabra a fatura já existente no TMS, através do botão "Reabrir" na tela de pesquisa de Faturas, ou dentro do registro da fatura.
-   - Se o botão Reabrir não estiver aparecendo para você, pode ser que a fatura já tenha sido integrada com o seu ERP, ou que você não tenha permissão configurada para isso. Portanto, é importante seguir com a abertura de um chamado com o Suporte da Lincros para uma análise mais detalhada da situação.
+   - Se o botão Reabrir não estiver aparecendo para você, pode ser que a fatura já tenha sido integrada com o seu ERP, ou que você não tenha permissão configurada para isso.
    - Se uma fatura já estiver com o status de "integrada com sucesso" (ícone verde na coluna "integração" da tela de pesquisa de Faturas), é necessário verificar com o seu gestor se é possível estornar/reverter a integração desta fatura para que o botão "Reabrir" reapareça, e para que a fatura fique novamente em um status que permita importar novamente o seu DOCCOB.
 
 **3 - Resumo do Artigo:**

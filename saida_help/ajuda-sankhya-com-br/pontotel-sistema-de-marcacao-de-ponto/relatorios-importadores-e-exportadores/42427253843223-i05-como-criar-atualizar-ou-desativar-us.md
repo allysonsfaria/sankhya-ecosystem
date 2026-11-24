@@ -3,7 +3,7 @@ id: "42427253843223"
 titulo: "I05 - Como criar, atualizar ou desativar usuários em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427253843223-I05-Como-criar-atualizar-ou-desativar-usu%C3%A1rios-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:53Z"
+atualizado_em: "2026-11-11T16:13:27Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a332857c832f66ee4526db5", "sync_hash_e3fd85577940"]
 ---
 
@@ -123,5 +123,3 @@ Para isso, basta utilizar a palavra reservada **`<APAGAR>`** na célula correspo
 ---
 
 Agora que você aprendeu como criar, atualizar e desativar usuários de forma rápida e eficiente através da importação do I05, a gestão de acessos na plataforma Pontotel se torna mais prática e otimizada. Seguindo os passos corretamente e preenchendo as informações com atenção, você evita erros e garante que os acessos sejam configurados com precisão no sistema.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "42427263483543"
 titulo: "Como excluir/desativar um motivo padrão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427263483543-Como-excluir-desativar-um-motivo-padr%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:53:37Z"
+atualizado_em: "2026-11-11T16:12:06Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edff1e10496263b43516", "sync_hash_c12c1d826617"]
 ---
 
@@ -29,5 +29,3 @@ Vamos ver abaixo como desativar um motivo padrão.
 ---
 
 Desativar motivos padrão desatualizados mantém o ambiente limpo e facilita a rotina de toda a equipe.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

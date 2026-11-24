@@ -3,7 +3,7 @@ id: "360044594354"
 titulo: "Portal de importação de XML"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-09-03T11:00:51Z"
+atualizado_em: "2026-11-16T13:19:54Z"
 rotulos: ["CT-e", "AJUDA DO SKW", "manual", "Configuração", "NF-e", "Processamento", "XML", "Divergência", "Importação", "IPI", "USACRPROJNATCAB", "VALCHAVETERC", "CALCCUSIMPCTE", "CONCNPJIEIMPXML", "DHSAIENTIMPXML", "IMPNEGDIVXMLCMP", "Nota Fiscal de Compra", "PEDLIGAPORLOTE", "Portal de importação de XML", "TOPIMPORTXML", "USALOCALPEDIMP", "VALBONIFPEDNOT", "br.com.sankhya.cac.importacaoxmlnota", "Portal de importação de XML manual", "Financeiro", "HABOPCFINMENNOT", "USALIBLIM", "TOPDIGIMPXMLCTE", "Notas de Compra", "Facilitando o Lançamento: Portal de Importação de XML", "NOMPROCCALDTVEN", "DFeReferenciado", "Documentos Eletrônicos", "DFe Referenciada"]
 ---
 
@@ -89,11 +89,12 @@ Na importação do XML, considerando notas de compras que possuam produtos confi
 
 **Observações:**
 
-Para que o sistema preencha a TOP ao importar o XML de Devolução de Venda é necessário informar na tela Preferências da Empresa, aba Modelo de Importação de XML, campo **"Modelo de notas e pedido"** o modelo de nota/ pedido cadastrado na tela [Modelo de Notas e Pedidos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360051706514) e, na tela Tipo de Operação- TOP, aba [NF-e/CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abanfe/nfce) efetue a marcação **"Desconsidera Nfe de orig. referenciada? (Importação de XML)"**. Porém lembre-se que a importação não ocorrerá caso a quantidade devolvida seja maior que a quantidade registrada na nota. 
+Para que o sistema preencha a TOP ao importar o XML de Devolução de Venda é necessário informar na tela Preferências da Empresa, aba Modelo de Importação de XML, campo **"Modelo de notas e pedido"** o modelo de nota/ pedido cadastrado na tela [Modelo de Notas e Pedidos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360051706514) e, na tela Tipo de Operação- TOP, aba [NF-e/CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abanfe/nfce) efetue a marcação **"Desconsidera Nfe de orig. referenciada? (Importação de XML)"**. Porém lembre-se que a importação não ocorrerá caso a quantidade devolvida seja maior que a quantidade registrada na nota.
 
-Para a importação do XML do CT-e, o sistema não considera o [Tipo de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114) informado na aba [Modelo de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abamodelodeimportaodexml) que foi vinculado nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893). O sistema buscará a TOP definida no campo **"Tipo Operação"** localizado no botão [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências de Importação do CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), seção**"Movimentação Financeira"**.
+Para a importação do XML do CT-e, o sistema não considera o [Tipo de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114) informado na aba [Modelo de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abamodelodeimportaodexml) que foi vinculado nas [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893). O sistema buscará a TOP definida no campo **"Tipo Operação"** localizado no botão [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências de Importação do CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), seção **"Movimentação Financeira"**.
 
-**Observação:** na importação de uma devolução de NF-e emitida por terceiros que referencia uma nota de emissão própria, o sistema não utiliza o Modelo de Importação de XML para definir a TOP. A TOP é obtida a partir do campo TOP p/Devolução configurado na TOP de venda da nota referenciada (a nota de origem citada no XML).
+| **ℹ️ Nota**  Na importação de uma devolução de NF-e emitida por terceiros que referencia uma nota de emissão própria, o sistema não utiliza o Modelo de Importação de XML para definir a TOP. A TOP é obtida a partir do campo TOP p/Devolução configurado na TOP de venda da nota referenciada (a nota de origem citada no XML). |
+| --- |
 
 Ou seja, para esse cenário, mesmo que exista um Modelo de Importação de XML configurado para a natureza da operação, ele é ignorado. O preenchimento automático da TOP depende exclusivamente de a TOP de venda da nota original ter o campo TOP p/Devolução informado.
 
@@ -172,7 +173,8 @@ Para facilitar a identificação dos documentos importados, pode-se inserir na g
 - NF-e Ajuste;
 - Devolução de mercadoria.
 
-**Nota:** quando se tratar de notas sem o devido lançamento/saída não será possível digitar mais de uma chave de devolução. Recomenda-se utilizar o Portal de Importação de XML para lançar as notas e processar as devoluções.
+| **ℹ️ Nota**  Quando se tratar de notas sem o devido lançamento/saída não será possível digitar mais de uma chave de devolução. Recomenda-se utilizar o Portal de Importação de XML para lançar as notas e processar as devoluções. |
+| --- |
 
 A coluna **"Tipo"** é apenas informativa e será alimentada com as opções **"NF-e"** ou **"CT-e"**.
 
@@ -192,7 +194,8 @@ Por outro lado, se o parâmetro estiver desativado, o sistema seguirá o comport
 
 O comportamento do parâmetro CONCNPJIEIMPXML ocorre apenas na rotina do Portal de Importação de XML.
 
-**Observação:** será possível fazer a importação de arquivos de CT-e de Anulação com a tag **<tpCTe>2</tpCTe>**, alimentando o lançamento na Central.
+| **ℹ️ Nota**  Será possível fazer a importação de arquivos de CT-e de Anulação com a tag **<tpCTe>2</tpCTe>**, alimentando o lançamento na Central. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -212,7 +215,8 @@ Se o status do arquivo for diferente de **"Importado"** e a opção de remoção
 
 Além disso, para arquivos com status Importado, o botão Processar Arquivo(s) mudará para **"Liberar para reprocessamento"**. Ao ser acionado, o documento e o financeiro associados serão excluídos, o status do registro será alterado para **"Pendente"**, permitindo o reprocessamento.
 
-**Observação:** o sistema não processa nota complementar de terceiros. Contudo, o processamento só é realizado quando a nota complementar for de emissão própria.
+| **ℹ️ Nota**  O sistema não processa nota complementar de terceiros. Contudo, o processamento só é realizado quando a nota complementar for de emissão própria. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -222,19 +226,20 @@ Quando um arquivo possui o status **"Pendente"** ou **"Com divergência"**, tem-
 
 Se o cancelamento for feito por engano, exclua o arquivo no Portal de Importação de XML e importe-o novamente. Essa ação fará com que o arquivo seja importado com status diferente de Cancelado, sendo possível dar continuidade no processo habitual.
 
-**Importante:** antes de proceder com a exclusão do lançamento, certifique que o arquivo XML esteja salvo em uma pasta local. O download pode ser realizado por meio do botão [MD-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354#botomd-e), opção **"Exportar Documentos Fiscais"**.
+| **⚠️ Atenção**  Antes de proceder com a exclusão do lançamento, certifique que o arquivo XML esteja salvo em uma pasta local. O download pode ser realizado por meio do botão [MD-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354#botomd-e), opção **"Exportar Documentos Fiscais"**. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
 ## Aba Financeiro
 
-Nesta aba, visualize e configure o financeiro de acordo com o XML importado ou o **"Tipo de Negociação"** definido para o respectivo documento. 
+Nesta aba, visualize e configure o financeiro de acordo com o XML importado ou o **"Tipo de Negociação"** definido para o respectivo documento.
 
 ![Imagem 12: Nesta aba, visualize e configure o financeiro de acordo com o XML importado ou o "Tipo de Negociação" definido para o…](https://ajuda.sankhya.com.br/hc/article_attachments/25480844506007)
 
 O campo Tipo de Negociação é preenchido de acordo com a configuração do campo de mesmo nome encontrado em cada opção dentro do botão **"Outras Opções"** desta tela.
 
-No entanto, caso selecione um Tipo de Negociação diferente ao configurado anteriormente, será possível visualizar a simulação através do botão ![Imagem 13: No entanto, caso selecione um Tipo de Negociação diferente ao configurado anteriormente, será possível visualizar a…](https://ajuda.sankhya.com.br/hc/article_attachments/25480824210071) **"Simular"**, sendo possível saber como seria o Financeiro escolhido. Entretanto, ao concluir e processar, o documento será gerado com o financeiro configurado no botão Outras Opções. 
+No entanto, caso selecione um Tipo de Negociação diferente ao configurado anteriormente, será possível visualizar a simulação através do botão ![Imagem 13: No entanto, caso selecione um Tipo de Negociação diferente ao configurado anteriormente, será possível visualizar a…](https://ajuda.sankhya.com.br/hc/article_attachments/25480824210071) **"Simular"**, sendo possível saber como seria o Financeiro escolhido. Entretanto, ao concluir e processar, o documento será gerado com o financeiro configurado no botão Outras Opções.
 
 O campo **"Usar financeiro"** determina qual financeiro será gerado ao processar o documento, sendo possível escolher entre as seguintes opções:
 
@@ -243,7 +248,8 @@ O campo **"Usar financeiro"** determina qual financeiro será gerado ao processa
 
 Quando este campo estiver como **"Não informado"** significa que existem inconsistências entre o financeiro do sistema e o financeiro do arquivo, não sendo possível prosseguir, já que para processar um XML é necessário informar qual financeiro deseja usar, do Sistema ou do Arquivo.
 
-**Observação:** ao realizar a conferência, os valores dos impostos da nota serão recalculados conforme as configurações do [Tipo de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) para Explosão de Lote, independentemente da forma de importação, o que pode resultar em alteração no valor financeiro.
+| **ℹ️ Nota**  Ao realizar a conferência, os valores dos impostos da nota serão recalculados conforme as configurações do [Tipo de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) para Explosão de Lote, independentemente da forma de importação, o que pode resultar em alteração no valor financeiro. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -257,7 +263,8 @@ Para solucionar a divergência, selecione o registro na grade e clique duas veze
 
 ![Imagem 14: Para solucionar a divergência, selecione o registro na grade e clique duas vezes na linha para abrir a seção de…](https://ajuda.sankhya.com.br/hc/article_attachments/27546843926167)
 
-**Importante:** tratando-se de arquivos com o status Importado, o botão **"Validar importação"** passará a se chamar **"Liberar para reprocessamento"** e, ao ser acionado, realizará a exclusão do documento e financeiro associados ao arquivo selecionado. Deste modo, o status do registro passará para Pendente e o mesmo poderá ser processado novamente.
+| **⚠️ Atenção**  Tratando-se de arquivos com o status Importado, o botão **"Validar importação"** passará a se chamar **"Liberar para reprocessamento"** e, ao ser acionado, realizará a exclusão do documento e financeiro associados ao arquivo selecionado. Deste modo, o status do registro passará para Pendente e o mesmo poderá ser processado novamente. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -296,9 +303,10 @@ Quando há chaves listadas na grade "Sistema" (chaves não referenciadas), o usu
 - **Ação e Resultado:** Ao clicar, o sistema junta as informações dessa chave não referenciada (número, data do documento fiscal e tipo de operação) e grava no campo **CHVNFEINEREF** (Chave NFe Referenciada Inexistente) do cabeçalho da nota.
 - **Finalidade Fiscal:** Essa informação gravada é essencial e será consumida (usada) pelo **registro C113 do SPED Fiscal**.
 
-Os campos **"Tipo de operação"** e **"Data do Documento Fiscal"** apresentados no quadrante Sistema deverão ser preenchidos com base na chave vinculada. 
+Os campos **"Tipo de operação"** e **"Data do Documento Fiscal"** apresentados no quadrante Sistema deverão ser preenchidos com base na chave vinculada.
 
-**Observação:** quando o **"Cód. Parceiro"** não estiver preenchido corretamente mesmo que este já esteja cadastrado, realize a importação do XML novamente. Esse campo só poderá ficar em branco caso a importação não tenha sido concluída.
+| **ℹ️ Nota**  Quando o **"Cód. Parceiro"** não estiver preenchido corretamente mesmo que este já esteja cadastrado, realize a importação do XML novamente. Esse campo só poderá ficar em branco caso a importação não tenha sido concluída. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -347,28 +355,30 @@ Para proceder com a equivalência dos produtos mencionados anteriormente, é nec
 
 Quando um [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) de Nota de Compra estiver com o campo **"Exigir Pedido"** da aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral) estiver configurado com a opção **"Não exigir"**, não será feita a validação de Pedido de Compra ao importar o arquivo. Se estiver diferente de Não exigir, o sistema irá analisar para cada item da nota, se existe algum Pedido de Compra no sistema com o mesmo **"Número da Nota"**, que pode ou não ter sido informado no arquivo XML. Serão considerados somente os Pedidos de Compra que estiverem confirmados.
 
-Para que isso ocorra nos Pedidos de Vendas, o pedido deve atender a alguns requisitos específicos: 
+Para que isso ocorra nos Pedidos de Vendas, o pedido deve atender a alguns requisitos específicos:
 
 ![Imagem 18: O pedido deve ser lançado para o mesmo Parceiro e Empresa da importação;](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) O pedido deve ser lançado para o mesmo Parceiro e Empresa da importação;
 
 ![Imagem 19: O item do pedido deve ser o mesmo item vinculado na aba Produtos por Parceiro ;](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) O item do pedido deve ser o mesmo item vinculado na aba [Produtos por Parceiro](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#divergnciasdeprodutos);
 
-![Imagem 20: O campo Exigir Pedido na TOP da importação deve estar diferente de Não Exigir , podendo ser:](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) O campo Exigir Pedido na TOP da importação deve estar diferente de Não Exigir, podendo ser:
+![Imagem 20: O campo Exigir Pedido na TOP da importação deve estar diferente de Não Exigir, podendo ser:](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) O campo Exigir Pedido na TOP da importação deve estar diferente de Não Exigir, podendo ser:
 
 - **Exigir Completo:** todos os itens da nota devem ser compatíveis com os itens do pedido;
 - **Exigir algum item:** ao menos um item da nota deve ser compatível com o pedido.
 
-**Observação:** o pedido deve ser lançado, confirmado e com o status **"Pendente"**.
+| **ℹ️ Nota**  O pedido deve ser lançado, confirmado e com o status **"Pendente"**. |
+| --- |
 
 Com esses requisitos atendidos, será possível vincular o pedido à nota e gerar o registro correspondente na tabela específica por meio do botão ![Imagem 21: Com esses requisitos atendidos, será possível vincular o pedido à nota e gerar o registro correspondente na tabela…](https://ajuda.sankhya.com.br/hc/article_attachments/27539664302615) **"Ligar pedidos mais antigos"**.
 
 O sistema fará a ligação automática do número do Pedido Compra com o XML da nota importada, quando no XML da Nota de compra a tag **<xPed>** estiver preenchida com o Nro. Nota (NUMNOTA) dos pedidos de compra e o pedido com essa numeração existir no sistema. Caso essa informação não venha preenchida no arquivo, ou o pedido não exista no sistema, serão apresentados na aba **"Pedidos"** todos os Pedidos de Compra que contenham o produto selecionado na grade de [Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603174-Portal-de-Compras-Atributos-da-Tela#grade-itens).
 
-![Imagem 22: O vínculo de pedidos ocorre somente para Pedidos de Compras .](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831) O vínculo de pedidos ocorre somente para Pedidos de Compras.
+![Imagem 22: O vínculo de pedidos ocorre somente para Pedidos de Compras.](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831) O vínculo de pedidos ocorre somente para Pedidos de Compras.
 
 Se forem identificados os pedidos informados no XML, o sistema irá verificar os [Tipos de Negociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045109173) dos pedidos. Se for encontrado apenas um tipo de negociação entre os pedidos, este será utilizado na validação do financeiro e na importação da nota, caso contrário será utilizado o tipo de negociação do modelo de notas e pedidos, do [Cadastro da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas).
 
-**Observação:** o parâmetro **"Importa negociação divergente do xml da compra? - IMPNEGDIVXMLCMP"** por padrão é apresentado ativado; sendo mantido com esse status, será possível realizar a importação de notas de compra mesmo que o Tipo de Negociação do XML esteja divergente. Para que as importações com divergência no Tipo de Negociação não sejam permitidas, desative o referido parâmetro.
+| **ℹ️ Nota**  O parâmetro **"Importa negociação divergente do xml da compra? - IMPNEGDIVXMLCMP"** por padrão é apresentado ativado; sendo mantido com esse status, será possível realizar a importação de notas de compra mesmo que o Tipo de Negociação do XML esteja divergente. Para que as importações com divergência no Tipo de Negociação não sejam permitidas, desative o referido parâmetro. |
+| --- |
 
 Quando o número do Pedido de Compra não tiver sido informado no XML da nota importada ou não existir no sistema, os produtos poderão ser ligados aos pedidos de duas formas: **"Manual"** (um a um), ou pelo botão Ligar pedidos mais antigos.
 
@@ -378,7 +388,8 @@ Na grade superior são apresentados os produtos importados, e na grade inferior 
 
 ![Imagem 23: Na grade superior são apresentados os produtos importados, e na grade inferior os pedidos que contêm os produtos…](https://ajuda.sankhya.com.br/hc/article_attachments/27548564009111)
 
-**Importante:** a ordenação da grade Pedidos disponíveis seguirá a configuração realizada no campo **"Opção para Data de Previsão de Entrega"** localizado no botão **"Outras opções"**, opção **"Preferências para importação de NF-e"**.
+| **⚠️ Atenção**  A ordenação da grade Pedidos disponíveis seguirá a configuração realizada no campo **"Opção para Data de Previsão de Entrega"** localizado no botão **"Outras opções"**, opção **"Preferências para importação de NF-e"**. |
+| --- |
 
 #### Botão Ligar pedidos mais antigos:
 
@@ -386,7 +397,7 @@ O sistema fica responsável por selecionar quais pedidos serão ligados, e exibe
 
 Na seleção, se o sistema identificar mais de um pedido para o produto, será verificado qual pedido tem a data de entrega mais antiga para ligá-lo ao produto. Caso a quantidade não seja suficiente, os pedidos mais recentes serão associados, respeitando sempre a ordem da grade.
 
-Se, no Pedido de Venda, a quantidade atendida for igual a quantidade disponível, o pedido deixa de estar pendente e não será vinculado novamente a outra nota no [Portal de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044604014-Portal-de-Vendas-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), e indicada na informação da nota no pop-up **"Documentos relacionados à Nota"** pela opção [Documentos relacionados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044604014-Portal-de-Vendas-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#documentosrelacionados), no botão ![Imagem 24: Se, no Pedido de Venda , a quantidade atendida for igual a quantidade disponível, o pedido deixa de estar pendente e…](https://ajuda.sankhya.com.br/hc/article_attachments/24344649125911) **"Outras Opções"**. 
+Se, no Pedido de Venda, a quantidade atendida for igual a quantidade disponível, o pedido deixa de estar pendente e não será vinculado novamente a outra nota no [Portal de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044604014-Portal-de-Vendas-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), e indicada na informação da nota no pop-up **"Documentos relacionados à Nota"** pela opção [Documentos relacionados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044604014-Portal-de-Vendas-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#documentosrelacionados), no botão ![Imagem 24: Se, no Pedido de Venda, a quantidade atendida for igual a quantidade disponível, o pedido deixa de estar pendente e não…](https://ajuda.sankhya.com.br/hc/article_attachments/24344649125911) **"Outras Opções"**.
 
 No entanto, caso a quantidade atendida seja menor ou parcialmente igual a quantidade disponível, o pedido continuará pendente e poderá ser vinculado em outra nota.
 
@@ -394,9 +405,11 @@ Caso exista alguma divergência entre os campos **"Valor Unitário"** das grades
 
 Se a grade inferior não apresentar nenhum registro ao selecionar um item na grade superior, será porque o sistema não encontrou nenhum pedido que possa ser ligado, deve-se então fazer o lançamento do(s) pedido(s) e utilizar o botão **"Buscar novos pedidos"**. Importate destacar que este botão refaz a busca de pedidos e descarta a distribuição já feita dos itens.
 
-**Importante:** quando houverem pedidos de compras com unidades alternativas de medidas diferentes daquelas que constam no XML, é necessário alterar a quantidade no campo **"Quantidade"** da grade de [Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#gradedeitens) do pedido de compra na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras). Após isso, deve-se retornar ao arquivo importado no Portal de Importação de XML e acionar o botão Buscar novos pedidos, para que o sistema informe o valor correto do pedido de compra, pois não é possível atribuir um valor de produtos vinculados maior que a quantidade solicitada no pedido de compra. 
+| **⚠️ Atenção**  Quando houverem pedidos de compras com unidades alternativas de medidas diferentes daquelas que constam no XML, é necessário alterar a quantidade no campo **"Quantidade"** da grade de [Itens](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#gradedeitens) do pedido de compra na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras). Após isso, deve-se retornar ao arquivo importado no Portal de Importação de XML e acionar o botão Buscar novos pedidos, para que o sistema informe o valor correto do pedido de compra, pois não é possível atribuir um valor de produtos vinculados maior que a quantidade solicitada no pedido de compra. |
+| --- |
 
-**Observação:** quando utilizada a rotina de importação de notas para uma empresa filial vinculando um pedido de compra do parceiro Matriz com a nota de compra do parceiro filial, para aparecer os pedidos da empresa Matriz é necessário clicar no botão Buscar novos pedidos onde será aberto um pop-up para informar **"Qual parceiro será utilizado para ligar a nota ao pedido?"**
+| **ℹ️ Nota**  Quando utilizada a rotina de importação de notas para uma empresa filial vinculando um pedido de compra do parceiro Matriz com a nota de compra do parceiro filial, para aparecer os pedidos da empresa Matriz é necessário clicar no botão Buscar novos pedidos onde será aberto um pop-up para informar **"Qual parceiro será utilizado para ligar a nota ao pedido?"** |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -433,15 +446,19 @@ Ao ativar o parâmetro **"Valida cálculo de impostos ao explodir lotes" (VALCAL
 
 Caso esse parâmetro esteja desativado, durante a importação, alguns itens podem não aparecer na aba de impostos quando há divisão em múltiplos lotes. Com a ativação, o sistema passa a identificar e considerar corretamente essas divergências.
 
-**Importante:** no Portal de importação de XML, quando a empresa for optante pelo Simples Nacional, ao inserir o item da nota na Central de Compras, o campo CST da importação será sempre preenchido com as informações correspondentes à CSOSN calculada pelo sistema. Esse comportamento leva em consideração apenas a empresa, portanto, independe do regime do fornecedor, ou se existem ou não divergências entre os impostos calculados pelo sistema e o XML importado.
+| **⚠️ Atenção**  No Portal de importação de XML, quando a empresa for optante pelo Simples Nacional, ao inserir o item da nota na Central de Compras, o campo CST da importação será sempre preenchido com as informações correspondentes à CSOSN calculada pelo sistema. Esse comportamento leva em consideração apenas a empresa, portanto, independe do regime do fornecedor, ou se existem ou não divergências entre os impostos calculados pelo sistema e o XML importado. |
+| --- |
 
-**Observação:** caso a BC do ICMS tenha incidência de frete, o sistema irá indicar uma divergência de impostos, pois o valor da incidência do frete é considerado apenas após a validação da importação. Lembre-se ainda que, caso opte por utilizar o cálculo do sistema, a marcação **"ICMS proporcional para Frete"** da tela [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) (aba [Desp. Acessórias](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abadespesasacessrias)) deve ser habilitada.
+| **ℹ️ Nota**  Caso a BC do ICMS tenha incidência de frete, o sistema irá indicar uma divergência de impostos, pois o valor da incidência do frete é considerado apenas após a validação da importação. Lembre-se ainda que, caso opte por utilizar o cálculo do sistema, a marcação **"ICMS proporcional para Frete"** da tela [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) (aba [Desp. Acessórias](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abadespesasacessrias)) deve ser habilitada. |
+| --- |
 
 Na validação das divergências de impostos, o sistema possui uma tolerância de R$ 0,01 (um centavo) para o valor do imposto; ao realizar a importação do XML, se existirem discrepâncias nos valores dos impostos ICMS, IPI e ST de até R$0,01, não será exibida a mensagem de divergência de impostos. Esta tolerância é válida apenas para o valor do imposto; as respectivas bases e alíquotas não se encaixam nessa flexibilização.
 
-**Nota:** ao realizar a importação de XML, o sistema está apto a importar o valor do imposto da nota de compra nos casos em que a empresa se enquadra no Regime Normal (Cadastro de Empresas, aba [Naturezas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas#abanaturezas), campo **"Cód. Regime Tribut."** definido como **"Regime Normal"**) e seu fornecedor emitente da nota é Optante pelo Simples Nacional (Cadastro de Parceiros, aba [Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Parceiros#abafiscal), marcação **"Optante pelo Simples Nacional"** realizada).
+| **ℹ️ Nota**  Ao realizar a importação de XML, o sistema está apto a importar o valor do imposto da nota de compra nos casos em que a empresa se enquadra no Regime Normal (Cadastro de Empresas, aba [Naturezas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112913-Cadastro-de-Empresas#abanaturezas), campo **"Cód. Regime Tribut."** definido como **"Regime Normal"**) e seu fornecedor emitente da nota é Optante pelo Simples Nacional (Cadastro de Parceiros, aba [Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594494-Parceiros#abafiscal), marcação **"Optante pelo Simples Nacional"** realizada). |
+| --- |
 
-**Observação:** no processo de importação, além de importar o valor da substituição tributária do produto, o sistema irá considerar o valor da substituição tributária referente ao Fundo de Combate a Pobreza, ou seja, o valor da Subst. Tributária será a soma do **<vICMSST>** com o **<vFCPST>**.
+| **ℹ️ Nota**  No processo de importação, além de importar o valor da substituição tributária do produto, o sistema irá considerar o valor da substituição tributária referente ao Fundo de Combate a Pobreza, ou seja, o valor da Subst. Tributária será a soma do **<vICMSST>** com o **<vFCPST>**. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -540,7 +557,7 @@ Onde:
 
 ## Validação do IPI no XML dos itens
 
-![Imagem 27: Atenção Consultor Sankhya!](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831) **Atenção Consultor Sankhya!**
+**![Imagem 27: Atenção Consultor Sankhya!](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831)Atenção Consultor Sankhya!**
 
 O cálculo do IPI foi ajustado para atender empresas que possuem particularidades no cálculo desse imposto, como produtos com mais de uma alíquota de IPI. Nesses casos, o sistema pode adaptar-se mediante a criação de uma função específica no banco de dados.
 
@@ -592,6 +609,9 @@ No processo de importação de XML, seja pelo Portal de importação de XML ou p
 
 As regras de negócio vinculadas ao [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114) utilizado na nota, serão acionadas. Caso seja determinado um usuário liberador para algum evento oriundo de uma regra de negócio, a solicitação de liberação será realizada normalmente, tanto na importação do arquivo XML da NF-e pela Central de Compras, quanto pelo Portal de importação de XML.
 
+| **ℹ️ Nota**  A importação de XML pela Central é uma rotina descontinuada e não recebe novas implementações ou melhorias. Utilize o Portal de Importação de XML. |
+| --- |
+
 **Importação de XML de CT-e modelo 57 de terceiros**
 
 Ao importar um **XML de CT-e modelo 57** de terceiros que contenha o grupo de tags **ICMS60**, o sistema identifica automaticamente as informações do ICMS retido por substituição tributária (ICMS-ST).
@@ -621,7 +641,8 @@ No processo de exclusão de documentos no Portal de Importação de XML ou em do
 
 - Ao excluir uma nota ou um título financeiro vinculado a um registro do Portal de Importação de XML, o registro correspondente também será excluído, independentemente de seu status.
 
-**Observação:** a partir da versão **4.20** do sistema, a exclusão das notas de importação do XML poderá ser realizada apenas se esta não for confirmada.
+| **ℹ️ Nota**  A partir da versão **4.20** do sistema, a exclusão das notas de importação do XML poderá ser realizada apenas se esta não for confirmada. |
+| --- |
 
 - No Portal de importação de XML, ao tentar excluir um registro que tenha preenchido o Nro. Único da Nota (NF-e) ou Nro. Financeiro (CT-e), a seguinte mensagem será exibida:
 
@@ -713,7 +734,7 @@ Para a recusa de notas, é possível utilizar relatórios formatados para inseri
 
 Após a configuração, é possível exportar os registros com informações como número de protocolo, data, hora e justificativa da manifestação, utilizando a opção **"Exportar Registros"** no botão  ![clip9878](https://ajuda.sankhya.com.br/hc/article_attachments/360060978454) **"Impressão do Grid"** .
 
-A justificativa será exibida na tag **<justificativamanifestacao>**do arquivo XML.
+A justificativa será exibida na tag **<justificativamanifestacao>** do arquivo XML.
 
 Para utilizar a funcionalidade de **Download de NF-e**, é necessário seguir os passos abaixo:
 
@@ -721,13 +742,14 @@ Para utilizar a funcionalidade de **Download de NF-e**, é necessário seguir os
 2. **Realizar a ciência da operação ou confirmação do destinatário** para os documentos desejados. Essa etapa é obrigatória para habilitar o download do XML junto à SEFAZ.
 3. **Executar o download da NF-e** utilizando a funcionalidade específica no módulo **MD-e**.
 
-**Importante**: o download só será possível após a ciência ou confirmação, e desde que o XML não tenha sido baixado anteriormente por outro processo automatizado.
+| **⚠️ Atenção**  O download só será possível após a ciência ou confirmação, e desde que o XML não tenha sido baixado anteriormente por outro processo automatizado. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
 ## Referenciamento de item de outro Documento Fiscal Eletrônico (DFeReferenciado) em notas de devolução
 
-| **Versão** | **Release** |
+| Versão | Release |
 | --- | --- |
 | 4.35 | Sankhya Om 4.35b826 |
 | 4.36 | ERP Core 5.14.0 |
@@ -741,13 +763,14 @@ O sistema processa XMLs em quatro cenários:
 - **Ambos os grupos simultaneamente** — o portal aplica regra de decduplicação para evitar duplicidade de referência.
 - **Múltiplas referências em um único documento de devolução** — todas as referências são processadas e gravadas.
 
-> **Nota:** o reconhecimento do grupo DFe Referenciada é automático após a atualização. Nenhuma ação adicional é necessária para ativar esse comportamento — basta importar o XML normalmente.
+| **ℹ️ Nota**  O reconhecimento do grupo DFe Referenciada é automático após a atualização. Nenhuma ação adicional é necessária para ativar esse comportamento — basta importar o XML normalmente. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
 ## Validação de IBS e CBS durante a transição
 
-| **Versão** | **Release** |
+| Versão | Release |
 | --- | --- |
 | 4.36 | ERP Core 5.14.0 |
 
@@ -772,12 +795,12 @@ O comportamento é controlado por uma marcação nas Preferências do portal:
 
 ## Notas de Débito e Crédito (Reforma Tributária)
 
-| **Versão** | **Release** |
+| Versão | Release |
 | --- | --- |
 | 4.35 | Sankhya Om 4.35b804 |
 | 4.36 | ERP Core 5.12.0 |
 
-> **Atenção:** esta configuração se aplica exclusivamente a NF-e de Débito (`finNFe=6`) e Crédito (`finNFe=5`) de **emissão própria** — documentos emitidos pelo próprio parceiro fora do Sankhya Om, como em marketplace ou solução fiscal operada em nome do parceiro. NF-e de Débito e Crédito recebidas de fornecedores ou clientes na relação comercial padrão continuam sendo tratadas como emissão de terceiros: não há distinção de subtipo e nenhuma configuração adicional é necessária nesta seção.
+> **![Imagem 34: Atenção: esta configuração se aplica exclusivamente a NF-e de Débito ( finNFe=6 ) e Crédito ( finNFe=5 ) de emissão…](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831) Atenção:** esta configuração se aplica exclusivamente a NF-e de Débito (`finNFe=6`) e Crédito (`finNFe=5`) de **emissão própria** — documentos emitidos pelo próprio parceiro fora do Sankhya Om, como em marketplace ou solução fiscal operada em nome do parceiro. NF-e de Débito e Crédito recebidas de fornecedores ou clientes na relação comercial padrão continuam sendo tratadas como emissão de terceiros: não há distinção de subtipo e nenhuma configuração adicional é necessária nesta seção.
 
 A Reforma Tributária (LC 214/2025) introduziu dois novos tipos de finalidade no layout NF-e:
 
@@ -794,11 +817,13 @@ Crie uma TOP para cada subtipo utilizado na operação:
 2. No campo de finalidade, selecione **Import. Doc. Crédito (Emissão Própria)** ou **Import. Doc. Débito (Emissão Própria)**.
 3. Preencha o campo condicional exibido:
 
-   - Para crédito: **Tipo de Nota Fiscal de Crédito** — selecione o subtipo correspondente entre os 6 disponíveis de `tpNFCredito`.
-   - Para débito: **Tipo de Nota Fiscal de Débito** — selecione o subtipo correspondente entre os 8 disponíveis de `tpNFDebito`.
+- Para crédito: **Tipo de Nota Fiscal de Crédito** — selecione o subtipo correspondente entre os 6 disponíveis de `tpNFCredito`.
+- Para débito: **Tipo de Nota Fiscal de Débito** — selecione o subtipo correspondente entre os 8 disponíveis de `tpNFDebito`.
+
 4. Conclua o cadastro normalmente.
 
-> **Nota:** os campos **Tipo de Nota Fiscal de Crédito** e **Tipo de Nota Fiscal de Débito** são condicionais: aparecem apenas quando a finalidade correspondente é selecionada. Para qualquer outra finalidade, esses campos não são exibidos.
+| **ℹ️ Nota**  Os campos **Tipo de Nota Fiscal de Crédito** e **Tipo de Nota Fiscal de Débito** são condicionais: aparecem apenas quando a finalidade correspondente é selecionada. Para qualquer outra finalidade, esses campos não são exibidos. |
+| --- |
 
 #### Preferências de importação
 
@@ -818,7 +843,7 @@ Após salvar, o comportamento na importação é:
 
 ## Particularidades do CT-e
 
-![Imagem 34: O sistema está preparado para realizar a importação de CT-e nos layouts 2.00 e 3.00.](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831) O sistema está preparado para realizar a importação de CT-e nos layouts 2.00 e 3.00.
+![Imagem 35: O sistema está preparado para realizar a importação de CT-e nos layouts 2.00 e 3.00.](https://ajuda.sankhya.com.br/hc/article_attachments/16364732359831) O sistema está preparado para realizar a importação de CT-e nos layouts 2.00 e 3.00.
 
 Para esse processo, é necessário preencher o pop-up [Preferências para importação do CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e) (do botão [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)), onde também se define o vínculo do CT-e com as notas.
 
@@ -834,9 +859,9 @@ Ao importar um CT-e, assim como na importação de uma NF-e, as divergências po
 
 O Parceiro da nota de compra é localizado no sistema pelo **"CPF/CNPJ"**. Caso o sistema não encontre nenhum parceiro com o CNPJ, será registrada uma divergência na importação; se encontrado mais de um parceiro com o mesmo CNPJ, também será registrada uma divergência. A mesma validação é feita para Empresa e Transportadora.
 
-Na aba **"Ligações"**, é possível selecionar qual nota do sistema será vinculada ao CT-e. 
+Na aba **"Ligações"**, é possível selecionar qual nota do sistema será vinculada ao CT-e.
 
-![Imagem 35: Na aba "Ligações" , é possível selecionar qual nota do sistema será vinculada ao CT-e.](https://ajuda.sankhya.com.br/hc/article_attachments/27083616755095)
+![Imagem 36: Na aba "Ligações" , é possível selecionar qual nota do sistema será vinculada ao CT-e.](https://ajuda.sankhya.com.br/hc/article_attachments/27083616755095)
 
 A seção **"Chave Referenciada"** será preenchida quando o XML conter uma tag **<ChaveNFeRef>**, que vincula as notas de devolução às suas notas de origem (compra/venda).
 
@@ -844,7 +869,8 @@ A grade superior traz as chaves NF-e e a inferior exibe as notas que possuem aqu
 
 É possível também, limpar a nota selecionada caso tenha-se escolhido alguma nota errada; além disso, pode-se abrir a nota na Central de Vendas para visualizar alguma informação, a fim de tomar a decisão de qual nota escolher.
 
-**Nota:** na realização de uma consulta de CT-e, desde que a empresa solicitante do serviço seja também a tomadora do serviço, o documento será inserido no Portal de importação de XML. A situação e a participação da empresa em questão no documento, poderão ser visualizadas nas colunas **"Situação CT-e"** e **"Papel no CT-e"**, respectivamente, de modo que estes podem ser alimentados da seguinte forma:
+| **ℹ️ Nota**  Na realização de uma consulta de CT-e, desde que a empresa solicitante do serviço seja também a tomadora do serviço, o documento será inserido no Portal de importação de XML. A situação e a participação da empresa em questão no documento, poderão ser visualizadas nas colunas **"Situação CT-e"** e **"Papel no CT-e"**, respectivamente, de modo que estes podem ser alimentados da seguinte forma: |
+| --- |
 
 | **Situação CT-e:** | **Papel no CT-e:** |
 | --- | --- |
@@ -877,7 +903,7 @@ No momento da importação do arquivo XML de um CT-e de emissão própria, o sis
 - **Parceiro Coleta CT-e:** esse parceiro será preenchido somente em casos que o CT-e a ser importado for classificado como emissão própria, e o campo <cMunIni> for diferente do campo **<cMun>** filho do campo **<rem>**; obrigatoriamente este parceiro precisa ter a mesma cidade com mesmo Cód. Município Dom. Fiscal do campo **<cMunIni>**;
 - **Parceiro Entrega CT-e:** esta informação será alimentada apenas em casos que o CT-e a ser importado seja classificado como emissão própria, e o campo <cMunFim> seja diferente do campo **<cMun>** filho do campo **<dest>**; obrigatoriamente este parceiro precisa ter a mesma cidade com mesmo Cód. Município Dom. Fiscal do campo **<cMunFim>**.
 
-Ao ativar a marcação **"Preencher o campo Parceiro Entrega CT-e"** no Portal de Importação de XML, botão ![Imagem 36: Ao ativar a marcação "Preencher o campo Parceiro Entrega CT-e" no Portal de Importação de XML , botão Outras Opções ,…](https://ajuda.sankhya.com.br/hc/article_attachments/24344649125911) [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências para Importar CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), aba **"CT-e de Emissão Própria"**, o sistema não valida a origem e destino com o remetente e destinatário, preenchendo automaticamente com o parceiro destinatário do XML a coluna Parceiro Entrega CT-e e buscando no XML o município inicio (**<cMunIni>**) e o município fim (**<cMunFim>**) para preencher o **"Cód. Cid. Inicio CT-e"** e **"Cód. Cid. Fim CT-e"** do [Cabeçalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#gradecabealho) da [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas). 
+Ao ativar a marcação **"Preencher o campo Parceiro Entrega CT-e"** no Portal de Importação de XML, botão ![Imagem 37: Ao ativar a marcação "Preencher o campo Parceiro Entrega CT-e" no Portal de Importação de XML, botão Outras Opções ,…](https://ajuda.sankhya.com.br/hc/article_attachments/24344649125911) [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências para Importar CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), aba **"CT-e de Emissão Própria"**, o sistema não valida a origem e destino com o remetente e destinatário, preenchendo automaticamente com o parceiro destinatário do XML a coluna Parceiro Entrega CT-e e buscando no XML o município inicio (**<cMunIni>**) e o município fim (**<cMunFim>**) para preencher o **"Cód. Cid. Inicio CT-e"** e **"Cód. Cid. Fim CT-e"** do [Cabeçalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#gradecabealho) da [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas).
 
 (1)** Informações de lacre do CT-e de emissão própria:**
 
@@ -903,7 +929,8 @@ Durante o processamento da importação, o campo "Chave CT-e Referenciada", loca
 
 Para que os lançamentos financeiros não fiquem duplicados, é necessário habilitar a preferência "Utilizar renegociação em CT-e de Substituição". Com essa opção marcada, o sistema realiza automaticamente a renegociação do financeiro do CT-e substituído durante a importação do CT-e de Substituição como Emissão Própria.
 
-> **Atenção:** caso essa preferência não esteja habilitada, o financeiro do CT-e original e o do CT-e de Substituição poderão coexistir, gerando duplicidade de lançamentos.
+| **⚠️ Atenção**  Caso essa preferência não esteja habilitada, o financeiro do CT-e original e o do CT-e de Substituição poderão coexistir, gerando duplicidade de lançamentos. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -923,7 +950,7 @@ O sistema realizará algumas validações para identificar o pedido de frete. Ca
 
 Estas divergências são tratadas através da aba **"Frete x Pedido Frete"**.
 
-![Imagem 37: Estas divergências são tratadas através da aba "Frete x Pedido Frete" .](https://ajuda.sankhya.com.br/hc/article_attachments/27083512740503)
+![Imagem 38: Estas divergências são tratadas através da aba "Frete x Pedido Frete" .](https://ajuda.sankhya.com.br/hc/article_attachments/27083512740503)
 
 ### Aba Frete x Pedido Frete
 
@@ -948,15 +975,15 @@ Assim, caso a divergência seja aceita, basta marcar **"Aceitar Divergências"**
 
 Para vincular o CT-e ao Pedido de frete cujos valores estejam divergentes, siga os passos abaixo:
 
-![Imagem 38: Após realizar a importação e processamento do arquivo, selecione o Parceiro desejado e confirme.](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) Após realizar a importação e processamento do arquivo, selecione o Parceiro desejado e confirme.
+![Imagem 39: Após realizar a importação e processamento do arquivo, selecione o Parceiro desejado e confirme.](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) Após realizar a importação e processamento do arquivo, selecione o Parceiro desejado e confirme.
 
-![Imagem 39: Verifique os pedidos de frete disponíveis para ligação na aba "Pedido de Frete" .](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) Verifique os pedidos de frete disponíveis para ligação na aba **"Pedido de Frete"**.
+![Imagem 40: Verifique os pedidos de frete disponíveis para ligação na aba "Pedido de Frete" .](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) Verifique os pedidos de frete disponíveis para ligação na aba **"Pedido de Frete"**.
 
-![Imagem 40: Acione o botão "Liberar para reprocessamento" , em seguida, selecione o pedido de frete que deseja vincular a nota,…](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) Acione o botão **"Liberar para reprocessamento"**, em seguida, selecione o pedido de frete que deseja vincular a nota, clique em **"Ligar Pedido de Frete ao CT-e"** e confirme.
+![Imagem 41: Acione o botão "Liberar para reprocessamento" , em seguida, selecione o pedido de frete que deseja vincular a nota,…](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) Acione o botão **"Liberar para reprocessamento"**, em seguida, selecione o pedido de frete que deseja vincular a nota, clique em **"Ligar Pedido de Frete ao CT-e"** e confirme.
 
-![Imagem 41: Após a execução do reprocessamento, serão exibidas duas mensagens informando as "Divergências" e solicitando a…](https://ajuda.sankhya.com.br/hc/article_attachments/27547895482391) Após a execução do reprocessamento, serão exibidas duas mensagens informando as **"Divergências"** e solicitando a confirmação da exclusão do documento relacionado ao registro. Clique em **"Ok"** e **"Sim"**, respectivamente.
+![Imagem 42: Após a execução do reprocessamento, serão exibidas duas mensagens informando as "Divergências" e solicitando a…](https://ajuda.sankhya.com.br/hc/article_attachments/27547895482391) Após a execução do reprocessamento, serão exibidas duas mensagens informando as **"Divergências"** e solicitando a confirmação da exclusão do documento relacionado ao registro. Clique em **"Ok"** e **"Sim"**, respectivamente.
 
-![Imagem 42: Por fim, ative a marcação Aceitar Divergências na aba Frete x Pedido Frete e clique no botão "Processar" .](https://ajuda.sankhya.com.br/hc/article_attachments/27547851219607) Por fim, ative a marcação Aceitar Divergências na aba Frete x Pedido Frete e clique no botão **"Processar"**.
+![Imagem 43: Por fim, ative a marcação Aceitar Divergências na aba Frete x Pedido Frete e clique no botão "Processar" .](https://ajuda.sankhya.com.br/hc/article_attachments/27547851219607) Por fim, ative a marcação Aceitar Divergências na aba Frete x Pedido Frete e clique no botão **"Processar"**.
 
 Pode-se confirmar se o pedido foi vinculado à nota, acionando o botão **"Abrir Documento"**. Assim, ao ser redirecionado para a [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793), pressione o botão **"Outras opções"** e selecione a opção **"Documentos relacionados"**, onde será aberto um pop-up apresentando o documento.
 
@@ -968,7 +995,7 @@ Assim que todas as divergências forem resolvidas o sistema irá proceder com a 
 
 Esse rateio será feito conforme a configuração da seção **"Critério para rateio do valor do frete"** presente na opção [Preferências para Importar CT-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimportarct-e), do botão [Outras opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es):
 
-![Imagem 43: Esse rateio será feito conforme a configuração da seção "Critério para rateio do valor do frete" presente na opção…](https://ajuda.sankhya.com.br/hc/article_attachments/27733692241687)
+![Imagem 44: Esse rateio será feito conforme a configuração da seção "Critério para rateio do valor do frete" presente na opção…](https://ajuda.sankhya.com.br/hc/article_attachments/27733692241687)
 
 Sendo que, quando o campo **"Tipo"** for configurado com a opção:
 
@@ -997,11 +1024,11 @@ Essa procedure pode possuir cinco parâmetros de entrada e um de saída:
 
 Considerando que o parâmetro tenha sido informado, o sistema buscará a data de vencimento na seguinte ordem:
 
-![Imagem 44: Irá buscar a data de vencimento no arquivo CT-e;](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) Irá buscar a data de vencimento no arquivo CT-e;
+![Imagem 45: Irá buscar a data de vencimento no arquivo CT-e;](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) Irá buscar a data de vencimento no arquivo CT-e;
 
-![Imagem 45: Caso não encontre, buscará a data pela procedure;](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) Caso não encontre, buscará a data pela procedure;
+![Imagem 46: Caso não encontre, buscará a data pela procedure;](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) Caso não encontre, buscará a data pela procedure;
 
-![Imagem 46: Se não encontrar, o sistema irá buscar conforme configurado nas preferências (como é feito normalmente).](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) Se não encontrar, o sistema irá buscar conforme configurado nas preferências (como é feito normalmente).
+![Imagem 47: Se não encontrar, o sistema irá buscar conforme configurado nas preferências (como é feito normalmente).](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) Se não encontrar, o sistema irá buscar conforme configurado nas preferências (como é feito normalmente).
 
 Se o parâmetro não for informado, o sistema buscará a data de vencimento com base nas preferências configuradas, seguindo o procedimento padrão.
 
@@ -1044,7 +1071,8 @@ As informações referentes a lote, data de validade e data de fabricação são
 - <dFab>
 - <dVal>
 
-**Importante:** essas informações somente poderão ser importadas, caso o produto em questão possua o rastreamento ativo ([Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abageral) ou aba [Impostos / Informações por empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abaimpostosinformaesporempresa), marcação **"Tem Rastro do Lote"**).
+| **⚠️ Atenção**  Essas informações somente poderão ser importadas, caso o produto em questão possua o rastreamento ativo ([Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abageral) ou aba [Impostos / Informações por empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abaimpostosinformaesporempresa), marcação **"Tem Rastro do Lote"**). |
+| --- |
 
 Caso o produto tenha rastreamento ativo e o XML não possua as informações citadas acima (lote, data de validade e data de fabricação), o sistema irá exibir um aviso informando que o produto importado possui rastreamento de estoque e controle adicional por lote, e o XML não possui tais dados, de modo que será necessário digita-las na nota de compra. De maneira contrária, caso o produto não tenha o rastreamento ativo e o XML possua os campos citados acima informados (lote, data de validade e data de fabricação), o sistema também irá apresentar um aviso alertando sobre tal fato.
 
@@ -1057,17 +1085,19 @@ Ao importar o XML das operações de Medicamentos contendo produtos que possuem 
 - No cadastro do Produto, as opções **"Tem Rastro do Lote"** (aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abageral)) e **"Controle Adicional"**(aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#sub-abacontroleadicional)) devem estar configuradas.
 - O parâmetro **"Usar unidade do lote para conversão do qLote - USARUNIDLOTE"** deve ser ligado para que a coluna **"Unidade do lote"** seja exibido na aba Produtos por Parceiro, onde a unidade alternativa deverá ser obrigatoriamente informada. Porém, caso o lote não seja informado nesse campo, o parâmetro USARUNIDLOTE deve ser desligado.
 
-**Observação:** se o Produto informado tiver controle adicional por Número do lote e a opção Tem Rastro do Lote estiver habilitada, mas campo Unidade do Lote estiver vazio, o sistema apresentará a mensagem de erro abaixo:
+| **ℹ️ Nota**  Se o Produto informado tiver controle adicional por Número do lote e a opção Tem Rastro do Lote estiver habilitada, mas campo Unidade do Lote estiver vazio, o sistema apresentará a mensagem de erro abaixo: |
+| --- |
 
 **"Quando o produto tiver controle adicional por “Número do lote” e opção “Tem Rastro do Lote” marcado, o campo Unidade do Lote é obrigatório."**
 
 Caso o produto não tiver controle adicional por Número do lote e/ou a opção Tem Rastro do Lote não estiver efetuada, então a coluna Unidade do Lote será apresentado em branco e sem edição.
 
-![Imagem 47: Caso o produto não tiver controle adicional por Número do lote e/ou a opção Tem Rastro do Lote não estiver efetuada,…](https://ajuda.sankhya.com.br/hc/article_attachments/27548383662359)
+![Imagem 48: Caso o produto não tiver controle adicional por Número do lote e/ou a opção Tem Rastro do Lote não estiver efetuada,…](https://ajuda.sankhya.com.br/hc/article_attachments/27548383662359)
 
 A importação de produtos que não são medicamentos na nota de compra, mas que possuem qualquer controle adicional de estoque no sistema, não sofre modificações, inclusive a respeito da ligação com os pedidos de compra.
 
-**Importante:** a ligação dos medicamentos da nota com os pedidos de compra não exige que os pedidos de compra tenham a informação do Lote, Data de Fabricação ou Validade.
+| **⚠️ Atenção**  A ligação dos medicamentos da nota com os pedidos de compra não exige que os pedidos de compra tenham a informação do Lote, Data de Fabricação ou Validade. |
+| --- |
 
 Ao trabalhar com um produto que possua controle adicional de estoque por número de lote, os parâmetros **"Usar data de validade junto com Lote? - LOTEDTVAL"** e **"Usar data de Fabricação junto com Lote? - LOTEDTFAB"** estiverem ativados e no XML existirem lote nos produtos, ao utilizar o Portal de importação do XML, o Lote será importado juntamente com sua respectiva Dt. Fabricação e Dt.Validade. Partindo deste comportamento, as seguintes situações podem ocorrer:
 
@@ -1077,7 +1107,8 @@ Ao trabalhar com um produto que possua controle adicional de estoque por número
 
 De forma semelhante ao terceiro caso, ao realizar a importação de um XML composto por itens controlados por lote, caso tenha-se um mesmo produto que possua mais de um lote, os dados pertinentes a Data de Validade e Data de Fabricação também podem ser incluídos através da Central de Compras, utilizando-se do Botão Outras Opções, opção Informações de Controle Adicional.
 
-**Observação:** vale salientar que para funcionamento deste processo de importação de produtos controlados por lote, é indispensável que os parâmetros LOTEDTVAL e LOTEDTFAB estejam ativados. Além disso, para que as informações pertinentes ao lote dos produtos sejam importadas, é necessário que a marcação **"Atualizar Estoq. a partir da Confirmação"** presente no cadastro de [Tipos de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral), esteja realizada.
+| **ℹ️ Nota**  Vale salientar que para funcionamento deste processo de importação de produtos controlados por lote, é indispensável que os parâmetros LOTEDTVAL e LOTEDTFAB estejam ativados. Além disso, para que as informações pertinentes ao lote dos produtos sejam importadas, é necessário que a marcação **"Atualizar Estoq. a partir da Confirmação"** presente no cadastro de [Tipos de Operação-TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral), esteja realizada. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)
 
@@ -1093,9 +1124,11 @@ Além disso, a importação irá ocorrer de acordo com a definição realizada n
 - **Não calcula e digita:** por esta opção, tem-se o mesmo comportamento citado em relação a opção Calcula e digita;
 - **Calcular na confirmação:** os dados citados não são importados, porém calculados pelo sistema no momento da confirmação da nota de compra importada.
 
-**Nota:** no momento em que o Portal de Notas estiver efetuando a leitura do XML para importação de seus valores, caso tenha alguma informação na tag <**vFCP**>, o valor será importado mesmo que as outras tags do arquivo não encontrem-se preenchidas.
+| **ℹ️ Nota**  No momento em que o Portal de Notas estiver efetuando a leitura do XML para importação de seus valores, caso tenha alguma informação na tag <**vFCP**>, o valor será importado mesmo que as outras tags do arquivo não encontrem-se preenchidas. |
+| --- |
 
-**Observação:** ao realizar a importação do XML, caso esteja faltando alguma informação referente ao cálculo do imposto, o sistema deverá complementá-lo; desta forma, considere o seguinte exemplo:
+| **ℹ️ Nota**  Ao realizar a importação do XML, caso esteja faltando alguma informação referente ao cálculo do imposto, o sistema deverá complementá-lo; desta forma, considere o seguinte exemplo: |
+| --- |
 
 No XML tem-se os valores nas tags <**pFCP**> e <**vFCP**>; como o valor referente à **<vBCFCP>** é o mesmo que a Base ICMS, o sistema poderá utilizar a informação deste para preencher o campo **"Base para Fundo Comb. Pobreza"** da Central de Notas.
 
@@ -1105,18 +1138,18 @@ No XML tem-se os valores nas tags <**pFCP**> e <**vFCP**>; como o valor referent
 
 Para realizar o desmembramento de itens por lote durante a importação de arquivos XML contendo produtos com mais de um grupo de rastreabilidade, é necessário que as seguintes configurações sejam previamente efetuadas:
 
-![Imagem 48: Na tela Preferências , ligue os parâmetros:](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) Na tela [Preferências](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601834-Prefer%C3%AAncias), ligue os parâmetros:
+![Imagem 49: Na tela Preferências , ligue os parâmetros:](https://ajuda.sankhya.com.br/hc/article_attachments/25750103226775) Na tela [Preferências](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601834-Prefer%C3%AAncias), ligue os parâmetros:
 
 - Usar data de validade junto com Lote? - LOTEDTVAL;
 - Usar data de Fabricação junto com Lote? - LOTEDTFAB.
 
-![Imagem 49: No Cadastro de Produtos , aba Geral , acione as marcações:](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) No [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral), acione as marcações:
+![Imagem 50: No Cadastro de Produtos , aba Geral , acione as marcações:](https://ajuda.sankhya.com.br/hc/article_attachments/25750061669015) No [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral), acione as marcações:
 
 - Utiliza data de Fabricação;
 - Utiliza data de Validade;
 - Tem Rastro do Lote.
 
-![Imagem 50: Ainda nessa tela, na aba Medidas e Estoque , sub-aba Controle Adicional defina o campo "Controlar por" com a opção…](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) Ainda nessa tela, na aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedidaseestoque), sub-aba [Controle Adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontroleadicional) defina o campo **"Controlar por"**com a opção **"Número de lote"**.
+![Imagem 51: Ainda nessa tela, na aba Medidas e Estoque , sub-aba Controle Adicional defina o campo "Controlar por" com a opção…](https://ajuda.sankhya.com.br/hc/article_attachments/27539664299159) Ainda nessa tela, na aba [Medidas e Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abamedidaseestoque), sub-aba [Controle Adicional](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#sub-abacontroleadicional) defina o campo **"Controlar por"** com a opção **"Número de lote"**.
 
 Com essas configurações feitas, ao importar o XML que contenha o desmembramento de itens por lote e processar o arquivo, o sistema registrará o item na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras) considerando o desmembramento e aplicará o rateio aos campos de valores com base na quantidade de cada lote.
 
@@ -1152,15 +1185,17 @@ Deste modo, após localizar os documentos que foram cancelados pelo emissor, dev
 
 O botão [Outras Opções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es), opção [Preferências para importação de NF-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimporta%C3%A7%C3%A3odenf-e), possui a marcação **"Permitir vinculo Manual para NFe Devolução para NFe Venda"** que quando efetuada, determina se o Portal de Importação de XML permitirá o vínculo manualmente das referências entre as NFe de Devolução e NFe de Venda.
 
-**Observação:** o vínculo manual não se aplica para devolução de compra ou venda de emissão própria.
+| **ℹ️ Nota**  O vínculo manual não se aplica para devolução de compra ou venda de emissão própria. |
+| --- |
 
-**Nota:** durante o processamento do arquivo importado, caso o XML da nota de devolução apresente alguma inconsistência com relação à nota de origem, será exibida a mensagem abaixo:
+| **ℹ️ Nota**  Durante o processamento do arquivo importado, caso o XML da nota de devolução apresente alguma inconsistência com relação à nota de origem, será exibida a mensagem abaixo: |
+| --- |
 
 **"Devolução sem Nota de Venda, efetuar o Ref. Manual."**
 
 Assim, a aba **"Seleção de notas de venda"** será habilitada na tela Portal de importação de XML, contendo as notas de venda do mesmo parceiro da nota de devolução para serem vinculadas:
 
-![Imagem 51: Assim, a aba "Seleção de notas de venda" será habilitada na tela Portal de importação de XML , contendo as notas de…](https://ajuda.sankhya.com.br/hc/article_attachments/10056300776471)
+![Imagem 52: Assim, a aba "Seleção de notas de venda" será habilitada na tela Portal de importação de XML, contendo as notas de…](https://ajuda.sankhya.com.br/hc/article_attachments/10056300776471)
 
 Na grade **"Itens disponíveis"**, caso queira editar a quantidade de produtos disponíveis, clique duas vezes sobre a coluna **"Disponível"** e informe o valor desejado. Depois, acione o botão **"Adicionar itens"** e, em seguida, clique em **"Associar itens"**.
 
@@ -1189,9 +1224,8 @@ Durante o processo de vinculação:
   - Exemplo: Se você abriu o pop-up no item de sequência 1, vincule a sequência 1 da nota de origem.
   - Se abriu no item de sequência 2, vincule a sequência 2 da origem, e assim por diante.
 
-**Atenção:**
-No pop-up, existe uma opção no canto superior chamada **"Apenas este item"** ou **"Todos os itens"**.
-Essa opção é apenas **visual**: ela serve para apresentar os documentos já lançados e **não interfere** no vínculo do item selecionado.
+| **⚠️ Atenção**  No pop-up, existe uma opção no canto superior chamada **"Apenas este item"** ou **"Todos os itens"**. Essa opção é apenas **visual**: ela serve para apresentar os documentos já lançados e **não interfere** no vínculo do item selecionado. |
+| --- |
 
 Para saber mais sobre isso acesse a opção **Documentos Relacionados** na **Grade de Itens** no botão **Outras Opções** da [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612374-Central-de-Vendas-Grade-Itens-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#documentosrelacionados) e [Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044593974-Central-de-Compras-Grade-Itens-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es).
 

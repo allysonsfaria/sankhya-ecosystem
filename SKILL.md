@@ -95,4 +95,4 @@ python scripts/atualizar_acervo.py --url "<url-do-portal>" --adicionar
 2. Conecta nas fontes oficiais e compara o `_estado.json` de cada uma para baixar **somente** artigos criados ou modificados desde a última execução.
 3. Atualiza os arquivos Markdown na pasta interna `saida_help/<pasta-do-site>/`.
 4. Varre todas as subpastas de `saida_help/` e reconstrói os catálogos indexados `catalogo_telas.json` e `catalogo_apis.json`.
-5. Propaga automaticamente as atualizações para as IAs locais instaladas (Claude, Codex, AGY).
+5. Espelha a skill (sem caches nem estado local) em todas as IAs locais: Claude, Codex, `.agents`, Gemini/AGY e perfis `.agy-perfis`, removendo dos destinos o que saiu da origem.

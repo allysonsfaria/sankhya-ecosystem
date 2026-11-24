@@ -58,6 +58,7 @@ def indexar_acervo(help_dir, output_dir):
 
     for subpasta in subpastas:
         nome_pasta = subpasta.name.lower()
+        eh_portal_apis = "developer" in nome_pasta
         eh_portal_dev = any(k in nome_pasta for k in ("developer", "dev", "api", "doc", "recipe", "design-system", "design"))
 
         print(f" -> Processando acervo: {subpasta.name}...")
@@ -70,8 +71,9 @@ def indexar_acervo(help_dir, output_dir):
                     
                     titulo = (meta.get("titulo") if meta else "") or file.replace(".md", "")
                     
-                    # Se tiver trilha ou for manual de produto -> catálogo de telas
-                    if meta and meta.get("trilha"):
+                    # Portal do desenvolvedor vai para APIs mesmo com trilha (o extrator passou a gravar trilha nele);
+                    # manual de produto com trilha -> catálogo de telas
+                    if meta and meta.get("trilha") and not eh_portal_apis:
                         telas.append({
                             "id": meta.get("id", ""),
                             "titulo": titulo,

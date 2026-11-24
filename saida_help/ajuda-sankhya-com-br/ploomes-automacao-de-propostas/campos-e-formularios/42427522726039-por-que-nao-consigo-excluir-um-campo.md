@@ -3,7 +3,7 @@ id: "42427522726039"
 titulo: "Por que não consigo excluir um campo?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427522726039-Por-que-n%C3%A3o-consigo-excluir-um-campo"
 trilha: "PLOOMES: Automação de propostas  > Campos e formulários"
-atualizado_em: "2026-08-11T16:14:31Z"
+atualizado_em: "2026-11-11T16:09:48Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452410", "sync_hash_04ea28f9312c"]
 ---
 
@@ -21,5 +21,3 @@ Existem dois motivos principais que podem impedir a exclusão de um campo no Plo
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

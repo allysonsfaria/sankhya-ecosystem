@@ -3,7 +3,7 @@ id: "37092183320087"
 titulo: "Exemplos de cálculo do IRRF 2026 (Lei nº 15.270/2025)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37092183320087-Exemplos-de-c%C3%A1lculo-do-IRRF-2026-Lei-n%C2%BA-15-270-2025"
 trilha: "Manual do Produto > Pessoas+ > Encargos e Obrigações Legais > Regras de IRRF e Incidências"
-atualizado_em: "2026-10-22T12:33:48Z"
+atualizado_em: "2026-11-18T00:04:36Z"
 rotulos: ["Cálculo", "Impostos", "Folha", "Lei n.º 15.270/2025", "IRRF", "Cálculo do IRRF 2026"]
 ---
 
@@ -16,6 +16,9 @@ A [Lei n.º 15.270/2025](https://www.in.gov.br/web/dou/-/lei-n-15.270-de-26-de-n
 - [Cálculo integral do imposto para rendimentos acima do limite de redução](https://ajuda.sankhya.com.br/hc/pt-br/articles/37092183320087-Exemplos-de-c%C3%A1lculo-do-IRRF-2026-Lei-n%C2%BA-15-270-2025#h_01KCPRFHX9061B3EME4A86ZQSQ).
 
 Para os exemplos abaixo, usamos a Tabela de INSS e IRRF 2025.
+
+| ℹ️ **Nota**  Para que o sistema aplique a isenção e o redutor do IRRF previstos na Lei nº 15.270/2025, confira antes de calcular a folha:   - **Tabela de isenção cadastrada:** na tela **Tabela de Faixas** (Pessoal+ > Cadastros), a tabela **7542 - Isenção IRRF** deve estar cadastrada para a referência do cálculo. Se a tabela não existir, use o botão de atualização da tela para importá-la. Se ela existir apenas para 01/2026, duplique os valores para as demais referências de 2026 pelo botão **Duplicar valores**. - **Data de pagamento:** a nova regra vale para folhas com data de pagamento a partir de 01/01/2026. Pagamentos com data até 31/12/2025 seguem a regra anterior, mesmo que a competência seja de 2026. - **Versão do módulo:** o cálculo do IRRF 2026 está disponível a partir da versão 5.72.4 do Pessoal+.   Se algum desses pontos não estiver correto, ajuste e calcule a folha novamente.  📚 **Para saber mais, acesse:** [Erro no Cálculo do IRRF 2026 - Sistema Busca Valores de Dezembro/2025](https://ajuda.sankhya.com.br/hc/pt-br/articles/39364067429143) e [Cadastro de Tabelas de Faixas](https://ajuda.sankhya.com.br/hc/pt-br/articles/36716586861335). |
+| --- |
 
 ### Exemplo 1 – Rendimentos Tributáveis inferiores a R$ 5.000,00
 

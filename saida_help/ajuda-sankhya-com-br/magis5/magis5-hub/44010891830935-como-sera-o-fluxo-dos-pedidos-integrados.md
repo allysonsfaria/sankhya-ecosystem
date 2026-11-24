@@ -3,7 +3,7 @@ id: "44010891830935"
 titulo: "Como será o fluxo dos pedidos integrados com a Mandaê?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010891830935-Como-ser%C3%A1-o-fluxo-dos-pedidos-integrados-com-a-Manda%C3%AA"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:49:03Z"
+atualizado_em: "2026-11-11T16:05:38Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055258241", "sync_hash_2806e73086b5"]
 ---
 
@@ -50,8 +50,6 @@ Caso perceba que o tempo do fluxo anterior para o pedido esteja acima de 15 minu
 E confira a mensagem de erro no campo de **Informação**e com base nela, faça o devido ajuste dentro do Magis5 HUB.
 
 ![Imagem 7: E confira a mensagem de erro no campo de Informação e com base nela, faça o devido ajuste dentro do Magis5 HUB.](https://ajuda.sankhya.com.br/hc/article_attachments/44010892606103)
-
-Caso encontre alguma dificuldade para ajustar o erro, [entre em contato](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) com o nosso suporte!
 
 Feito isso, basta aguardar que o sistema tentará novamente atualizar o status automaticamente para **Ag. Separação** e poderá seguir o resto do [processo de expedição](https://ajuda.magis5.com.br/checkout?hsLang=pt-br) normalmente.
 

@@ -3,7 +3,7 @@ id: "42427388544663"
 titulo: "Formulário externo - Atualizar Cliente existente"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427388544663-Formul%C3%A1rio-externo-Atualizar-Cliente-existente"
 trilha: "PLOOMES: Automação de propostas  > Formulários externos"
-atualizado_em: "2026-08-10T17:59:40Z"
+atualizado_em: "2026-11-11T16:11:28Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452270", "sync_hash_11e1a2323934"]
 ---
 
@@ -60,5 +60,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

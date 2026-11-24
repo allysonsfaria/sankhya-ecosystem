@@ -3,7 +3,7 @@ id: "42427348877335"
 titulo: "Como gerenciar as transações do banco de horas dos colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427348877335-Como-gerenciar-as-transa%C3%A7%C3%B5es-do-banco-de-horas-dos-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T13:29:24Z"
+atualizado_em: "2026-11-11T16:11:54Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_a4a7408faf05", "pontotel_6a33ee3e258b4f01176e0690"]
 ---
 
@@ -39,5 +39,4 @@ Verificar as transações no banco de horas é essencial para garantir que todos
 
 ---
 
-Ao entender como verificar as transações diárias, você tem uma visão clara e detalhada do banco de horas dos colaboradores. Isso torna a gestão mais ágil e precisa.
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Ao entender como verificar as transações diárias, você tem uma visão clara e detalhada do banco de horas dos colaboradores. Isso torna a gestão mais ágil e precisa. Estamos prontos para te ajudar!

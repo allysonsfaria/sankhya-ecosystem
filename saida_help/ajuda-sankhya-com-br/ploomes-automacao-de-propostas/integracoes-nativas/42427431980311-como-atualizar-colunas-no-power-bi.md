@@ -3,7 +3,7 @@ id: "42427431980311"
 titulo: "Como atualizar colunas no Power BI"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427431980311-Como-atualizar-colunas-no-Power-BI"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-10T18:01:07Z"
+atualizado_em: "2026-11-11T16:10:57Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_11395888", "sync_hash_f645a2c67256"]
 ---
 
@@ -40,5 +40,3 @@ Isso pode acontecer por conta de **cache armazenado no Power BI**. Para limpar o
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

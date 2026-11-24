@@ -3,7 +3,7 @@ id: "41399302046999"
 titulo: "Cadastro de CBO (Classificação Brasileira de Ocupações)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Estrutura da Empresa"
-atualizado_em: "2026-10-21T19:08:29Z"
+atualizado_em: "2026-10-30T12:26:29Z"
 rotulos: ["Configuração", "CBO", "Cargos", "br.com.sankhya.rh.CBO", "eSocial", "Cadastro", "Pessoal+", "Ocupações"]
 ---
 
@@ -15,7 +15,7 @@ rotulos: ["Configuração", "CBO", "Cargos", "br.com.sankhya.rh.CBO", "eSocial",
 
 ---
 
-## Sumário
+### Sumário
 
 - [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es#o-que-e)
 - [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es#antes-de-comecar)
@@ -25,7 +25,6 @@ rotulos: ["Configuração", "CBO", "Cargos", "br.com.sankhya.rh.CBO", "eSocial",
   3. [Vincular a CBO ao cargo ou à função](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es#etapa3)
 - [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es#pontos-de-atencao)
 - [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es#faq)
-- [Artigos relacionados](https://ajuda.sankhya.com.br/hc/pt-br/articles/41399302046999-Cadastro-de-CBO-Classifica%C3%A7%C3%A3o-Brasileira-de-Ocupa%C3%A7%C3%B5es#relacionados)
 
 ---
 

@@ -3,7 +3,7 @@ id: "360044601894"
 titulo: "Console San eSocial"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial"
 trilha: "Manual do Produto > Pessoas+ > eSocial > Antes de Começar no eSocial"
-atualizado_em: "2026-09-26T00:46:16Z"
+atualizado_em: "2026-10-30T12:26:11Z"
 rotulos: ["Configuração", "Fiscal", "Atualização", "San eSocial manual", "eSocial", "Central do eSocial", "San eSocial: Simplificando a Gestão Trabalhista", "Documentos Eletrônicos"]
 ---
 
@@ -22,8 +22,9 @@ Tem-se abaixo os órgãos envolvidos:
 
 O San eSocial é o programa que executará a extração destas informações na empresa. Bem como a assinatura em lote e o envio dos arquivos.
 
-| Funcionalidades do San eSocial |
+|  |
 | --- |
+| **Funcionalidades do San eSocial** |
 | [Passos iniciais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#passosiniciais) |
 | [Executável de Instalação para Windows](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#executveldeinstalaoparawindows) |
 | [Descompactação dos Arquivos no Diretório de Destino](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#descompactaodosarquivosnodiretriodedestinowindowsoulinux) |
@@ -91,8 +92,9 @@ Realizada a inicialização do serviço por uma das formas apresentadas acima, o
 
 Ao executar o login, são apresentadas na tela as abas responsáveis pelas configurações pertinentes ao sistema. Sendo elas:
 
-| [Aba Certificados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abacertificados) | [Aba Configurações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abaconfiguraes) |
+|  |  |
 | --- | --- |
+| [Aba Certificados](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abacertificados) | [Aba Configurações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abaconfiguraes) |
 | [Aba Cfg. BD](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abacfg.bd) | [Aba Fila](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abafila) |
 | [Aba Processos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abaprocessos) | [Aba Registro de Execuções](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abaregistrodeexecues) |
 | [Aba Histórico de Scripts](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601894-Console-San-eSocial#abahistricodescripts) |  |
@@ -105,9 +107,9 @@ Esta aba possibilita a configuração dos certificados digitais da Empresa, que 
 
 Localizado no lado esquerdo da tela, o painel **"CNPJ/CPF"** exibe os certificados já cadastrados no sistema.
 
-Por meio do botão**"+ Certificado"** executa-se a inserção de novos certificados no sistema. Uma vez que, para configurar um certificado, os campos abaixo deverão ser preenchidos:
+Por meio do botão\*\*"+ Certificado"\*\* executa-se a inserção de novos certificados no sistema. Uma vez que, para configurar um certificado, os campos abaixo deverão ser preenchidos:
 
-**Arquivo:** utilizando o botão**"Selecionar arquivo"** indica-se o arquivo original do certificado digital tipo A1 (extensão "pfx").
+**Arquivo:** utilizando o botão\*\*"Selecionar arquivo"\*\* indica-se o arquivo original do certificado digital tipo A1 (extensão "pfx").
 
 **Importante:** o arquivo do certificado digital não pode ser exportado via Sannfe, somente o arquivo original com extensão "pfx" é permitido.
 
@@ -145,7 +147,7 @@ O endereço de IP onde está localizado o banco de dados será descrito no campo
 
 O campo **"Sid"** é alimentado conforme a opção apontada na opção **"Banco"**. Deste modo, informa-se aqui orcl para Oracle e sql para SQL.
 
-Ao finalizar o preenchimento dos dados, aciona-se o botão**"Salvar"** para que o sistema execute a validação do acesso ao banco de dados. Caso seja verificado que alguma informação está incorreta, será exibida a seguinte mensagem de erro:
+Ao finalizar o preenchimento dos dados, aciona-se o botão\*\*"Salvar"\*\* para que o sistema execute a validação do acesso ao banco de dados. Caso seja verificado que alguma informação está incorreta, será exibida a seguinte mensagem de erro:
 
 **"Não foi possível conectar ao banco de dados, verificar os dados informados."**
 
@@ -219,8 +221,8 @@ Para acessar o **San eSocial** pela tela **Central do eSocial** via opção **Sa
 
 ![Imagem 18: Para acessar o San eSocial pela tela Central do eSocial via opção SanEsocial , realize os passos abaixo:](https://ajuda.sankhya.com.br/hc/article_attachments/38631159588375)
 
-1. Acesse a tela **Preferências** **(**Configurações > Avançado) e configure os parâmetros:
-   - **Link para acesso ao SaneSocial - FPCONSOLE:** insira o endereço completo do Console do San-eSocial.
+1. Acesse a tela **Preferências** \*\*(\*\*Configurações > Avançado) e configure os parâmetros:
+   - \*\*Link para acesso ao SaneSocial - FPCONSOLE:\*\*insira o endereço completo do Console do San-eSocial.
    - **Interno -** **FPATUALIZAENV:** este parâmetro controla a atualização automática do San-eSocial.
    - **Valida CPF dos Funcionário? - FPCPFREPETE:** controla a validação de CPF dos funcionários, importante para o eSocial.
 2. Acesse a Central do eSocial (Pessoal+ > Rotinas Folha) e clique na opção SanEsocial, o sistema abririrá uma nova aba no navegador com o Console do San-eSocial.

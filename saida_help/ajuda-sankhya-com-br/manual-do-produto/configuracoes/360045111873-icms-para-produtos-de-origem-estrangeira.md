@@ -3,31 +3,61 @@ id: "360045111873"
 titulo: "ICMS para produtos de Origem Estrangeira"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360045111873-ICMS-para-produtos-de-Origem-Estrangeira"
 trilha: "Manual do Produto > Configurações e Cadastros > Configurações"
-atualizado_em: "2026-07-29T13:58:26Z"
+atualizado_em: "2026-11-16T12:33:26Z"
 rotulos: ["Produtos", "Configuração", "NF-e", "Origem", "SEFAZ", "ICMS", "Impostos", "ALIQPRODESTRAN", "Estrangeira", "ICMS para produtos de Origem Estrangeira manual", "Configuração de Alíquota de ICMS para Produtos de Origem Estrangeira"]
 ---
 
 # ICMS para produtos de Origem Estrangeira
 
-Nos lançamentos referentes à Pedidos de Venda, Pedidos de Compra, Notas de Venda ou Notas de Compra, quando os produtos negociados para fora do estado são de origem estrangeira, a alíquota de ICMS utilizada é de 4%. Salvo algumas exceções, esta é uma regra tributária, que é inclusive validada pela SEFAZ na emissão da NF-e. As configurações abaixo, visam permitir que essa alíquota de ICMS possa ser configurada sem a necessidade de cadastro de várias exceções.
+Nos lançamentos referentes a Pedidos de Venda, Pedidos de Compra, Notas de Venda ou Notas de Compra, quando os produtos negociados para fora do estado são de origem estrangeira, a alíquota de ICMS utilizada é de 4%. Salvo algumas exceções, esta é uma regra tributária, que é inclusive validada pela SEFAZ na emissão da NF-e. As configurações abaixo visam permitir que essa alíquota de ICMS possa ser configurada sem a necessidade de cadastro de várias exceções.
 
-O produto é considerado de origem estrangeira quando:
+O Sankhya Om substitui a alíquota de ICMS padrão por uma alíquota de origem estrangeira em operações específicas. Para que essa substituição ocorra, as regras abaixo são validadas em cascata.
 
-- Possui em seu cadastro ([Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-#abageral)), o campo **"Origem do produto"** com os valores **"1"**, **"2"**, **"3"** ou **"8"**, ressalta-se que, as origens **"6"** e **"7"** não entram nesse cenário.
-- A operação for de saída interestadual;
-- CST de código **"00"**, **"10"**, **"20"**, **"30"**, **"40"**, **"60"**, **"70"** ou **"90"** ([Cadastro de Alíquotas de ICMS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS#abageral), campo **"Tributação"**);
-- Data de emissão do pedido/nota superior a 01/01/2013;
-- NF-e complementar em que a NF-e ou NF (modelo 1) referenciada possua data de emissão superior a 01/01/2013;
-- Nos lançamentos de Pedidos de Compra ou Pedidos de Venda, o [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) utilizado, deve estar com a marcação **"Calcular ICMS de Origem Estrangeira"** presente na Aba Impostos, realizada; para Notas de Compra ou Notas de Venda, esta marcação não precisa ser efetuada;
-- Não possuir as CFOP's 6664, 6665, 6902, 6903, 6906, 6907, 6909, 6913, 6916 e/ou 6925 (operações de Saída);
-- Não possuir as CFOP's 2664, 2665, 2902, 2903, 2906, 2907, 2909, 2913, 2916 e/ou 2925 (operações de Entrada).
+## Pré-requisitos do produto
 
-**Importante:** para localizar a origem do produto, o sistema verifica se houve preenchimento do campo **"Origem do produto"** na aba **"Impostos / Informações por empresa"** presente no Cadastro de Produtos; caso exista, esta informação será considerada; caso não haja, a origem a ser considerada será a do Cadastro de Produtos, aba Geral).
+Para que o Sankhya Om avalie as regras de origem estrangeira, o produto precisa estar classificado com uma origem internacional.
 
-No Cadastro de Alíquotas de ICMS, aba Geral tem-se o campo **"Alíquota p/ Origem Estrangeira"**, campo este, essencial para este procedimento:
+- No [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Produtos-#abageral), preencha o campo **Origem do Produto** com a opção `1`, `2`, `3` ou `8`.
 
-![Imagem 1: No Cadastro de Alíquotas de ICMS , aba Geral tem-se o campo "Alíquota p/ Origem Estrangeira" , campo este, essencial…](https://ajuda.sankhya.com.br/hc/article_attachments/360068421673)
+| **ℹ️ Nota**  Confira também a aba **Impostos › Informações por empresa** do Cadastro de Produtos. Se o campo **Origem do Produto** estiver preenchido ali para a empresa, o Sankhya Om considera essa origem no lugar da informada na aba **Geral**. |
+| --- |
 
-No momento de calcular o ICMS para um item na [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas) ou na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras), com base nas informações descritas acima, o sistema irá verificar se o mesmo é de origem estrangeira para o cálculo de ICMS. Caso o produto seja de origem estrangeira, a alíquota de ICMS calculada será a configurada para produtos de origem estrangeira.
+## Ordem de busca da alíquota
 
-**Importante:**  se as regras de alíquota encontradas não possuírem a alíquota para produtos de origem estrangeira preenchida, o sistema irá pegar o valor informado no parâmetro **"Alíquota Padrão Produto de Origem Estrangeira - ALIQPRODESTRAN"**; caso este parâmetro esteja nulo, o sistema irá utilizar o valor do campo **"Alíquota"** presente na aba Geral do cadastro de Alíquotas de ICMS. Vale mencionar que caso o campo Alíquota p/ origem estrangeira ou o parâmetro **ALIQPRODESTRAN** estejam com valor igual a **"0"**, o sistema irá considerar esta alíquota zerada para efetuar o cálculo do ICMS e a alíquota de ICMS utilizada será a encontrada pelo sistema em situações normais, ou seja, desconsiderando estas configurações.
+Quando a operação exige a alíquota de origem estrangeira, o Sankhya Om busca o percentual nesta ordem:
+
+1. O campo **Alíquota p/ Origem Estrangeira** da regra encontrada no cadastro de [Alíquotas de ICMS](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602934-Al%C3%ADquotas-de-ICMS#abageral).
+2. Se esse campo estiver vazio, o parâmetro **Alíquota Padrão Produto de Origem Estrangeira** (`ALIQPRODESTRAN`).
+3. Se o parâmetro estiver nulo, o campo **Alíquota** da aba **Geral** do cadastro de Alíquotas de ICMS, que é a alíquota padrão.
+
+| **⚠️ Atenção**  Se o campo **Alíquota p/ Origem Estrangeira** ou o parâmetro `ALIQPRODESTRAN` estiver preenchido com o valor exato `0` (zero), o Sankhya Om considera a alíquota estrangeira zerada. O ICMS da operação é calculado com a alíquota padrão da nota, desconsiderando as configurações de origem estrangeira. |
+| --- |
+
+![Campo Alíquota p/ Origem Estrangeira na aba Geral do cadastro de Alíquotas de ICMS](https://ajuda.sankhya.com.br/hc/article_attachments/360068421673)
+
+## Condições de aplicação
+
+O Sankhya Om aplica a alíquota de origem estrangeira sempre que a nota atende aos pré-requisitos do produto e a pelo menos uma das três condições abaixo.
+
+### Condição 1: regime TTS interestadual
+
+- A marcação **Calcular ICMS Regime TTS E-Commerce Vinculado?** está marcada.
+- A operação é interestadual.
+- O Código de Situação Tributária (CST) do item é `00`, `10`, `20`, `30`, `40`, `41`, `50`, `60`, `70` ou `90`.
+- O Código Fiscal de Operações e Prestações (CFOP) da nota não está na lista de exceções.
+
+### Condição 2: regime TTS por faixa de CFOP
+
+- O CST do item é `00`, `10`, `20`, `30`, `40`, `41`, `50`, `60`, `70` ou `90`.
+- A operação atende a uma destas combinações:
+  - Marcação **Calcular ICMS Regime TTS E-Commerce Vinculado?** marcada: CFOP entre 5000 e 7000, fora da lista de exceções.
+  - Marcação **Calcular ICMS Regime TTS E-Commerce Vinculado?** desmarcada: CFOP entre 6000 e 7000, fora da lista de exceções.
+
+### Condição 3: pedidos com origem estrangeira
+
+- O [Tipo de Operação (TOP)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) utilizado é de Pedido de Venda ou Pedido de Compra (tipo de movimento `P` ou `O`).
+- A operação é interestadual, ou seja, a UF de origem é diferente da UF de destino.
+- A marcação **Calcular ICMS de Origem Estrangeira**, na aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaimpostos) da TOP, está marcada.
+
+| **ℹ️ Nota**  Nas condições 1 e 2, o Sankhya Om não aplica a alíquota de origem estrangeira se a nota usar um destes CFOPs: 1664, 1665, 1902, 1903, 1906, 1907, 1909, 1913, 1916, 1925, 2664, 2665, 2902, 2903, 2907, 2909, 2913, 2916, 2925, 5664, 5665, 5902, 5903, 5906, 5907, 5909, 5913, 5916, 5925, 6664, 6665, 6902, 6903, 6909, 6913 ou 6925. |
+| --- |

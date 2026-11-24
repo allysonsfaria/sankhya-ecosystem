@@ -3,7 +3,7 @@ id: "42427325634583"
 titulo: "R05 - Como gerar a planilha de apontamentos do mês (Resumo de Folha)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427325634583-R05-Como-gerar-a-planilha-de-apontamentos-do-m%C3%AAs-Resumo-de-Folha"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:26Z"
+atualizado_em: "2026-11-11T16:12:12Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ede44becd40653e4ee7e", "sync_hash_9247cc4900b8"]
 ---
 
@@ -72,5 +72,3 @@ A planilha R05 consolida os **totais** do mês. Cada linha representa um colabor
 ---
 
 O R05 é o seu "resumão" do mês. Ele transforma todos os registros diários em números consolidados, agilizando o fechamento da folha e garantindo que os pagamentos e descontos sejam feitos com precisão.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

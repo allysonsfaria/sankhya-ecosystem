@@ -3,7 +3,7 @@ id: "42427364744471"
 titulo: "Como editar ou atualizar um Local de Trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427364744471-Como-editar-ou-atualizar-um-Local-de-Trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:28Z"
+atualizado_em: "2026-11-11T16:12:01Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee12f19c26cc59c7987f", "sync_hash_fa7d0e65d1b3"]
 ---
 
@@ -28,5 +28,3 @@ Manter a sua estrutura organizacional atualizada é fundamental para a **gestão
 ---
 
 Pronto! As informações do seu Local de Trabalho foram atualizadas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

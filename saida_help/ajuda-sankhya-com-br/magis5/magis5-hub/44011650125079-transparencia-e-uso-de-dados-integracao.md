@@ -3,7 +3,7 @@ id: "44011650125079"
 titulo: "Transparência e Uso de Dados: Integração com a Amazon"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011650125079-Transpar%C3%AAncia-e-Uso-de-Dados-Integra%C3%A7%C3%A3o-com-a-Amazon"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:07:43Z"
+atualizado_em: "2026-11-11T16:04:17Z"
 rotulos: ["sync_hc", "magis5", "magis5_217850978166", "sync_hash_27d065b322f4"]
 ---
 
@@ -63,5 +63,3 @@ Você tem o controle total sobre a integração. Caso deseje desconectar o Magis
 4. Clique em **Desativar** ou **Revogar autorização**.
 
 ⚠️ **Atenção:** Ao realizar esse procedimento, nosso sistema perderá imediatamente o acesso aos seus dados na Amazon e a sincronização será interrompida.
-
-- **Para dúvidas adicionais sobre como gerenciamos seus dados ou sobre nossa integração técnica com a Amazon, entre em contato através dos nossos canais [oficiais de atendimento](https://ajuda.sankhya.com.br/canais-de-atendimento-magis5?hsLang=pt-br).**

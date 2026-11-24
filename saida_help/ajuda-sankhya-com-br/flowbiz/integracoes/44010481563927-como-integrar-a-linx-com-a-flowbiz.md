@@ -3,7 +3,7 @@ id: "44010481563927"
 titulo: "Como integrar a Linx com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010481563927-Como-integrar-a-Linx-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:39:04Z"
+atualizado_em: "2026-11-11T16:06:39Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_103", "sync_hash_2d06600fa2a4"]
 ---
 
@@ -34,4 +34,4 @@ rotulos: ["sync_hc", "flowbiz", "flowbiz_103", "sync_hash_2d06600fa2a4"]
 
 ![Imagem 4: 6. O Web Site ID pode ser encontrado diretamente no painel administrativo da Linx, no menu Canais .](https://ajuda.sankhya.com.br/hc/article_attachments/44010465511063)
 
-Com as credenciais de acesso **(usuário e senha)** e o **Web Site ID** em mãos, basta encaminhar essas informações para o time de suporte técnico da Flowbiz pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)
+Com as credenciais de acesso **(usuário e senha)** e o **Web Site ID** em mãos.

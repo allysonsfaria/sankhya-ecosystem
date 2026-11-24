@@ -3,7 +3,7 @@ id: "42951206458263"
 titulo: "Cadastro de tags de produtos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951206458263-Cadastro-de-tags-de-produtos"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:57:07Z"
+atualizado_em: "2026-11-11T16:08:38Z"
 rotulos: ["zydon", "sync_hc", "sync_hash_8249a82f537c", "zydon_213266907430"]
 ---
 
@@ -35,8 +35,6 @@ Quando a funcionalidade estiver ativada, as tags cadastradas em cada produto apa
 ![Imagem 3: Quando a funcionalidade estiver ativada, as tags cadastradas em cada produto aparecerão em uma coluna específica na…](https://ajuda.sankhya.com.br/hc/article_attachments/42951222759575)
 
 ---
-
-Para obter mais informações ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

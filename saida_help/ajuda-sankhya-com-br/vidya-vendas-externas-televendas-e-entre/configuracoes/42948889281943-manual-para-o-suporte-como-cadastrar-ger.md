@@ -3,15 +3,13 @@ id: "42948889281943"
 titulo: "Manual para o Suporte: como cadastrar, gerenciar clientes e validar integrações no novo ambiente AWS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42948889281943-Manual-para-o-Suporte-como-cadastrar-gerenciar-clientes-e-validar-integra%C3%A7%C3%B5es-no-novo-ambiente-AWS"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Configurações"
-atualizado_em: "2026-08-24T16:55:04Z"
+atualizado_em: "2026-11-11T16:09:04Z"
 rotulos: ["sync_hc", "vidya", "vidya_567937", "sync_hash_83a2c7bdea8e"]
 ---
 
 # Manual para o Suporte: como cadastrar, gerenciar clientes e validar integrações no novo ambiente AWS
 
 Com a chegada do **backend unificado**, todos os clientes da Vidya passam agora a utilizar **um único backend centralizado na AWS**. Isso traz mais estabilidade, performance e padronização, além de eliminar boa parte dos erros que antes aconteciam por configurações manuais no servidor.
-
-Este guia explica **de forma prática** como a equipe de Suporte deve atuar a partir de agora.
 
 ## 1. O que muda com o Backend Unificado
 

@@ -3,7 +3,7 @@ id: "44012216084119"
 titulo: "[Routing] - Release Notes 2.7.0"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012216084119--Routing-Release-Notes-2-7-0"
 trilha: "Lincros > Releases (Atualizações) > Routing (Releases)"
-atualizado_em: "2026-10-05T19:22:06Z"
+atualizado_em: "2026-11-11T16:03:57Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434207", "sync_hash_f9aa041e8b79"]
 ---
 
@@ -225,8 +225,6 @@ Foi adicionado na tela **Adicionar atividades na sessão**, o filtro de **Pesqui
 ## Nova funcionalidade para entregas entre clientes em um determinado raio.
 
 Criada nova parametrização para roteirizar (**entregas a pé),** para clientes dentro de um determinado raio de atendimento cadastrado.
-
-OBS: Para maiores informações entre em contato com a equipe de Help-Desk.
 
 ---
 

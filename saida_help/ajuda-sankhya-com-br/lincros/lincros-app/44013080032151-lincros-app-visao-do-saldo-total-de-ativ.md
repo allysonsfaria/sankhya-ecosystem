@@ -3,7 +3,7 @@ id: "44013080032151"
 titulo: "[Lincros APP] - Visão do Saldo total de Ativos Entregues e Retirados no APP Lincros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013080032151--Lincros-APP-Vis%C3%A3o-do-Saldo-total-de-Ativos-Entregues-e-Retirados-no-APP-Lincros"
 trilha: "Lincros > Lincros APP"
-atualizado_em: "2026-10-05T19:46:11Z"
+atualizado_em: "2026-11-11T16:03:43Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433041", "sync_hash_e4dfe7bafa83"]
 ---
 
@@ -13,8 +13,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13433041", "sync_hash_e4dfe7bafa83"]
  **Objetivo**: Orientar o motorista a acompanhar o saldo total das entregas ou retiradas de ativos no aplicativo.
 
 **Considerações**:
-
-Para poder utilizar essa funcionalidade é necessário que o parâmetro abaixo esteja ativado, lembrando que a ativação dos parâmetros é efetuada pelo time de suporte.
 
 Verificar ser o parâmetro ‘**Habilitar Gestão de Ativos**’ se encontra ativo. Caminho: Configurações > Parâmetros > Mobile> Habilitar Gestão de Ativos;
 

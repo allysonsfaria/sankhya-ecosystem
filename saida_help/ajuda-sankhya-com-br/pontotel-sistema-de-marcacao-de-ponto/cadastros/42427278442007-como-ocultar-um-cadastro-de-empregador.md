@@ -3,7 +3,7 @@ id: "42427278442007"
 titulo: "Como ocultar um cadastro de empregador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427278442007-Como-ocultar-um-cadastro-de-empregador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:52:54Z"
+atualizado_em: "2026-11-11T16:12:30Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_e11806417f55", "pontotel_6a3329e5fadca8acdfca813b"]
 ---
 
@@ -46,5 +46,3 @@ Se precisar reativar ou apenas consultar um Empregador que você ocultou:
 ---
 
 Pronto! Ocultar um Empregador é a forma mais **fácil** e segura de manter sua plataforma organizada, garantindo a **evolução** da sua **gestão** sem perder dados históricos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

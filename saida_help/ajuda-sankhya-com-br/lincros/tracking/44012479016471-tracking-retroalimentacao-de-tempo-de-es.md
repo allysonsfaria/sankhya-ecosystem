@@ -3,7 +3,7 @@ id: "44012479016471"
 titulo: "[Tracking] - Retroalimentação de Tempo de Espera não sobe ao Routing"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012479016471--Tracking-Retroalimenta%C3%A7%C3%A3o-de-Tempo-de-Espera-n%C3%A3o-sobe-ao-Routing"
 trilha: "Lincros > Tracking"
-atualizado_em: "2026-10-05T19:30:22Z"
+atualizado_em: "2026-11-11T16:03:53Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433547", "sync_hash_f977eaa2213c"]
 ---
 
@@ -15,7 +15,7 @@ O cliente informou que a retroalimentação de tempo de espera dos clientes do T
 
 ## 2. Passo a Passo para Resolver o Problema
 
-**Observação:**Caso não utilize a Retroalimentação de Tempo de Espera integrada com o Routing e deseje passar a utilizá-la, por gentileza, entre em contato com o Time de Suporte para que sejam realizadas as devidas configurações. Caso já tenha a funcionalidade configurada e, mesmo assim, não esteja integrando com o Routing, por favor, siga os passos abaixo.
+**Observação:**Caso não utilize a Retroalimentação de Tempo de Espera integrada com o Routing e deseje passar a utilizá-la, por gentileza. Caso já tenha a funcionalidade configurada e, mesmo assim, não esteja integrando com o Routing, por favor, siga os passos abaixo.
 
 Para corrigir a retroalimentação do tempo de espera e garantir que os depósitos recebam essas informações, é necessário ajustar o **Código Externo** no cadastro de depósito do sistema Tracking, utilizando o mesmo código de depósito do Routing.
 
@@ -51,7 +51,5 @@ Antes de seguir os passos abaixo, certifique-se de que seu usuário possui o per
 **Observação:**
 
 Após concluir os passos acima, você poderá gerar novamente o relatório de Retroalimentação de Tempo de Espera para comunicação com o Routing.
-
-Caso encontre dificuldades no processo, entre em contato com o time de suporte ao cliente da Lincros.
 
 .

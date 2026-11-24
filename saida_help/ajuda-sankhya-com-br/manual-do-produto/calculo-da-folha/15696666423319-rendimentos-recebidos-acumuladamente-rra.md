@@ -3,7 +3,7 @@ id: "15696666423319"
 titulo: "Rendimentos Recebidos Acumuladamente (RRA): como calcular"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/15696666423319-Rendimentos-Recebidos-Acumuladamente-RRA-como-calcular"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Cálculo da Folha"
-atualizado_em: "2026-09-27T17:44:18Z"
+atualizado_em: "2026-10-30T12:26:21Z"
 rotulos: ["Configuração", "Impostos", "ID: br.com.sankhya.rh.ReajusteSalarial", "eSocial", "Entendendo o RRA", "Pessoal+", "ID: br.com.sankhya.rh.CadastroEventos", "IRRF", "RRA", "RRA (Rendimentos Recebidos Acumuladamente)", "Diferença de RRA"]
 ---
 
@@ -76,15 +76,16 @@ Eventos utilizados:
 - O **perRef** deve ser informado como **dezembro**;
 - O 13º salário conta como **1 mês** na quantidade de meses {qtdMesesRRA} de RRA, conforme dispõe o art. 37 da Instrução Normativa n.º 1.500/2014.
 
-| **XML envio do S-1200** | **XML envio do S-1210** |
+|  |  |
 | --- | --- |
-| ![xml](https://ajuda.sankhya.com.br/hc/article_attachments/42315209097239) | ![XML](https://ajuda.sankhya.com.br/hc/article_attachments/42315193213591) |
+| **XML envio do S-1200** | **XML envio do S-1210** |
+| xml | XML |
 
 ### Pré-requisitos
 
-#### **(3)**Configurações necessárias no sistema
+#### Marcador 3 FINAL.pngConfigurações necessárias no sistema
 
-**(1)** **Cadastro do Sindicato**
+![Imagem 1: Cadastro do Sindicato](https://ajuda.sankhya.com.br/hc/article_attachments/37966062072087) **Cadastro do Sindicato**
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Cadastros
@@ -119,7 +120,7 @@ Informe o **Valor das Despesas de Custas Judiciais** e o **Valor das Despesas co
 
 ![aba](https://ajuda.sankhya.com.br/hc/article_attachments/15743828381079)
 
-**(2)** **Cadastro de Eventos**
+![Imagem 6: Cadastro de Eventos](https://ajuda.sankhya.com.br/hc/article_attachments/37966086831767) **Cadastro de Eventos**
 
 **Módulo:** Pessoal+
 **Caminho de acesso:** Pessoal+ > Cadastros
@@ -143,7 +144,7 @@ Agora acesse a tela [Eventos](https://ajuda.sankhya.com.br/hc/pt-br/articles/330
 **2.** Na aba **eSocial**, campo **Incidência p/ IRRF** selecione a incidência 15 - Rendimentos Recebidos
 Acumuladamente - RRA.
 
-**(3)**  **Vínculo com eventos recalculados**
+![Imagem 8: Vínculo com eventos recalculados](https://ajuda.sankhya.com.br/hc/article_attachments/37966086833815)  **Vínculo com eventos recalculados**
 
 Após criar os eventos de diferença, vincule-os aos eventos que precisam do cálculo de diferença de RRA.
 
@@ -172,17 +173,13 @@ Eventos que exigem esse vínculo, por exemplo:
 
 A seguir, a jornada para calcular e pagar o RRA no sistema:
 
-**(1)** [**Realizar o Reajuste Salarial**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40242689587095)
+![Imagem 10: Realizar o Reajuste Salarial](https://ajuda.sankhya.com.br/hc/article_attachments/37966062072087)[**Realizar o Reajuste Salarial**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40242689587095)
 
-[Vídeo: tutorial do artigo](https://www.youtube.com/watch?v=4abnntGExTY)
-
-**(2)** **Calcular a Folha de Dissídio**
+\*\*![Imagem 11: ** ** Calcular a Folha de Dissídio](https://ajuda.sankhya.com.br/hc/article_attachments/37966086831767)\*\***Calcular a Folha de Dissídio**
 
 Vá para a tela de **Cálculos** e processe a folha do tipo **Dissídio**. O sistema calculará automaticamente os valores de RRA com base nas configurações realizadas.
 
-[Vídeo: tutorial do artigo](https://www.youtube.com/watch?v=DHmseKaav2I)
-
-**(3)** **Conferir os Valores**
+\*\*![Imagem 12: ** ** Conferir os Valores](https://ajuda.sankhya.com.br/hc/article_attachments/37966086833815)\*\***Conferir os Valores**
 
 Utilize o **Gerenciador de Folhas** para verificar os valores calculados. Os proventos de RRA (salário e 13º) e os descontos (INSS e IRRF) serão exibidos em eventos separados.
 
@@ -197,14 +194,14 @@ Utilize o **Gerenciador de Folhas** para verificar os valores calculados. Os p
   - Índice aplicado;
   - Referência original.
 
-[GIF animado: Imagem 10: Referência original.](https://ajuda.sankhya.com.br/hc/article_attachments/15819580482455)
+[GIF animado: Imagem 14: Referência original.](https://ajuda.sankhya.com.br/hc/article_attachments/15819580482455)
 
 **Descontos**
 
 - As diferenças aparecem no **evento INSS-RRA**;
 - Também é exibido o **valor total de IRRF-RRA**, calculado sobre todos os eventos de RRA, inclusive 13º salário.
 
-[GIF animado: Imagem 11: Também é exibido o valor total de IRRF-RRA , calculado sobre todos os eventos de RRA, inclusive 13º salário.](https://ajuda.sankhya.com.br/hc/article_attachments/15819711919127)
+[GIF animado: Imagem 15: Também é exibido o valor total de IRRF-RRA , calculado sobre todos os eventos de RRA, inclusive 13º salário.](https://ajuda.sankhya.com.br/hc/article_attachments/15819711919127)
 
 A tributação do RRA segue o **art. 37 da IN RFB n.º 1.500/2014**.
 
@@ -218,7 +215,7 @@ Na prática:
 - Outubro, novembro, dezembro + 13º salário = **4 meses**;
 - A tabela do IRRF é multiplicada por **4**.
 
-![Imagem 12: A tabela do IRRF é multiplicada por 4 .](https://ajuda.sankhya.com.br/hc/article_attachments/15935219258519)
+![Imagem 16: A tabela do IRRF é multiplicada por 4 .](https://ajuda.sankhya.com.br/hc/article_attachments/15935219258519)
 
 **Tabela RRA- Multiplicação IRRF**
 
@@ -226,7 +223,7 @@ Na prática:
   Baixe essa tabela, por meio do link RRA- Multiplicação Tabela IRRF.
 ```
 
-Na aba [LOG](https://ajuda.sankhya.com.br/hc/pt-br/articles/20441795691031-C%C3%A1lculos#AbaLOG), existe a variável "QMESRRA" que armazena a quantidade de meses considerados. 
+Na aba [LOG](https://ajuda.sankhya.com.br/hc/pt-br/articles/20441795691031-C%C3%A1lculos#AbaLOG), existe a variável "QMESRRA" que armazena a quantidade de meses considerados.
 
 ![Log](https://ajuda.sankhya.com.br/hc/article_attachments/15821443817879)
 
@@ -245,7 +242,7 @@ Variáveis e funções utilizadas:
 - **&INSSRRA** → valor de INSS sobre RRA
 - **FTFRRA()** → cálculo do IRRF ajustado
 
-**(4)** **Enviar ao eSocial**
+\*\*![Imagem 19: ** ** Enviar ao eSocial](https://ajuda.sankhya.com.br/hc/article_attachments/37969627222551)\*\***Enviar ao eSocial**
 
 Após conferir e fechar a folha, libere os dados para o eSocial. Os valores de RRA serão enviados nos eventos **S-1200** (Remuneração) e **S-1210** (Pagamento), dentro do grupo `infoPerAnt`, conforme o leiaute exigido.
 

@@ -3,7 +3,7 @@ id: "42427239359127"
 titulo: "Como cadastrar um usuário"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427239359127-Como-cadastrar-um-usu%C3%A1rio"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:53Z"
+atualizado_em: "2026-11-11T16:13:25Z"
 rotulos: ["sync_hc", "pontotel_6a332859996918bbf68b45fe", "sync_hash_2e19251c2fd7", "pontotel"]
 ---
 
@@ -94,5 +94,3 @@ Para auxiliar na auditoria e gestão dos usuários do sistema, a tabela de usuá
 ---
 
 Agora o novo usuário está cadastrado e já pode acessar o sistema conforme a permissão atribuída. Com os acessos devidamente configurados, sua equipe terá um controle mais seguro e organizado do ponto, garantindo que cada colaborador esteja habilitado para registrar suas jornadas ou realizar as tarefas relacionadas à sua função.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

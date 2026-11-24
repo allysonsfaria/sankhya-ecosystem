@@ -3,7 +3,7 @@ id: "42427323801623"
 titulo: "R03 - Como gerar o relatório de escalas dos empregados por posto de trabalho?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427323801623-R03-Como-gerar-o-relat%C3%B3rio-de-escalas-dos-empregados-por-posto-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:03Z"
+atualizado_em: "2026-11-11T16:12:23Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329ec428fadef7e7c03b8", "sync_hash_34641dd94e79"]
 ---
 
@@ -44,5 +44,3 @@ Feito o download, você receberá um arquivo compactado (.zip), contendo três a
 ---
 
 O relatório R03 é uma solução prática e completa para quem precisa acompanhar as escalas dos colaboradores, garantindo transparência e agilidade na gestão da equipe.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

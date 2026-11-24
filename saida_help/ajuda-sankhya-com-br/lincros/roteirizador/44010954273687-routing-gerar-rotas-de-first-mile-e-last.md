@@ -3,7 +3,7 @@ id: "44010954273687"
 titulo: "[Routing] - Gerar rotas de First-Mile e Last-Mile em uma única sessão de roteirização"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010954273687--Routing-Gerar-rotas-de-First-Mile-e-Last-Mile-em-uma-%C3%BAnica-sess%C3%A3o-de-roteiriza%C3%A7%C3%A3o"
 trilha: "Lincros > Roteirizador"
-atualizado_em: "2026-10-05T18:51:41Z"
+atualizado_em: "2026-11-11T16:05:18Z"
 rotulos: ["sync_hc", "lincros", "lincros_13439423", "sync_hash_594845fb5cd4"]
 ---
 
@@ -24,15 +24,14 @@ Para operações logísticas que precisam controlar todo o fluxo de roteirizaç�
 
 ## Pré-requisitos e configurações
 
-1. Entre em contato com o suporte da Lincros pelo **Intercom** e solicite a ativação do parâmetro que habilita a roteirização das duas etapas na mesma sessão.
-2. Certifique-se de ter o **depósito principal** e os respectivos **pontos de apoio** cadastrados no sistema. O ponto de apoio exige: nome, depósito de referência e coordenadas (ponto de interesse).
-3. Para os veículos que realizam a **segunda perna**, no cadastro do veículo, ative a flag **"Sair do depósito/ponto de apoio no início das entregas/coletas"** e informe o ponto de apoio que o veículo atende.
+1. Certifique-se de ter o **depósito principal** e os respectivos **pontos de apoio** cadastrados no sistema. O ponto de apoio exige: nome, depósito de referência e coordenadas (ponto de interesse).
+2. Para os veículos que realizam a **segunda perna**, no cadastro do veículo, ative a flag **"Sair do depósito/ponto de apoio no início das entregas/coletas"** e informe o ponto de apoio que o veículo atende.
 
    ![Imagem 1: Para os veículos que realizam a segunda perna , no cadastro do veículo, ative a flag "Sair do depósito/ponto de apoio…](https://ajuda.sankhya.com.br/hc/article_attachments/44010983654679)
-4. Vincule os veículos ao respectivo setor como **preferenciais**. Esse vínculo é utilizado quando a roteirização é realizada de forma automática.
+3. Vincule os veículos ao respectivo setor como **preferenciais**. Esse vínculo é utilizado quando a roteirização é realizada de forma automática.
 
    ![Imagem 2: Vincule os veículos ao respectivo setor como preferenciais . Esse vínculo é utilizado quando a roteirização é realizada…](https://ajuda.sankhya.com.br/hc/article_attachments/44010965729431)
-5. No cadastro do **ponto de apoio**, selecione o depósito referente à transferência e informe o **tempo de descarga** da rota de transferência.
+4. No cadastro do **ponto de apoio**, selecione o depósito referente à transferência e informe o **tempo de descarga** da rota de transferência.
 
 O tempo de descarga garante que o veículo da primeira perna chegue ao ponto de apoio e descarregue a mercadoria em tempo hábil para que o veículo da segunda perna inicie sua jornada no horário previsto.
 
@@ -64,7 +63,7 @@ O tempo de descarga garante que o veículo da primeira perna chegue ao ponto de 
 
 O Routing possui um parâmetro que permite ao veículo da segunda perna (Last-Mile) **intercalar entregas a clientes finais durante o percurso de transferência**, sem precisar retornar ao ponto de apoio entre as paradas. Dessa forma, o mesmo veículo que realiza a distribuição pode aproveitar o trajeto para realizar entregas ao longo do caminho, tornando a operação mais eficiente.
 
-Esse comportamento é controlado por um parâmetro configurável no **depósito ou na estratégia de roteirização**. Para ativá-lo, entre em contato com o suporte da Lincros pelo **Intercom** e solicite a habilitação dessa configuração no seu ambiente.
+Esse comportamento é controlado por um parâmetro configurável no **depósito ou na estratégia de roteirização**.
 
 ## Observações importantes
 

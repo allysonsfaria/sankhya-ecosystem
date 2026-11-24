@@ -3,7 +3,7 @@ id: "42427406083607"
 titulo: "Como gerenciar opções pré-cadastradas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427406083607-Como-gerenciar-op%C3%A7%C3%B5es-pr%C3%A9-cadastradas"
 trilha: "PLOOMES: Automação de propostas  > Campos e formulários"
-atualizado_em: "2026-08-10T18:02:37Z"
+atualizado_em: "2026-11-11T16:10:33Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452378", "sync_hash_f7664df89844"]
 ---
 
@@ -27,4 +27,4 @@ Então é possivel inserir uma nova opção, ou modificar/excluir a opção que 
 
 ![Imagem 3: Então é possivel inserir uma nova opção, ou modificar/excluir a opção que já existe.](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2220595941/27abc5d489535735bde829836ad8/image.png?expires=1786536000&signature=28517e3fc110d151d5205afe1e23c576b8e014bfd680c441ed9ae092c886b928&req=diIlFsx3mIhbWPMW3nq%2BgQD40U3V7pkMTWSWofl26pNKHHc9zksPB4EYqdwS%0AXXfvzywFOtse8K2ZpU0fwbTbDnc%3D%0A)
 
-O conteúdo foi útil? Não deixe de passar seu feedback para a Equipe de Suporte!
+O conteúdo foi útil?

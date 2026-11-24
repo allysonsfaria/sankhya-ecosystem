@@ -3,7 +3,7 @@ id: "44013453328023"
 titulo: "[TMS] Como Corrigir a Cubagem de Itens que estão apresentando valores altos."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013453328023--TMS-Como-Corrigir-a-Cubagem-de-Itens-que-est%C3%A3o-apresentando-valores-altos"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:58:10Z"
+atualizado_em: "2026-11-11T16:03:30Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432426", "sync_hash_e93e372ca44d"]
 ---
 
@@ -44,9 +44,6 @@ Atenciosamente;
 ## Silmara Oliveira
 
 Analista de Suporte ao Cliente
-
-[atendimento@lincros.com](mailto:atendimento@lincros.com)
-+55 47 3237-5816
 
 ## [LINCROS.COM](https://lincros.com/)
 

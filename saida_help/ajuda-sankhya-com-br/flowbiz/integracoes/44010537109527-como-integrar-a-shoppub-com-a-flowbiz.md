@@ -3,7 +3,7 @@ id: "44010537109527"
 titulo: "Como integrar a ShopPub com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010537109527-Como-integrar-a-ShopPub-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:40:34Z"
+atualizado_em: "2026-11-11T16:06:33Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_106", "sync_hash_8f9ea5c9bfe8"]
 ---
 
@@ -41,5 +41,3 @@ Importante❗: Iremos precisar apenas\*\* das seguintes permissões:
 - Após configurar as permissões, clique em **Salvar e voltar à lista** para concluir o processo e retornar à lista de usuários API.
 
 Pronto! Sua chave API foi criada automaticamente.
-
-**Basta encaminhar ao time de suporte técnico**, pelo e-mail: [\*\*tokens@flowbiz.com.br \*\*](mailto:tokens@flowbiz.com.br)

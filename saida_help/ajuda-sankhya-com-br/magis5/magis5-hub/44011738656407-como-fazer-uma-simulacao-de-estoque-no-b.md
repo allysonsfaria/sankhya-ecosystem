@@ -3,7 +3,7 @@ id: "44011738656407"
 titulo: "Como fazer uma simulação de estoque no Bling! para o Magis5 Hub"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011738656407-Como-fazer-uma-simula%C3%A7%C3%A3o-de-estoque-no-Bling-para-o-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:10:05Z"
+atualizado_em: "2026-11-11T16:04:11Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055362110", "sync_hash_0277785df61d"]
 ---
 
@@ -59,5 +59,3 @@ Para reverter o lançamento, volte para o estoque de produto no Bling!. Encontre
 ![Imagem 12: Atualize o produto no Magis5 Hub mais uma vez como você acabou de fazer, recarregue o Bling! e faça a verificação dos…](https://ajuda.magis5.com.br/hs-fs/hubfs/image-png-Jan-18-2024-04-18-36-5612-PM.png?width=662&height=296&name=image-png-Jan-18-2024-04-18-36-5612-PM.png)
 
 Caso os números não estejam sendo atualizados corretamente, verifique os guias de [sincronização de estoque](https://sankhya.zendesk.com/hc/pt-br/articles/44011651508119), [como preencher "Código da sua loja no ERP" usando o Bling!](https://sankhya.zendesk.com/hc/pt-br/articles/44011376979607) e [configurações que devem ser feitas no Bling! para funcionamento da Magis5](https://sankhya.zendesk.com/hc/pt-br/articles/44011160721175).
-
-Se houverem quaisquer outras dúvidas, [entre em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).

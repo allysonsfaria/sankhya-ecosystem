@@ -3,7 +3,7 @@ id: "44010669196183"
 titulo: "Como integrar a Magazord com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010669196183-Como-integrar-a-Magazord-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:43:46Z"
+atualizado_em: "2026-11-11T16:06:07Z"
 rotulos: ["sync_hc", "flowbiz", "sync_hash_ac6657773683", "flowbiz_114"]
 ---
 
@@ -21,8 +21,6 @@ Antes de começar a integração, é essencial coletar alguns dados de configura
 - **Senha de API:** Necessária para verificar a sua permissão ao acessar e alterar os dados da sua loja.
 - **Endpoint (Grupo loja ID):** Geralmente, o nome da sua loja é suficiente para gerar o endpoint, mas verifique com a Magazord caso haja configurações específicas para o seu caso.
 
-**Onde solicitar:** Entre em contato com o suporte da Magazord, via chat ou e-mail, para obter esses dados.
-
 ## Passo 2: Envio das Informações para a Flowbiz
 
 Após obter as informações necessárias da Magazord, o próximo passo é fornecer esses dados para a Flowbiz, permitindo que eles configurem a integração.
@@ -33,5 +31,3 @@ Após obter as informações necessárias da Magazord, o próximo passo é forne
 - **Através de canais alternativos:** Se preferir, você pode usar outros canais oferecidos pela Flowbiz, como o portal de suporte ou integração via chat.
 
 **Importante:** Certifique-se de que todas as informações estão corretas antes de enviá-las para evitar erros na configuração.
-
-Pronto 👏 Agora basta enviar as informações pelo chat da ferramenta, no qual nosso time de suporte técnico está a disposição para realizar a integração com a sua loja.

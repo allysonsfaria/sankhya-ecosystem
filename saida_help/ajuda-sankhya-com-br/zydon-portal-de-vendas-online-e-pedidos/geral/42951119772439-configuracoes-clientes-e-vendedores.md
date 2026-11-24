@@ -3,7 +3,7 @@ id: "42951119772439"
 titulo: "Configurações - Clientes e Vendedores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951119772439-Configura%C3%A7%C3%B5es-Clientes-e-Vendedores"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:53:06Z"
+atualizado_em: "2026-11-11T16:08:45Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266012803", "sync_hash_7d40c19c159b"]
 ---
 
@@ -117,8 +117,6 @@ Define se o controle do valor utilizado do limite de credito será realizado aut
 Dica: se o cliente usa formas de pagamento a vista (sem prazo), essas configurações de limite de credito não se aplicam - elas valem apenas para pedidos com pagamento a prazo.
 
 ---
-
-Se tiver dúvidas sobre essas configurações ou qualquer outra funcionalidade do Zydon Admin, entre em contato com nossa equipe de suporte.
 
 ---
 

@@ -3,7 +3,7 @@ id: "44008773142295"
 titulo: "Como criar um modelo de requisição de vagas no ATS?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008773142295-Como-criar-um-modelo-de-requisi%C3%A7%C3%A3o-de-vagas-no-ATS"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:56:01Z"
+atualizado_em: "2026-11-11T16:08:20Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200941332755", "sync_hash_a04a99197a72"]
 ---
 
@@ -27,8 +27,6 @@ Para criar um novo modelo, siga o passo a passo:
 
 🔧 **Importante:**
 
-Caso a setinha para acessar as Configurações não apareça no seu painel, entre em contato com o nosso suporte pelo e-mail: **suporte.clientes@mindsight.com.br**.
-
 ---
 
 **Como usar o modelo 📝:**
@@ -42,7 +40,3 @@ Caso a setinha para acessar as Configurações não apareça no seu painel, entr
 **🔒 Não encontrou a opção no seu painel?**
 
 Se a opção **“+ Novo modelo”** não aparecer para você, isso pode indicar uma limitação de permissão no seu ambiente.
-
-Nesse caso, por favor, [entre em contato com o nosso suporte.](https://suporte.mindsight.com.br/kb-tickets/new)
-
-Nossa equipe terá prazer em ajudar!

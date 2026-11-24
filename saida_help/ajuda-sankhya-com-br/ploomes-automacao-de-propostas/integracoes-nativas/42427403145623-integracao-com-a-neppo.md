@@ -3,7 +3,7 @@ id: "42427403145623"
 titulo: "Integração com a Neppo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427403145623-Integra%C3%A7%C3%A3o-com-a-Neppo"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:54Z"
+atualizado_em: "2026-11-11T16:10:42Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9290100", "sync_hash_46425ebbbc56"]
 ---
 
@@ -404,7 +404,7 @@ Todos os números passam por validação da Neppo. Caso um contato não atenda a
 
 - Um cliente/contato só aparecerá para o agente em dois cenários:
 
-  - **Quando um cliente entrou em contato com algum grupo de atendimento que aquele agente está vinculado** (ou seja, o cliente mandou umas mensagem para o grupo de suporte, por exemplo. Neste caso, o cliente aparecerá na lista de envio ativo para todos os agentes vinculados ao grupo de suporte)
+  - Neste caso, o cliente aparecerá na lista de envio ativo para todos os agentes vinculados ao grupo de suporte)
   - **Quando o agente no Ploomes é o usuário responsável por aquele cliente/contato da empresa.**
 
 ## 6.5 Requisitos para Agentes
@@ -421,7 +421,7 @@ Para integração com o Ploomes, certifique-se de que:
 ## 7) FAQ da Integração
 
 **1. O que é necessário para o correto funcionamento da integração?**
-O ambiente da Neppo deve estar na **versão mais recente** e com o **módulo de Webhooks ativo**. Os agentes devem estar configurados corretamente e ter o mesmo e-mail que o Ploomes. Caso tenha dúvidas, entre em contato com a equipe de suporte.
+O ambiente da Neppo deve estar na **versão mais recente** e com o **módulo de Webhooks ativo**. Os agentes devem estar configurados corretamente e ter o mesmo e-mail que o Ploomes.
 
 **2. O que é a Neppo?**
 A Neppo é uma plataforma **Omnichannel** que centraliza comunicações com clientes por diversos canais (Voz, WhatsApp, E-mail, Instagram, entre outros). Com a integração, é possível gerenciar essas interações diretamente no Ploomes.
@@ -503,5 +503,3 @@ Abaixo você confere uma sugestão de conteúdo disponível em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

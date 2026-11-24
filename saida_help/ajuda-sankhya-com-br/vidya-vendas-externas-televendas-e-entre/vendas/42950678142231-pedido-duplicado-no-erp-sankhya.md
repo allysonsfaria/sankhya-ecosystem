@@ -3,7 +3,7 @@ id: "42950678142231"
 titulo: "Pedido Duplicado no ERP Sankhya"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950678142231-Pedido-Duplicado-no-ERP-Sankhya"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendas"
-atualizado_em: "2026-08-24T16:08:57Z"
+atualizado_em: "2026-11-11T16:08:54Z"
 rotulos: ["sync_hc", "vidya", "vidya_593600", "sync_hash_f8627c8a0f87"]
 ---
 
@@ -30,8 +30,6 @@ O vendedor realiza a transmissão de uma venda pelo aplicativo e, ao checar o pa
 2. **Atualização Mandatória:** Caso esteja abaixo da versão **864** (iOS) ou equivalente (Android), faça a atualização imediata do app pelas lojas oficiais ou TestFlight.
 3. **Treinamento de Campo (Clique Único):** Oriente a equipe técnica de vendas a clicar **apenas uma vez** no botão de envio e aguardar pacientemente a mensagem de sucesso ou erro gerada pelo próprio sistema, sem forçar cliques adicionais.
 4. **Mapeamento de Reincidência:** Se o erro persistir após a atualização, anote o código do cliente (CODPARC), o código do vendedor, o horário exato e os números únicos gerados em duplicidade para fins de análise de banco de dados.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se a duplicidade de pedidos continuar ocorrendo mesmo com toda a equipe utilizando as versões mais recentes e atualizadas do aplicativo.
 - Se você possuir evidências claras (como gravações de tela ou logs) de que o vendedor realizou apenas um único clique e o app efetuou o disparo duplo.

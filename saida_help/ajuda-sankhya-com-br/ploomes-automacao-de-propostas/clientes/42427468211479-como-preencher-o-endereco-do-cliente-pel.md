@@ -3,7 +3,7 @@ id: "42427468211479"
 titulo: "Como preencher o endereço do cliente pelo CEP?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427468211479-Como-preencher-o-endere%C3%A7o-do-cliente-pelo-CEP"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:51Z"
+atualizado_em: "2026-11-11T16:10:35Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7938123", "sync_hash_b9f5cf6792f4"]
 ---
 
@@ -24,5 +24,3 @@ Veja também:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

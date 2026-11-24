@@ -3,7 +3,7 @@ id: "44013241636247"
 titulo: "[TMS] - Não foi recebido nenhum retorno de integração após aceite/rejeição da fatura"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013241636247--TMS-N%C3%A3o-foi-recebido-nenhum-retorno-de-integra%C3%A7%C3%A3o-ap%C3%B3s-aceite-rejei%C3%A7%C3%A3o-da-fatura"
 trilha: "Lincros > TMS > Documentos Eletrônicos - TMS"
-atualizado_em: "2026-10-05T19:51:10Z"
+atualizado_em: "2026-11-11T16:03:38Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_b123b013d175", "lincros_13432818"]
 ---
 
@@ -55,7 +55,6 @@ Caso o cliente possua integração com o Remote, algumas validações devem ser 
 2. Acessar a pasta de Logs;
 3. Identificar possíveis erros nos logs;
 4. Validar se o Remote está sendo executado;
-5. Caso tiver alguma dúvida, entrar em contato com o HelpDesk da Lincros.
 
 **Obs.:**  Ao realizar o processo de integração de faturas a mesma fica com situação 'Aguardando Integração' até que haja o retorno do Remote ou então o Processo de Situação de Integração da Fatura seja executado (API´s).
 

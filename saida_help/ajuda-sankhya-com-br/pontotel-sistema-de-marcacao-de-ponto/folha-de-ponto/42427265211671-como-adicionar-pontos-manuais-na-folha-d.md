@@ -3,7 +3,7 @@ id: "42427265211671"
 titulo: "Como adicionar pontos manuais na folha de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427265211671-Como-adicionar-pontos-manuais-na-folha-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:30:01Z"
+atualizado_em: "2026-11-11T16:13:50Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_736a754af022", "pontotel_6a3328f1515a79b2c9b8c254"]
 ---
 
@@ -36,6 +36,4 @@ A Pontotel permite fazer essa inserção de maneira simples, transparente e tota
 
 ---
 
-A possibilidade de adicionar pontos manualmente garante flexibilidade na gestão de jornada, permitindo corrigir falhas, imprevistos ou atender necessidades específicas do colaborador. Use esse recurso com responsabilidade e, em caso de dúvidas, consulte nosso suporte.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).
+A possibilidade de adicionar pontos manualmente garante flexibilidade na gestão de jornada, permitindo corrigir falhas, imprevistos ou atender necessidades específicas do colaborador.

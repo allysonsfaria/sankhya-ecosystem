@@ -3,7 +3,7 @@ id: "44010940236183"
 titulo: "Como Criar Layouts de E-mail que Convertem"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010940236183-Como-Criar-Layouts-de-E-mail-que-Convertem"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:52:21Z"
+atualizado_em: "2026-11-11T16:05:17Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_151", "sync_hash_c7df06b2c4f5"]
 ---
 
@@ -176,4 +176,4 @@ Um e-mail que converte:
 
 Aplique esses elementos, teste variações e monitore métricas como CTR e conversão para refinar sua estratégia!
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para ajudar você pelo Chat. Entre em contato!
+Entre em contato!

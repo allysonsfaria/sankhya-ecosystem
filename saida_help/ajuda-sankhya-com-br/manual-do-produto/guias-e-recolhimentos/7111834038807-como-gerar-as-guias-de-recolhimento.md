@@ -3,32 +3,32 @@ id: "7111834038807"
 titulo: "Como gerar as guias de recolhimento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento"
 trilha: "Manual do Produto > Pessoas+ > Encargos e Obrigações Legais > Guias e Recolhimentos"
-atualizado_em: "2026-10-02T15:55:11Z"
-rotulos: ["Integração Financeira", "Folha", "DIRF", "DARF", "Geração de Guias", "SEFIP", "br.com.sankhya.rh.GeracaoGuias Integração Financeira SEFIP", "lotação de obra", "FPSEFIPLOTACAO", "GRRF", "GPS", "Declaração anual IRRF geração arquivo emissão demonstrativo rendimentos", "Emissão arquivo SEFIP integração financeira importação leiautes", "Recolhimento FGTS rescisório geração guia integração financeira", "Pessoal+", "FPCOMPENSCAMPO9"]
+atualizado_em: "2026-11-06T17:14:00Z"
+rotulos: ["Integração Financeira", "INSS", "DIRF", "DARF", "Geração de Guias", "SEFIP", "FPSEFIPLOTACAO", "GRRF", "GPS", "FGTS", "FPCOMPENSCAMPO9", "ID: br.com.sankhya.rh.GeracaoGuias", "guias de recolhimento", "FGTS Rescisório", "leiaute"]
 ---
 
 # Como gerar as guias de recolhimento
 
-```
- Módulo: Pessoal+ > Rotinas Folha
-```
+**Módulo:** Pessoal+
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha > Geração de Guias
+**ID da Tela:** br.com.sankhya.rh.GeracaoGuias
 
 ---
 
 Nesta tela serão realizadas as emissões dos arquivos de conexão para a SEFIP, DIRF, GRRF, DARF e GPS, além de integrar seus respectivos valores ao financeiro.
 
-![geração](https://ajuda.sankhya.com.br/hc/article_attachments/15777451374231)
+![Tela Geração de Guias com os cards FGTS, FGTS RESCISÓRIO, DIRF, INSS e DARF](https://ajuda.sankhya.com.br/hc/article_attachments/44833195926423)
 
 Ao acessar a tela, **"Selecione o tipo de guia"** que deseja gerar a emissão, dentre as opções:
 
-| [SEFIP](https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento#sefip) | [GRRF](https://ajuda.sankhya.com.br/hc/pt-br/articles/40469921798935) | [DIRF](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167) | [GPS](https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento#gps) | [DARF](https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento#darf) |
+| [FGTS](https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento#sefip) | [FGTS RESCISÓRIO](https://ajuda.sankhya.com.br/hc/pt-br/articles/40469921798935) | [DIRF](https://ajuda.sankhya.com.br/hc/pt-br/articles/20941208310167) | [INSS](https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento#gps) | [DARF](https://ajuda.sankhya.com.br/hc/pt-br/articles/7111834038807-Como-gerar-as-guias-de-recolhimento#darf) |
 | --- | --- | --- | --- | --- |
 
 ---
 
 ![Imagem 2: Antes de gerar essas guias é necessário realizar a importação dos seus respectivos leiautes. Para isso, acione o botão…](https://ajuda.sankhya.com.br/hc/article_attachments/16805593929111) Antes de gerar essas guias é necessário realizar a importação dos seus respectivos leiautes. Para isso, acione o botão **"Importar Leiautes das Guias"**, selecione a guia que deseja importar o leiaute e clique em **"Importar Guias"**.
 
-![importaçao](https://ajuda.sankhya.com.br/hc/article_attachments/15778187981207)
+![Importação dos leiautes das guias](https://ajuda.sankhya.com.br/hc/article_attachments/44833196030231)
 
 Com as guias importadas será apresentada a mensagem:
 
@@ -36,19 +36,17 @@ Com as guias importadas será apresentada a mensagem:
 
 ---
 
-## SEFIP
+## FGTS (SEFIP)
 
 A geração do arquivo SEFIP - Sistema Empresa de Recolhimento do FGTS e Informações à Previdência Social é realizada para enviar as informações da folha calculada no sistema para o aplicativo Sefip da Caixa. Além de ter a possibilidade de integrar com o financeiro apenas os devidos valores relativos ao FGTS da folha.
 
-Após realizada a importação do leiaute, sua base estará pronta para que o arquivo SEFIP seja emitido. Dessa forma, acesse a tela Geração de Guias, em seguida, acione o menu **"SEFIP"** e **"Geração da Guia"**, respectivamente.
+Após realizada a importação do leiaute, sua base estará pronta para que o arquivo SEFIP seja emitido. Dessa forma, acesse a tela Geração de Guias, em seguida, clique no card **"FGTS"** e na ação **"SEFIP"**, respectivamente.
 
-![geraçao](https://ajuda.sankhya.com.br/hc/article_attachments/15791108997655)
+![Card FGTS e ação SEFIP na tela Geração de Guias](https://ajuda.sankhya.com.br/hc/article_attachments/44833196127127)
 
 De acordo com o manual da SEFIP, o arquivo deverá ser gerado levando em consideração os códigos de recolhimento, portanto, deverá se atentar e alterar tanto o arquivo de leiaute, quanto o código de recolhimento se necessário.
 
 Na etapa **1 - Informações Gerais**, selecione o **"Arquivo de Leiaute"** utilizando o código ou a lupa como apoio na busca do arquivo.
-
-![etapa](https://ajuda.sankhya.com.br/hc/article_attachments/15792787217943)
 
 **Importante:** existem dois leiautes distintos que deverão ser usados considerando as possíveis situações ocorridas na competência, que são:
 
@@ -79,17 +77,11 @@ Após todo o preenchimento, clique em **"Próximo"** ou na etapa seguinte.
 
 A etapa **2 - Autônomos (Financeiro)** deverá ser preenchida em casos de geração do arquivo para autônomos. Nesse caso, informe a **"Natureza"**, o **"Vínculo"**, a **"Categoria"** e o código **"CBO"** destes.
 
-![etapa](https://ajuda.sankhya.com.br/hc/article_attachments/15792787220503)
-
 Não havendo esses funcionários, avance para a próxima etapa.
 
 Na etapa **3 - Empresas**, selecione a Empresa do arquivo a ser gerado.
 
-![etapa](https://ajuda.sankhya.com.br/hc/article_attachments/15792787224727)
-
-Selecione na etapa **4 - Funcionários**, quem irá compor o arquivo. Aqui, pode-se definir **"Filtros"** padrões e personalizados, incluindo condições. É importante filtrar os funcionários que estão em **"Situação normal"** para que não haja divergências no arquivo.
-
-![etapa](https://ajuda.sankhya.com.br/hc/article_attachments/15793043140631)
+Selecione na etapa **4 - Funcionários**, quem irá compor o arquivo. Aqui, pode-se definir ![Imagem 5: Selecione na etapa 4 - Funcionários , quem irá compor o arquivo. Aqui, pode-se definir "Filtros" padrões e…](https://ajuda.sankhya.com.br/hc/article_attachments/7112259692695) **"Filtros"** padrões e personalizados, incluindo condições. É importante filtrar os funcionários que estão em **"Situação normal"** para que não haja divergências no arquivo.
 
 **Observação:** funcionários afastados deverão ser enviados para SEFIP nas seguintes condições:
 
@@ -99,8 +91,6 @@ Selecione na etapa **4 - Funcionários**, quem irá compor o arquivo. Aqui, pode
 
 Por fim, na etapa **5 - Gerar**, clique no botão **"Gerar"**. Logo após, acesse o aplicativo da SEFIP e realize a importação da folha.
 
-![etapa](https://ajuda.sankhya.com.br/hc/article_attachments/15797502629911)
-
 **Observação:** ao realizar a importação do arquivo para filiais no aplicativo da SEFIP, os campos **"CNAE-Preponderante"** e **"F.A.P"** devem ser preenchidos manualmente.
 
 **Importante:** empresas que possuem configuração de lotação de obra devem ativar o parâmetro **"Gerar SEFIP sem validar lotação? - FPSEFIPLOTACAO"** para que a SEFIP seja gerada em um único arquivo para todas as empresas. Caso o parâmetro esteja desabilitado, será gerado um arquivo para cada empresa.
@@ -109,9 +99,7 @@ Por fim, na etapa **5 - Gerar**, clique no botão **"Gerar"**. Logo após, aces
 
 ### Integração Financeira
 
-Com o arquivo SEFIP gerado, realize a integração com o Financeiro. Para isso, retorne a tela principal da Geração de Guias e clique novamente no menu SEFIP, em seguida no menu **"Financeiro"**.
-
-![financeiro](https://ajuda.sankhya.com.br/hc/article_attachments/15797303183383)
+Com o arquivo SEFIP gerado, realize a integração com o Financeiro. Para isso, retorne à tela principal da Geração de Guias, clique novamente no card **"FGTS"** e, em seguida, na ação **"Integração Financeira"**.
 
 Na aba **"Geral"**, seção **"Informações Gerais"**, defina se a **"Guia"** será emitida por **"Empresa"** ou **"Departamento"**. Indique também a **"Empresa"** responsável pelos dados da integração financeira.
 
@@ -121,21 +109,13 @@ Abaixo é possível **"Selecionar Departamentos"** que vão compor o arquivo. Ca
 
 No grupo **"Gerar Por"**, as opções **"FGTS"** e **"FGTS Menor Aprendiz"** permitem informar se gerará o arquivo somente para Menor Aprendiz ou para os demais vínculos.
 
-![financeiro](https://ajuda.sankhya.com.br/hc/article_attachments/15797303185943)
-
 Em **"Dados da Folha"**, marque os tipos de **"Folhas"** e selecione a **"Referência"** para a integração.
-
-![financeiro](https://ajuda.sankhya.com.br/hc/article_attachments/15797303187223)
 
 A seção **"Valores"** está relacionada às informações em caso de pagamento fora do prazo. Assim, estando preenchidas todas as informações, clique no botão **"Gerar Demonstrativo"** localizado no canto superior direito da tela.
 
 Serão apresentadas na tela as informações para conferência, sendo possível imprimir ou apenas fechar o arquivo após a conferência.
 
-![demonstrativo](https://ajuda.sankhya.com.br/hc/article_attachments/15797303189143)
-
 Clique na aba **"Integração Financeira"** e selecione a configuração financeira para a integração no campo **"Integrando com financeiro com base na configuração"**.
-
-![integrar](https://ajuda.sankhya.com.br/hc/article_attachments/15797303191959)
 
 Preencha as demais informações, como, **"Data de Negociação"**, **"Data de Vencimento"**, **"Data de Entrada e Saída"**, **"Natureza" e "Histórico"**.
 
@@ -145,7 +125,7 @@ Por fim, clique em **"Integrar Financeiro"** e confirme a integração financei
 
 ##
 
-## GPS
+## INSS (GPS)
 
 A GPS - Guia da Previdência Social é um documento hábil para o recolhimento das contribuições sociais a ser utilizado pelos contribuintes individuais, contribuintes facultativos e para o empregado doméstico. No caso de empresas, estas contribuições deverão ser recolhidas em GPS mediante débito em conta, o que traz comodidade para o contribuinte e ao mesmo tempo melhora a segurança no trato das informações.
 
@@ -153,9 +133,9 @@ Atualmente com a entrada em vigor da DCTF Web, o empregador passou a utilizar o 
 
 Na tela Geração de Guias tem-se a possibilidade de informar as compensações e retenções que ocorrerão na referência, bem como, realizar a emissão de demonstrativo para conferência e integração com financeiro.
 
-Ao acessar a referida tela, clique no menu **"GPS"**. Em seguida, preencha as informações da aba **"Geral"**, sendo elas:
+Ao acessar a referida tela, clique no card **"INSS"**. Em seguida, preencha as informações da aba **"Geral"**, sendo elas:
 
-![aba](https://ajuda.sankhya.com.br/hc/article_attachments/15772043105303)
+![Card INSS com as abas Geral, Compensações, Valor Retenção e Financeiro](https://ajuda.sankhya.com.br/hc/article_attachments/44833165878807)
 
 Na seção **Informações Gerais**, indique se os dados da guia a ser gerada pertence a **"Matriz"** ou a **"Filial"** e selecione a(s) **"Empresas"** e **"Departamentos"**.
 
@@ -166,17 +146,13 @@ Em seguida, em **Dados da Folha**, selecione o **"Tipo de folha"**, a **"Referê
 
 Preencha os **Valores** referentes ao **"Faturamento"**, **"Autônomo/Funrural"**, aos índices de **"Atualização Monetária"** e **"Juros/Multas"**.
 
-Depois, clique na aba **"Compensações"** para informar as devidas compensações. Acione então, o botão **"Inserir Compensação"** e preencha a **"Referência"**, os códigos da **"Empresa"**, **"Parceiro"** e **"Natureza"**, o **"Vlr. Original"**, o **"Saldo a Comp."**, a **"Dt. Recolhimento"** e clique no botão **"Salvar"**.
-
-![compensaçoes](https://ajuda.sankhya.com.br/hc/article_attachments/15775105291543)
+Depois, clique na aba **"Compensações"** para informar as devidas compensações. Acione então, o botão ![inserir](https://ajuda.sankhya.com.br/hc/article_attachments/15775307604759) **"Inserir Compensação"** e preencha a **"Referência"**, os códigos da **"Empresa"**, **"Parceiro"** e **"Natureza"**, o **"Vlr. Original"**, o **"Saldo a Comp."**, a **"Dt. Recolhimento"** e clique no botão **"Salvar"**.
 
 Para excluir uma Compensação, basta passar o mouse em cima da linha desejada que o botão **"Excluir este registro"** será exibido ao final da mesma linha.
 
 Se tiver valores para retenção, clique na aba **"Valor Retenção"** e habilite a marcação **"Utiliza Valor Retenção"**, assim, os valores já registrados serão apresentados na seção **Registros encontrados**.
 
-![retençao](https://ajuda.sankhya.com.br/hc/article_attachments/15775853944855)
-
-Caso seja necessário alterar algum valor, selecione a linha desejada e clique no botão **"Modo Edição de Registros"**. Mas se precisar inserir outros valores, basta acionar o botão **"Inserir Retenção"** e preencher as informações solicitadas.
+Caso seja necessário alterar algum valor, selecione a linha desejada e clique no botão ![modo](https://ajuda.sankhya.com.br/hc/article_attachments/15776055808919) **"Modo Edição de Registros"**. Mas se precisar inserir outros valores, basta acionar o botão ![inserir](https://ajuda.sankhya.com.br/hc/article_attachments/15776055810071) **"Inserir Retenção"** e preencher as informações solicitadas.
 
 Informe como essa **"Retenção"** será realizada, dentre as seguintes opções:
 
@@ -186,15 +162,11 @@ Informe como essa **"Retenção"** será realizada, dentre as seguintes opções
 
 Para excluir uma Retenção passe o mouse em cima da linha desejada para que o botão **"Excluir este registro"** seja exibido ao final da mesma linha.
 
-Após todas as configurações, pode gerar a guia clicando no botão **"Gerar GPS"** posicionado no canto superior direito da tela.
-
-![guia](https://ajuda.sankhya.com.br/hc/article_attachments/15775808873751)
+Após todas as configurações, pode gerar a guia clicando no botão **"Gerar INSS"** posicionado no canto superior direito da tela.
 
 Conforme demonstrado acima, serão apresentadas na tela as informações para conferência. Sendo possível também imprimir o arquivo ou apenas fechá-lo após conferência.
 
 Por fim, acesse a aba **"Financeiro"** para integrar os valores de compensações e retenções ao financeiro.
-
-![integrar](https://ajuda.sankhya.com.br/hc/article_attachments/15775981742103)
 
 Selecione no campo **"Integrando com financeiro com base na configuração \*"** a base de cálculo para esta integração conforme as seguintes opções: **"INSS"**, **"IRRF"**, **"Autônomos"**, **"Folha"**, **"Salário normal"**, **"Férias"**, **"Rescisão"** e **"FGTS"**. Informe as datas de **"Negociação"**, **"Vencimento"** e **"Entrada e Saída"**, bem como, o código da **"Natureza"**.
 
@@ -208,7 +180,7 @@ A DARF (Documento de Arrecadação de Receitas Federais) é uma guia que serve p
 
 Para gerar o arquivo da DARF, acesse a tela Geração de Guias, clique no menu **"DARF"** e escolha o **"Tipo de DARF"** que deseja gerar entre as opções: **"Individual"**, **"Coletiva"** e **"Receita Bruta"**.
 
-[GIF animado: Imagem 20: Para gerar o arquivo da DARF , acesse a tela Geração de Guias , clique no menu "DARF" e escolha o "Tipo de DARF" que…](https://ajuda.sankhya.com.br/hc/article_attachments/15776192566807)
+[GIF animado: Imagem 10: Para gerar o arquivo da DARF, acesse a tela Geração de Guias, clique no menu "DARF" e escolha o "Tipo de DARF" que…](https://ajuda.sankhya.com.br/hc/article_attachments/15776192566807)
 
 ---
 
@@ -229,13 +201,13 @@ Na seção **"Dados da Folha"** escolha o **"Tipo de Folha"**, o **"Tipo de Rec
 
 ![dados](https://ajuda.sankhya.com.br/hc/article_attachments/15776755470615)
 
-Informe em **"Valores"**, o percentual de **"%Multa"** e **"%Juros"**. 
+Informe em **"Valores"**, o percentual de **"%Multa"** e **"%Juros"**.
 
 ![valores](https://ajuda.sankhya.com.br/hc/article_attachments/15776710554263)
 
-Após preencher todas as informações, clique no botão **"GERAR DARF"**. 
+Após preencher todas as informações, clique no botão **"GERAR DARF"**.
 
-[GIF animado: Imagem 24: Após preencher todas as informações, clique no botão "GERAR DARF" .](https://ajuda.sankhya.com.br/hc/article_attachments/15776266695319)
+[GIF animado: Imagem 14: Após preencher todas as informações, clique no botão "GERAR DARF" .](https://ajuda.sankhya.com.br/hc/article_attachments/15776266695319)
 
 Desse modo, serão apresentadas na tela as informações para conferência. Sendo possível também imprimir o arquivo ou apenas fechá-lo após conferência.
 
@@ -251,7 +223,7 @@ Preencha as mesmas informações citadas acima nas seções Informações Gerai
 
 Depois, basta clicar no botão GERAR DARF.
 
-[GIF animado: Imagem 25: Depois, basta clicar no botão GERAR DARF .](https://ajuda.sankhya.com.br/hc/article_attachments/15776192581399)
+[GIF animado: Imagem 15: Depois, basta clicar no botão GERAR DARF.](https://ajuda.sankhya.com.br/hc/article_attachments/15776192581399)
 
 Assim, serão apresentadas na tela as informações para conferência, sendo possível imprimir o arquivo ou apenas fechá-lo após conferência.
 
@@ -263,7 +235,7 @@ Assim, serão apresentadas na tela as informações para conferência, sendo pos
 
 A DARF Receita Bruta é gerada de forma semelhante às demais, bem como, sua integração com o financeiro.
 
-![Imagem 26: A geração da guia da DARF Receita Bruta é feita exclusivamente por empresas optantes pela desoneração da folha de…](https://ajuda.sankhya.com.br/hc/article_attachments/16590897255319) A geração da guia da DARF Receita Bruta é feita exclusivamente por [empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360057060214-Registro-Fiscal#AbaDesonera%C3%A7%C3%A3odaFolha) optantes pela desoneração da folha de pagamento no todo ou em partes.
+![Imagem 16: A geração da guia da DARF Receita Bruta é feita exclusivamente por empresas optantes pela desoneração da folha de…](https://ajuda.sankhya.com.br/hc/article_attachments/16590897255319) A geração da guia da DARF Receita Bruta é feita exclusivamente por [empresas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360057060214-Registro-Fiscal#AbaDesonera%C3%A7%C3%A3odaFolha) optantes pela desoneração da folha de pagamento no todo ou em partes.
 
 Primeiramente, indique na aba Processamento as Informações Gerais referentes à Geração da guia por e o Código da Empresa para qual deseja gerar a guia.
 
@@ -283,7 +255,7 @@ Por fim, defina os Valores referentes ao percentual de %Multa e %Juros e clique
 
 ### Integração Financeira
 
-![Imagem 30: A integração com o financeiro da guia DARF Receita Bruta será realizada apenas pela geração da guia por Matriz e…](https://ajuda.sankhya.com.br/hc/article_attachments/16805593929111) A integração com o financeiro da guia DARF Receita Bruta será realizada apenas pela geração da guia por Matriz e filiais, de modo que, quando a geração for realizada por Empresa, a aba **"Financeiro"** não será habilitada. O financeiro dessa guia irá integrar apenas o valor total da receita bruta pelo CNPJ raiz, ou seja, Matriz mais filiais ou apenas matriz quando não houver filiais geradas por meio da configuração da opção Matriz e filiais do campo Geração da guia por.
+![Imagem 20: A integração com o financeiro da guia DARF Receita Bruta será realizada apenas pela geração da guia por Matriz e…](https://ajuda.sankhya.com.br/hc/article_attachments/16805593929111) A integração com o financeiro da guia DARF Receita Bruta será realizada apenas pela geração da guia por Matriz e filiais, de modo que, quando a geração for realizada por Empresa, a aba **"Financeiro"** não será habilitada. O financeiro dessa guia irá integrar apenas o valor total da receita bruta pelo CNPJ raiz, ou seja, Matriz mais filiais ou apenas matriz quando não houver filiais geradas por meio da configuração da opção Matriz e filiais do campo Geração da guia por.
 
 Após conferir os valores da guia gerada, pode-se realizar a integração com o financeiro. Para isso, clique na aba Financeiro e, em seguida, selecione a configuração financeira para a integração, a **"Data de Negociação"**, a **"Data de Vencimento"**, a **"Data de Entrada e Saída"**, a **"Natureza"** e o **"Histórico"** e por último, clique no botão **"INTEGRAR FINANCEIRO"**.
 

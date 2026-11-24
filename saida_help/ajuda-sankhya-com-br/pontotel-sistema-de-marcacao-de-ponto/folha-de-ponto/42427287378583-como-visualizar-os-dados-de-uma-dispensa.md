@@ -3,7 +3,7 @@ id: "42427287378583"
 titulo: "Como visualizar os dados de uma dispensa (atestado)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427287378583-Como-visualizar-os-dados-de-uma-dispensa-atestado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:26Z"
+atualizado_em: "2026-11-11T16:12:48Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d1b8501d7aff086bb3", "sync_hash_4b2c08ed07fd"]
 ---
 
@@ -37,5 +37,3 @@ Visualizar os dados de uma dispensa ou atestado médico no sistema Pontotel é u
 ![Imagem 5: Na tela exibida, clique em ver todas as informações da dispensa para acessar os detalhes completos, como o motivo,…](https://storage.crisp.chat/users/helpdesk/website/-/1/4/f/c/14fc402dccdf9900/84d101eb-7c77-4df1-8389-74373d_1u1jcqm.png)
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

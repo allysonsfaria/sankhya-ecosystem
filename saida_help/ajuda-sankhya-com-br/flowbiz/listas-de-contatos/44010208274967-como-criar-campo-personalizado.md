@@ -3,7 +3,7 @@ id: "44010208274967"
 titulo: "Como criar campo personalizado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010208274967-Como-criar-campo-personalizado"
 trilha: "Flowbiz > Listas de Contatos"
-atualizado_em: "2026-10-05T18:33:00Z"
+atualizado_em: "2026-11-11T16:07:19Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_69", "sync_hash_072e1ba5c053"]
 ---
 
@@ -48,5 +48,3 @@ Por exemplo, em um campo com o nome feminino, vai salvar na lista com o valor F 
 Além disso, desta forma fica muito mais fácil, por exemplo, chamar o cliente pelo nome nas suas campanhas, pois o ID do campo será único, não importando em qual lista o contato está cadastrado.
 
 Pronto, basta clicar em **“Criar Campo personalizado”** e seu campo será criado.
-
-Caso ainda fique com alguma dúvida, acione o suporte no chat da ferramenta.

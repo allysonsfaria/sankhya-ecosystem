@@ -3,7 +3,7 @@ id: "42427467945495"
 titulo: "Como usar os campos de aniversário do cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427467945495-Como-usar-os-campos-de-anivers%C3%A1rio-do-cliente"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:01:59Z"
+atualizado_em: "2026-11-11T16:10:37Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_7959791", "sync_hash_be167d5b1c04"]
 ---
 
@@ -48,7 +48,7 @@ Também é possível criar uma **aba** utilizando essa mesma condição. Para is
 
 Você pode configurar uma automação que será executada de forma periódica para enviar um e-mail de felicitação aos seus clientes na data de aniversário.
 
-**⚠️ Importante:** para realizar esse passo, é necessário ter contratado o **Módulo de Automações**. Caso ainda não tenha, entre em contato com o **Suporte** ou com a sua **Gerente de Contas** para obter mais informações.
+**⚠️ Importante:** para realizar esse passo, é necessário ter contratado o **Módulo de Automações**.
 
 - Acesse **Administração** > **Automações;**
 - Selecione **Cliente** > **Nova automação;**
@@ -71,5 +71,3 @@ Você pode configurar uma automação que será executada de forma periódica pa
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

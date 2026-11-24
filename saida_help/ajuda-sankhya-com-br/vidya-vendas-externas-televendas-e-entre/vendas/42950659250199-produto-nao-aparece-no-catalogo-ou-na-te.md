@@ -3,7 +3,7 @@ id: "42950659250199"
 titulo: "Produto não Aparece no Catálogo ou na Tela de Vendas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950659250199-Produto-n%C3%A3o-Aparece-no-Cat%C3%A1logo-ou-na-Tela-de-Vendas"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Vendas"
-atualizado_em: "2026-08-24T16:07:57Z"
+atualizado_em: "2026-11-11T16:09:00Z"
 rotulos: ["sync_hc", "vidya", "vidya_593583", "sync_hash_3730346cc44a"]
 ---
 
@@ -31,8 +31,6 @@ O vendedor tenta buscar por um ou vários produtos específicos no catálogo dig
 2. **Forçar Recebimento no App:** No Vidya Force, vá até a área de sincronização e execute o comando **"Sincronizar agora"** ou **"Forçar sincronização"**.
 3. **Limpeza de Filtros:** No topo da tela do catálogo, remova todos os chips, categorias ou filtros aplicados para abrir a listagem completa.
 4. **Reinstalação Limpa:** Se persistir, limpe o armazenamento do celular, desinstale o app, baixe a versão mais recente e faça uma sincronização inicial completa.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se a flag de mobilidade estiver correta no Sankhya, a sincronização for concluída sem erros, e mesmo assim o produto sumir do app.
 - Se múltiplos produtos sumirem das telas ao mesmo tempo de forma generalizada para toda a equipe de campo.

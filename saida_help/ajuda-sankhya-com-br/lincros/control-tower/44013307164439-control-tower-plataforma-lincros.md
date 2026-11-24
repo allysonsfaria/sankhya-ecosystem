@@ -3,7 +3,7 @@ id: "44013307164439"
 titulo: "Control Tower - Plataforma Lincros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013307164439-Control-Tower-Plataforma-Lincros"
 trilha: "Lincros > Control Tower"
-atualizado_em: "2026-10-05T19:53:07Z"
+atualizado_em: "2026-11-11T16:03:37Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432749", "sync_hash_6731c79a3c0b"]
 ---
 
@@ -19,4 +19,4 @@ Em cada menu, você encontra um conteúdo diferente.
 
 Fique  à vontade e venha conhecer melhor ainda seu Produto!
 
-Não encontrou o que procurava? Basta enviar um e-mail para **atendimento@lincros.com** ou entre em contato conosco pelos telefones: **+55 47 3237-7349.**
+Não encontrou o que procurava?

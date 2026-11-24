@@ -3,7 +3,7 @@ id: "42427288072471"
 titulo: "Atestado Médico ou Declaração de Comparecimento: Qual a diferença e como lançar na Pontotel?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427288072471-Atestado-M%C3%A9dico-ou-Declara%C3%A7%C3%A3o-de-Comparecimento-Qual-a-diferen%C3%A7a-e-como-lan%C3%A7ar-na-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:40Z"
+atualizado_em: "2026-11-11T16:12:42Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_8c3a59ba6a4e", "pontotel_6a3329d8c832f66ee4526f30"]
 ---
 
@@ -44,5 +44,3 @@ Se você possui um **Atestado Médico** que recomenda afastamento por **um ou ma
 ---
 
 Pronto! Agora você sabe a diferença entre os documentos e qual processo de lançamento utilizar para cada um deles na plataforma.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

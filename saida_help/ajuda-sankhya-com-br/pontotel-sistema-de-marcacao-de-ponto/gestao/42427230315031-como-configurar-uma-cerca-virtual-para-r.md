@@ -3,7 +3,7 @@ id: "42427230315031"
 titulo: "Como configurar uma cerca virtual para restringir o registro de ponto no local de trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427230315031-Como-configurar-uma-cerca-virtual-para-restringir-o-registro-de-ponto-no-local-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:56Z"
+atualizado_em: "2026-11-11T16:13:35Z"
 rotulos: ["sync_hc", "pontotel_6a332851bc1d9d4e54cdc545", "sync_hash_8352f3516aac", "pontotel"]
 ---
 
@@ -103,5 +103,3 @@ Veja abaixo como fazer a configuração completa da cerca virtual para registro 
 ---
 
 Com essa configuração, você garante que os registros de ponto sejam realizados apenas dentro do local definido, proporcionando maior controle e segurança nos apontamentos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

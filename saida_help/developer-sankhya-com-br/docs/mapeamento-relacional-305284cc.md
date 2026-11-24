@@ -2,12 +2,10 @@
 id: "https://developer.sankhya.com.br/docs/mapeamento-relacional"
 titulo: "🗄️Mapeamento Objeto-Relacional (ORM)"
 url: "https://developer.sankhya.com.br/docs/mapeamento-relacional"
-atualizado_em: "2026-09-08T19:13:49.000Z"
+trilha: "Docs > Mapeamento Relacional"
 ---
 
 # 🗄️Mapeamento Objeto-Relacional (ORM)
-
-<br />
 
 # Mapeamento Objeto-Relacional (ORM)
 
@@ -21,7 +19,7 @@ A base do ORM é mapear uma classe Java para uma tabela do banco de dados.
 
 Use a anotação `@JapeEntity` para declarar que uma classe representa uma entidade do sistema e está vinculada a uma tabela.
 
-```java
+```
 @JapeEntity(entity = "NomeDaEntidade", table = "NOME_DA_TABELA")
 public class MinhaEntidade {
     // ... campos e métodos
@@ -32,7 +30,7 @@ public class MinhaEntidade {
 
 A anotação `@Id` é usada para marcar o campo que corresponde à chave primária da tabela.
 
-```java
+```
 @JapeEntity(entity = "EntidadeA", table = "TABELA_ENTIDADE_A")
 public class EntidadeA {
     @Id
@@ -49,7 +47,7 @@ Para tabelas com chaves primárias compostas (mais de uma coluna), utilize as an
 **Passo 1: Crie a classe da chave**
 Esta classe deve conter os campos que formam a chave e ser anotada com `@Embeddable`.
 
-```java
+```
 @Embeddable // Marca a classe como "embutível"
 public class ItemNotaPK implements Serializable {
     @Column(name = "NUNOTA")
@@ -65,7 +63,7 @@ public class ItemNotaPK implements Serializable {
 **Passo 2: Utilize a chave na entidade principal**
 Na sua entidade, use `@Id` para incorporar a classe da chave composta.
 
-```java
+```
 @JapeEntity(entity = "ItemNota", table = "TGFITE")
 public class ItemNota {
     @Id
@@ -81,12 +79,12 @@ public class ItemNota {
 
 A anotação `@Column` vincula um atributo da sua classe a uma coluna específica da tabela.
 
-```java
+```
 @Column(name = "NOME_PROJETO")
 private String nome;
 ```
 
-***
+---
 
 ## Mapeando Relacionamentos
 
@@ -98,7 +96,7 @@ Representa uma relação onde um registro de uma entidade (Pai) pode estar assoc
 
 **Exemplo:** Um `Pedido` que possui vários `ItemPedido`.
 
-```java
+```
 // Entidade Pai: Pedido
 @JapeEntity(entity = "CabecalhoNota", table = "TGFCAB")
 public class Pedido {
@@ -135,12 +133,12 @@ public class ItemPedido {
 }
 ```
 
-**Regras do&#x20;**`@OneToMany`**:**
+**Regras do** `@OneToMany`**:**
 
-* O tipo do atributo deve ser uma `Collection` (como `List` ou `Set`) de outra entidade.
-* É **proibido** usar `@Column` em um campo com `@OneToMany`.
-* Use o atributo `relationship` para definir o mapeamento de colunas em `@OneToMany`.
-* **NÃO** use `@JoinColumn`/`@JoinColumns` em `@OneToMany` (são exclusivos para `@ManyToOne`/`@OneToOne`).
+- O tipo do atributo deve ser uma `Collection` (como `List` ou `Set`) de outra entidade.
+- É **proibido** usar `@Column` em um campo com `@OneToMany`.
+- Use o atributo `relationship` para definir o mapeamento de colunas em `@OneToMany`.
+- **NÃO** use `@JoinColumn`/`@JoinColumns` em `@OneToMany` (são exclusivos para `@ManyToOne`/`@OneToOne`).
 
 ### 2. Muitos-para-Um (`@br.com.sankhya.studio.persistence.ManyToOne`)
 
@@ -148,7 +146,7 @@ Representa o lado "muitos" da relação, onde vários registros de uma entidade 
 
 **Exemplo:** Vários `Produto`s que pertencem a uma única `CategoriaProduto`.
 
-```java
+```
 // Entidade "Muitos": Produto
 @JapeEntity(entity = "Produto", table = "TGFPRO")
 public class Produto {
@@ -184,10 +182,10 @@ public class CategoriaProduto {
 }
 ```
 
-**Regras do&#x20;**`@ManyToOne`**:**
+**Regras do** `@ManyToOne`**:**
 
-* É **obrigatório** usar `@JoinColumn` ou `@JoinColumns` para especificar o mapeamento da chave estrangeira.
-* **NÃO** use `@Column` em relacionamentos (use apenas em campos simples).
+- É **obrigatório** usar `@JoinColumn` ou `@JoinColumns` para especificar o mapeamento da chave estrangeira.
+- **NÃO** use `@Column` em relacionamentos (use apenas em campos simples).
 
 ### 3. Um-para-Um (`@br.com.sankhya.studio.persistence.OneToOne`)
 
@@ -195,7 +193,7 @@ Representa uma relação onde um registro de uma entidade está associado a exat
 
 **Exemplo:** Um `Usuario` que tem um único `PerfilUsuario`.
 
-```java
+```
 // Entidade Principal: Usuario
 @JapeEntity(entity = "Usuario", table = "TSIUSU")
 public class Usuario {
@@ -232,12 +230,12 @@ public class PerfilUsuario {
 }
 ```
 
-**Regras do&#x20;**`@OneToOne`**:**
+**Regras do** `@OneToOne`**:**
 
-* É **obrigatório** usar `@JoinColumn` ou `@JoinColumns` no lado que detém a chave estrangeira.
-* **NÃO** use `@Column` em relacionamentos (use apenas em campos simples).
+- É **obrigatório** usar `@JoinColumn` ou `@JoinColumns` no lado que detém a chave estrangeira.
+- **NÃO** use `@Column` em relacionamentos (use apenas em campos simples).
 
-***
+---
 
 ## Reverse Column: `@OneToOne` e `@ManyToOne`
 
@@ -246,7 +244,7 @@ da chave estrangeira em operações de `Cascade.MERGE`, `Cascade.UPDATE` e `Casc
 
 Se esta não estiver preenchida, utilizaremos os métodos `default` do Jape para capturar a primeira coluna da chave primária.
 
-***
+---
 
 ## Estratégias de Carregamento (`FetchType` vs `@Lazy`)
 
@@ -256,7 +254,7 @@ Atualmente, o SDK suporta apenas o carregamento sob demanda (`Lazy Loading`) ent
 
 Com **Lazy Loading**, os dados de uma entidade relacionada **não são carregados na consulta inicial**. O acesso ao banco de dados ocorre **somente quando o relacionamento é acessado pela primeira vez**, por meio do getter.
 
-```java
+```
 @ManyToOne(fetchType = FetchType.LAZY)
 @JoinColumn(
     name = "CODPARC",
@@ -266,7 +264,7 @@ Com **Lazy Loading**, os dados de uma entidade relacionada **não são carregado
 private Cliente cliente;
 ```
 
-***
+---
 
 ### Lazy Loading com `@Lazy` - Demais campos
 
@@ -274,24 +272,24 @@ Campos simples podem ser anotados com `@Lazy` para que seu valor **só seja recu
 
 **Restrições:**
 
-* ❌ Não se aplica a campos anotados com `@Id`.
-* ❌ Não se aplica a campos de relacionamento (`@OneToMany`, `@ManyToOne`, `@OneToOne`).
+- ❌ Não se aplica a campos anotados com `@Id`.
+- ❌ Não se aplica a campos de relacionamento (`@OneToMany`, `@ManyToOne`, `@OneToOne`).
 
 #### Atenção ao `toString()`
 
-Para garantir que o campo anotado com `@Lazy` permaneça realmente lazy, **é obrigatório removê-lo do&#x20;**`toString()`**&#x20;da entidade**. Caso contrário, operações aparentemente inofensivas — como logs ou `System.out.println` — podem disparar o carregamento do campo, tornando-o **EAGER na prática**.
+Para garantir que o campo anotado com `@Lazy` permaneça realmente lazy, **é obrigatório removê-lo do** `toString()` **da entidade**. Caso contrário, operações aparentemente inofensivas — como logs ou `System.out.println` — podem disparar o carregamento do campo, tornando-o **EAGER na prática**.
 
 #### Serialização em Controllers
 
-Em `@Controller` (antigo `@Service`), a serialização de campos `@Lazy` **não ocorre automaticamente**. Isso acontece porque utilizamos **Gson**, que serializa diretamente a partir dos *fields*, e não dos *getters* (como o Jackson).
+Em `@Controller` (antigo `@Service`), a serialização de campos `@Lazy` **não ocorre automaticamente**. Isso acontece porque utilizamos **Gson**, que serializa diretamente a partir dos fields, e não dos getters (como o Jackson).
 
 Dessa forma, para obter uma serialização controlada e previsível, é necessário criar um **Mapper com MapStruct** e converter a entidade `Jape` para um **DTO**.
 
-🔗 Referência: [MapStruct](50_mapstruct.md)
+🔗 Referência: [MapStruct](https://developer.sankhya.com.br/docs/50_mapstruct.md)
 
 **Exemplo:**
 
-```java
+```
 @JapeEntity(entity = "Documento", table = "AD_DOC")
 public class Documento {
     @Id
@@ -305,32 +303,32 @@ public class Documento {
 }
 ```
 
-***
+---
 
 **Vantagens:**
 
-* **Performance:** Reduz o tempo de carregamento inicial, evitando consultas desnecessárias.
-* **Eficiência:** Diminui o consumo de memória ao carregar apenas os dados efetivamente utilizados.
+- **Performance:** Reduz o tempo de carregamento inicial, evitando consultas desnecessárias.
+- **Eficiência:** Diminui o consumo de memória ao carregar apenas os dados efetivamente utilizados.
 
 **Ponto de Atenção:**
 
-* O carregamento lazy é disparado **exclusivamente pela chamada do getter**.
-* Até que `getCliente()` seja executado, o campo `cliente` permanecerá `null`.
-* **Errado:** `if (pedido.cliente == null)`
-* **Correto:** `if (pedido.getCliente() == null)`
+- O carregamento lazy é disparado **exclusivamente pela chamada do getter**.
+- Até que `getCliente()` seja executado, o campo `cliente` permanecerá `null`.
+- **Errado:** `if (pedido.cliente == null)`
+- **Correto:** `if (pedido.getCliente() == null)`
 
-***
+---
 
 ## Tipos de dados para campos `TEXT_BOX` e `FILE`
 
 ### `DataType.TEXT_BOX`
 
-* Pode ser mapeado como `char[]` ou `br.com.sankhya.sdk.data.structures.Text`.
-* **Recomendação:** Prefira `Text` para campos de texto grande, pois oferece melhor integração, menor consumo de memória e melhor suporte a lazy loading.
+- Pode ser mapeado como `char[]` ou `br.com.sankhya.sdk.data.structures.Text`.
+- **Recomendação:** Prefira `Text` para campos de texto grande, pois oferece melhor integração, menor consumo de memória e melhor suporte a lazy loading.
 
 É possível criar um `Text` a partir de um `char[]` ou `String`:
 
-```java
+```
 // A partir de um char[]
 Text fromCharArray = Text.of(new char[]{'t','e','s','t','e'});
 
@@ -338,16 +336,16 @@ Text fromCharArray = Text.of(new char[]{'t','e','s','t','e'});
 Text fromString = Text.of("teste");
 ```
 
-***
+---
 
 ### `DataType.FILE`
 
-* Pode ser mapeado como `byte[]` ou `br.com.sankhya.sdk.data.structures.Binary`.
-* **Recomendação:** Prefira `Binary` para manipulação mais eficiente de arquivos binários.
+- Pode ser mapeado como `byte[]` ou `br.com.sankhya.sdk.data.structures.Binary`.
+- **Recomendação:** Prefira `Binary` para manipulação mais eficiente de arquivos binários.
 
 O `Binary` permite trabalhar com arquivos grandes de forma mais segura e eficiente, evitando carga total em memória.
 
-```java
+```
 // A partir de um byte[]
 Binary fromByteArray = Binary.of(new byte[]{1,2,3});
 
@@ -356,7 +354,7 @@ InputStream inputStream = loadFile();
 Binary binary = Binary.of(inputStream);
 ```
 
-***
+---
 
 ## Orphan Removal Strategy
 
@@ -364,16 +362,16 @@ Em alguns cenários, uma operação em cascata pode provocar a perda do vínculo
 
 Atualmente, existem duas estratégias de remoção de objetos órfãos disponíveis:
 
-| Estratégia | Descrição                                                                                                                                                                      |
-| :--------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `NONE`     | Nenhuma ação é executada. O relacionamento entre as entidades fica intacto. Muito útil entre relacionamentos de entidades nativas, que não se deseja gerar efeitos colaterais. |
-| `DETACH`   | Define o valor da chave estrangeira da entidade Filha como `NULL`, desvinculando-a do Pai sem removê-la do banco de dados.                                                     |
+| Estratégia | Descrição |
+| --- | --- |
+| `NONE` | Nenhuma ação é executada. O relacionamento entre as entidades fica intacto. Muito útil entre relacionamentos de entidades nativas, que não se deseja gerar efeitos colaterais. |
+| `DETACH` | Define o valor da chave estrangeira da entidade Filha como `NULL`, desvinculando-a do Pai sem removê-la do banco de dados. |
 
 ### Exemplo
 
 O desenvolvedor possui as entidades `EntidadeA` e `EntidadeB`:
 
-```java
+```
 @JapeEntity(entity = "EntidadeA", table = "TB_ENTIDADE_A")
 public class EntidadeA {
     @Id
@@ -414,21 +412,21 @@ public class EntidadeB {
 `TB_ENTIDADE_A`:
 
 | ID | DESCRICAO |
-| :- | :-------- |
-| 1  | teste     |
+| --- | --- |
+| 1 | teste |
 
 `TB_ENTIDADE_B`:
 
 | ID | ID\_ENTIDADE\_A |
-| :- | :-------------- |
-| 1  | 1               |
-| 2  | 1               |
+| --- | --- |
+| 1 | 1 |
+| 2 | 1 |
 
 #### Operação de remoção
 
 O código abaixo remove a referência que a entidade `EntidadeB` com `ID = 2L` possui para `EntidadeA`:
 
-```java
+```
 EntidadeA entidadeA = repository.findOne(1L).get();
 List<EntidadeB> entidadesB = entidadeA.getEntidadesB();
 Iterator<EntidadeB> iterator = entidadesB.iterator();
@@ -448,13 +446,13 @@ Após a execução, a entidade `EntidadeB` de ID `2L` permanecerá no banco, mas
 
 É importante ressaltar que a operação acima exige ao menos um cascade: `Cascade.MERGE`. Sem este os relacionamentos não são atualizados. No exemplo acima, utilizamos `Cascade.ALL`.
 
-<Callout icon="⚠️" theme="warn">
-  ### Observação Importante
+> ⚠️
+>
+> ### Observação Importante
+>
+> A remoção de órfãos é uma funcionalidade poderosa, que facilita a manutenção da integridade entre entidades relacionadas. No entanto, seu uso incorreto pode causar a perda acidental de vínculos entre entidades que não deveriam ser alteradas.
 
-  A remoção de órfãos é uma funcionalidade poderosa, que facilita a manutenção da integridade entre entidades relacionadas. No entanto, seu uso incorreto pode causar a perda acidental de vínculos entre entidades que não deveriam ser alteradas.
-</Callout>
-
-***
+---
 
 ## Operações em Cascata (`Cascade`)
 
@@ -464,20 +462,20 @@ O `cascade` define como as operações (criar, atualizar, excluir) em uma entida
 > Ainda assim, é uma boa prática documentar o comportamento esperado na anotação `@OneToMany(cascade = ...)` para clareza do código.
 > Mapear corretamente agora, permite que seu código já esteja preparado para quando o suporte a `cascade` via anotações for implementado.
 
-| Tipo de Cascade  | Descrição                                                                                                                                                                                          |
-| :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `Cascade.NONE`   | (Padrão) Nenhuma operação é propagada. Cada entidade deve ser salva individualmente.                                                                                                               |
-| `Cascade.CREATE` | Ao salvar a entidade pai, as entidades filhas associadas (que ainda não existem) também são persistidas automaticamente.                                                                           |
-| `Cascade.UPDATE` | Ao atualizar a entidade pai, as entidades filhas associadas também têm seus dados sincronizados.                                                                                                   |
-| `Cascade.DELETE` | Ao excluir a entidade pai, as entidades filhas associadas também são removidas do banco de dados.                                                                                                  |
-| `Cascade.MERGE`  | Sincroniza as entidades relacionadas, vinculando ambas conforme necessário. Exemplo: ao criar/editar a entidade B a partir de A, o relacionamento entre A e B é estabelecido em ambos os sentidos. |
-| `Cascade.ALL`    | Propaga todas as operações (`CREATE`, `UPDATE`, `DELETE`, `MERGE`).                                                                                                                                |
+| Tipo de Cascade | Descrição |
+| --- | --- |
+| `Cascade.NONE` | (Padrão) Nenhuma operação é propagada. Cada entidade deve ser salva individualmente. |
+| `Cascade.CREATE` | Ao salvar a entidade pai, as entidades filhas associadas (que ainda não existem) também são persistidas automaticamente. |
+| `Cascade.UPDATE` | Ao atualizar a entidade pai, as entidades filhas associadas também têm seus dados sincronizados. |
+| `Cascade.DELETE` | Ao excluir a entidade pai, as entidades filhas associadas também são removidas do banco de dados. |
+| `Cascade.MERGE` | Sincroniza as entidades relacionadas, vinculando ambas conforme necessário. Exemplo: ao criar/editar a entidade B a partir de A, o relacionamento entre A e B é estabelecido em ambos os sentidos. |
+| `Cascade.ALL` | Propaga todas as operações (`CREATE`, `UPDATE`, `DELETE`, `MERGE`). |
 
 #### Exemplo de Configuração no Dicionário de Dados
 
 Para um relacionamento `OneToMany` de `EntidadePai` para `EntidadeFilha`, a configuração de um `Cascade.ALL` seria:
 
-```xml
+```
 <?xml version="1.0" encoding="iso-8859-1"?>
 <metadados>
     <table name="TB_ENTIDADE_PAI">
@@ -500,7 +498,7 @@ Para um relacionamento `OneToMany` de `EntidadePai` para `EntidadeFilha`, a conf
 </metadados>
 ```
 
-***
+---
 
 ## Boas Práticas e Considerações
 
@@ -510,7 +508,7 @@ Quando duas entidades se referenciam mutuamente, a chamada do método `toString(
 
 **Solução:** Exclua o `toString()` do lado "fraco" da relação (geralmente, o lado `@ManyToOne`). Se estiver usando Lombok, a anotação `@ToString.Exclude` resolve isso facilmente.
 
-```java
+```
 // Lado "Fraco": ItemPedido
 @Data
 @JapeEntity(entity = "ItemNota", table = "TGFITE")
@@ -526,9 +524,9 @@ public class ItemPedido {
 
 ### 2. Não Inicialize Coleções
 
-Deixe que o framework gerencie a inicialização das coleções de relacionamentos. Inicializá-las manualmente pode interferir no mecanismo de *Lazy Loading*.
+Deixe que o framework gerencie a inicialização das coleções de relacionamentos. Inicializá-las manualmente pode interferir no mecanismo de Lazy Loading.
 
-```java
+```
 // ? BOM: A coleção não é inicializada.
 @OneToMany(
     relationship = {@Relationship(fromField = "ID", toField = "ID_CLIENTE")}
@@ -546,7 +544,7 @@ private List<Pedido> pedidos = new ArrayList<>();
 
 Para manter a consistência em relacionamentos bidirecionais, crie métodos para adicionar e remover itens que atualizam os dois lados da relação ao mesmo tempo.
 
-```java
+```
 // Na classe Pedido
 public class Pedido {
     @OneToMany(
@@ -565,3 +563,9 @@ public class Pedido {
     }
 }
 ```
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

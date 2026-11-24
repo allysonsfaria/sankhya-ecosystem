@@ -3,7 +3,7 @@ id: "44010314401047"
 titulo: "Como integrar a Shopify com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010314401047-Como-integrar-a-Shopify-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:34:59Z"
+atualizado_em: "2026-11-11T16:07:09Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_96", "sync_hash_495bedf35e1e"]
 ---
 
@@ -66,7 +66,5 @@ Habilite apenas esses quatro escopos.** Não é necessário conceder permissões
 - Abra o aplicativo criado para a Flowbiz.
 - Clique em Instalar App.
 - Confirme a instalação
-
-![Imagem 13: E por fim, basta copiar a chave "Client ID" e "Client Secret" e enviar ao time de suporte técnico , pelo e-mail:…](https://ajuda.sankhya.com.br/hc/article_attachments/44010333320087)![Imagem 14: E por fim, basta copiar a chave "Client ID" e "Client Secret" e enviar ao time de suporte técnico , pelo e-mail:…](https://ajuda.sankhya.com.br/hc/article_attachments/44010317438871)E por fim, basta copiar a chave "Client ID" e "Client Secret" e **enviar ao time de suporte técnico**, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)
 
 Após o envio das credenciais, o time técnico dará continuidade ao processo de integração.

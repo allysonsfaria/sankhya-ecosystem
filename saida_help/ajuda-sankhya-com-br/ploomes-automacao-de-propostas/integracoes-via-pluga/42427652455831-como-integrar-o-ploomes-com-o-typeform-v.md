@@ -3,7 +3,7 @@ id: "42427652455831"
 titulo: "Como integrar o Ploomes com o Typeform (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427652455831-Como-integrar-o-Ploomes-com-o-Typeform-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:33Z"
+atualizado_em: "2026-11-11T16:09:33Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_9011083", "sync_hash_32baf756237c"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_9011083", "sync_hash_32baf756237c"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o Typeform
 
@@ -51,4 +49,4 @@ A **cada nova resposta** no Typeform, criar/atualizar um card ou cliente no Ploo
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.co](mailto:suporte@pluga.co)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.

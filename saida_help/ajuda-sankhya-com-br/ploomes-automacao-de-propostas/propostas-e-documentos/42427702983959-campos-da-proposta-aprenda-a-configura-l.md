@@ -3,7 +3,7 @@ id: "42427702983959"
 titulo: "Campos da proposta: aprenda a configurá-los"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427702983959-Campos-da-proposta-aprenda-a-configur%C3%A1-los"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-11T16:13:54Z"
+atualizado_em: "2026-11-11T16:09:18Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452289", "sync_hash_df86e9624c3d"]
 ---
 
@@ -45,8 +45,6 @@ Agora, vou adicionar o campo inteligente:
 E o modelo ficará assim:
 
 [![Imagem 7: E o modelo ficará assim:](https://ploomes-52ceb6b026db.intercom-attachments-7.com/i/o/369328042/25f566bf768c0e82874573fd/image.png-expires%3D1619463600-signature%3D2b6fd1795d078a6d76805f7bc757a9aa9093b12468a12e008830850fdb02a19e?expires=1786536000&signature=18c36366a03efffa0c1c13b3afa03d30e9aab0f347a5d9b33920c297c2a35096&req=dyYuFct2nYVdFb4V1XW4gWEFM%2BMZWKHhMiYgOYzQVLBy9FQI3bRFwAmz4sXV%0AhNKCVovzv06IduLHTOPxvdve0g%3D%3D%0A)](https://downloads.intercomcdn.com/i/o/68565878/977e0510aa2a9260d07af83a/image.png?expires=1619463600&signature=2b6fd1795d078a6d76805f7bc757a9aa9093b12468a12e008830850fdb02a19e)
-
-**Exemplo 2 -** Criar um campo chamado "Frete" do tipo "opções pré-cadastradas" e adicioná-lo no modelo.
 
 Ao clicar em "novo campo", a tela de criação de campo irá se abrir, e você poderá adicionar as opções pré-cadastradas que deseja, e nomear o campo. Após isso, ficará dessa maneira:
 

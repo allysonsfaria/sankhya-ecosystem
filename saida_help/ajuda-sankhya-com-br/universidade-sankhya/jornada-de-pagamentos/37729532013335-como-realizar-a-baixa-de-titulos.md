@@ -3,7 +3,7 @@ id: "37729532013335"
 titulo: "Como realizar a baixa de títulos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37729532013335-Como-realizar-a-baixa-de-t%C3%ADtulos"
 trilha: "Universidade Sankhya > Jornada de Pagamentos"
-atualizado_em: "2026-07-22T14:09:00Z"
+atualizado_em: "2026-11-05T16:04:17Z"
 rotulos: ["Contas", "Movimentação Financeira", "Baixa de Títulos", "Financeiro", "Pagamento"]
 ---
 
@@ -136,7 +136,7 @@ Utilize o botão **+ Filtros**  para encontrar o título que será baixado. Fil
 
 - Clique no botão **Avançar** e escolha como tratar o restante:
 - **Pendência**: Permanecerá como título em aberto. - use essa opção em caso de baixa com valor menor do que o valor do desdobramento.
-- **Desconto**: Será tratado como abatimento. - - use essa opção em caso de baixa com valor maior do que o valor do desdobramento.
+- **Desconto**: Será tratado como abatimento.
 - Caso escolha a opção **Pendência**, preencha o campo **Valores Pendentes:** escolhendo a data do novo vencimento.
 - Clique em **Baixar título** para concluir o processo.
 

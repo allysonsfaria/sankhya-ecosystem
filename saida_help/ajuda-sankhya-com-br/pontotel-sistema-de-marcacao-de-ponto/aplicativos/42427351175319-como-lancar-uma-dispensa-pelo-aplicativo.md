@@ -3,7 +3,7 @@ id: "42427351175319"
 titulo: "Como lançar uma dispensa pelo aplicativo Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427351175319-Como-lan%C3%A7ar-uma-dispensa-pelo-aplicativo-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T13:29:19Z"
+atualizado_em: "2026-11-11T16:11:34Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f34afab0f0f7a86a2fb5", "sync_hash_bef24fa645b3"]
 ---
 
@@ -89,4 +89,3 @@ O aplicativo **Pontotel Gestão** foi desenhado para acompanhar a **evolução**
 ---
 
 Ao lançar a dispensa pelo app, o RH recebe a informação em tempo real na plataforma web (caso o dispositivo esteja conectado à internet), otimizando o fechamento da folha.
-Se precisar de auxílio ou tiver dúvidas quanto ao lançamento da dispensa, entre em contato com o nosso time pelo **Chat** integrado na plataforma ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

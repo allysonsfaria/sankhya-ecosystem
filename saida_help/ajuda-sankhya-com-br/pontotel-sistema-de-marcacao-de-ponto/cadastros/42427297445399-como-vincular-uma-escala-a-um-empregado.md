@@ -3,7 +3,7 @@ id: "42427297445399"
 titulo: "Como vincular uma escala a um empregado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427297445399-Como-vincular-uma-escala-a-um-empregado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:30Z"
+atualizado_em: "2026-11-11T16:12:03Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee085d35b88ba24c04f8", "sync_hash_b84a37fd439c"]
 ---
 
@@ -54,5 +54,3 @@ Neste artigo, você vai ver, passo a passo, como realizar essa vinculação no [
 ---
 
 Vincular corretamente uma escala a um empregado assegura que o sistema Pontotel execute os cálculos de jornadas e banco de horas com precisão, evitando erros futuros. Siga os passos acima, confirme todos os detalhes antes de salvar e garanta que o empregado esteja bem informado quanto à mudança.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

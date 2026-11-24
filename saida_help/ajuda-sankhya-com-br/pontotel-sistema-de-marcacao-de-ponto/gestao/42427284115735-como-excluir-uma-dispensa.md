@@ -3,7 +3,7 @@ id: "42427284115735"
 titulo: "Como excluir uma dispensa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427284115735-Como-excluir-uma-dispensa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:51:41Z"
+atualizado_em: "2026-11-11T16:13:16Z"
 rotulos: ["sync_hc", "sync_hash_9d84fb865a08", "pontotel", "pontotel_6a3328daa91b29a9f02120e7"]
 ---
 
@@ -40,5 +40,3 @@ Confira o passo a passo abaixo.
 ---
 
 Remover dispensas de forma correta assegura que os registros da folha de ponto estejam sempre precisos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

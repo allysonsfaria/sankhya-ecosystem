@@ -3,7 +3,7 @@ id: "44012258020247"
 titulo: "Como abrir um chat por bate-papo no Magis5"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012258020247-Como-abrir-um-chat-por-bate-papo-no-Magis5"
 trilha: "Magis5 > FAQ - Perguntas Frequentes"
-atualizado_em: "2026-10-05T19:23:50Z"
+atualizado_em: "2026-11-11T16:03:55Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048273498", "sync_hash_8f84adec0c05"]
 ---
 
@@ -17,11 +17,9 @@ rotulos: ["sync_hc", "magis5", "magis5_204048273498", "sync_hash_8f84adec0c05"]
 
 Para começar, acesse o **Dashboard do Magis5 HUB** e clique no **ícone de balão de chat**, localizado no canto inferior direito da tela.
 
-Ao clicar no **botão** para iniciar a conversa, você será direcionado para o nosso **chatbot**, que realizará um atendimento automatizado. Ele fará algumas perguntas para entender melhor a sua necessidade e assim te encaminhar para um dos membros da nossa equipe de suporte.
+Ao clicar no **botão** para iniciar a conversa, você será direcionado para o nosso **chatbot**, que realizará um atendimento automatizado.
 
-![Imagem 1: Ao clicar no botão para iniciar a conversa, você será direcionado para o nosso chatbot , que realizará um atendimento…](https://ajuda.sankhya.com.br/hc/article_attachments/44012240536215)
-
-![Imagem 2: Ao clicar no botão para iniciar a conversa, você será direcionado para o nosso chatbot , que realizará um atendimento…](https://ajuda.sankhya.com.br/hc/article_attachments/44012254150039)![Imagem 3: Ao clicar no botão para iniciar a conversa, você será direcionado para o nosso chatbot , que realizará um atendimento…](https://ajuda.sankhya.com.br/hc/article_attachments/44012240780055)
+![Imagem 1: Ao clicar no botão para iniciar a conversa, você será direcionado para o nosso chatbot , que realizará um atendimento…](https://ajuda.sankhya.com.br/hc/article_attachments/44012254150039)![Imagem 2: Ao clicar no botão para iniciar a conversa, você será direcionado para o nosso chatbot , que realizará um atendimento…](https://ajuda.sankhya.com.br/hc/article_attachments/44012240780055)
 
 ### Canais de Atendimento WhatsApp
 

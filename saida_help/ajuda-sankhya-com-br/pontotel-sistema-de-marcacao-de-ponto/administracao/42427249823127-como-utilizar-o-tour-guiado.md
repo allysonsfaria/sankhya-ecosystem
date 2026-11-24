@@ -3,7 +3,7 @@ id: "42427249823127"
 titulo: "Como utilizar o Tour Guiado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427249823127-Como-utilizar-o-Tour-Guiado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:50:30Z"
+atualizado_em: "2026-11-11T16:13:48Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f33554b0cc8d441d7ad1", "sync_hash_3a3ebbd719fe"]
 ---
 
@@ -80,5 +80,3 @@ O Tour Guiado agora está disponível nos idiomas **inglês** e **espanhol**, pr
 ---
 
 Com o Tour Guiado, o aprendizado da plataforma se tornam muito mais simples, rápidos e organizados, permitindo que sua equipe aproveite ao máximo os recursos da Pontotel desde os primeiros acessos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

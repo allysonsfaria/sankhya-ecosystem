@@ -3,7 +3,7 @@ id: "44009359740567"
 titulo: "07. Como enviar sugestões de melhoria para os nossos produtos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009359740567-07-Como-enviar-sugest%C3%B5es-de-melhoria-para-os-nossos-produtos"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:10:14Z"
+atualizado_em: "2026-11-11T16:07:55Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946744066", "sync_hash_75061586d224"]
 ---
 
@@ -14,9 +14,8 @@ rotulos: ["sync_hc", "mindsight", "mindsight_200946744066", "sync_hash_75061586d
 ## Como faço para enviar uma sugestão de melhoria?
 
 1. Acesse o **Portal do Cliente** [aqui](https://suporte.mindsight.com.br/tickets-view?offset=0).
-2. Clique em **"Abrir um novo chamado"**.
-3. Em **"Selecione como podemos te ajudar"**, escolha a opção **"Tenho uma sugestão de melhoria para o produto"**.
-4. Preencha os campos obrigatórios com os detalhes da sua sugestão, incluindo o impacto dela.
+2. Em **"Selecione como podemos te ajudar"**, escolha a opção **"Tenho uma sugestão de melhoria para o produto"**.
+3. Preencha os campos obrigatórios com os detalhes da sua sugestão, incluindo o impacto dela.
 
 Por fim, envie sua sugestão, e ela será encaminhada diretamente para a nossa equipe de Produtos.
 

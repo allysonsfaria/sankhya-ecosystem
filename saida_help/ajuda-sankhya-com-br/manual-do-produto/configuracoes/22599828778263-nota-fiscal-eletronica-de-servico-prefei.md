@@ -3,7 +3,7 @@ id: "22599828778263"
 titulo: "Nota Fiscal Eletrônica de Serviço - Prefeituras: Estado Mato Grosso do Sul"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul"
 trilha: "Manual do Produto > Configurações e Cadastros > Configurações"
-atualizado_em: "2026-07-29T13:42:16Z"
+atualizado_em: "2026-11-17T18:22:49Z"
 rotulos: ["ISS", "Configuração", "Cidades", "Prefeituras", "NFS-e", "Estado Mato Grosso do Sul"]
 ---
 
@@ -11,8 +11,9 @@ rotulos: ["ISS", "Configuração", "Cidades", "Prefeituras", "NFS-e", "Estado Ma
 
 Nesse artigo serão apresentadas as especificações de emissão de NFS-e das cidades localizadas no estado do Mato Grosso do Sul, para conhecê-las acesse os links abaixo:
 
-| **Cidades** | |
+|  |  |
 | --- | --- |
+| **Cidades** |  |
 | [Batayporã/MS](https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul#bataypor%C3%A3/ms) | [Dourados/MS](https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul#dourados/ms) |
 | [Camapuã/MS](https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul#camapua/ms) | [Rio Brilhante/MS](https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul#riobrilhante/ms) |
 | [Campo Grande/MS](https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul#campogrande/ms) | [São Gabriel do Oeste/MS](https://ajuda.sankhya.com.br/hc/pt-br/articles/22599828778263-Nota-Fiscal-Eletr%C3%B4nica-de-Servi%C3%A7o-Prefeituras-Estado-Mato-Grosso-do-Sul#saogabrieldooeste) |
@@ -38,22 +39,24 @@ O sistema encontra-se apto para emitir NFS-e para o município de Camapuã.
 
 Os seguintes cadastros estão envolvidos:
 
-![Imagem 1: Na tela Cidades , aba Geral , informe o "Mun. domicílio fiscal" de Campo Grande , sendo este 2701506 e o "Cód.…](https://ajuda.sankhya.com.br/hc/article_attachments/23966535223063) Na tela [Cidades](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110913-Cidades), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110913-Cidades#abageral), informe o **"Mun. domicílio fiscal"** de Campo Grande, sendo este 2701506 e o **"Cód. município SIAFI"** 2729.
+![Imagem 1: Na tela Cidades , aba Geral , informe o "Mun. domicílio fiscal" de Campo Grande, sendo este 5002704 e o "Cód. município…](https://ajuda.sankhya.com.br/hc/article_attachments/23966535223063) Na tela [Cidades](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110913-Cidades), aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110913-Cidades#abageral), informe o **"Mun. domicílio fiscal"** de Campo Grande, sendo este 5002704 e o **"Cód. município SIAFI"** 9051.
 
 ![Imagem 2: Nos Tipos de Operação - TOP , acesse a aba NFS-e e configure no campo "Cód. Natureza Oper. ISS (NFS-e)" a natureza a…](https://ajuda.sankhya.com.br/hc/article_attachments/23966510713367) Nos [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#top), acesse a aba [NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abanfse) e configure no campo **"Cód. Natureza Oper. ISS (NFS-e)"** a natureza a ser utilizada na operação. São permitidas as seguintes opções:
 
-| **Código** | **Descrição** |
+|  |  |
 | --- | --- |
+| **Código** | **Descrição** |
 | A | Sem dedução |
 | B | Com dedução/Materiais |
 | C | Imune/Isenta ISSQN |
 | D | Devolução/Simples remessa |
 | J | Intermediação |
 
-![Imagem 3: Acesse as Preferências da Empresa , aba Documentos Fiscais Eletrônicos , sub-aba NFS-e > Geral e defina no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/29304552771607) Acesse as [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa), aba [Documentos Fiscais Eletrônicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abaDocumentosFiscaisEletr%C3%B4nicos), sub-aba [NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#Sub-abaNFS-e) > [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#Sub-abaGeralSub-abaNFS-e)  e  defina no campo **"Regime esp. tributação ISS (NFS-e)"** o regime especial de tributação ISS a ser utilizado pela empresa conforme as opções admitidas:
+![Imagem 3: Acesse as Preferências da Empresa , aba Documentos Fiscais Eletrônicos , sub-aba NFS-e > Geral e defina no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/29304552771607) Acesse as [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa), aba [Documentos Fiscais Eletrônicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abaDocumentosFiscaisEletr%C3%B4nicos), sub-aba [NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#Sub-abaNFS-e) > [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#Sub-abaGeralSub-abaNFS-e) e  defina no campo **"Regime esp. tributação ISS (NFS-e)"** o regime especial de tributação ISS a ser utilizado pela empresa conforme as opções admitidas:
 
-| **Código** | **Descrição** |
+|  |  |
 | --- | --- |
+| **Código** | **Descrição** |
 | C | Isenta de ISS |
 | E | Não Incidência no Município |
 | F | Imune |
@@ -69,7 +72,7 @@ Os seguintes cadastros estão envolvidos:
 
 ---
 
-**![Imagem 4: Informação sobre personalizar a tag <DescricaoRPS> ao emitir NFS-e em Campo Grande/MS : {disponível na versão ≥ 4.34}](https://ajuda.sankhya.com.br/hc/article_attachments/29303892851863) Informação sobre personalizar a tag <DescricaoRPS> ao emitir NFS-e em Campo Grande/MS: {disponível na versão ≥ 4.34}**
+**![Imagem 4: Informação sobre personalizar a tag <DescricaoRPS> ao emitir NFS-e em Campo Grande/MS: {disponível na versão ≥ 4.34}](https://ajuda.sankhya.com.br/hc/article_attachments/29303892851863) Informação sobre personalizar a tag <DescricaoRPS> ao emitir NFS-e em Campo Grande/MS: {disponível na versão ≥ 4.34}**
 
 Se o parâmetro **"Cód. IBGE mun. enviam retenções discriminação serviços DSF - MUNENVRETDISCR"** estiver configurado com o código do município de Campo Grande/MS (5002704), o sistema deve adicionar os dados sobre retenção de impostos na tag **<DescricaoRPS>** do arquivo XML.
 
@@ -107,8 +110,9 @@ Os seguintes cadastros estão envolvidos:
 
 ![Imagem 5: Nos Tipos de Operação - TOP , acesse a aba NFS-e e configure no campo "Cód. Natureza Oper. ISS (NFS-e)" a natureza a…](https://ajuda.sankhya.com.br/hc/article_attachments/23966535223063) Nos [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#top), acesse a aba [NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abanfse) e configure no campo **"Cód. Natureza Oper. ISS (NFS-e)"** a natureza a ser utilizada na operação. São permitidas as seguintes opções:
 
-| **Código** | **Descrição** |
+|  |  |
 | --- | --- |
+| **Código** | **Descrição** |
 | 1 | Exigível |
 | 2 | Não incidência |
 | 3 | Isenção |
@@ -119,8 +123,9 @@ Os seguintes cadastros estão envolvidos:
 
 ![Imagem 6: Acesse as Preferências da Empresa , aba Documentos Fiscais Eletrônicos , sub-aba NFS-e > Geral e defina no campo…](https://ajuda.sankhya.com.br/hc/article_attachments/23966510713367) Acesse as [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa), aba [Documentos Fiscais Eletrônicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abaDocumentosFiscaisEletr%C3%B4nicos), sub-aba [NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#Sub-abaNFS-e) > [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#Sub-abaGeralSub-abaNFS-e) e defina no campo **"Regime esp. trib. ISS (NFS-e)"** o regime especial de tributação ISS a ser utilizado pela empresa conforme as opções admitidas:
 
-| **Código** | **Descrição** |
+|  |  |
 | --- | --- |
+| **Código** | **Descrição** |
 | 1 | Microempresa municipal |
 | 2 | Estimativa |
 | 3 | Sociedade de profissionais |
@@ -134,8 +139,9 @@ Os seguintes cadastros estão envolvidos:
 
 Ao solicitar o cancelamento de uma NFS-e será aberto um pop-up para informar um dos motivos a seguir:
 
-| **Código** | **Descrição** |
+|  |  |
 | --- | --- |
+| **Código** | **Descrição** |
 | 1 | Erro na emissão |
 | 2 | Serviço não prestado |
 | 4 | Duplicidade da nota |

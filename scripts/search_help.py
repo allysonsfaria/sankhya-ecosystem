@@ -9,6 +9,7 @@ import os
 import json
 import re
 import argparse
+sys.stdout.reconfigure(encoding="utf-8")  # console do Windows quebra acentos sem isso
 from pathlib import Path
 
 def get_base_dirs():

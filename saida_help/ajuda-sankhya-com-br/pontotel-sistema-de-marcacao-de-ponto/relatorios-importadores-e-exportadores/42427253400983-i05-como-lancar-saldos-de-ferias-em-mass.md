@@ -3,7 +3,7 @@ id: "42427253400983"
 titulo: "I05 - Como lançar saldos de férias em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427253400983-I05-Como-lan%C3%A7ar-saldos-de-f%C3%A9rias-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:51:04Z"
+atualizado_em: "2026-11-11T16:13:30Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_8e1519a249d3", "pontotel_6a332855282f16165a2cb964"]
 ---
 
@@ -59,5 +59,3 @@ A planilha possui uma aba chamada **Saldo de Férias**, com quatro colunas:
 4. Quando o processo for concluído, será gerado um relatório com o feedback da importação. Certifique-se de que o usuário foi criado, atualizado ou desativado.
 
 Seguindo todos os passos, asseguramos que o sistema reflita de forma precisa os saldos de férias da equipe, mantendo a gestão de férias transparente e confiável.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

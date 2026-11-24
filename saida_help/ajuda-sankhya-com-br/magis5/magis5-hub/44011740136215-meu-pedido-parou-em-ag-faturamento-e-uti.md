@@ -3,7 +3,7 @@ id: "44011740136215"
 titulo: "Meu pedido parou em \"Ag faturamento\" e utilizo o ERP Bling!, e agora?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011740136215-Meu-pedido-parou-em-Ag-faturamento-e-utilizo-o-ERP-Bling-e-agora"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:10:10Z"
+atualizado_em: "2026-11-11T16:04:10Z"
 rotulos: ["sync_hc", "magis5", "magis5_204050489628", "sync_hash_f636841e372c"]
 ---
 
@@ -37,4 +37,4 @@ Agora você deve acessar sua conta Bling!, localizar o pedido dentro da sua cont
 
 **Acesse também o guia do Bling! de como fazer esta correção [clicando aqui](https://ajuda.bling.com.br/hc/pt-br/articles/360037991814-O-que-fazer-com-notas-pendentes-).**
 
-Assim que a correção do pedido for feita dentro do Bling!, o Magis5 Hub irá atualizar o status do pedido. Caso já tenha feito quaisquer ações necessárias e seu pedido ainda permanece com o mesmo status, [entre em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) ou encontre mais guias de ajuda sobre o Bling! [clicando aqui](https://ajuda.magis5.com.br/kb-search-results?term=bling&hsLang=pt-br).
+Assim que a correção do pedido for feita dentro do Bling!, o Magis5 Hub irá atualizar o status do pedido. [clicando aqui](https://ajuda.magis5.com.br/kb-search-results?term=bling&hsLang=pt-br).

@@ -3,7 +3,7 @@ id: "44011127565335"
 titulo: "Por que meus contatos exportados estão sem o número de telefone?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011127565335-Por-que-meus-contatos-exportados-est%C3%A3o-sem-o-n%C3%BAmero-de-telefone"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:55:59Z"
+atualizado_em: "2026-11-11T16:04:49Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_1193", "sync_hash_d3f7e94e4f54"]
 ---
 
@@ -26,14 +26,14 @@ Se os telefones estão faltando aqui, existem duas causas prováveis:
 - **Importação Inicial:** Quando a sua conta Flowbiz foi criada e a lista inicial de clientes foi importada, a coluna de telefones pode não ter sido incluída no arquivo.
 - **Falha no envio dos dados:** A integração da sua plataforma de e-commerce pode não estar enviando o campo de telefone para a Flowbiz no momento da sincronização.
 
-> 💡 **Como resolver?** Se você não tem certeza se a sua plataforma está enviando o telefone via API, entre em contato com o nosso **time de Suporte**. Nós faremos uma análise técnica para avaliar se é possível parametrizar ou corrigir o envio dessa informação.
+> Nós faremos uma análise técnica para avaliar se é possível parametrizar ou corrigir o envio dessa informação.
 
 ### 2. Lista de "Assinantes" (Integração via Script)
 
 A lista de **Assinantes** é alimentada através de uma integração via script (geralmente capturando dados de formulários ou pop-ups no seu site).
 
 - Por padrão, essa integração captura apenas dados básicos (como nome e e-mail) e **geralmente não traz o campo de telefone**.
-- **A boa notícia:** Se o formulário do seu site coleta o número de telefone dos visitantes, nós podemos configurar a Flowbiz para receber esse dado! Basta solicitar essa parametrização ao nosso suporte.
+- **A boa notícia:** Se o formulário do seu site coleta o número de telefone dos visitantes, nós podemos configurar a Flowbiz para receber esse dado!
 
 ### 3. Listas de Importação Manual
 
@@ -46,6 +46,6 @@ Se você criou uma lista personalizada e subiu os contatos manualmente na plataf
 ### O que fazer agora?
 
 1. **Verifique a origem da lista:** Identifique se a lista em questão é de Clientes, Assinantes ou Manual.
-2. **Fale com o Suporte:** Se for uma lista de Clientes ou Assinantes e você sabe que possui o telefone dos usuários na sua plataforma/site, [abra um chamado com o nosso time de Suporte]. Nós vamos analisar o seu cenário para garantir que esses dados passem a rodar automaticamente para a Flowbiz. 😉
+2. Nós vamos analisar o seu cenário para garantir que esses dados passem a rodar automaticamente para a Flowbiz. 😉
 
 Em caso de dúvidas entre em contato pelo nosso WhatsApp: [(51) 99790-9718](https://ajuda.sankhya.com.br/hc/pt-br/articles/wa.me/5551997909718)

@@ -3,7 +3,7 @@ id: "42427258052375"
 titulo: "Como configurar os e-mails sobre travamento de folha"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427258052375-Como-configurar-os-e-mails-sobre-travamento-de-folha"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Fechamento de folha"
-atualizado_em: "2026-08-03T13:29:44Z"
+atualizado_em: "2026-11-11T16:12:53Z"
 rotulos: ["sync_hc", "sync_hash_50d0b66bda9f", "pontotel", "pontotel_6a3328ef6f1b95db73b0f32b"]
 ---
 
@@ -72,4 +72,3 @@ Por ela, você pode:
 ---
 
 Se a funcionalidade não estiver disponível para você, é importante verificar se o módulo de travamento está ativo no seu ambiente.
-Para isso, entre em contato com o nosso time de Suporte pelo Chat integrado na plataforma ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700).

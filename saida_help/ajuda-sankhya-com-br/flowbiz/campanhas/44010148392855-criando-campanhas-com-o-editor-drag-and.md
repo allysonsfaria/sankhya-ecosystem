@@ -3,7 +3,7 @@ id: "44010148392855"
 titulo: "Criando campanhas com o editor Drag and Drop"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010148392855-Criando-campanhas-com-o-editor-Drag-and-Drop"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:31:55Z"
+atualizado_em: "2026-11-11T16:07:26Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_12", "sync_hash_ba06f443c943"]
 ---
 
@@ -90,5 +90,3 @@ Chegamos na última etapa, agendamento da campanha na qual você possui quatro o
 ## **6.** Clique em **Salvar campanha**
 
 **E assim concluímos a criação da campanha! Agora você já conhece todas as etapas para criar campanhas completas e de qualidade.**
-
-**Caso tenha dúvidas, conte com nosso time de suporte pelo chat da ferramenta.**

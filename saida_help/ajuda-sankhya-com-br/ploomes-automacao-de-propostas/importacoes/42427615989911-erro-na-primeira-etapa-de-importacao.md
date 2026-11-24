@@ -3,7 +3,7 @@ id: "42427615989911"
 titulo: "Erro na primeira etapa de importação"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427615989911-Erro-na-primeira-etapa-de-importa%C3%A7%C3%A3o"
 trilha: "PLOOMES: Automação de propostas  > Importações"
-atualizado_em: "2026-08-10T18:05:59Z"
+atualizado_em: "2026-11-11T16:09:41Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452328", "sync_hash_3ee55120c145"]
 ---
 
@@ -27,5 +27,3 @@ Será preciso verificar as considerações abaixo:
 - O arquivo precisa estar no formato .xlsx;
 - Não podem haver filtros ou fórmulas;
 - Não podem haver colunas, linhas ou planilhas ocultas.
-
-Caso o erro permaneça favor entrar em contato com o suporte.

@@ -3,7 +3,7 @@ id: "44011156815895"
 titulo: "Matriz RFM: o que é e como usar nos seus fluxos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011156815895-Matriz-RFM-o-que-%C3%A9-e-como-usar-nos-seus-fluxos"
 trilha: "Flowbiz > Métricas"
-atualizado_em: "2026-10-05T18:57:35Z"
+atualizado_em: "2026-11-11T16:04:40Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_1275", "sync_hash_53b87e733a38"]
 ---
 
@@ -61,7 +61,7 @@ Ao acessar a Matriz RFM, você encontra para cada segmento:
 - Top 5 produtos e top 5 categorias mais comprados pelo grupo;
 - Estatísticas de entrada e saída de contatos, dia a dia, em cada segmento.
 
-**Observação:** se produtos ou categorias não aparecerem para a sua loja, normalmente é porque a sua plataforma de e-commerce não envia essas informações na integração. Nesse caso, fale com nosso suporte para confirmarmos.
+**Observação:** se produtos ou categorias não aparecerem para a sua loja, normalmente é porque a sua plataforma de e-commerce não envia essas informações na integração.
 
 ## O campo RFM nas listas de contatos
 
@@ -130,4 +130,4 @@ Não. O campo RFM é global: se o contato tem histórico de pedido, ele recebe c
 
 Somente contatos com telefone cadastrado recebem a campanha.
 
-Ficou com dúvidas? Fale com o nosso time de suporte e, se quiser ajuda para estruturar suas primeiras automações com RFM, o time de Sucesso do Cliente pode apoiar você.
+Ficou com dúvidas?

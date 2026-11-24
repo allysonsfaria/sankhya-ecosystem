@@ -3,7 +3,7 @@ id: "34613039791383"
 titulo: "Integração de ATS <> Vlow"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34613039791383-Integra%C3%A7%C3%A3o-de-ATS-Vlow"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com Gestão de Talentos e ATS"
-atualizado_em: "2026-09-26T01:41:49Z"
+atualizado_em: "2026-10-30T12:25:57Z"
 rotulos: ["Configuração", "Integração", "Admissão", "Mindsight", "Integração de ATS <> Vlow", "Contratação de um candidato", "Configuração da vaga", "Endpoints acessados no Vlow", "Vlow", "Pessoas+"]
 ---
 
@@ -102,7 +102,7 @@ Ela pode ser configurada de duas formas no ATS:
 
   **Exemplo:** considerando que o número de dias configurado foi 3 e o recrutador marcou o dia 07/02/2025 como a admissão desse candidato, então a data limite será 04/02/2025 (três dias antes da data de admissão).
 
-Essa data também pode ser editada manualmente no momento da contratação. 
+Essa data também pode ser editada manualmente no momento da contratação.
 
 ### 2. Configuração da vaga na Mindsight
 
@@ -121,7 +121,7 @@ Esses dados definem onde o colaborador será alocado. Se a vaga não tiver todos
 
 Ao mover o candidato para etapa de **Contratado(a)**, deve-se ativar a opção **"Enviar para o processo de admissão da Vixting"**, assim, o modal se expandirá com os dados necessários para a integração.
 
-Caso a vaga não tenha todos os campos de integração preenchidos, não será possível enviar o candidato para a Vixting no momento em que o recrutador for realizar a etapa de contratação. Um aviso será exibido, solicitando que a vaga seja editada com todos os dados requeridos pela integração.
+![Imagem 3: Caso a vaga não tenha todos os campos de integração preenchidos, não será possível enviar o candidato para a Vixting no…](https://ajuda.sankhya.com.br/hc/article_attachments/34693438684823) Caso a vaga não tenha todos os campos de integração preenchidos, não será possível enviar o candidato para a Vixting no momento em que o recrutador for realizar a etapa de contratação. Um aviso será exibido, solicitando que a vaga seja editada com todos os dados requeridos pela integração.
 
 Faça o cadastro e envio do formulário de admissão, preenchendo:
 
@@ -129,7 +129,7 @@ Faça o cadastro e envio do formulário de admissão, preenchendo:
 - CPF, e-mail, celular;
 - regime de trabalho e data limite para admissão.
 
-![Imagem 3: regime de trabalho e data limite para admissão.](https://ajuda.sankhya.com.br/hc/article_attachments/34627964194711)
+![Imagem 4: regime de trabalho e data limite para admissão.](https://ajuda.sankhya.com.br/hc/article_attachments/34627964194711)
 
 Depois da confirmação, os dados são enviados ao Vlow. O candidato recebe automaticamente o formulário por e-mail ou WhatsApp, e os próximos passos ficam com o Departamento Pessoal no Vlow.
 
@@ -137,7 +137,7 @@ Depois da confirmação, os dados são enviados ao Vlow. O candidato recebe auto
 
 Observe abaixo, todo o processo da contratação.
 
-[GIF animado: Imagem 4: Observe abaixo, todo o processo da contratação.](https://ajuda.sankhya.com.br/hc/article_attachments/34629448376727)
+[GIF animado: Imagem 5: Observe abaixo, todo o processo da contratação.](https://ajuda.sankhya.com.br/hc/article_attachments/34629448376727)
 
 ### 4. Acompanhamento da integração
 
@@ -160,35 +160,35 @@ Com isso, o próprio usuário consegue entender por que um envio funcionou ou fa
 
 Exemplo:
 
-![Imagem 5: Exemplo:](https://ajuda.sankhya.com.br/hc/article_attachments/35168217336727)
+![Imagem 6: Exemplo:](https://ajuda.sankhya.com.br/hc/article_attachments/35168217336727)
 
-![Imagem 6: Exemplo:](https://ajuda.sankhya.com.br/hc/article_attachments/35168211753239)
+![Imagem 7: Exemplo:](https://ajuda.sankhya.com.br/hc/article_attachments/35168211753239)
 
-![Imagem 7: Exemplo:](https://ajuda.sankhya.com.br/hc/article_attachments/35168217339671)
+![Imagem 8: Exemplo:](https://ajuda.sankhya.com.br/hc/article_attachments/35168217339671)
 
-#### Na fila
+#### na-fila-removebg-preview.png Na fila
 
-Indica que os dados estão em processamento. 
+Indica que os dados estão em processamento.
 
-O sistema faz até 5 tentativas automáticas de envio. A primeira ocorre no momento em que o recrutador move o candidato para essa etapa, e as demais são feitas com um intervalo de 1 hora entre elas. 
+O sistema faz até 5 tentativas automáticas de envio. A primeira ocorre no momento em que o recrutador move o candidato para essa etapa, e as demais são feitas com um intervalo de 1 hora entre elas.
 
-![Imagem 8: O sistema faz até 5 tentativas automáticas de envio. A primeira ocorre no momento em que o recrutador move o candidato…](https://ajuda.sankhya.com.br/hc/article_attachments/34629568107159)
+![Imagem 9: O sistema faz até 5 tentativas automáticas de envio. A primeira ocorre no momento em que o recrutador move o candidato…](https://ajuda.sankhya.com.br/hc/article_attachments/34629568107159)
 
-#### Enviado
+#### enviado-vlow-removebg-preview.png Enviado
 
 Os dados dessa admissão foram enviados com sucesso e o candidato já está no Vlow.
 
-![Imagem 9: Os dados dessa admissão foram enviados com sucesso e o candidato já está no Vlow.](https://ajuda.sankhya.com.br/hc/article_attachments/34629706049687)
+![Imagem 10: Os dados dessa admissão foram enviados com sucesso e o candidato já está no Vlow.](https://ajuda.sankhya.com.br/hc/article_attachments/34629706049687)
 
-#### Erro
+#### erro-vlow-removebg-preview.png Erro
 
 Indica que os dados não foram enviados para o Vlow após as 5 tentativas.
 
-![Imagem 10: Indica que os dados não foram enviados para o Vlow após as 5 tentativas.](https://ajuda.sankhya.com.br/hc/article_attachments/34629770447895)
+![Imagem 11: Indica que os dados não foram enviados para o Vlow após as 5 tentativas.](https://ajuda.sankhya.com.br/hc/article_attachments/34629770447895)
 
 Se ocorrer erro, você pode clicar em **Enviar admissão** para reenviar. O candidato voltará ao status de "na fila" enquanto o sistema tenta reenviar seus dados.
 
-[GIF animado: Imagem 11: Se ocorrer erro, você pode clicar em Enviar admissão para reenviar. O candidato voltará ao status de "na fila" enquanto…](https://ajuda.sankhya.com.br/hc/article_attachments/34630171136407)
+[GIF animado: Imagem 12: Se ocorrer erro, você pode clicar em Enviar admissão para reenviar. O candidato voltará ao status de "na fila" enquanto…](https://ajuda.sankhya.com.br/hc/article_attachments/34630171136407)
 
 Caso o problema persista, entre em contato com o CS responsável para uma investigação mais minuciosa.
 
@@ -198,13 +198,13 @@ Depois que os dados chegam ao Vlow:
 
 1. O candidato recebe por e-mail um formulário para preencher.
 
-   ![Imagem 12: O candidato recebe por e-mail um formulário para preencher.](https://ajuda.sankhya.com.br/hc/article_attachments/34630193610263)
+   ![Imagem 13: O candidato recebe por e-mail um formulário para preencher.](https://ajuda.sankhya.com.br/hc/article_attachments/34630193610263)
 2. Acessa o Vlow por meio do link enviado no e-mail e faz o cadastro de seus dados pessoais.
 
-   ![Imagem 13: Acessa o Vlow por meio do link enviado no e-mail e faz o cadastro de seus dados pessoais.](https://ajuda.sankhya.com.br/hc/article_attachments/34630290074775)
+   ![Imagem 14: Acessa o Vlow por meio do link enviado no e-mail e faz o cadastro de seus dados pessoais.](https://ajuda.sankhya.com.br/hc/article_attachments/34630290074775)
 3. O Departamento Pessoal acompanha e valida o processo direto no Vlow.
 
-   ![Imagem 14: O Departamento Pessoal acompanha e valida o processo direto no Vlow.](https://ajuda.sankhya.com.br/hc/article_attachments/34630261248919)
+   ![Imagem 15: O Departamento Pessoal acompanha e valida o processo direto no Vlow.](https://ajuda.sankhya.com.br/hc/article_attachments/34630261248919)
 
 ## Pontos de atenção
 

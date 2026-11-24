@@ -3,7 +3,7 @@ id: "44013486828823"
 titulo: "[TMS] - Considerar a Data de Coleta a mesma que a Data de Emissão do CT-e para Cálculo de Previsão de Entrega"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013486828823--TMS-Considerar-a-Data-de-Coleta-a-mesma-que-a-Data-de-Emiss%C3%A3o-do-CT-e-para-C%C3%A1lculo-de-Previs%C3%A3o-de-Entrega"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:59:17Z"
+atualizado_em: "2026-11-11T16:03:28Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432366", "sync_hash_4427213b75e2"]
 ---
 
@@ -13,8 +13,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13432366", "sync_hash_4427213b75e2"]
 
 O cliente necessita que a **data de coleta** considerada no sistema seja a mesma **data de emissão do CT-e**, desconsiderando outras datas como emissão da NF-e, data de embarque ou data de envio da ordem de coleta.
 
-Esse tipo de configuração é feito por meio de **parâmetros da empresa**, sendo que apenas **analistas de Suporte da Lincros** possuem permissão para realizar esse ajuste no sistema.
-Este artigo orienta o cliente sobre quais parâmetros devem ser solicitados ao time de Suporte da Lincros para que o sistema passe a considerar a data de emissão do CT-e como data de coleta, para cálculo da previsão de entrega da transportadora.
+Esse tipo de configuração é feito por meio de **parâmetros da empresa**, para cálculo da previsão de entrega da transportadora.
 
 ---
 
@@ -29,7 +28,7 @@ Na tela de parâmetros, é possível consultar quais configurações estão atua
 
 ## Solicitar Ajuste ao Time de Suporte
 
-Caso o sistema esteja considerando a data de emissão da NF-e como base para a previsão de entrega, e o embarcador deseje alterar para a **data de emissão do CT-e**, será necessário abrir um chamado para o time de Suporte da Lincros.
+Caso o sistema esteja considerando a data de emissão da NF-e como base para a previsão de entrega, e o embarcador deseje alterar para a **data de emissão do CT-e**.
 
 No chamado, deve-se solicitar a ativação dos seguintes parâmetros no caminho acima:
 

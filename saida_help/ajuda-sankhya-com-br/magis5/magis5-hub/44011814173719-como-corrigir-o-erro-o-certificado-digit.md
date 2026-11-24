@@ -3,7 +3,7 @@ id: "44011814173719"
 titulo: "Como corrigir o erro \"O certificado digital está vencido\" no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011814173719-Como-corrigir-o-erro-O-certificado-digital-est%C3%A1-vencido-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:11:44Z"
+atualizado_em: "2026-11-11T16:04:08Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_3d2dc14b1af3", "magis5_204055362090"]
 ---
 
@@ -29,7 +29,5 @@ Esses certificados têm uma validade definida, após a qual expiram. Após renov
 6. Após isso, digite a senha do certificado digital e clique em **"Salvar"** no topo da tela.
    ![Imagem 3: Após isso, digite a senha do certificado digital e clique em "Salvar" no topo da tela.](https://ajuda.sankhya.com.br/hc/article_attachments/44011795430935)
 7. Realize um teste de emissão de documento fiscal para verificar se o novo certificado digital está funcionando corretamente.
-
-**Se você está encontrando algum erro diferente do informado nesta página, [nos informe através do nosso chat de suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)**
 
 [![Universidade Magis5](https://ajuda.sankhya.com.br/hc/article_attachments/44011822761495)](https://download.magis5.com.br/universidade-magis5?utm_source=central_de_ajuda&utm_medium=link&utm_campaign=central_de_ajuda&hsLang=pt-br)

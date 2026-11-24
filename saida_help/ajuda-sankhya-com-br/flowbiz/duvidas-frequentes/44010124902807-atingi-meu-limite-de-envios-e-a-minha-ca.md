@@ -3,7 +3,7 @@ id: "44010124902807"
 titulo: "Atingi meu limite de envios e a minha campanha ficou pausada. O que eu faço?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010124902807-Atingi-meu-limite-de-envios-e-a-minha-campanha-ficou-pausada-O-que-eu-fa%C3%A7o"
 trilha: "Flowbiz > Dúvidas Frequentes"
-atualizado_em: "2026-10-05T18:30:55Z"
+atualizado_em: "2026-11-11T16:07:33Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_29", "sync_hash_5a47a5f44900"]
 ---
 
@@ -32,4 +32,4 @@ Através da calculadora você pode calcular o custo de envio de e-mails acima do
 
 **5.** Para **retomar o envio**, basta você clicar em "**Verificar campanhas pausadas**" ou então ir pelo **Menu** > **Campanhas >** **Pausadas:** Selecione a campanha que deseja retomar o envio e clique sobre o nome da campanha. Nos detalhes da campanha logo abaixo de performance encontrará o **botão retomar envio**, basta clicar nele para retomar seus envios.
 
-Caso ainda tenha alguma dúvida, chame o nosso time de suporte no chat da ferramenta. 😉
+😉

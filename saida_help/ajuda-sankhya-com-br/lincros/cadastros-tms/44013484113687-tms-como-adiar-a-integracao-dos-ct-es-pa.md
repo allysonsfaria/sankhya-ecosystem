@@ -3,7 +3,7 @@ id: "44013484113687"
 titulo: "[TMS] - Como Adiar a Integração dos CT-es para o ERP"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013484113687--TMS-Como-Adiar-a-Integra%C3%A7%C3%A3o-dos-CT-es-para-o-ERP"
 trilha: "Lincros > TMS > Cadastros - TMS"
-atualizado_em: "2026-10-05T19:58:46Z"
+atualizado_em: "2026-11-11T16:03:29Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_11fae8768dc3", "lincros_13432387"]
 ---
 
@@ -28,7 +28,6 @@ Se você deseja atrasar a integração/escrituração dos CT-es com o ERP para e
 3. ## Como ativar o parâmetro:
 
    - A ativação e configuração do `diasEsperaEscrituracaoCte` **não é feita diretamente por usuários finais**.
-   - Caso deseje utilizar esse recurso, entre em contato com o suporte técnico da Lincros e solicite a ativação do parâmetro com o valor desejado.
 4. ## Recomendações adicionais:
 
    - Antes de solicitar a alteração, avalie com a equipe contábil e de tecnologia os impactos da espera para todos os CT-es.

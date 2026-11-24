@@ -3,7 +3,7 @@ id: "42427235797783"
 titulo: "Como ajustar jornadas pelo Planejamento de Escalas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427235797783-Como-ajustar-jornadas-pelo-Planejamento-de-Escalas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:51:16Z"
+atualizado_em: "2026-11-11T16:13:23Z"
 rotulos: ["sync_hc", "pontotel_6a33285ae737a1d49a93fb72", "sync_hash_2e0b60c9c813", "pontotel"]
 ---
 
@@ -70,5 +70,3 @@ Para gerar um relatório da escala, selecione a opção **"gerar PDF"** ou **"ge
 ---
 
 Com essa funcionalidade, você garante mais agilidade e controle na gestão das escalas, facilitando o planejamento e a correção de ajustes do dia a dia.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

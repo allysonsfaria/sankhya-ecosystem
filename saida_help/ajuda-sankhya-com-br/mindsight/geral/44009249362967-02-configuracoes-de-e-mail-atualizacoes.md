@@ -3,7 +3,7 @@ id: "44009249362967"
 titulo: "02. Configurações de E-mail (Atualizações)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009249362967-02-Configura%C3%A7%C3%B5es-de-E-mail-Atualiza%C3%A7%C3%B5es"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:07:30Z"
+atualizado_em: "2026-11-11T16:07:56Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946677839", "sync_hash_92b9b6efd6e9"]
 ---
 
@@ -32,4 +32,4 @@ As alterações são salvas automaticamente, e você pode ajustar essas preferê
 
 Manter notificações importantes ativas pode te ajudar a acompanhar prazos, mudanças em metas, avaliações ou atualizações feitas pelos demais usuários.
 
-Se tiver dúvidas ou precisar de ajuda durante esse processo, **[entre em contato com o time de suporte](https://sankhya.zendesk.com/hc/pt-br/articles/44009209579415)**. Estamos aqui para ajudar! 💜
+Estamos aqui para ajudar! 💜

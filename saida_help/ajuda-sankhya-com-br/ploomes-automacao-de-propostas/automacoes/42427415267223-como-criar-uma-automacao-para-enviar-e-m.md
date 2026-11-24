@@ -3,7 +3,7 @@ id: "42427415267223"
 titulo: "Como criar uma automação para enviar e-mail ao financeiro quando um negócio for ganho?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427415267223-Como-criar-uma-automa%C3%A7%C3%A3o-para-enviar-e-mail-ao-financeiro-quando-um-neg%C3%B3cio-for-ganho"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:47Z"
+atualizado_em: "2026-11-11T16:11:06Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452250", "sync_hash_04459bace405"]
 ---
 
@@ -77,5 +77,3 @@ Automatizar o envio de informações para o financeiro após o fechamento de um 
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

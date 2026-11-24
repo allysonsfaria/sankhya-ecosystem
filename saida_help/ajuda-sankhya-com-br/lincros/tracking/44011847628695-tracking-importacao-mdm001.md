@@ -3,7 +3,7 @@ id: "44011847628695"
 titulo: "[Tracking] Importação MDM001"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011847628695--Tracking-Importa%C3%A7%C3%A3o-MDM001"
 trilha: "Lincros > Tracking"
-atualizado_em: "2026-10-05T19:12:04Z"
+atualizado_em: "2026-11-11T16:04:07Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434724", "sync_hash_dadde32e5756"]
 ---
 
@@ -47,4 +47,4 @@ Veja um exemplo>>
 
 1 - Arquivo com a formatação errada: Reveja o arquivo, confirme as informações como: Empresa, placas, CPF Motoristas, formatação de colunas como data.
 
-2 - Realizando todas essas verificações e ainda assim continua não importando as rotas , visto que o motivo não é a Planilha mas algo ocorre na Plataforma deve entrar em contato com a equipe Help Desk, abrindo atendimento para o endereço de e-mail > atendimento@lincros.com
+2 - Realizando todas essas verificações e ainda assim continua não importando as rotas , abrindo atendimento para o endereço de e-mail &gt.

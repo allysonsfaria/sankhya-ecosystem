@@ -3,7 +3,7 @@ id: "7091805775255"
 titulo: "Como calcular férias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/7091805775255-Como-calcular-f%C3%A9rias"
 trilha: "Manual do Produto > Pessoas+ > Férias > Cálculo de Férias"
-atualizado_em: "2026-10-02T15:41:51Z"
+atualizado_em: "2026-11-09T13:14:32Z"
 rotulos: ["CLT", "eSocial", "Folha de Pagamento", "FPLIBFOLPORLOTE", "Recibo de Férias", "FPRELATRECFE", "Cálculo eSocial", "Parâmetros e Afastamentos", "FPOCOPRORROGADO", "Recursos Humanos"]
 ---
 
@@ -14,7 +14,7 @@ Todo colaborador com carteira assinada tem direito a férias depois de 12 meses 
 As principais regras são:
 
 - o funcionário tem direito a 30 dias de férias por ano;
-- as férias podem ser divididas em até três períodos, se o trabalhador e a empresa concordarem. Um dos períodos deve ter pelo menos 14 dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um.;
+- as férias podem ser divididas em até três períodos, se o trabalhador e a empresa concordarem. Um dos períodos deve ter pelo menos 14 dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um. Quando a convenção coletiva do sindicato permite outra divisão, é possível dispensar o mínimo de 14 dias na solicitação de férias pelo parâmetro **FPSINDSEMPARC**. 📚 Consulte [Requisições de Férias](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273#FeriasParceladasCCT);
 - o início das férias não pode ocorrer nos dois dias que antecedem feriado ou o dia de repouso semanal remunerado (DSR);
 - o funcionário pode solicitar o abono pecuniário (venda de férias) com o máximo de dez dias e o adiantamento do 13° salário;
 - o pagamento das férias deve ser feito até dois dias antes do início das férias;
@@ -74,7 +74,7 @@ Além disso, após o cálculo da folha de férias do período concessivo, o sist
 
 **"Atenção! Os eventos de férias (...) listados no parâmetro "FPLISTEVFERDEST" foram DESATIVADOS. Será necessário cadastrar os novos eventos do Recibo de Férias, procure um consultor Sankhya."**
 
-**Nota:**em caso de férias fracionadas, o parâmetro **Holerite de Férias - FPRELATRECFE** não deve ser configurado com nenhum código, do contrário, o recibo de férias irá buscar sempre a data de saída do primeiro período gozado.
+**Nota:** em caso de férias fracionadas, o parâmetro **Holerite de Férias - FPRELATRECFE** não deve ser configurado com nenhum código, do contrário, o recibo de férias irá buscar sempre a data de saída do primeiro período gozado.
 
 O evento **Demonstrativo Dias de Férias Adiantados (evento 4431)** é apresentado sempre que o período de gozo das férias atravessa a virada de um mês para outro, por exemplo, férias que começam em setembro e terminam em outubro. Nesse caso, o sistema identifica automaticamente quantos dias do período pertencem à competência seguinte e lança esse evento para representar essa fração, dividindo corretamente os valores entre a referência atual e a próxima. Esse comportamento **não tem relação com o período aquisitivo do funcionário**, ele ocorre mesmo quando o período aquisitivo já está corretamente vencido e adquirido, pois depende apenas de o período de gozo cruzar dois meses.
 
@@ -86,7 +86,7 @@ Em seguida, acione o botão **Confirmar Folha**, ao lado esquerdo da tela:
 
 Após a confirmação da folha, verifique na aba Avisos se há algum ajuste a ser realizado; se houver, faça as devidas correções ou arquivamentos para prosseguir. É importante ressaltar que só após realizados os ajustes ou arquivamentos a folha estará pronta para integração financeira e contábil.
 
-| ``` Os avisos estarão registrados como arquivados. Vale lembrar que uma marcação com o  usuário logado será criada sinalizando quem arquivou os avisos e em qual horário. ``` |
+| ``` Os avisos estarão registrados como arquivados. Vale lembrar que uma marcação com o usuário logado será criada sinalizando quem arquivou os avisos e em qual horário. ``` |
 | --- |
 
 Após fazer os arquivamentos ou ajustes dos avisos e realizada a conferência da folha do cálculo de férias, emita os documentos correspondentes. Para isso, na lateral esquerda da tela, clique no menu **"Documentos"**.
@@ -107,7 +107,7 @@ Se desejar também fazer o cálculo de uma folha de férias sem que haja requisi
 
 [GIF animado: Imagem 7: Se desejar também fazer o cálculo de uma folha de férias sem que haja requisição, utilize a opção de cálculo…](https://ajuda.sankhya.com.br/hc/article_attachments/31710887590167)
 
-![Imagem 8: Informações adicionais sobre o cálculo da folha de férias](https://ajuda.sankhya.com.br/hc/article_attachments/16539445827991) **Informações adicionais sobre o cálculo da folha de férias**
+\*\*![Imagem 8: ** ** Informações adicionais sobre o cálculo da folha de férias](https://ajuda.sankhya.com.br/hc/article_attachments/16539445827991)\*\***Informações adicionais sobre o cálculo da folha de férias**
 
 **(1)** Se a marcação Abono Pecuniário proporcional ao período de gozo presente na tela [Regras de Cálculo](https://ajuda.sankhya.com.br/hc/pt-br/articles/4405310442007-Regras-de-C%C3%A1lculos), aba [Propriedades](https://ajuda.sankhya.com.br/hc/pt-br/articles/4405310442007-Regras-de-C%C3%A1lculos#abapropriedades), sub-aba **"Férias"** estiver acionada, ao efetuar o cálculo de férias na tela Cálculos não será permitido que a quantidade de **"Dias de Abono"** seja superior ao limite de ⅓ dos dias de férias informado. Caso ultrapasse o limite, será apresentada a mensagem: **"Total de dias de abono informado ultrapassou o limite de ⅓ das férias"**.
 
@@ -139,7 +139,7 @@ Localize a folha e, na barra lateral direita, acione o botão **"Liberação par
 
 **Observação:** quando for liberar a folha complementar ou rescisão complementar para o eSocial de um funcionário demitido, se o parâmetro **"Utiliza parceiro tomador da época do desligamento - USA\_TOM\_EPC\_DLG"** estiver ligado, no CODLOTACAO da TFPTFOL será levado o parceiro em que o funcionário estava lotado na época do desligamento. Porém, se o parâmetro estiver desligado, será levado o parceiro da empresa.
 
-**Nota:** quando calcular férias com data de pagamento anterior à referência do gozo, serão gerados os eventos S1200 e S1210 considerando as tags **<perapur>** e **<perref>** geradas pela data de pagamento.
+**Nota:** quando calcular férias com data de pagamento anterior à referência do gozo, serão gerados os eventos S1200 e S1210 considerando as tags  e  geradas pela data de pagamento.
 
 **Nota:** conforme o Manual do eSocial, quando há mais de um pagamento na referência os demonstrativos de pagamento serão enviados cada um com sua identificação de maneira separada. Por exemplo:
 
@@ -165,13 +165,13 @@ Para isso, na tela do Gerenciador de Folhas, utilize o botão ![lançar](https:/
 
 Informe o Tipo de Folha, a Referência e clique no card da empresa que deseja selecionar. Em seguida, na aba Funcionários, selecione o card do funcionário e clique no botão **"Liberar Dados para PortalRH"**:
 
-[GIF animado: Imagem 13: Informe o Tipo de Folha , a Referência e clique no card da empresa que deseja selecionar. Em seguida, na aba…](https://ajuda.sankhya.com.br/hc/article_attachments/7092582928151)
+[GIF animado: Imagem 13: Informe o Tipo de Folha, a Referência e clique no card da empresa que deseja selecionar. Em seguida, na aba…](https://ajuda.sankhya.com.br/hc/article_attachments/7092582928151)
 
 Pronto. Sua folha estará disponível para visualização do funcionário por meio do Portal RH e aplicativo Pessoas+.
 
 ---
 
-![Imagem 14: Informações adicionais](https://ajuda.sankhya.com.br/hc/article_attachments/16539445827991) **Informações adicionais**
+\*\*![Imagem 14: ** ** Informações adicionais](https://ajuda.sankhya.com.br/hc/article_attachments/16539445827991)\*\***Informações adicionais**
 
 **(2)** A partir da versão da simplificação 1.0 do e-Social, o evento S-1200 do cálculo realizado no recibo de férias será liberado de acordo com a data de pagamento, conforme [Manual de Orientação do e-Social-MOS](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-0-consolidada-ate-a-no-s-1-0-11-2022-retificada-em-17-05-2022.pdf), com exemplos claros nas páginas 128 e 129. Desse modo, caso realize o cálculo no processo antigo será apresentada a seguinte advertência:
 

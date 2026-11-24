@@ -3,7 +3,7 @@ id: "42427367367575"
 titulo: "Descontinuação das telas de Acompanhamento de Entrada e Acompanhamento por Posto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427367367575-Descontinua%C3%A7%C3%A3o-das-telas-de-Acompanhamento-de-Entrada-e-Acompanhamento-por-Posto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-03T12:54:21Z"
+atualizado_em: "2026-11-11T16:11:38Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_7064ab4f9369", "pontotel_6a33f32efb5f1f1457a628d0"]
 ---
 
@@ -82,5 +82,4 @@ Oferecemos condições comerciais especiais para clientes nessa transição.
 
 ---
 
-Caso tenha dúvidas sobre a mudança ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).
 Estamos aqui para garantir que essa transição seja tranquila e benéfica para sua gestão.

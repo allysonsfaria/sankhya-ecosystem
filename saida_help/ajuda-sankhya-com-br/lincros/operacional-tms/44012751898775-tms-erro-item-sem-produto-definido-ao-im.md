@@ -3,7 +3,7 @@ id: "44012751898775"
 titulo: "[TMS] - Erro \"Item sem produto definido\" ao importar EDI de Ocorrência"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012751898775--TMS-Erro-Item-sem-produto-definido-ao-importar-EDI-de-Ocorr%C3%AAncia"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T19:38:09Z"
+atualizado_em: "2026-11-11T16:03:48Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433259", "sync_hash_820c328b30b6"]
 ---
 
@@ -23,7 +23,6 @@ Ao receber arquivos EDI de ocorrências via e-mail, é exibida a seguinte mensag
 
    - Acesse a tela de **Parâmetros da Empresa** (Cadastros gerais > Configurações da empresa > Parâmetros > Empresa) no sistema para verificar se o parâmetro que resolve o problema está ativo.
    - O parâmetro `importarItemNF` **deve estar configurado como `true`**.
-   - Caso não esteja, entre em contato com o suporte Lincros para fazer a devida parametrização.
 3. ## Teste novamente a importação:
 
    - Após ajustado os parâmetros, tente importar novamente o arquivo EDI com ocorrência.
@@ -33,4 +32,3 @@ Ao receber arquivos EDI de ocorrências via e-mail, é exibida a seguinte mensag
 4. ## Se o problema persistir:
 
    - Certifique-se de que o conteúdo do arquivo EDI está correto e que as notas fiscais possuem itens válidos.
-   - Caso necessário, entre em contato com o suporte técnico para uma verificação mais detalhada.

@@ -3,7 +3,7 @@ id: "42427491040791"
 titulo: "Formulários Customizáveis"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427491040791-Formul%C3%A1rios-Customiz%C3%A1veis"
 trilha: "PLOOMES: Automação de propostas  > Campos e formulários"
-atualizado_em: "2026-08-11T16:14:42Z"
+atualizado_em: "2026-11-11T16:10:11Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452352", "sync_hash_2bc03acd6f54"]
 ---
 
@@ -152,5 +152,3 @@ A configuração de um formulário não altera automaticamente o outro. Caso nec
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,16 +3,16 @@ id: "43753845412503"
 titulo: "Agendador de Cálculos de Folha de Pagamento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43753845412503-Agendador-de-C%C3%A1lculos-de-Folha-de-Pagamento"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Cálculo da Folha"
-atualizado_em: "2026-09-25T18:50:06Z"
+atualizado_em: "2026-10-30T12:26:24Z"
 rotulos: ["FPHABTELAGECALC", "FPCALCFOLASYNC", "Agendador de Cálculos de Folha de Pagamento", "br.com.sankhya.mgepes.CalculoFolhaAgendador"]
 ---
 
 # Agendador de Cálculos de Folha de Pagamento
 
 **Módulo:** Pessoal+
-**Versão Mínima:**5.126
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha
-**ID da Tela:**br.com.sankhya.mgepes.CalculoFolhaAgendador
+**Versão Mínima:** 5.126
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha
+**ID da Tela:** br.com.sankhya.mgepes.CalculoFolhaAgendador
 
 ---
 
@@ -262,23 +262,30 @@ O detalhamento do resultado e do log está em [Como conferir o resultado](https:
 
 Para programar um cálculo automático:
 
-1. Clique em**+ Cadastrar Agendamento Tarefa**.
+1. Clique em **+ Cadastrar Agendamento Tarefa**.
 2. No cabeçalho:
-   - preencha a **Descrição agendamento**;
-   - ative a chave **Ativo**.
+
+- preencha a **Descrição agendamento**;
+- ative a chave **Ativo**.
+
 3. Na aba **Frequência Agendamento**:
-   - informe o horário da **1ª execução**;
-   - selecione os **meses** ou **Todos**;
-   - escolha a periodicidade: **Diário**, **Semanal** ou **Mensal**;
-   - marque os dias correspondentes.
+
+- informe o horário da **1ª execução**;
+- selecione os **meses** ou **Todos**;
+- escolha a periodicidade: **Diário**, **Semanal** ou **Mensal**;
+- marque os dias correspondentes.
+
 4. Na aba **Configurações**:
-   - selecione o **Tipo Folha**;
-   - selecione a **Sugestão de data de pagamento**;
-   - informe o **Dia do pagamento**, quando necessário;
-   - clique em **Adicionar** e selecione as empresas. Se não selecionar nenhuma, o cálculo roda para **todas** as empresas ativas.
+
+- selecione o **Tipo Folha**;
+- selecione a **Sugestão de data de pagamento**;
+- informe o **Dia do pagamento**, quando necessário;
+- clique em **Adicionar** e selecione as empresas. Se não selecionar nenhuma, o cálculo roda para **todas** as empresas ativas.
+
 5. Clique em **Salvar [F7]**.
 
-   Você não precisa preencher a **Próxima execução em** (aba Horários). O sistema calcula esse campo automaticamente com base na frequência configurada.
+Você não precisa preencher a **Próxima execução em** (aba Horários). O sistema calcula esse campo automaticamente com base na frequência configurada.
+
 6. Depois do horário programado, acesse a aba **Resumo** para conferir o resultado da execução.
 
 **Se não for possível salvar**

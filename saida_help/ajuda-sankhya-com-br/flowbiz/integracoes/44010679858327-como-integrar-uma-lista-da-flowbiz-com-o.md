@@ -3,7 +3,7 @@ id: "44010679858327"
 titulo: "Como Integrar uma Lista da Flowbiz com o Bling ERP"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010679858327-Como-Integrar-uma-Lista-da-Flowbiz-com-o-Bling-ERP"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:43:57Z"
+atualizado_em: "2026-11-11T16:06:04Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_116", "sync_hash_89a7c7a6c6d3"]
 ---
 
@@ -30,5 +30,5 @@ Se você deseja integrar uma lista de e-mails da Flowbiz com o Bling ERP para si
 
 ## Observações Importantes
 
-- **Erro na integração:** Se retornar qualquer erro na configuração da integração, tente configurar novamente. Caso o erro persista, acione o nosso time de Suporte pelo chat da ferramenta.
+- **Erro na integração:** Se retornar qualquer erro na configuração da integração, tente configurar novamente.
 - **Privacidade e Segurança**: A Flowbiz não armazena a senha da sua conta do Bling. A conexão é realizada de forma segura, garantindo a proteção dos seus dados.

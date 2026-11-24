@@ -3,14 +3,14 @@ id: "39447728136727"
 titulo: "Como calcular a rescisão complementar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39447728136727-Como-calcular-a-rescis%C3%A3o-complementar"
 trilha: "Manual do Produto > Pessoas+ > Rescisão > Cálculo da Rescisão por Tipo de Desligamento"
-atualizado_em: "2026-10-02T15:45:13Z"
+atualizado_em: "2026-10-30T12:26:17Z"
 rotulos: ["Configuração", "Eventos", "eSocial", "ID: br.com.sankhya.rh.CalculoIndFolha", "Folha de Pagamento", "Rescisão", "Rescisão complementar", "FPRELATHOLRESC", "Pessoal+"]
 ---
 
 # Como calcular a rescisão complementar
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha
+\*\*Caminho de Acesso:\*\*Pessoal+ > Rotinas Folha
 **ID da Tela:** br.com.sankhya.rh.CalculoIndFolha
 
 ---
@@ -92,7 +92,7 @@ Antes de iniciar, valide os seguintes pontos:
 
 **Requisitos de negócio**
 
-- Colaborador deve estar **desligado** com rescisão original já calculada.
+- Colaborador deve estar **desligado** comrescisão original já calculada.
 - Desligamento enviado com sucesso ao eSocial:
   - **S-2299;**
   - ou **S-2399.**
@@ -101,7 +101,7 @@ Antes de iniciar, valide os seguintes pontos:
 
 ### 3. Jornada de Uso
 
-#### **(1)** Lançar os eventos da diferença
+#### 1 FINAL.png Lançar os eventos da diferença
 
 1. Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha).
 2. Selecione:
@@ -118,6 +118,7 @@ Antes de iniciar, valide os seguintes pontos:
      Use quando a diferença pertence ao **mesmo mês da rescisão original**.
 
      ![Imagem 1: Use quando a diferença pertence ao mesmo mês da rescisão original .](https://ajuda.sankhya.com.br/hc/article_attachments/39479064315671)
+
      - No campo **Tipo de Movimento**, selecione a opção **Rescisão Complementar** e preencha os demais campos.
 
        Esse cenário é indicado para:
@@ -136,6 +137,7 @@ Antes de iniciar, valide os seguintes pontos:
   Quando o pagamento ocorrer em **competência diferente da rescisão:**
 
   ![Imagem 2: Quando o pagamento ocorrer em competência diferente da rescisão:](https://ajuda.sankhya.com.br/hc/article_attachments/39479166327063)
+
   - no campo **Tipo de Movimento** selecione **Verbas de meses anteriores**.
   - Preencha o campo **Referência de Origem** com o **mês da rescisão original** e os demais campos.
 
@@ -162,19 +164,19 @@ Antes de iniciar, valide os seguintes pontos:
      - reajuste coletivo retroativo;
      - diferenças proporcionais sobre API.
 
-       | Rescisão - 02/2025 |  |  |  |  |
+       |  |  |  |  |  |
        | --- | --- | --- | --- | --- |
-       | ![Imagem 3: Rescisão - 02/2025](https://ajuda.sankhya.com.br/hc/article_attachments/42315328888087) |  |  |  |  |
+       | Rescisão - 02/2025 |  |  |  |  |
+       | seta-baixo-final.png |  |  |  |  |
        | Regra de Cálculo - 03/2025 |  |  |  |  |
-       | ![Imagem 4: Regra de Cálculo - 03/2025](https://ajuda.sankhya.com.br/hc/article_attachments/42315328888087) |  |  |  |  |
-       | Reajuste salarial c/ assinatura da CCT - 04/2025 | ![Imagem 5: Reajuste salarial c/ assinatura da CCT - 04/2025](https://ajuda.sankhya.com.br/hc/article_attachments/42315328888983) | Houve projeçlão API no mês data base? | **Sim** | Cálculo da folha complementar com eventos do API. |
+       | seta-baixo-final.png |  |  |  |  |
+       | Reajuste salarial c/ assinatura da CCT - 04/2025 | seta.final.png | Houve projeçlão API no mês data base? | **Sim** | Cálculo da folha complementar com eventos do API. |
        |  |  | Não |  |  |
        |  |  | Não tem cálculo da folha complementar. |  |  |
 
        Antes do cálculo:
 
        1. Habilite o parâmetro **UTILIZAR EVENTOS MARCADOS CALC. RESCISÂO - PAREVERESCISAO** para que os eventos de rescisão que foram marcados sejam recalculados na folha complementar.
-
        2. Parametrize os eventos
 
        Na tela **Eventos**, aba **Avançado**, habilite a opção **Evento de indenização integrante do Aviso Prévio Indenizado**
@@ -195,11 +197,12 @@ Antes de iniciar, valide os seguintes pontos:
 
        Nesse caso, a diferença será calculada apenas de **01/03 a 10/03**.
 
-#### **(2)** Calcular a folha
+#### 2 FINAL.png Calcular a folha
 
 1. Acesse a tela **Cálculos** (Pessoal+ > Rotinas Folha).
 2. Clique nos cards **Individual** e **Rescisão Complementar**.
 3. Preencha os campos:
+
    - **Referência**;
    - **Data de Pagamento**;
    - **Empresa**;
@@ -227,6 +230,7 @@ Antes de iniciar, valide os seguintes pontos:
 
    **"O cálculo de Rescisão Complementar só é possível para funcionários que tenham o evento de desligamento (S-2299 / S-2399) finalizado com sucesso no eSocial."**
 8. Defina o modo de cálculo:
+
    - Calcular com log;
    - Calcular sem log;
    - Calcular com log de incorporações.
@@ -292,9 +296,11 @@ Antes de iniciar, valide os seguintes pontos:
 
   A ausência do lançamento prévio impedirá o cálculo correto.
 - **Escolha correta do tipo de movimento**
+
   - **Rescisão Complementar** → mesma referência
   - **Verbas de meses anteriores** → mês posterior
 - **Referência de origem**
+
   - Quando usar mês posterior, a referência da origem deve ser a da rescisão original.
   - O histórico ([Regras de cálculo](https://ajuda.sankhya.com.br/hc/pt-br/articles/39936375428503-Configura%C3%A7%C3%A3o-das-Regras-de-C%C3%A1lculos#h_01KPV4XP0YJ5FR5MT687PSZP0W)) da referência da rescisão de origem impacta diretamente no cálculo de médias na rescisão complementar.
 - **Verbas de meses anteriores no eSocial**

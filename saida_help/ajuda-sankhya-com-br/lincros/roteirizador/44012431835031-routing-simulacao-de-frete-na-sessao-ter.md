@@ -3,7 +3,7 @@ id: "44012431835031"
 titulo: "[Routing] - Simulação de frete na sessão (Terceiro/Fracionado) - Integração entre Routing x TMS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012431835031--Routing-Simula%C3%A7%C3%A3o-de-frete-na-sess%C3%A3o-Terceiro-Fracionado-Integra%C3%A7%C3%A3o-entre-Routing-x-TMS"
 trilha: "Lincros > Roteirizador"
-atualizado_em: "2026-10-05T19:29:31Z"
+atualizado_em: "2026-11-11T16:03:54Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433565", "sync_hash_99369fd09499"]
 ---
 
@@ -20,7 +20,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13433565", "sync_hash_99369fd09499"]
 - No routing o cliente precisa estar com a opção "Cliente TMS" marcado;
 - O pedido precisa ter originalmente vindo do TMS;
 - Ao exportar a sessão é criado uma Ordem de coleta no TMS, não um embarque;
-- Por padrão o TMS retorna a menor tabela, porém, há um parâmetro no Roteirizador que retorna todas as tabelas, ao invés da menos, o parâmetro é 'Buscar todas as tabelas de frete do TMS nas rotas fracionadas/terceirizadas' para habilitar o parâmetro acione o suporte Lincros.
+- Por padrão o TMS retorna a menor tabela, porém, há um parâmetro no Roteirizador que retorna todas as tabelas, ao invés da menos.
 
 Passo-a-passo:
 

@@ -3,7 +3,7 @@ id: "42950676240791"
 titulo: "Cliente ou Loja Cadastrados não Aparecem na Listagem"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950676240791-Cliente-ou-Loja-Cadastrados-n%C3%A3o-Aparecem-na-Listagem"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Parceiros"
-atualizado_em: "2026-08-24T17:00:15Z"
+atualizado_em: "2026-11-11T16:08:56Z"
 rotulos: ["sync_hc", "vidya", "sync_hash_fb75877ca8ee", "vidya_593596"]
 ---
 
@@ -32,8 +32,6 @@ O vendedor tenta iniciar um atendimento ou vincular uma venda, mas não consegue
 2. **Ativação no Sankhya:** Acesse o cadastro do parceiro no ERP Sankhya e confirme se ele está marcado como **"Ativo"**. Caso esteja inativo, faça a reativação e peça para o vendedor sincronizar o celular.
 3. **Vínculo de Carteira:** No cadastro do vendedor dentro do Sankhya, acesse a aba "Parceiros" ou "Carteira de Clientes" e certifique-se de que o cliente em questão está presente na lista. Se não estiver, adicione-o manualmente e salve.
 4. **Correção de Natureza de Grupo:** Se o sumiço estiver atrelado a produtos de grupos específicos, revise o cadastro do grupo no ERP e garanta que o campo "Natureza" esteja preenchido corretamente.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se o cliente estiver ativo e devidamente vinculado à carteira do vendedor no Sankhya, a sincronização terminar com sucesso e mesmo assim o parceiro sumir do app.
 - Quando a falha de visualização de clientes afetar toda a força de vendas de maneira simultânea.

@@ -3,7 +3,7 @@ id: "44012996196247"
 titulo: "[Lincros APP] - Release Notes 2.20.0"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012996196247--Lincros-APP-Release-Notes-2-20-0"
 trilha: "Lincros > Releases (Atualizações) > Lincros APP (Releases)"
-atualizado_em: "2026-10-05T19:44:40Z"
+atualizado_em: "2026-11-11T16:03:45Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433074", "sync_hash_b07d268c79c9"]
 ---
 
@@ -17,9 +17,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13433074", "sync_hash_b07d268c79c9"]
 
   - Adicionamos um novo recurso que permite você visualizar o CEP de uma entrega ou coleta. Com esse novo recurso você consegue buscar uma entrega ou coleta digitando apenas o CEP do endereço desejado.
 
-    Importante: Esse recurso é habilitado através de parâmetro no sistema, caso deseje habilitá-lo, entrar em contato com o Suporte
-
-![Imagem 2: Importante: Esse recurso é habilitado através de parâmetro no sistema, caso deseje habilitá-lo, entrar em contato com o…](https://ajuda.sankhya.com.br/hc/article_attachments/44012975776151)
+![Imagem 2: Adicionamos um novo recurso que permite você visualizar o CEP de uma entrega ou coleta. Com esse novo recurso você…](https://ajuda.sankhya.com.br/hc/article_attachments/44012975776151)
 
 - **Redução de passos para apontar uma entrega/devolução:**
 
@@ -30,8 +28,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13433074", "sync_hash_b07d268c79c9"]
 - **Desabilitar precisão mínima de GPS:**
 
   - Realizada adequação, para que seja possível desabilitar a precisão mínima do GPS.
-
-    Importante: Esse recurso é habilitado através de parâmetro no sistema, caso deseje habilitá-lo, entrar em contato com o Suporte
 
 - **Processamento de parada pelo App:**
 

@@ -3,7 +3,7 @@ id: "42427272327447"
 titulo: "Cronograma e responsabilidades na integração entre sistemas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427272327447-Cronograma-e-responsabilidades-na-integra%C3%A7%C3%A3o-entre-sistemas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Integração entre sistemas"
-atualizado_em: "2026-08-03T12:51:44Z"
+atualizado_em: "2026-11-11T16:13:15Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328dcf3575be6abc0d497", "sync_hash_9caefaba6ee9"]
 ---
 
@@ -33,4 +33,3 @@ A tabela abaixo detalha o fluxo de atividades e quem é o responsável por cada 
 ---
 
 Ter clareza sobre o cronograma e as responsabilidades de cada um é o que torna o processo de integração seguro e eficiente.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao[site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login)ou pelo[WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "42427363358359"
 titulo: "Campo Acumulador: guia completo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427363358359-Campo-Acumulador-guia-completo"
 trilha: "PLOOMES: Automação de propostas  > Geral"
-atualizado_em: "2026-08-11T16:14:59Z"
+atualizado_em: "2026-11-11T16:11:15Z"
 rotulos: ["sync_hc", "ploomes_14421751", "ploomes", "sync_hash_347b2a689afb"]
 ---
 
@@ -11,7 +11,7 @@ rotulos: ["sync_hc", "ploomes_14421751", "ploomes", "sync_hash_347b2a689afb"]
 
 ## 1) Sobre o Campo Acumulador
 
-O Campo Acumulador é um tipo de campo personalizado que calcula e exibe valores agregados de registros relacionados como a soma do faturamento de um cliente, a quantidade de propostas em aberto de um negócio ou o ticket médio por produto.
+O Campo Acumulador é um tipo de campo personalizado que calcula e exibe valores agregados de registros relacionados como a soma do faturamento de um cliente.
 
 Com ele, informações que antes exigiam relatórios ou cálculos manuais passam a estar disponíveis diretamente nos formulários, tabelas e abas do Ploomes, consolidadas e atualizadas automaticamente conforme os registros relacionados mudam.
 

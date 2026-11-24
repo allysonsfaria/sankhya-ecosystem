@@ -3,7 +3,7 @@ id: "44010849461911"
 titulo: "Como tirar pedidos de pendência no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010849461911-Como-tirar-pedidos-de-pend%C3%AAncia-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:48:24Z"
+atualizado_em: "2026-11-11T16:05:43Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051623035", "sync_hash_5c3b58687bc8"]
 ---
 
@@ -81,5 +81,3 @@ A mesma situação ocorrerá caso o produto não tenha estoque disponível e ess
 ![Imagem 15: Outros casos que podem gerar vendas em "Pendência" envolvem situações no momento da expedição no Checkout por Pedido .…](https://ajuda.sankhya.com.br/hc/article_attachments/44010846257687)
 
 Após aprovar o pedido em **"Pendencia"** e atualizar o pedido processará e seguirá o fluxo normal.
-
-Se, mesmo assim, seu pedido permanecer em pendência, não hesite em entrar em [contato com o suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) para podermos auxiliá-lo.

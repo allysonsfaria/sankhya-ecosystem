@@ -3,7 +3,7 @@ id: "42951268799255"
 titulo: "Cadastro de Marcas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951268799255-Cadastro-de-Marcas"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:58:20Z"
+atualizado_em: "2026-11-11T16:08:35Z"
 rotulos: ["zydon", "sync_hc", "zydon_213267718250", "sync_hash_2e13b937c7ae"]
 ---
 
@@ -49,8 +49,6 @@ Se uma marca não for mais necessária para novos produtos, mas ainda estiver as
 Se for necessário excluir uma marca permanentemente, o botão de **exclusão** está disponível. Para excluir, clique nos três pontos no final do componente correspondente à marca desejada. É importante ter cautela ao utilizar essa função, pois a exclusão é **irreversível** - uma vez excluída, a marca não pode ser recuperada.
 
 ---
-
-Caso precise de mais informações sobre o cadastro de marcas ou outras funcionalidades do **Zydon Admin**, entre em contato com nossa equipe de suporte, que estará pronta para ajudar.
 
 ---
 

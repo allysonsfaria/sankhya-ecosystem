@@ -3,7 +3,7 @@ id: "44011645186583"
 titulo: "Como realizar o reset de senha para usuários do Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011645186583-Como-realizar-o-reset-de-senha-para-usu%C3%A1rios-do-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:08:28Z"
+atualizado_em: "2026-11-11T16:04:15Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051670423", "sync_hash_5616509c273e"]
 ---
 
@@ -30,5 +30,3 @@ Clique em **"Resetar Senha"** e depois clique em **"Salvar"**.
 ![senha](https://ajuda.sankhya.com.br/hc/article_attachments/44011657557655)
 
 Feito este processo, **uma nova senha será enviada ao email do usuário**.
-
-**Para poder atualizar a senha do usuário "proprietário" é necessário abrir um [chamado por chat com o suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)**

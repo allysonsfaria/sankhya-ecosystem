@@ -3,7 +3,7 @@ id: "42427523241879"
 titulo: "Como realizar o Check-in Verificado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427523241879-Como-realizar-o-Check-in-Verificado"
 trilha: "PLOOMES: Automação de propostas  > Aplicativo Ploomes (Mobile)"
-atualizado_em: "2026-08-11T16:14:30Z"
+atualizado_em: "2026-11-11T16:09:46Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5754489", "sync_hash_ef2ad956a890"]
 ---
 
@@ -236,5 +236,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

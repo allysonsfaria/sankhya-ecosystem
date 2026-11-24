@@ -3,7 +3,7 @@ id: "42427296924695"
 titulo: "O que é a data de início da folha e como configurá-la?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427296924695-O-que-%C3%A9-a-data-de-in%C3%ADcio-da-folha-e-como-configur%C3%A1-la"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:31Z"
+atualizado_em: "2026-11-11T16:12:06Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edfa2e1913ce90dfeab6", "sync_hash_b269d20302a5"]
 ---
 
@@ -46,4 +46,4 @@ Ao criar uma **folha de transição**, o histórico é preservado com os períod
 
 ⚠️**Importante:**o período da folha de transição deve ser inferior a 30 dias para que o ajuste seja aplicado corretamente.
 
-Se precisar realizar a mudança de período ou tiver dúvidas sobre o processo, entre em contato com o Suporte da Pontotel pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0) ou e-mail, abrindo um ticket na nossa [Central de Atendimento](https://sankhya.zendesk.com/hc/pt-br/articles/42427221575575). Estamos à disposição para te ajudar!
+Se precisar realizar a mudança de período ou tiver dúvidas sobre o processo. Estamos à disposição para te ajudar!

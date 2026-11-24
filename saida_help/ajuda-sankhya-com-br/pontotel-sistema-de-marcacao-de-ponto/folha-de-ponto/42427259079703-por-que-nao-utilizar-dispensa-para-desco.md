@@ -3,7 +3,7 @@ id: "42427259079703"
 titulo: "Por que não utilizar dispensa para descontar a ausência do colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427259079703-Por-que-n%C3%A3o-utilizar-dispensa-para-descontar-a-aus%C3%AAncia-do-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-07T16:17:45Z"
+atualizado_em: "2026-11-11T16:12:43Z"
 rotulos: ["sync_hc", "pontotel_6a3329d72dbb32f7f5ec552b", "pontotel", "sync_hash_a3b8fa08b24b"]
 ---
 
@@ -55,4 +55,3 @@ Caso teha dúvidas de como fazer o lançamento de dispensas, consulte os artigos
 - [Como registrar uma dispensa/atestado parcial ou de horas](https://sankhya.zendesk.com/hc/pt-br/articles/42427219038871)
 
 Com essa clareza na utilização das justificativas, você evita inconsistências nos registros e garante um controle de jornada preciso e transparente para todos.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "44010321742871"
 titulo: "Como integrar a Simplo7 com a Flowbiz"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010321742871-Como-integrar-a-Simplo7-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:35:04Z"
+atualizado_em: "2026-11-11T16:07:06Z"
 rotulos: ["sync_hc", "flowbiz", "sync_hash_13e83f1122ec", "flowbiz_97"]
 ---
 
@@ -34,5 +34,3 @@ Integrar a Simplo7 com a Flowbiz é bem simples, e vamos te ajudar com isso.
    - Após copiar a chave, você pode utilizá-la conforme necessário em integrações ou configurações externas.
 
 Pronto! Você já identificou a **chave API.**
-
-Basta encaminhar ao time de **suporte técnico**, **pelo e-mail:** [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)

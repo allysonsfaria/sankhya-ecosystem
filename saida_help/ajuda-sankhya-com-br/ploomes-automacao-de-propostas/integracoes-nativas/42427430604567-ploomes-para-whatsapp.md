@@ -3,7 +3,7 @@ id: "42427430604567"
 titulo: "Ploomes para Whatsapp"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427430604567-Ploomes-para-Whatsapp"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:53Z"
+atualizado_em: "2026-11-11T16:10:39Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452454", "sync_hash_c25c7fd7eb8e"]
 ---
 
@@ -78,8 +78,6 @@ Para integrar o WhatsApp com o Ploomes, acesse Administração > Integrações P
 **Passo 4**: Ao habilitar a integração, informe o "Nome da empresa" nas configurações e clique em "Ativar integração".
 
 ![Imagem 9: Passo 4 : Ao habilitar a integração, informe o "Nome da empresa" nas configurações e clique em "Ativar integração".](https://downloads.intercomcdn.com/i/o/kg4ewnrl/2071262420/1e6a357bcdfa52ec0534e0caa5e6/image.png?expires=1786536000&signature=a3901b53ab944984ccf2f359abe7b151ba91437151fe937ccccc7dded7eed256&req=diAgF8t4n4VdWfMW3nq%2BgWrQA13RxwSjCe1gzs5CZwosfxdWLxGP9%2BQQPtJU%0Ai5n0C7c%2FsuSQyDYUCb%2BdkT%2Bu3FU%3D%0A)
-
-Uma mensagem de sucesso deve aparecer; em caso contrário, entre em contato com nosso suporte.
 
 Após a integração, recarregue a página (Ctrl+R ou F5).
 
@@ -200,5 +198,3 @@ Importante ressaltar que, caso tenha dois contatos com o mesmo número, a integr
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "42427692767767"
 titulo: "Quais são as recomendações mínimas para utilizar o aplicativo do Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427692767767-Quais-s%C3%A3o-as-recomenda%C3%A7%C3%B5es-m%C3%ADnimas-para-utilizar-o-aplicativo-do-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Aplicativo Ploomes (Mobile)"
-atualizado_em: "2026-08-03T13:06:31Z"
+atualizado_em: "2026-11-11T16:09:20Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6684648", "sync_hash_9e7419cc75ed"]
 ---
 
@@ -22,7 +22,7 @@ Entretanto, é válido lembrar que para configurações inferiores o aplicativo 
 
 Se mesmo com as recomendações, seu aplicativo apresentar certa lentidão, é importante ter em mente que esse desempenho pode ser afetado por diversos outros fatores como a **velocidade da internet** conectada ao aparelho, quantidade de **aplicativos em segundo plano** e **complexidade da configuração do módulo** em que a lentidão foi verificada.
 
-Caso queira o auxílio do nosso Suporte para investigarmos o desempenho do aplicativo no seu aparelho, chame nosso time no chat e nos envie um vídeo demonstrando melhor essa lentidão para verificarmos melhor.
+chame nosso time no chat e nos envie um vídeo demonstrando melhor essa lentidão para verificarmos melhor.
 
 ---
 

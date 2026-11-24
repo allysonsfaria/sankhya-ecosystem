@@ -3,7 +3,7 @@ id: "42427488683031"
 titulo: "Como configurar e utilizar os filtros de produtos da base nas propostas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427488683031-Como-configurar-e-utilizar-os-filtros-de-produtos-da-base-nas-propostas"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:03:59Z"
+atualizado_em: "2026-11-11T16:10:05Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452260", "sync_hash_653cadc47449"]
 ---
 
@@ -31,5 +31,3 @@ Ao selecionar um valor em um desses campos de filtro, a base será segmentada e 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

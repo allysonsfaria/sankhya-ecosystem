@@ -3,7 +3,7 @@ id: "44008806757015"
 titulo: "14. Diferença entre Abertura da Etapa de Avaliação e Abertura de Grupos de Avaliação"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008806757015-14-Diferen%C3%A7a-entre-Abertura-da-Etapa-de-Avalia%C3%A7%C3%A3o-e-Abertura-de-Grupos-de-Avalia%C3%A7%C3%A3o"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:57:28Z"
+atualizado_em: "2026-11-11T16:08:18Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_dfe1c6822e34", "mindsight_200941445725"]
 ---
 
@@ -48,4 +48,4 @@ Para saber como abrir um grupo de avaliação para preenchimento, veja o artigo:
 - Abertura da Etapa + Abertura dos Grupos = Ciclo liberado para avaliações.
 - Se apenas um deles estiver aberto, o processo não estará 100% funcional.
 
-Está com dificuldades para validar essas configurações? Estamos à disposição para ajudar: **[Como entrar em contato com o suporte da Mindsight?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**
+Está com dificuldades para validar essas configurações?

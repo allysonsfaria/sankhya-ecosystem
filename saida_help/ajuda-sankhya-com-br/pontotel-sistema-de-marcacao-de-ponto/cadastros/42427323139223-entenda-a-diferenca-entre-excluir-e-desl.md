@@ -3,7 +3,7 @@ id: "42427323139223"
 titulo: "Entenda a diferença entre excluir e desligar um empregado "
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427323139223-Entenda-a-diferen%C3%A7a-entre-excluir-e-desligar-um-empregado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:36Z"
+atualizado_em: "2026-11-11T16:12:29Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e5f19e2eb7980271ef", "sync_hash_17e2984a3dfe"]
 ---
 
@@ -46,5 +46,3 @@ Se você tem certeza absoluta que precisa apagar permanentemente um cadastro sem
 ---
 
 Para garantir a **evolução** segura da sua **gestão**, trate a exclusão como uma exceção (apenas para erros de cadastro) e o **desligamento** como a regra padrão para o fim de contratos.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

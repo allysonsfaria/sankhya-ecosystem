@@ -3,7 +3,7 @@ id: "44008737090199"
 titulo: "06. Atualizando metas e pontos de acompanhamento em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008737090199-06-Atualizando-metas-e-pontos-de-acompanhamento-em-massa"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:54:30Z"
+atualizado_em: "2026-11-11T16:08:24Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_0d697d55d2e5", "mindsight_200940754532"]
 ---
 
@@ -25,6 +25,4 @@ Se você é um **Data Provider** (responsável por atualizar a meta), é possív
 
 ⚠️ **Importante:** certifique-se de preencher corretamente os campos obrigatórios do arquivo para garantir que a atualização ocorra sem erros.
 
-Se tiver qualquer dúvida durante o processo, nosso time de suporte está à disposição para te ajudar! 😊
-
-[Como entrar em contato com o suporte da Mindsight?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)
+😊

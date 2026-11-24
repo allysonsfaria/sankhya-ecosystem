@@ -2,8 +2,8 @@
 id: "41307193691927"
 titulo: "Tela Fluxo de caixa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41307193691927-Tela-Fluxo-de-caixa"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Financeiro > Sankhya Finance"
-atualizado_em: "2026-09-25T20:03:50Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance"
+atualizado_em: "2026-11-19T17:31:16Z"
 rotulos: ["Relatórios", "Análise Financeira", "Movimentação Financeira", "Financeiro", "Fluxo de Caixa"]
 ---
 
@@ -31,7 +31,7 @@ Esta tela está disponível exclusivamente para clientes Sankhya Cloud.
 
 ## O que é e para que serve
 
-O **Fluxo de caixa** reúne entradas e saídas em uma visão integrada, com projeção de curto prazo, distribuição por natureza e análise de vencimentos. Use esta tela para responder se o caixa se sustenta nos próximos dias, de onde vem e para onde vai o dinheiro, e qual a idade dos valores a receber e a pagar. A tela é de consulta: não realiza lançamentos nem permite editar títulos.
+O **Fluxo de caixa** reúne entradas e saídas em uma visão integrada, com projeção de curto prazo, distribuição por natureza e análise de vencimentos. Use esta tela para responder se o caixa se sustenta nos próximos dias, de onde vem e para onde vai o dinheiro, e qual o prazo até o vencimento dos valores a receber e a pagar. A tela é de consulta: não realiza lançamentos nem permite editar títulos.
 
 Ela faz parte do conjunto de telas do Sankhya Finance; para entender como se encaixa na solução completa, consulte o [Guia Sankhya Finance](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance).
 
@@ -45,7 +45,7 @@ Abra o painel de filtros pelo ícone no canto superior esquerdo. O indicador num
 
 | **Filtro** | **O que faz** |
 | --- | --- |
-| **Período** | Intervalo de datas analisado |
+| **Período** | Intervalo de datas analisado. Nos gráficos, o título entra pela data de vencimento, inclusive quando já foi baixado: ele aparece no mês em que venceu, e não no mês em que foi pago. Com **Considerar float** ligado, vale o vencimento somado aos dias de carência do tipo de título. Com o Período em branco, a tela usa o ano atual |
 | **Contas bancárias** | Restringe às contas selecionadas. Em branco, considera todas as contas ativas |
 | **Empresa** | Restringe às empresas selecionadas |
 | **Naturezas** | Restringe às naturezas selecionadas |
@@ -96,9 +96,11 @@ Quatro cards no topo resumem o período filtrado.
 | Resultado do período | Total Entradas menos Total Saídas |
 | Saldo atual das contas | Saldo consolidado das contas bancárias consideradas |
 
-**ℹ️ Nota**
+Total Entradas e Total Saídas usam a data da baixa dentro do Período. O Saldo atual das contas é o saldo das contas na data final do Período (o último saldo registrado até essa data). Com o Período terminando hoje, é o saldo de hoje.
 
-Total Entradas e Total Saídas consideram apenas o que foi baixado, pelo valor da baixa. O Saldo atual das contas é a posição das contas no momento, e não depende do período filtrado.
+**⚠️ Atenção**
+
+Os gráficos usam a data de vencimento, e os cards Total Entradas e Total Saídas usam a data da baixa. Por isso, o mesmo título pode aparecer em meses diferentes. Exemplo: uma receita que vence em 10/10 e é recebida em 05/11 aparece em outubro nos gráficos e em novembro no card Total Entradas.
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307193691927-Tela-Fluxo-de-caixa#sumario)
 
@@ -129,16 +131,9 @@ O Fluxo Projetado considera apenas os filtros de **Contas bancárias** e **Empre
 
 ## Insights
 
-Painel com leituras automáticas do recorte filtrado. A tela exibe até três insights por vez.
+O painel Insights traz leituras automáticas sobre os dados financeiros da empresa.
 
 ![Insights · 09/2026](https://ajuda.sankhya.com.br/hc/article_attachments/43541609274263)
-
-| **Insight** | **O que informa** |
-| --- | --- |
-| Títulos vencidos | Valor vencido e ainda não recebido, com sugestão de ação de cobrança |
-| Comprometimento futuro | Quanto vence a pagar nos próximos 30 dias, contra quanto há a receber no mesmo prazo |
-| Queima de caixa | Quantos meses seguidos o caixa consumiu mais do que gerou, e o acumulado do período |
-| Saldo projetado negativo | Data em que o saldo projetado fica negativo e o valor previsto para essa data |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307193691927-Tela-Fluxo-de-caixa#sumario)
 
@@ -146,22 +141,11 @@ Painel com leituras automáticas do recorte filtrado. A tela exibe até três in
 
 ## Resultado mensal
 
-Três gráficos mostram o resultado mensal sob ângulos diferentes: o saldo líquido de cada mês, a comparação lado a lado entre entradas e saídas, e a evolução do saldo real das contas bancárias.
-
-### Valor Líquido por Mês
-
-Mostra o resultado de cada mês — entradas menos saídas — em barras que sobem para o positivo e descem para o negativo. Barra para cima é mês com resultado positivo; barra para baixo é mês negativo. Use o gráfico para ver rapidamente em quais meses o caixa sobrou e em quais faltou. Clique em uma barra para abrir o detalhamento com os títulos do mês.
-![Fluxo líquido mensal por natureza · 09/2026](https://ajuda.sankhya.com.br/hc/article_attachments/43541609274519)
-
-### Receitas × Despesas por Mês
-
-Mostra as entradas e as saídas de cada mês lado a lado, em barras verdes (entradas) e vermelhas (saídas). A diferença visual entre elas mostra a folga ou o aperto do mês. Use o gráfico para comparar o ritmo de recebimentos e pagamentos ao longo do ano e antecipar meses em que as saídas superam as entradas. Clique em uma barra para abrir o detalhamento com os títulos do mês.
-
-### Saldo Mensal
-
-Mostra as entradas e as saídas de cada mês em barras, com uma linha de saldo real das contas bancárias sobreposta. A linha subindo indica caixa se recompondo; descendo, caixa se deteriorando. Use o gráfico para ter, num só lugar, a leitura do mês e a trajetória do saldo. Este gráfico não tem detalhamento ao clicar.
+O gráfico **Resultado Mensal — Entradas vs Saídas** mostra, mês a mês, as entradas em barras verdes, as saídas em barras vermelhas e o Resultado do mês (entradas menos saídas daquele mês) em linha. O Resultado do mês não é o saldo bancário e não acumula de um mês para o outro. Cada título entra no mês do seu vencimento.
 
 ![Resultado mensal — Entradas vs Saídas · 09/2026](https://ajuda.sankhya.com.br/hc/article_attachments/43541594008343)
+
+Clique em uma barra para abrir os títulos do mês.
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/41307193691927-Tela-Fluxo-de-caixa#sumario)
 
@@ -169,7 +153,7 @@ Mostra as entradas e as saídas de cada mês em barras, com uma linha de saldo r
 
 ## Fluxo líquido mensal por natureza
 
-Mostra a evolução mês a mês de cada natureza, em linhas.
+Mostra a evolução mês a mês das 5 naturezas com maior movimento no período, em linhas. O valor de cada mês é o que entrou menos o que saiu naquela natureza, pelo vencimento.
 
 ![Fluxo líquido mensal por natureza · 09/2026](https://ajuda.sankhya.com.br/hc/article_attachments/43541609274519)
 
@@ -193,17 +177,19 @@ Clique em uma barra para abrir o detalhamento com os títulos daquela natureza.
 
 ## Análise de Aging — Recebimentos e Pagamentos
 
-Mostra quanto há a receber e a pagar por faixa de prazo em relação à data atual.
+Mostra, para os títulos em aberto, quantos dias faltam até o vencimento.
 
 ![Análise de Aging · 09/2026](https://ajuda.sankhya.com.br/hc/article_attachments/43541594009495)
 
 | **Faixa** | **O que representa** |
 | --- | --- |
-| A vencer (hoje) | Vencimento ainda não chegou |
-| 1 a 30 dias | Vencido há até 30 dias — atraso recente |
-| 31 a 60 dias | Vencido entre 31 e 60 dias — merece atenção |
-| 61 a 90 dias | Vencido entre 61 e 90 dias — atraso relevante |
-| 90+ dias | Vencido há mais de 90 dias — maior risco de inadimplência |
+| A vencer (hoje) | Vence hoje |
+| 1-30 dias | Vence nos próximos 1 a 30 dias |
+| 31-60 dias | Vence nos próximos 31 a 60 dias |
+| 61-90 dias | Vence nos próximos 61 a 90 dias |
+| 90+ dias | Vence daqui a mais de 90 dias |
+
+Títulos já vencidos não aparecem. Entram só títulos com vencimento entre hoje e a data final do Período; se o Período termina antes de hoje, o gráfico fica vazio.
 
 **ℹ️ Nota**
 
@@ -217,7 +203,7 @@ Clique em uma barra para abrir o detalhamento com os títulos da faixa.
 
 ## Distribuição por banco
 
-Gráfico de rosca com a participação de cada banco no saldo total, acompanhado da tabela detalhada.
+Gráfico de rosca com a participação de cada banco no saldo total, acompanhado da tabela detalhada. Considera as contas com títulos no Período e mostra o saldo de cada conta na data final do Período.
 
 Use o painel para apoiar decisões de transferência entre contas e identificar concentração em um único banco.
 
@@ -241,5 +227,5 @@ A Distribuição por banco é a única que exibe entradas e saídas juntas na me
 
 - O Fluxo Projetado tem filtros próprios: ele responde apenas a Contas bancárias e Empresa. Se você filtrar por natureza ou centro de resultado e o gráfico não mudar, é esse o motivo.
 - Os indicadores de topo são realizados: Total Entradas e Total Saídas somam apenas o que foi baixado. O que está a vencer aparece na projeção e no aging, não nesses cards.
-- Saldo atual das contas não segue o período: ele é a posição do momento.
+- Saldo atual das contas mostra o saldo na data final do Período. Se o Período termina no passado, o card mostra o saldo daquela data.
 - Ao menos uma opção de inclusão precisa estar marcada. Com todas desmarcadas, a tela fica sem dados.

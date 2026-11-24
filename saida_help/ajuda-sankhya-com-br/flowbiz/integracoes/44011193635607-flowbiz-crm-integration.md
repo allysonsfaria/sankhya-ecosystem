@@ -3,7 +3,7 @@ id: "44011193635607"
 titulo: "Flowbiz CRM Integration"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011193635607-Flowbiz-CRM-Integration"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:57:19Z"
+atualizado_em: "2026-11-11T16:04:41Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_387", "sync_hash_c43116aa155c"]
 ---
 
@@ -61,5 +61,3 @@ Header: X-Impulse-Key: [SUA\_CHAVE]
 - Filtro de data: O intervalo de datas em /orders é inclusivo e deve ignorar o fuso horário (usar UTC).
 
 ## 7. Suporte
-
-E-mail: [suporte@flowbiz.com.br](mailto:suporte@flowbiz.com.br) | Telefone: (51) 9790-9718

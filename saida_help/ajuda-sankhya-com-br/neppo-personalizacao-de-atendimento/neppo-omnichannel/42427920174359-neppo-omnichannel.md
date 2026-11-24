@@ -3,7 +3,7 @@ id: "42427920174359"
 titulo: "Neppo Omnichannel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427920174359-Neppo-Omnichannel"
 trilha: "NEPPO: Personalização de atendimento > Neppo Omnichannel"
-atualizado_em: "2026-08-11T15:31:11Z"
+atualizado_em: "2026-11-11T16:09:17Z"
 rotulos: ["sync_hc", "neppo", "neppo_8486993", "sync_hash_3d0b32a72c0d"]
 ---
 
@@ -19,4 +19,4 @@ O **Neppo Omnichannel** é uma solução de atendimento e relacionamento com cli
 ## 🔎 Como utilizar esta documentação
 
 Use a barra de busca acima ou navegue pelas categorias no menu lateral para encontrar o conteúdo desejado.
-Caso não encontre o que precisa, entre em contato com o time de produtos da Neppo técnico.
+Caso não encontre o que precisa.

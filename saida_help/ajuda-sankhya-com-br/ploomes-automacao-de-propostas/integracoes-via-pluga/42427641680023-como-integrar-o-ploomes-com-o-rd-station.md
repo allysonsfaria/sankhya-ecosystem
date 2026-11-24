@@ -3,7 +3,7 @@ id: "42427641680023"
 titulo: "Como integrar o Ploomes com o RD Station Marketing (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427641680023-Como-integrar-o-Ploomes-com-o-RD-Station-Marketing-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:37Z"
+atualizado_em: "2026-11-11T16:09:31Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_10429846", "sync_hash_b66bf027aae0"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_10429846", "sync_hash_b66bf027aae0"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o RD Station Marketing
 
@@ -82,5 +80,3 @@ Caso queira, você ainda pode adicionar mais ferramentas em seu fluxo de trabalh
 ---
 
 Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co) ou acessar [https://pluga.zendesk.com/hc/pt-br/requests/new.](https://pluga.zendesk.com/hc/pt-br/requests/new)

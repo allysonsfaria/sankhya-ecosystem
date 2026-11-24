@@ -3,7 +3,7 @@ id: "42427426594455"
 titulo: "Como criar uma automação para inativar clientes sem vendas nos últimos X meses?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427426594455-Como-criar-uma-automa%C3%A7%C3%A3o-para-inativar-clientes-sem-vendas-nos-%C3%BAltimos-X-meses"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:52Z"
+atualizado_em: "2026-11-11T16:11:03Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_14992470", "sync_hash_70b7457e354a"]
 ---
 
@@ -58,5 +58,3 @@ Manter a base de clientes atualizada é essencial para garantir que o time comer
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "42427257203735"
 titulo: "Como configurar o dispositivo para coletar a localização do registro de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427257203735-Como-configurar-o-dispositivo-para-coletar-a-localiza%C3%A7%C3%A3o-do-registro-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-10-06T17:02:49Z"
+atualizado_em: "2026-11-11T16:13:02Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e6d2d5419b8613e82b", "sync_hash_000ab0481ec7"]
 ---
 
@@ -77,5 +77,3 @@ Opção que deve estar ativada no perfil de coletor
 ---
 
 O registro offline dos aplicativos BatePonto garante que os colaboradores possam registrar suas jornadas mesmo sem internet, mas para que a **localização seja registrada corretamente**, é essencial que o celular tenha o **GPS ativo**, o **fuso horário automático ligado** e que o app tenha todas as permissões concedidas. Além disso, a sincronização diária assegura que todos os pontos sejam enviados ao sistema sem perdas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

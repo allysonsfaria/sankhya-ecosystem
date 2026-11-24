@@ -3,7 +3,7 @@ id: "44010879028631"
 titulo: "Como será o fluxo dos pedidos integrados com a Melhor Envio?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010879028631-Como-ser%C3%A1-o-fluxo-dos-pedidos-integrados-com-a-Melhor-Envio"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:49:14Z"
+atualizado_em: "2026-11-11T16:05:37Z"
 rotulos: ["sync_hc", "magis5", "magis5_204048155920", "sync_hash_3b6b2469f7d0"]
 ---
 
@@ -62,8 +62,6 @@ Nesse caso, clique em **“Editar”** no pedido para verificar e realizar os pr
 Em seguida, confira a mensagem de erro exibida no campo **“Informação”**. Com base no erro apresentado, realize os ajustes necessários no **Magis5 HUB** para corrigir a configuração e permitir que a automação prossiga normalmente. 
 
 ![Imagem 7: Em seguida, confira a mensagem de erro exibida no campo “Informação” . Com base no erro apresentado, realize os ajustes…](https://ajuda.sankhya.com.br/hc/article_attachments/44010880237335)
-
-⚠️ Caso encontre alguma dificuldade para ajustar o erro, [entre em contato](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br) com o nosso suporte!
 
 Após realizar os ajustes necessários, basta aguardar. O sistema tentará novamente atualizar o status do pedido automaticamente para **“Ag. Separação”**.
 

@@ -3,7 +3,7 @@ id: "44010683575703"
 titulo: "Como integrar a Tray com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010683575703-Como-integrar-a-Tray-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:43:53Z"
+atualizado_em: "2026-11-11T16:06:06Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_115", "sync_hash_0e7d8cc08816"]
 ---
 
@@ -18,7 +18,7 @@ Para integrar a sua plataforma **Tray** conosco, siga este passo a passo:
 
 ![Imagem 1: Após, instalar o aplicativo, precisará conceder as permissões necessárias para o envio dos tokens API para a realização…](https://ajuda.sankhya.com.br/hc/article_attachments/44010692276247)
 
-Concluindo e autorizando o aplicativo, poderá habilitar a integração após clicar em **Enviar Credenciais**, onde nosso time de suporte técnico irá receber e prontamente integrar sua loja conosco 🙂.
+Concluindo e autorizando o aplicativo, poderá habilitar a integração após clicar em **Enviar Credenciais**.
 
 **Pronto!** 👏
 

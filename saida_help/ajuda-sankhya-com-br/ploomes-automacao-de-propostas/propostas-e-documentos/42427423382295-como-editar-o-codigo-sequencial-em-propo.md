@@ -3,7 +3,7 @@ id: "42427423382295"
 titulo: "Como editar o código sequencial em propostas, vendas ou documentos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427423382295-Como-editar-o-c%C3%B3digo-sequencial-em-propostas-vendas-ou-documentos"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:02:56Z"
+atualizado_em: "2026-11-11T16:10:27Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452290", "sync_hash_40b640c2e93e"]
 ---
 
@@ -23,5 +23,3 @@ Toda **proposta**, **venda** ou **documento** gerado possui um **código** preen
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

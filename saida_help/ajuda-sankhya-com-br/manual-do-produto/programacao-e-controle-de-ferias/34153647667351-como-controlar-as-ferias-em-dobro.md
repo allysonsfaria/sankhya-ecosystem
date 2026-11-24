@@ -3,7 +3,7 @@ id: "34153647667351"
 titulo: "Como controlar as férias em dobro"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34153647667351-Como-controlar-as-f%C3%A9rias-em-dobro"
 trilha: "Manual do Produto > Pessoas+ > Férias > Programação e Controle de Férias"
-atualizado_em: "2026-10-02T15:41:33Z"
+atualizado_em: "2026-10-30T12:26:14Z"
 rotulos: ["Configuração", "Férias", "Pessoal+", "ID: br.com.sankhya.mgepes.rh.DashControleFeriasDobro", "Controle de Férias Dobro", "Legislação Trabalhista", "RH"]
 ---
 
@@ -42,7 +42,7 @@ rotulos: ["Configuração", "Férias", "Pessoal+", "ID: br.com.sankhya.mgepes.rh
 
 ### 1. Descrição da Funcionalidade
 
-O dashboard de **Controle de Férias Dobro** é uma tela que ajuda a controlar férias que estão perto do prazo limite de vencimento e podem gerar pagamento em dobro, conforme a lei trabalhista. 
+O dashboard de **Controle de Férias Dobro** é uma tela que ajuda a controlar férias que estão perto do prazo limite de vencimento e podem gerar pagamento em dobro, conforme a lei trabalhista.
 
 [GIF animado: Imagem 1: O dashboard de Controle de Férias Dobro é uma tela que ajuda a controlar férias que estão perto do prazo limite de…](https://ajuda.sankhya.com.br/hc/article_attachments/34154640416407)
 
@@ -51,7 +51,7 @@ O dashboard de **Controle de Férias Dobro** é uma tela que ajuda a controlar f
 **Permissões necessárias**
 
 - Deve ter permissão para **consultar dados dos funcionários.**
-- Deve **ter acesso liberado para a tela do dashboard**. Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
+- Deve **ter acesso liberado para a tela do** **dashboard**. Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
 
 **Parâmetros essenciais**
 
@@ -63,7 +63,7 @@ O dashboard de **Controle de Férias Dobro** é uma tela que ajuda a controlar f
 
 ### 3. Jornada de Uso
 
-1. Acesse a tela **Controle de Férias** (Pessoal+ > Consultas) no sistema.
+1. Acesse a tela**Controle de Férias** (Pessoal+ > Consultas) no sistema.
 2. **Use os filtros** para localizar as informações e clique em **"Atualizar"**:
 
    - **Empresa;**
@@ -97,7 +97,6 @@ Data Limite = Último dia do próximo Período Aquisitivo (PA) - Quantidade de d
 - Próximo PA: 02/01/2024 - 01/01/2025
 
   Neste caso, o último dia do próximo PA é 01/01/2025. Subtraindo os 30 dias de férias disponíveis, chegamos à seguinte Data Limite:
-
 - Data Limite: 01/01/2025 - 30 dias = 03/12/2024
 
   Ou seja, o funcionário precisa gozar suas férias até 03/12/2024 para que a empresa não precise pagar em dobro.
@@ -109,7 +108,6 @@ Data Limite = Último dia do próximo Período Aquisitivo (PA) - Quantidade de d
 - Próximo PA: 28/12/2023 - 27/12/2024
 
   Seguindo a mesma lógica, o último dia do próximo PA é 27/12/2024. Subtraindo os 10 dias de férias disponíveis, a Data Limite será:
-
 - Data Limite: 27/12/2024 - 10 dias = 18/12/2024
 
   Assim, as férias devem ser gozadas até 18/12/2024 para evitar o pagamento em dobro.
@@ -144,7 +142,7 @@ Não. Ele mostra apenas as férias com saldo disponível e que ainda não têm d
 
 **3. Como saber quais casos são mais urgentes?**
 
-Marque o filtro **"Apenas com limite em 90 dias"**. Assim, você vê só os prazos que vencem logo.
+Marque o filtro \*\*"\*\***Apenas com limite em 90 dias"**. Assim, você vê só os prazos que vencem logo.
 
 **4. Preciso calcular a data limite manualmente?**
 

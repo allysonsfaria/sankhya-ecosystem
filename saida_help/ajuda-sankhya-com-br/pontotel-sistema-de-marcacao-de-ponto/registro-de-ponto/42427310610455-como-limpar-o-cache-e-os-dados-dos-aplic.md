@@ -3,7 +3,7 @@ id: "42427310610455"
 titulo: "Como limpar o cache e os dados dos aplicativos Pontotel (BatePonto e Gestão)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427310610455-Como-limpar-o-cache-e-os-dados-dos-aplicativos-Pontotel-BatePonto-e-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:52:52Z"
+atualizado_em: "2026-11-11T16:12:31Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e30081a70a1de6c618", "sync_hash_49444aadb658"]
 ---
 
@@ -53,4 +53,3 @@ A **evolução** do sistema da Apple gerencia o cache automaticamente. No entant
 ---
 
 Manter o aplicativo atualizado e limpar o cache periodicamente é uma ótima prática para garantir a melhor performance da plataforma e uma **gestão** sem interrupções.
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

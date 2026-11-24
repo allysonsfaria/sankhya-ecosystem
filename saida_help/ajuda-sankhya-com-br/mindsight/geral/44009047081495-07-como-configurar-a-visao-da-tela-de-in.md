@@ -3,7 +3,7 @@ id: "44009047081495"
 titulo: "07. Como configurar a visão da tela de indicação?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009047081495-07-Como-configurar-a-vis%C3%A3o-da-tela-de-indica%C3%A7%C3%A3o"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:02:31Z"
+atualizado_em: "2026-11-11T16:08:03Z"
 rotulos: ["sync_hc", "mindsight", "sync_hash_0b1027d7ca86", "mindsight_200945847979"]
 ---
 
@@ -58,4 +58,4 @@ Cada configuração possui algumas opções que podem ser ativadas ou inativadas
 - **Limite de participantes por grupo:**
   Controla a **quantidade máxima de participantes** que podem ser indicados dentro de cada grupo avaliativo.
 
-Está com dúvidas sobre as configurações? Entre em contato conosco, estamos super à disposição para ajudar: **[Como entrar em contato com o suporte da Mindsight?](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight)**
+Está com dúvidas sobre as configurações?

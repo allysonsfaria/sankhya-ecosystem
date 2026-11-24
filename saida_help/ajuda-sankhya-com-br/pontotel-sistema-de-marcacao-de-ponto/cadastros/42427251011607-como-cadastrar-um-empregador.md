@@ -3,7 +3,7 @@ id: "42427251011607"
 titulo: "Como cadastrar um empregador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427251011607-Como-cadastrar-um-empregador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:30:00Z"
+atualizado_em: "2026-11-11T16:13:44Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33ee3baacdb0bbc16303ea", "sync_hash_5a611d8e0b47"]
 ---
 
@@ -58,5 +58,3 @@ O novo formato é aceito em toda a plataforma: site Gestão, Bateponto Web, apli
 ---
 
 Pronto! Com o empregador cadastrado, você tem uma base bem estruturada para gerenciar e organizar os seus cadastros. Isso garante que as demais funcionalidades da plataforma possam ser usadas de forma completa e eficiente, ajudando você a manter um acompanhamento preciso das jornadas e do desempenho do seu time.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

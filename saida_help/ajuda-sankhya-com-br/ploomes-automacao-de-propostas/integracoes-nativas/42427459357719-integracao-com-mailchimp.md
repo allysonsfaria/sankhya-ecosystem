@@ -3,7 +3,7 @@ id: "42427459357719"
 titulo: "Integração com MailChimp"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427459357719-Integra%C3%A7%C3%A3o-com-MailChimp"
 trilha: "PLOOMES: Automação de propostas  > Integrações nativas"
-atualizado_em: "2026-08-11T16:14:41Z"
+atualizado_em: "2026-11-11T16:10:08Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452446", "sync_hash_74f05f2c2477"]
 ---
 
@@ -114,5 +114,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

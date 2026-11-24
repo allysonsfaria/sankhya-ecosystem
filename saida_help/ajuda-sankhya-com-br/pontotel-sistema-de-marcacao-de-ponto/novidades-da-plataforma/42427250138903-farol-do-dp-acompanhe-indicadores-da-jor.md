@@ -3,7 +3,7 @@ id: "42427250138903"
 titulo: "Farol do DP: acompanhe indicadores da jornada de trabalho em tempo real"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427250138903-Farol-do-DP-acompanhe-indicadores-da-jornada-de-trabalho-em-tempo-real"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-03T13:30:01Z"
+atualizado_em: "2026-11-11T16:13:47Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328540fe6c320fc77aab4", "sync_hash_d400530e3d64"]
 ---
 
@@ -148,5 +148,3 @@ O Farol do DP é um módulo opcional da Pontotel desenvolvido para empresas que 
 Se você deseja entender como os dashboards podem apoiar a gestão da sua operação, agende uma apresentação sem compromisso com nossa equipe.
 Acesse o link abaixo e escolha o melhor horário para conversar com um de nossos especialistas:
 🔗 [Apresentação - Farol do DP](https://zcal.co/i/K4NszbKj)
-
-Para mais orientações, acesse nossa [Central de Ajuda](https://sankhya.zendesk.com/hc/pt-br) ou entre em contato com nosso time de Suporte pelo chat integrado ao site Gestão ou pelo [Whatsapp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

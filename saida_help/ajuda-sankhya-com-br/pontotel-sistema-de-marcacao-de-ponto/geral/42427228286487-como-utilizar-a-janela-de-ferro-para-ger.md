@@ -3,7 +3,7 @@ id: "42427228286487"
 titulo: "Como utilizar a Janela de Ferro para gerenciar estações de trabalho"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427228286487-Como-utilizar-a-Janela-de-Ferro-para-gerenciar-esta%C3%A7%C3%B5es-de-trabalho"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Geral"
-atualizado_em: "2026-08-03T12:50:31Z"
+atualizado_em: "2026-11-11T16:13:47Z"
 rotulos: ["sync_hc", "pontotel_6a6ba0571c302f9cadeb6e80", "sync_hash_ed2961a5f93d", "pontotel"]
 ---
 
@@ -76,5 +76,3 @@ Para entender como aplicar essa tecnologia na realidade da sua equipe e otimizar
 ---
 
 Esta funcionalidade transforma a gestão de pessoas ao integrar a tecnologia diretamente ao fluxo de trabalho, garantindo que a jornada esperada seja respeitada com transparência e eficiência.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "42427363714967"
 titulo: "Como realizar um filtro usando o DDD de um contato em uma automação genérica de cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427363714967-Como-realizar-um-filtro-usando-o-DDD-de-um-contato-em-uma-automa%C3%A7%C3%A3o-gen%C3%A9rica-de-cliente"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:18Z"
+atualizado_em: "2026-11-11T16:11:14Z"
 rotulos: ["sync_hc", "ploomes_5452390", "ploomes", "sync_hash_8603c10389aa"]
 ---
 
@@ -49,5 +49,3 @@ Utilize essa automação para segmentar o público regional e aumentar as chance
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

@@ -3,7 +3,7 @@ id: "44011222962839"
 titulo: "Mudança de plataforma de e-commerce: Como atualizar suas integrações na Flowbiz"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011222962839-Mudan%C3%A7a-de-plataforma-de-e-commerce-Como-atualizar-suas-integra%C3%A7%C3%B5es-na-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:58:06Z"
+atualizado_em: "2026-11-11T16:04:37Z"
 rotulos: ["sync_hc", "flowbiz", "sync_hash_7c990d547fe9", "flowbiz_1117"]
 ---
 
@@ -30,10 +30,8 @@ Para que suas campanhas continuem funcionando sem interrupções, nossa equipe t
 
 Para evitar qualquer perda de dados ou vendas, siga estes passos:
 
-1. **Avise a Flowbiz com antecedência:** Assim que tiver a data confirmada da migração, entre em contato conosco.
-2. **Abra um chamado com nosso suporte:** Um especialista humano será alocado para acompanhar o seu caso.
-3. **Forneça os novos acessos:** Nossa equipe precisará das chaves de API ou acessos da nova plataforma para realizar as configurações.
+1. **Forneça os novos acessos:** Nossa equipe precisará das chaves de API ou acessos da nova plataforma para realizar as configurações.
 
 ## Vai mudar de plataforma? Fale com um especialista agora!
 
-Como este é um processo exclusivamente técnico, **nossa Inteligência Artificial não consegue realizar as configurações de forma automatizada.** Se você está planejando ou já iniciou uma migração de plataforma, clique no botão abaixo ou digite **"Falar com especialista"** para que este atendimento seja transferido imediatamente para um profissional do nosso time de suporte.
+Como este é um processo exclusivamente técnico, **nossa Inteligência Artificial não consegue realizar as configurações de forma automatizada.** Se você está planejando ou já iniciou uma migração de plataforma.

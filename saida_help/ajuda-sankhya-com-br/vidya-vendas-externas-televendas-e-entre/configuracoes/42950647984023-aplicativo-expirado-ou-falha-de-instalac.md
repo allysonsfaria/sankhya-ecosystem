@@ -3,7 +3,7 @@ id: "42950647984023"
 titulo: "Aplicativo Expirado ou Falha de Instalação no iPhone (iOS)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950647984023-Aplicativo-Expirado-ou-Falha-de-Instala%C3%A7%C3%A3o-no-iPhone-iOS"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Configurações"
-atualizado_em: "2026-08-24T16:07:39Z"
+atualizado_em: "2026-11-11T16:09:02Z"
 rotulos: ["sync_hc", "vidya", "vidya_593580", "sync_hash_8d392f2c9080"]
 ---
 
@@ -27,11 +27,8 @@ O vendedor é impedido de utilizar ou instalar o aplicativo Vidya Force em apare
 🛠️ **Como Corrigir o Problema**
 
 1. **Coleta de ID Apple:** Solicite ao vendedor o e-mail exato que ele utiliza como ID Apple/iCloud no seu iPhone.
-2. **Acionar o Suporte:** Abra um chamado ou chame a equipe VidyaCode no chat informando o e-mail coletado para vinculação.
-3. **Instalação pelo Smartphone:** Assim que receber a confirmação, oriente o vendedor a abrir o novo link de convite enviado por e-mail **obrigatoriamente de dentro do próprio iPhone** onde o app rodará.
-4. **Seguir o Fluxo Apple:** O link acionará o app TestFlight, bastando seguir as instruções visuais da Apple para concluir a instalação da nova versão.
-
-💡 **Quando abrir chamado para a VidyaCode**
+2. **Instalação pelo Smartphone:** Assim que receber a confirmação, oriente o vendedor a abrir o novo link de convite enviado por e-mail **obrigatoriamente de dentro do próprio iPhone** onde o app rodará.
+3. **Seguir o Fluxo Apple:** O link acionará o app TestFlight, bastando seguir as instruções visuais da Apple para concluir a instalação da nova versão.
 
 - **Imediatamente** assim que o aplicativo apresentar a mensagem de expiração em tela para os usuários de iPhone.
 - Sempre que houver a necessidade de incluir um novo integrante com dispositivo iOS na equipe.

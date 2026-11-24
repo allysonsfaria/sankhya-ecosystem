@@ -3,7 +3,7 @@ id: "44013178671383"
 titulo: "[TMS] - Importação de CT-e - Erro Unidade não localizada. Possíveis causas: 1. O tomador do frete é Outros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013178671383--TMS-Importa%C3%A7%C3%A3o-de-CT-e-Erro-Unidade-n%C3%A3o-localizada-Poss%C3%ADveis-causas-1-O-tomador-do-frete-%C3%A9-Outros"
 trilha: "Lincros > TMS > Documentos Eletrônicos - TMS"
-atualizado_em: "2026-10-05T19:50:43Z"
+atualizado_em: "2026-11-11T16:03:39Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_3e93da5a325a", "lincros_13432841"]
 ---
 
@@ -51,7 +51,7 @@ Caso nenhum dos fluxos acima não encontre a unidade, é apresentado erro.
 
 Verifica se o CNPJ do TOMADOR é equivalente ao de alguma UNIDADE da empresa.
 
-Para que essa mensagem seja corrigida e o CT-e seja importado com sucesso basta realizar a alteração desse parâmetro para 'false' (Somente usuários da Lincros podem realizar alterações nos parâmetros de empresa, portanto, é necessário acionar a nossa equipe de Helpdesk para realizar esse tipo de alteração).
+Para que essa mensagem seja corrigida e o CT-e seja importado com sucesso basta realizar a alteração desse parâmetro para 'false' (Somente usuários da Lincros podem realizar alterações nos parâmetros de empresa, portanto.
 
 Reprocessar o XML do CT-e novamente e o mesmo deverá importar com sucesso.
 

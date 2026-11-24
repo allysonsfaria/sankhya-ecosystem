@@ -3,7 +3,7 @@ id: "34891901568919"
 titulo: "Integração de Empresas Sankhya x Empregadores Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/34891901568919-Integra%C3%A7%C3%A3o-de-Empresas-Sankhya-x-Empregadores-Pontotel"
 trilha: "Manual do Produto > Pessoas+ > Integrações do Ecossistema Sankhya RH > Integração com a Pontotel"
-atualizado_em: "2026-09-26T01:41:07Z"
+atualizado_em: "2026-10-30T12:26:00Z"
 rotulos: ["Configuração", "Empresa", "Integração", "Configurações Gateway", "Pontotel", "API integração Sankhya", "Setup inicial", "Módulo de integração", "Integração Sankhya <> Pontotel", "Pessoas+"]
 ---
 
@@ -78,14 +78,15 @@ As empresas criadas, atualizadas ou inativadas no Sankhya Om serão refletidas a
 
 **4.5. Campos integrados: empresa (Sankhya) → empregador (Pontotel)**
 
-| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+|  |  |  |
 | --- | --- | --- |
-| Tabelas consultadas no Sankhya: TFPEMP e TSIEMP | | |
+| **Campo Sankhya** | **Campo Pontotel** | **Descrição** |
+| Tabelas consultadas no Sankhya: TFPEMP e TSIEMP |  |  |
 | RAZAOSOCIAL | Razão Social | Razão social que aparece no cadastro do empregador na Pontotel. |
-| Nome Fantasia | Nome fantasia que aparece no cadastro do empregador na Pontotel. |
+| Nome Fantasia | Nome fantasia que aparece no cadastro do empregador na Pontotel. |  |
 | CODEMP | Código | Código que faz a relação de equivalência entre as empresas/empregadores existentes nas bases. |
 | CGC | CNPJ | Se for preenchido na Sankhya com um CNPJ, o mesmo refletirá no campo CNPJ do cadastro de empregador na Pontotel. |
-| CPF | Se for preenchido na Sankhya com um CPF, o mesmo refletirá no campo CPF do cadastro de empregador na Pontotel. |
+| CPF | Se for preenchido na Sankhya com um CPF, o mesmo refletirá no campo CPF do cadastro de empregador na Pontotel. |  |
 | ATIVO | INATIVO | Se estiver ativo, será integrado para Pontotel. Caso seja inativado, no Sankhya (N), será refletido como inativo na Pontotel, se anteriormente integrado. |
 | INDOPTREGELETRON | - | Critério de elegibilidade para passar pelo fluxo de integração. |
 
@@ -113,7 +114,7 @@ Cadastro de uma nova empresa com CNPJ e índice de optante de registro eletrôni
 
 ❌ **Erro Comum:**
 
-Empresa cadastrada sem o campo "1" preenchido. 
+Empresa cadastrada sem o campo "1" preenchido.
 
 Resultado: empregador não integrado à Pontotel.
 

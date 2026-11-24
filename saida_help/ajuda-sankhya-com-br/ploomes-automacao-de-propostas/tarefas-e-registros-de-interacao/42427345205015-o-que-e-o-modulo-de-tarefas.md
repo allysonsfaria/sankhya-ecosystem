@@ -3,7 +3,7 @@ id: "42427345205015"
 titulo: "O que é o módulo de tarefas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427345205015-O-que-%C3%A9-o-m%C3%B3dulo-de-tarefas"
 trilha: "PLOOMES: Automação de propostas  > Tarefas e registros de interação"
-atualizado_em: "2026-08-11T16:14:59Z"
+atualizado_em: "2026-11-11T16:11:18Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_12665123", "sync_hash_89ff2ef87f5b"]
 ---
 
@@ -49,5 +49,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

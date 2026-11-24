@@ -3,7 +3,7 @@ id: "42427291294743"
 titulo: "Como informar uma jornada de home office na folha de ponto do colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427291294743-Como-informar-uma-jornada-de-home-office-na-folha-de-ponto-do-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:42Z"
+atualizado_em: "2026-11-11T16:12:50Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_afc080a0b7f2", "pontotel_6a3328f24b37f3905b81e2aa"]
 ---
 
@@ -45,5 +45,3 @@ Neste artigo, veremos como informar corretamente que uma jornada foi realizada e
 
 Após realizar a configuração corretamente, as jornadas em home office passarão a ser consideradas pelo sistema durante a geração do relatório [R18 – Planilha de benefícios](https://sankhya.zendesk.com/hc/pt-br/articles/42427311818903), auxiliando no controle e cálculo dos benefícios concedidos aos colaboradores.
 Esse processo garante mais precisão nas informações utilizadas pelo RH e reduz divergências relacionadas a vale-transporte, vale-refeição e demais benefícios vinculados à presença presencial do empregado.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

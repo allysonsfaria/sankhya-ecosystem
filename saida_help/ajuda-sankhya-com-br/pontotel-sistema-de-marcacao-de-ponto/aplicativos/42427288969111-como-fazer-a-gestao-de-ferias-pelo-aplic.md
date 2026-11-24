@@ -3,7 +3,7 @@ id: "42427288969111"
 titulo: "Como fazer a gestão de férias pelo Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427288969111-Como-fazer-a-gest%C3%A3o-de-f%C3%A9rias-pelo-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:43Z"
+atualizado_em: "2026-11-11T16:12:34Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e07970be5b2cf7dc9a", "sync_hash_118ed8b6d5d5"]
 ---
 
@@ -108,5 +108,3 @@ As seguintes funcionalidades **não estão disponíveis no App** e devem ser ace
 ---
 
 O App Pontotel Gestão traz a liberdade que você precisa para manter o fluxo de férias em dia, sem burocracia e onde quer que você esteja.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

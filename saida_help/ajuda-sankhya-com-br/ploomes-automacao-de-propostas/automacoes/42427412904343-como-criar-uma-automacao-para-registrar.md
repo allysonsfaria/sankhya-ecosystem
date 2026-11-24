@@ -3,7 +3,7 @@ id: "42427412904343"
 titulo: "Como criar uma automação para registrar uma interação quando a proposta for aceita pelo cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427412904343-Como-criar-uma-automa%C3%A7%C3%A3o-para-registrar-uma-intera%C3%A7%C3%A3o-quando-a-proposta-for-aceita-pelo-cliente"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:42Z"
+atualizado_em: "2026-11-11T16:11:10Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452247", "sync_hash_ceca9bcf0a51"]
 ---
 
@@ -58,5 +58,3 @@ Registrar quando uma proposta é aceita pelo cliente é essencial para garantir 
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

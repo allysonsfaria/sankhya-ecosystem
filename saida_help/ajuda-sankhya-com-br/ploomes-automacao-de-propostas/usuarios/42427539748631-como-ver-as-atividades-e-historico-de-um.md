@@ -3,7 +3,7 @@ id: "42427539748631"
 titulo: "Como ver as atividades e histórico de um usuário?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427539748631-Como-ver-as-atividades-e-hist%C3%B3rico-de-um-usu%C3%A1rio"
 trilha: "PLOOMES: Automação de propostas  > Usuários"
-atualizado_em: "2026-08-10T18:05:13Z"
+atualizado_em: "2026-11-11T16:09:46Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452363", "sync_hash_0ead323788a6"]
 ---
 
@@ -63,5 +63,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

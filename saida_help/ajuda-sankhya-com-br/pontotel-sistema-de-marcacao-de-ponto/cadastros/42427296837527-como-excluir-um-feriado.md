@@ -3,7 +3,7 @@ id: "42427296837527"
 titulo: "Como excluir um feriado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427296837527-Como-excluir-um-feriado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T12:53:35Z"
+atualizado_em: "2026-11-11T16:12:07Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edf729d02825cb675242", "sync_hash_8b151d83e457"]
 ---
 
@@ -36,5 +36,3 @@ Siga o passo a passo abaixo para remover o registro do feriado de forma rápida 
 ---
 
 Excluir feriados desnecessários ou incorretos ajuda a manter o sistema organizado e os registros de ponto precisos. Para mais informações sobre a gestão de feriados, consulte nossos artigos relacionados abaixo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

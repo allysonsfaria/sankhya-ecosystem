@@ -3,7 +3,7 @@ id: "42427293057559"
 titulo: "Como visualizar o Banco de Horas e a consolidação dos Apontamentos da equipe no Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427293057559-Como-visualizar-o-Banco-de-Horas-e-a-consolida%C3%A7%C3%A3o-dos-Apontamentos-da-equipe-no-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T12:52:47Z"
+atualizado_em: "2026-11-11T16:12:34Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e0bc1d9d4e54cdc65f", "sync_hash_93f945fdc1a5"]
 ---
 
@@ -33,5 +33,3 @@ Veja como consultar:
 ---
 
 Com esses dois resumos, você tem uma "foto" instantânea da situação de cada colaborador, permitindo ajustar escalas ou conversar com a equipe antes mesmo do fechamento da folha.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

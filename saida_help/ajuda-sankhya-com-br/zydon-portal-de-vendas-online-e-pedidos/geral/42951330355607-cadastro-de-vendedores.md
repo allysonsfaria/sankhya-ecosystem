@@ -3,7 +3,7 @@ id: "42951330355607"
 titulo: "Cadastro de Vendedores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951330355607-Cadastro-de-Vendedores"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:01:13Z"
+atualizado_em: "2026-11-11T16:08:29Z"
 rotulos: ["zydon", "sync_hc", "zydon_213269676405", "sync_hash_a8c56f74a451"]
 ---
 
@@ -49,7 +49,7 @@ Para criar um novo parceiro, clique em **Novo Vendedor**. Preencha os dados esse
 
 ---
 
-Para obter mais informações sobre o uso da tela de cadastro de vendedores ou qualquer outra dúvida relacionada à gestão da equipe de vendas, entre em contato com nossa equipe de suporte.
+Para obter mais informações sobre o uso da tela de cadastro de vendedores ou qualquer outra dúvida relacionada à gestão da equipe de vendas.
 
 ---
 

@@ -3,7 +3,7 @@ id: "42427277674775"
 titulo: "Como o gestor pode registrar o próprio ponto no Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427277674775-Como-o-gestor-pode-registrar-o-pr%C3%B3prio-ponto-no-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T13:29:38Z"
+atualizado_em: "2026-11-11T16:12:37Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329de505e847f52c31311", "sync_hash_f65d29fa468c"]
 ---
 
@@ -38,5 +38,3 @@ Ao abrir o aplicativo, ele geralmente mostra a visão da sua equipe. Para bater 
 ---
 
 Pronto! Com apenas um toque no menu superior, você alterna entre cuidar do time e cuidar da sua própria jornada, tudo no mesmo aplicativo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

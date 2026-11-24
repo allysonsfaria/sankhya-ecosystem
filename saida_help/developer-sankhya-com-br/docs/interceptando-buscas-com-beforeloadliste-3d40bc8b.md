@@ -2,12 +2,10 @@
 id: "https://developer.sankhya.com.br/docs/interceptando-buscas-com-beforeloadlistener"
 titulo: "🔍 Interceptando Buscas com `@BeforeLoadListener`"
 url: "https://developer.sankhya.com.br/docs/interceptando-buscas-com-beforeloadlistener"
-atualizado_em: "2026-09-08T19:12:29.000Z"
+trilha: "Docs > Interceptando Buscas Com Beforeloadlistener"
 ---
 
 # 🔍 Interceptando Buscas com `@BeforeLoadListener`
-
-<br />
 
 # 🔍 Interceptando Buscas com `@BeforeLoadListener`
 
@@ -20,11 +18,11 @@ Esta anotação automatiza a configuração do atributo `finder-listener` no arq
 Para que o `@BeforeLoadListener` funcione, a entidade **precisa estar declarada no Dicionário de Dados** do seu projeto. Isso pode ser feito de duas formas:
 
 1. Através de um arquivo XML de entidade (ex: `Produto.xml`) na pasta `datadicionary`.
-2. Através da anotação [`@JapeEntity`](08_relational_mapping.md) em sua classe de modelo.
+2. Através da anotação [`@JapeEntity`](https://developer.sankhya.com.br/docs/08_relational_mapping.md) em sua classe de modelo.
 
 > **Importante:** Se a entidade não estiver declarada por nenhum destes meios, o SDK não terá onde injetar a configuração do listener.
 
-***
+---
 
 ## 🚀 Como Usar
 
@@ -38,7 +36,7 @@ Para criar um interceptor, siga estes passos:
 
 Imagine que você deseja garantir que usuários de um determinado grupo só possam visualizar produtos ativos.
 
-```java
+```
 import br.com.sankhya.jape.core.FinderListener;
 import br.com.sankhya.jape.metadata.EntityMetaData;
 import br.com.sankhya.jape.wrapper.FinderWrapper;
@@ -61,13 +59,13 @@ public class MinhaInstanciaFiltroSeguranca implements FinderListener {
 }
 ```
 
-***
+---
 
 ## ✨ Benefícios
 
-* ✅ **Injeção de Dependências:** Diferente dos listeners JAPE tradicionais, aqui você pode usar `@Inject` para acessar outros serviços e repositórios.
-* ✅ **Configuração Zero:** Não é necessário editar manualmente arquivos XML de entidade para registrar o listener.
-* ✅ **Segurança Tipada:** O SDK valida se a sua classe realmente implementa `FinderListener` e se o nome da instância foi fornecido.
+- ✅ **Injeção de Dependências:** Diferente dos listeners JAPE tradicionais, aqui você pode usar `@Inject` para acessar outros serviços e repositórios.
+- ✅ **Configuração Zero:** Não é necessário editar manualmente arquivos XML de entidade para registrar o listener.
+- ✅ **Segurança Tipada:** O SDK valida se a sua classe realmente implementa `FinderListener` e se o nome da instância foi fornecido.
 
 ## 🚫 Restrição de Instâncias
 
@@ -75,10 +73,16 @@ O `@BeforeLoadListener` só pode ser utilizado em **instâncias criadas pelo seu
 
 Não é permitido utilizá-lo em instâncias nativas do sistema (ex: `Parceiro`, `Produto` nativo, `CabecalhoNota`, etc.).
 
-***
+---
 
 ## 💡 Dicas e Boas Práticas
 
-* **Cuidado com a Performance:** O método `beforeExecute` é chamado em **todas** as buscas da entidade. Evite consultas pesadas ao banco de dados dentro deste método.
-* **Filtros Dinâmicos:** Use o objeto `finder` para adicionar critérios dinâmicos baseados no contexto do usuário logado (`JapeSession.getContext().getUserID()`).
-* **Apenas uma instância:** Cada entidade só pode ter **um** `@BeforeLoadListener`. Se você declarar múltiplos para a mesma instância, o SDK reportará um erro de compilação.
+- **Cuidado com a Performance:** O método `beforeExecute` é chamado em **todas** as buscas da entidade. Evite consultas pesadas ao banco de dados dentro deste método.
+- **Filtros Dinâmicos:** Use o objeto `finder` para adicionar critérios dinâmicos baseados no contexto do usuário logado (`JapeSession.getContext().getUserID()`).
+- **Apenas uma instância:** Cada entidade só pode ter **um** `@BeforeLoadListener`. Se você declarar múltiplos para a mesma instância, o SDK reportará um erro de compilação.
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

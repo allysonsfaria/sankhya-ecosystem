@@ -3,7 +3,7 @@ id: "42951165213975"
 titulo: "Automação: Crie fluxos inteligentes para acelerar processos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951165213975-Automa%C3%A7%C3%A3o-Crie-fluxos-inteligentes-para-acelerar-processos"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:55:48Z"
+atualizado_em: "2026-11-11T16:08:41Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266016588", "sync_hash_0a1882cb1b36"]
 ---
 
@@ -191,8 +191,6 @@ Salve as alterações.
 Após configurar, o botão aparecerá na interface do portal B2B na tabela correspondente. Usuários poderão clicar para disparar o fluxo:
 
 [![Imagem 13: Após configurar, o botão aparecerá na interface do portal B2B na tabela correspondente. Usuários poderão clicar para…](https://ajuda.sankhya.com.br/hc/article_attachments/42951149337623)](https://downloads.intercomcdn.com/i/o/jgm6ml00/1591630455/cd3304d6a62ccce2067694066d6a/image.png?expires=1779296400&signature=7922ad7756a1a26e2d017df9a14851573b4b6f7da7037e8d29787e0b7ece3f56&req=dSUuF899nYVaXPMW1HO4zfBJlFL9zOZrG1dIAq5slG%2F633hekbsWoH378R5I%0AxxOdSgAseLGRZUdm96k%3D%0A)
-
-Para obter mais informações ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ## 🚀 Quer automatizar tarefas? Teste grátis por 15 dias!
 

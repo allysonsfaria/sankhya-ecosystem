@@ -3,7 +3,7 @@ id: "33792842489623"
 titulo: "Como cadastrar dependente para pensão alimentícia"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/33792842489623-Como-cadastrar-dependente-para-pens%C3%A3o-aliment%C3%ADcia"
 trilha: "Manual do Produto > Pessoas+ > Colaboradores > Dependentes do Colaborador"
-atualizado_em: "2026-10-08T18:38:01Z"
+atualizado_em: "2026-10-30T12:26:19Z"
 rotulos: ["Dependentes", "eSocial", "Folha de Pagamento", "Configuração Funcionários", "Pensão Alimentícia", "Pessoal+", "Dependente Pensionista"]
 ---
 
@@ -72,6 +72,7 @@ Acesse a tela **Eventos** (Pessoal+ > Cadastros) e crie um **evento de descont
 **Importante:** a criação do evento e da fórmula deve ser personalizada, pois as condições estabelecidas em decisões judiciais variam de um colaborador para outro. Por isso, cabe à empresa configurar os eventos e fórmulas conforme as particularidades de cada caso, garantindo que os descontos sejam aplicados corretamente na folha de pagamento.
 
 - Na aba **Básico**, preencha o campo **Identificação do evento** com um dos códigos específicos relacionados à pensão alimentícia:
+
   - 166 - Evento de pensão alimentícia - Remuneração Mensal;
   - 167 - Evento de pensão alimentícia - Rescisão;
   - 168 - Evento de pensão alimentícia - 13º Salário;
@@ -83,12 +84,12 @@ Acesse a tela **Eventos** (Pessoal+ > Cadastros) e crie um **evento de descont
 - Se a pensão for por percentual, **Selecione a fórmula** correspondente.
 
   ![Imagem 2: Se a pensão for por percentual, Selecione a fórmula correspondente.](https://ajuda.sankhya.com.br/hc/article_attachments/33793797568023)
-- Na aba **Avançado**, defina **Base DIRF** como **Pensão Judicial** ou **Pensão Judicial 13º**. Considere, ainda, que não há incidência de **INSS**. 
+- Na aba **Avançado**, defina **Base DIRF** como **Pensão Judicial** ou **Pensão Judicial 13º**. Considere, ainda, que não há incidência de **INSS**.
 
   A incidência de **IRRF** deve ser avaliada conforme o caso.
 
   ![Imagem 3: A incidência de IRRF deve ser avaliada conforme o caso.](https://ajuda.sankhya.com.br/hc/article_attachments/33793807106967)
-- Na aba **eSocial**, selecione a opção **9213 - Pensão Alimentícia** no campo **Natureza da Rubrica**. 
+- Na aba **eSocial**, selecione a opção **9213 - Pensão Alimentícia** no campo **Natureza da Rubrica**.
 
   ![Imagem 4: Na aba eSocial , selecione a opção 9213 - Pensão Alimentícia no campo Natureza da Rubrica .](https://ajuda.sankhya.com.br/hc/article_attachments/33793840535703)
 
@@ -126,7 +127,7 @@ O cadastro do dependente pode ser feito pela requisição de Inclusão de Depend
 
 **(1)** **Tela Configuração Funcionários**
 
-- Na tela **Configuração Funcionários** (Configurações > Cadastros > Pessoal), localize o funcionário e acesse a aba **Dependentes**. 
+- Na tela **Configuração Funcionários** (Configurações > Cadastros > Pessoal), localize o funcionário e acesse a aba **Dependentes**.
 
   ![Imagem 6: Na tela Configuração Funcionários (Configurações > Cadastros > Pessoal), localize o funcionário e acesse a aba…](https://ajuda.sankhya.com.br/hc/article_attachments/33820350434583)
 - Clique no botão **"+"** e, na sub-aba **Geral**, preencha os dados do dependente e marque **Pensionista**.
@@ -140,7 +141,7 @@ O cadastro do dependente pode ser feito pela requisição de Inclusão de Depend
 
 #### 4.4. Envio do evento S-2200 ou S-2205 (eSocial)
 
-Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e enviar o evento ao eSocial. 
+Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e enviar o evento ao eSocial.
 
 - S-2200: utilize quando o dependente for incluído junto com a admissão do colaborador;
 - S-2205: use quando o dependente for incluído após a admissão.
@@ -152,7 +153,7 @@ Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e e
 
 O sistema gera automaticamente o movimento de desconto na folha do funcionário com base no dependente cadastrado.
 
-Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha), confira, no card do colaborador, se consta o evento de pensão e valide se a **Sequência** do lançamento corresponde à **Sequência** do dependente. 
+Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha), confira, no card do colaborador, se consta o evento de pensão e valide se a **Sequência** do lançamento corresponde à **Sequência** do dependente.
 
 ![Imagem 9: Acesse a tela Lançamento de Movimento (Pessoal+ > Rotinas Folha), confira, no card do colaborador, se consta o evento…](https://ajuda.sankhya.com.br/hc/article_attachments/33817262878359)
 
@@ -161,10 +162,10 @@ Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha), confira
 #### 4.6. Cálculo da Folha
 
 - Execute o cálculo da folha em que o desconto deve ser aplicado, acessando a tela **Cálculos** (Pessoal+ > Rotinas Folha), como, por exemplo, a folha mensal.
-- Verifique, na aba **Folha**, se o desconto da pensão foi calculado para cada dependente. 
+- Verifique, na aba **Folha**, se o desconto da pensão foi calculado para cada dependente.
 
   ![Imagem 11: Verifique, na aba Folha , se o desconto da pensão foi calculado para cada dependente.](https://ajuda.sankhya.com.br/hc/article_attachments/33820847511447)
-- Valide se a **Sequência** do lançamento corresponde à **Sequência** do dependente e se o valor está proporcional à base (salário ou valor fixo). 
+- Valide se a **Sequência** do lançamento corresponde à **Sequência** do dependente e se o valor está proporcional à base (salário ou valor fixo).
 
   ![Imagem 12: Exemplo prático : funcionário com salário R$ 2.000,00 - Um dependente - Pensão de 30% - Desconto gerado R$ 600,00](https://ajuda.sankhya.com.br/hc/article_attachments/33817598559383)
   **Exemplo prático**: funcionário com salário R$ 2.000,00 - Um dependente - Pensão de 30% - Desconto gerado R$ 600,00
@@ -172,11 +173,11 @@ Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha), confira
 
 #### 4.7. Integração com o Financeiro
 
-- Acesse a tela **Gerenciador de Folhas** (Pessoal+ > Rotinas Folha), selecione a folha calculada e ative o modo de seleção para exibir os botões pertinentes em tela. 
+- Acesse a tela **Gerenciador de Folhas** (Pessoal+ > Rotinas Folha), selecione a folha calculada e ative o modo de seleção para exibir os botões pertinentes em tela.
 
   ![Imagem 13: Acesse a tela Gerenciador de Folhas (Pessoal+ > Rotinas Folha), selecione a folha calculada e ative o modo de seleção…](https://ajuda.sankhya.com.br/hc/article_attachments/33801178816663)
 - Clique no botão **![Imagem 14: Clique no botão Integração Financeira por Eventos .](https://ajuda.sankhya.com.br/hc/article_attachments/33801178818071) Integração Financeira por Eventos**.
-- Informe o evento, os dados complementares e marque a opção **Usar parceiro responsável pelo recebimento da pensão**. 
+- Informe o evento, os dados complementares e marque a opção **Usar parceiro responsável pelo recebimento da pensão**.
 
   ![Imagem 15: Informe o evento, os dados complementares e marque a opção Usar parceiro responsável pelo recebimento da pensão .](https://ajuda.sankhya.com.br/hc/article_attachments/33817619788439)
 - Clique em **Visualizar Integração Financeira** para conferir os valores e confirme a integração financeira.
@@ -184,6 +185,7 @@ Acesse a tela **Lançamento de Movimento** (Pessoal+ > Rotinas Folha), confira
 #### 4.8. Envio do evento S-1200 ou S-1210 ao eSocial
 
 - Acesse a tela **Central do eSocial** (Pessoal+ > Rotinas Folha) para gerar e enviar os eventos ao eSocial.
+
   - S-1200: envia os valores de remuneração;
   - S-1210: envia os pagamentos realizados, incluindo pensão.
 
@@ -199,21 +201,22 @@ Se o colaborador deixou de ter a obrigação judicial de pagar pensão alimentí
 1. Acesse a tela **Configuração Funcionários** (Configurações > Cadastros > Pessoal) e vá até a aba **Dependentes**.
 2. Localize o dependente com pensão alimentícia ativa e, na sub-aba **Geral**, preencha o campo **Referência limite da pensão** com a **última referência** em que o desconto deve ocorrer (ex: 05/2025).
 
-   A **referência informada** deve ser igual à **referência atual da empresa**.
+   ![Imagem 18: A referência informada deve ser igual à referência atual da empresa .](https://ajuda.sankhya.com.br/hc/article_attachments/33793948596631) A **referência informada** deve ser igual à **referência atual da empresa**.
 
-   Após informar a data:
+Após informar a data:
 
-   - o sistema **impedirá novos descontos** em folhas futuras;
-   - as informações da pensão ficarão **visíveis apenas para consulta**, evitando alterações indevidas.
+- o sistema **impedirá novos descontos** em folhas futuras;
+- as informações da pensão ficarão **visíveis apenas para consulta**, evitando alterações indevidas.
 
-   **Importante**
+**Importante**
 
-   - Não pode haver **cálculos em referências posteriores**, com exceção de férias ou adiantamento.
-   - Caso haja cálculos posteriores, o sistema exibirá uma mensagem orientando a reabertura e exclusão dessas folhas.
-   - Se a folha da referência informada já estiver fechada, será necessário reabri-la para editar ou apagar o campo.
-3. Após preencher o campo, salve o cadastro do dependente e **execute o cálculo da folha** normalmente. 
+- Não pode haver **cálculos em referências posteriores**, com exceção de férias ou adiantamento.
+- Caso haja cálculos posteriores, o sistema exibirá uma mensagem orientando a reabertura e exclusão dessas folhas.
+- Se a folha da referência informada já estiver fechada, será necessário reabri-la para editar ou apagar o campo.
 
-   O sistema deixará de considerar os eventos de pensão a partir da próxima referência.
+3. Após preencher o campo, salve o cadastro do dependente e **execute o cálculo da folha** normalmente.
+
+O sistema deixará de considerar os eventos de pensão a partir da próxima referência.
 
 ### 5. Pontos de Atenção
 
@@ -251,25 +254,32 @@ Lançar os eventos de desconto diretamente na tela Lançamento de Movimento.
 
 1. **É obrigatório informar o parceiro responsável pelo recebimento da pensão?**
 
-   Sim, é um dos principais gatilhos para cálculo, integração financeira e envio ao eSocial.
+Sim, é um dos principais gatilhos para cálculo, integração financeira e envio ao eSocial.
+
 2. **Preciso criar fórmula para todo tipo de pensão?**
 
-   Não. Apenas para pensão calculada por percentual. Para valor fixo, não é necessário.
+Não. Apenas para pensão calculada por percentual. Para valor fixo, não é necessário.
+
 3. **Como cadastrar uma pensão com valor fixo?**
 
-   Basta informar o valor no cadastro do dependente. Não é necessário fórmula.
+Basta informar o valor no cadastro do dependente. Não é necessário fórmula.
+
 4. **Como garantir que o desconto será enviado corretamente ao eSocial?**
 
-   Certifique-se de preencher corretamente os campos "Identificação do evento" e "Natureza da Rubrica" nos eventos de pensão.
+Certifique-se de preencher corretamente os campos "Identificação do evento" e "Natureza da Rubrica" nos eventos de pensão.
+
 5. **Como saber se a pensão foi enviada ao eSocial?**
 
-   No evento S-1210, verifique o grupo de Informações dos beneficiários da pensão alimentícia.
+No evento S-1210, verifique o grupo de Informações dos beneficiários da pensão alimentícia.
+
 6. **O campo Percentual FGTS afeta o cálculo da pensão?**
 
-   Não, é apenas informativo para rescisão e envio ao evento S-2999.
+Não, é apenas informativo para rescisão e envio ao evento S-2999.
+
 7. **A pensão alimentícia tem incidência de INSS?**
 
-   Não. IRRF pode ter, dependendo do caso.
+Não. IRRF pode ter, dependendo do caso.
+
 8. **O que fazer quando enviar o evento S-1210 e receber os retornos:**
 
 - **"Erro 8 – Grupo ‘Informação dos beneficiários da pensão alimentícia’ deve ser preenchido.".**

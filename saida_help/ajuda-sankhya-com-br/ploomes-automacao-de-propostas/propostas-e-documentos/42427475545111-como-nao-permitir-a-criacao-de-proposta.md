@@ -3,7 +3,7 @@ id: "42427475545111"
 titulo: "Como não permitir a criação de proposta/venda/documento sem produto?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427475545111-Como-n%C3%A3o-permitir-a-cria%C3%A7%C3%A3o-de-proposta-venda-documento-sem-produto"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:29Z"
+atualizado_em: "2026-11-11T16:10:14Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452420", "sync_hash_473d29046d79"]
 ---
 
@@ -29,5 +29,3 @@ Você pode repetir esse mesmo procedimento para todos os campos em que deseja to
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

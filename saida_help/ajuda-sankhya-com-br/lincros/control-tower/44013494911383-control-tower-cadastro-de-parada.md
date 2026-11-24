@@ -3,7 +3,7 @@ id: "44013494911383"
 titulo: "[Control Tower] - Cadastro de Parada"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013494911383--Control-Tower-Cadastro-de-Parada"
 trilha: "Lincros > Control Tower"
-atualizado_em: "2026-10-05T19:59:30Z"
+atualizado_em: "2026-11-11T16:03:27Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_cc3647b1653f", "lincros_13432342"]
 ---
 
@@ -36,8 +36,6 @@ Dentro do conceito de parada temos alguns parâmetros nos quais podemos incluir,
 - Tempo meta para descarregamento;
 - Tipo de saída (por posição ou integração);
 - Medida do raio da parada;
-
-Caso sinta a necessidade de alteração de alguns desses parâmetros, entre em contato com a nossa equipe de Help Desk.
 
 ## Cadastro de tipo de saída da parada
 

@@ -3,7 +3,7 @@ id: "42427467449239"
 titulo: "Módulo de Analytics - Versão PRO"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427467449239-M%C3%B3dulo-de-Analytics-Vers%C3%A3o-PRO"
 trilha: "PLOOMES: Automação de propostas  > Relatórios e metas"
-atualizado_em: "2026-08-10T18:01:53Z"
+atualizado_em: "2026-11-11T16:10:40Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_14424620", "sync_hash_86bafafee6c3"]
 ---
 
@@ -94,8 +94,6 @@ Para garantir a performance, o Ploomes aplica limites de acordo com o tipo de co
 **Nota:** Os valores de limites de painéis e de gráficos por painel mencionados acima passam a valer para contas criadas a partir de 09/04/2026.
 
 Contas criadas antes dessa atualização também passam a ter limites, mantendo seus limites de painéis e gráficos por painel ajustados com base no uso atual, garantindo continuidade sem impacto nos painéis existentes, e ainda com margem adicional para crescimento.
-
-Para mais informações, acesse **Administração → Módulos do Sistema → Analytics** ou entre em contato com o nosso time de suporte.
 
 ---
 

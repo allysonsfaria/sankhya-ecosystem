@@ -3,7 +3,7 @@ id: "42427272386967"
 titulo: "Como cadastrar férias para um colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427272386967-Como-cadastrar-f%C3%A9rias-para-um-colaborador"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:51:45Z"
+atualizado_em: "2026-11-11T16:13:14Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_c64b2879f1dd", "pontotel_6a3328dcc1c96a8c469b1a76"]
 ---
 
@@ -27,5 +27,3 @@ Gerenciar as férias dos colaboradores de forma eficiente é essencial para mant
 ---
 
 Registrar as férias corretamente no sistema garante que todas as informações sejam refletidas de forma precisa na folha de ponto e nos relatórios. Se for necessário excluir o registro de férias ou lançar férias coletivas, consulte os artigos relacionados abaixo para orientações detalhadas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "44013048548375"
 titulo: "[Lincros APP] - Exigir foto(s) evidência no início da rota"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013048548375--Lincros-APP-Exigir-foto-s-evid%C3%AAncia-no-in%C3%ADcio-da-rota"
 trilha: "Lincros > Lincros APP"
-atualizado_em: "2026-10-05T19:46:32Z"
+atualizado_em: "2026-11-11T16:03:43Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433040", "sync_hash_61a507e7a8ae"]
 ---
 
@@ -15,7 +15,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13433040", "sync_hash_61a507e7a8ae"]
 
 **Considerações**:
 
-- Habilitar o parâmetro **Exigir foto(s) evidência no início da rota**, para habilitar o parâmetro o caminho é: Configurações> Parâmetros> Mobile> Exigir foto(s) evidência no início da rota (Se você deseja habilitar esse parâmetro, entre em contato com o suporte Lincros para solicitar a ativação).
+- Habilitar o parâmetro **Exigir foto(s) evidência no início da rota**, para habilitar o parâmetro o caminho é: Configurações> Parâmetros> Mobile> Exigir foto(s) evidência no início da rota (Se você deseja habilitar esse parâmetro.
 - Com o parâmetro ativo é **obrigatório** tirar pelo menos uma foto, para poder iniciar a viagem;
 - Com o parâmetro ativo são permitidas **até 5 fotos** de evidências;
 - O parâmetro em questão, é um **parâmetro geral**, por tanto não é possível habilitar parcialmente, ao habilitar todas as unidades exigirão as fotos.

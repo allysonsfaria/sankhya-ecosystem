@@ -3,7 +3,7 @@ id: "44010966377879"
 titulo: "Entenda a Sua Dashboard de CRM"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010966377879-Entenda-a-Sua-Dashboard-de-CRM"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:51:08Z"
+atualizado_em: "2026-11-11T16:05:24Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_148", "sync_hash_950e83569fd2"]
 ---
 
@@ -83,5 +83,3 @@ Essas duas seções mostram a variação das suas vendas e da sua receita ao lon
 **Para que serve?** Aqui você identifica os meses de maior e menor desempenho. Se houver uma queda repentina, vale investigar possíveis causas e ajustar suas próximas ações com base nisso.
 
 Sua Dashboard de CRM não é apenas uma lista de números, ela é uma ferramenta para entender seus clientes, acompanhar resultados e identificar oportunidades de melhoria. Use esses dados para tomar decisões mais estratégicas e impulsionar seu negócio.
-
-Se tiver dúvidas, nosso time de suporte está à disposição para ajudar!

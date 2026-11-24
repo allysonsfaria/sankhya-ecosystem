@@ -3,7 +3,7 @@ id: "42427485667607"
 titulo: "Como editar seu nome e imagem do perfil?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427485667607-Como-editar-seu-nome-e-imagem-do-perfil"
 trilha: "PLOOMES: Automação de propostas  > Permissões, perfis e usuários"
-atualizado_em: "2026-08-10T18:03:20Z"
+atualizado_em: "2026-11-11T16:10:18Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452364", "sync_hash_f3d8c39810d2"]
 ---
 
@@ -27,5 +27,3 @@ Manter o perfil atualizado ajuda a identificar você de forma clara para sua equ
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

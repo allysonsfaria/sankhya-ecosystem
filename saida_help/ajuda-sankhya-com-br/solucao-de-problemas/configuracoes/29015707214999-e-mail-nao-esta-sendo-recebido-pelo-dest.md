@@ -3,13 +3,13 @@ id: "29015707214999"
 titulo: "E-mail não está sendo recebido pelo destinatário ao enviar relatório, veja o que fazer"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/29015707214999-E-mail-n%C3%A3o-est%C3%A1-sendo-recebido-pelo-destinat%C3%A1rio-ao-enviar-relat%C3%B3rio-veja-o-que-fazer"
 trilha: "Solução de Problemas > Configurações"
-atualizado_em: "2026-07-22T14:37:24Z"
+atualizado_em: "2026-10-27T15:15:04Z"
 rotulos: ["Configuração", "Relatórios", "SMTP", "Financeiro", "Passos para resolver", "Razão do erro", "Detalhe do erro", "conta smtp", "E-mail não está sendo recebido pelo destinatário ao enviar relatório", "envio de e-mail", "e-mail não recebido", "visualizador de relatório", "Erro", "Artigo atualizado KCS", "Plataforma - KCS"]
 ---
 
 # E-mail não está sendo recebido pelo destinatário ao enviar relatório, veja o que fazer
 
-![Imagem 1: SITUAÇÃO:](https://ajuda.sankhya.com.br/hc/article_attachments/30588937522071) **SITUAÇÃO:**
+![Imagem 1: SITUAÇÃO:](https://ajuda.sankhya.com.br/hc/article_attachments/30588937522071) **SITUAÇÃO:**
 
 Deseja enviar este arquivo por e-mail?
 

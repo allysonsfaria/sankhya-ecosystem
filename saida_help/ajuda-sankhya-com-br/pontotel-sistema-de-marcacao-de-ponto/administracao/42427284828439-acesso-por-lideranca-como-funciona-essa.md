@@ -3,7 +3,7 @@ id: "42427284828439"
 titulo: "Acesso por Liderança: como funciona essa Hierarquia"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427284828439-Acesso-por-Lideran%C3%A7a-como-funciona-essa-Hierarquia"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T13:29:48Z"
+atualizado_em: "2026-11-11T16:13:09Z"
 rotulos: ["sync_hc", "pontotel_6a3328e05312f12b37bb0d78", "sync_hash_891f32bf94cf", "pontotel"]
 ---
 
@@ -113,5 +113,3 @@ Para saber mais sobre como configurar regras de notificação, consulte o artigo
 ![Imagem 8: Para saber mais sobre como configurar regras de notificação, consulte o artigo sobre Notificações .](https://storage.crisp.chat/users/helpdesk/website/-/c/e/8/7/ce87d16ae4000000/image_1gj3bh4.png)
 
 ---
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "42427346320919"
 titulo: "Como criar um alerta de proposta sem atualização a X dias?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427346320919-Como-criar-um-alerta-de-proposta-sem-atualiza%C3%A7%C3%A3o-a-X-dias"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:19Z"
+atualizado_em: "2026-11-11T16:11:13Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452239", "sync_hash_bc4c0e71a397"]
 ---
 
@@ -96,5 +96,3 @@ Após isso, a automação passará a verificar diariamente quais propostas estã
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

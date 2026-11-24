@@ -3,7 +3,7 @@ id: "42427366366871"
 titulo: "Como remover um saldo do banco de horas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427366366871-Como-remover-um-saldo-do-banco-de-horas"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Banco de horas"
-atualizado_em: "2026-08-03T12:54:07Z"
+atualizado_em: "2026-11-11T16:11:47Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_c822f9d31ed2", "pontotel_6a33f2fe3cf20b6436026761"]
 ---
 
@@ -42,5 +42,3 @@ Neste artigo, vamos mostrar o passo a passo sobre como realizar a remoção de u
 ---
 
 Remover um saldo lançado no banco de horas é uma maneira prática de corrigir entradas incorretas ou desnecessárias, garantindo que o registro de horas do colaborador esteja sempre atualizado e preciso. Após seguir o processo para apagar a transação, o saldo será ajustado conforme necessário, mantendo o controle adequado do banco de horas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

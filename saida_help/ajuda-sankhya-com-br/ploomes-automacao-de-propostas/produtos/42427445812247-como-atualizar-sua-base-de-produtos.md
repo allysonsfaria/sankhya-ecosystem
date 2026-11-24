@@ -3,7 +3,7 @@ id: "42427445812247"
 titulo: "Como atualizar sua base de produtos?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427445812247-Como-atualizar-sua-base-de-produtos"
 trilha: "PLOOMES: Automação de propostas  > Produtos"
-atualizado_em: "2026-08-10T18:03:56Z"
+atualizado_em: "2026-11-11T16:10:06Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452256", "sync_hash_a641330aaee8"]
 ---
 
@@ -37,5 +37,3 @@ Após exportar a planilha, abra o arquivo e realize as alterações desejadas.
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

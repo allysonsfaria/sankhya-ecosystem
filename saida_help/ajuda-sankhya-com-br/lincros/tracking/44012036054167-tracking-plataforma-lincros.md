@@ -3,7 +3,7 @@ id: "44012036054167"
 titulo: "Tracking - Plataforma Lincros"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012036054167-Tracking-Plataforma-Lincros"
 trilha: "Lincros > Tracking"
-atualizado_em: "2026-10-05T19:17:11Z"
+atualizado_em: "2026-11-11T16:04:03Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434610", "sync_hash_4bd9f68b3080"]
 ---
 
@@ -19,4 +19,4 @@ Em cada menu, você encontra um conteúdo diferente.
 
 Fique  à vontade e venha conhecer melhor ainda seu Produto!
 
-Não encontrou o que procurava? Basta enviar um e-mail para **atendimento@lincros.com** ou entre em contato conosco pelos telefones: **+55 47 3237-7349.**
+Não encontrou o que procurava?

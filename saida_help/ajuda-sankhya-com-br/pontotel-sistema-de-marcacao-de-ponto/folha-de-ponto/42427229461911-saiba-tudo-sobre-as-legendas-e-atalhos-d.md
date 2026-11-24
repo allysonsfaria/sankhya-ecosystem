@@ -3,7 +3,7 @@ id: "42427229461911"
 titulo: "Saiba tudo sobre as legendas e atalhos da folha de ponto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427229461911-Saiba-tudo-sobre-as-legendas-e-atalhos-da-folha-de-ponto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:59Z"
+atualizado_em: "2026-11-11T16:13:41Z"
 rotulos: ["sync_hc", "pontotel_6a49e50b8026087f1ee2437b", "sync_hash_a7d5797179f9", "pontotel"]
 ---
 
@@ -134,5 +134,3 @@ Os atalhos permitem executar ações rapidamente sem a necessidade de utilizar o
 
 As legendas e atalhos da folha de ponto foram desenvolvidos para facilitar a análise e o tratamento dos apontamentos, permitindo identificar situações específicas com rapidez e executar ações sem depender exclusivamente dos menus da plataforma.
 Recomendamos consultar essa área sempre que houver dúvidas sobre algum indicador exibido na folha ou quando desejar otimizar sua rotina utilizando os atalhos disponíveis.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao[site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo[WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

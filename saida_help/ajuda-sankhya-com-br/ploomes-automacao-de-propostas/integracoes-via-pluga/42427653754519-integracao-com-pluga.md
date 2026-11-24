@@ -3,7 +3,7 @@ id: "42427653754519"
 titulo: "Integração com Pluga"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427653754519-Integra%C3%A7%C3%A3o-com-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações > Integrações via Pluga"
-atualizado_em: "2026-08-03T13:28:32Z"
+atualizado_em: "2026-11-11T16:09:27Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_6423735", "sync_hash_f0b80550e875"]
 ---
 
@@ -62,6 +62,6 @@ Para conhecer as automatizações possíveis com Pluga Webhooks e Ploomes, cliqu
 
 ---
 
-Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar. É só enviar um e-mail para **[suporte@pluga.co](mailto:suporte@pluga.co)**.
+Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
 
 [Voltar ao topo](https://ajuda.sankhya.com.br/hc/pt-br/articles/42427653754519-Integra%C3%A7%C3%A3o-com-Pluga#h_2b1533a0e2)

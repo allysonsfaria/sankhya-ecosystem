@@ -2,9 +2,9 @@
 id: "41301087909655"
 titulo: "Guia Sankhya Finance"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Financeiro > Sankhya Finance"
-atualizado_em: "2026-10-01T15:23:08Z"
-rotulos: ["Relatórios", "Financeiro", "br.com.sankhya.apifinanceiro.sankhyafinance", "Análise de Despesas", "Análise de Receitas", "Fluxo de Caixa", "Sankhya Cloud"]
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance"
+atualizado_em: "2026-11-19T17:31:13Z"
+rotulos: ["Relatórios", "Financeiro", "Análise de Despesas", "Análise de Receitas", "Fluxo de Caixa", "Sankhya Cloud", "br.com.sankhya.financeservice.sankhyafinance"]
 ---
 
 # Guia Sankhya Finance
@@ -13,22 +13,22 @@ rotulos: ["Relatórios", "Financeiro", "br.com.sankhya.apifinanceiro.sankhyafina
 
 **Caminho de acesso:** Menu Principal › Sankhya Finance
 
-**⚠️ O Sankhya Finance está disponível exclusivamente para clientes Sankhya Cloud.**
+**⚠️ Atenção**
+
+O Sankhya Finance está disponível exclusivamente para clientes Sankhya Cloud.
 
 **Neste artigo**
 
-- [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_antes_de_comecar)
-
-  [Como o Sankhya Finance está organizado](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVBJZDAC0J0DPTKTJ9FWMVGD)
-- [Conceitos importantes](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVBJZDAC59GC5VV2W63YWDAA)
-- [Caixa vs. Competência](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVBJZDAC8K5J2AKBNDFX0TWY)
-
-  [Base de data da Agenda financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_base_data_agenda)
-- [Rateio financeiro](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVBJZDAC0Z9K3ABYKJGVV7ZY)
-- [Renegociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVBJZDACE184B3GS41PY24ET)
-- [Valor exibido](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVBJZDACFBXK8XJKKRA4YEW9)
-- [Como os filtros afetam os gráficos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_01KVG0EQVM6QMCE61EY28GY6BJ)
-- [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#h_pontos_de_atencao)
+- [Antes de começar](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#antes-de-come%C3%A7ar)
+- [Como o Sankhya Finance está organizado](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#como-o-sankhya-finance-est%C3%A1-organizado)
+- [Conceitos importantes](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#conceitos-importantes)
+  - [Caixa vs. Competência](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#caixa-vs-compet%C3%AAncia)
+  - [Base de data da Agenda financeira](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#base-de-data-da-agenda-financeira)
+  - [Rateio financeiro](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#rateio-financeiro)
+  - [Renegociação](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#renegocia%C3%A7%C3%A3o)
+  - [Valor exibido](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#valor-exibido)
+  - [Como os filtros afetam os gráficos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#como-os-filtros-afetam-os-gr%C3%A1ficos)
+- [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41301087909655-Guia-Sankhya-Finance#pontos-de-aten%C3%A7%C3%A3o)
 
 O dia a dia de quem cuida das finanças de uma empresa é cheio de perguntas que precisam de resposta rápida: o caixa vai fechar bem esse mês? Tem título vencido que ainda não foi pago? O resultado está melhor ou pior do que o ano passado? O **Sankhya Finance** foi criado para responder essas perguntas — sem precisar abrir relatórios, exportar planilhas ou cruzar informações manualmente.
 
@@ -96,15 +96,18 @@ Descontos e juros podem ser alterados até a baixa. Por isso, o valor líquido d
 
 ### Como os filtros afetam os gráficos
 
-Ao alterar qualquer filtro no topo da tela — período, empresa, natureza, centro de resultado —, todos os gráficos são recalculados juntos.
+Ao alterar um filtro, os gráficos e cards da tela são recalculados. Alguns painéis não seguem o filtro de período: o Fluxo Projetado (Fluxo de caixa), o painel Atenção e Ações e os indicadores de inadimplência da Visão geral. Cada artigo de tela indica quais são.
 
-Nas telas **Receitas** e **Despesas**, o **tipo de data** define a régua de tempo da análise:
+Cada tela usa uma data do título para colocá-lo no período:
 
-| Tipo de data | Data utilizada |
+| Tela | Data usada |
 | --- | --- |
-| **Negociação** | Data de lançamento do título |
-| **Vencimento** | Data de vencimento do título |
-| **Baixa** | Data do recebimento ou do pagamento efetivo |
+| **Visão geral** | O Horizonte (6 ou 12 meses) é contado a partir de hoje. A maior parte dos indicadores usa a data da baixa |
+| **Receitas** e **Despesas** | O gráfico mensal agrupa os títulos pela data de negociação. O seletor Caixa / Competência não muda a data: decide só se as provisões entram |
+| **Agenda financeira** | Título em aberto pela data de vencimento; título baixado pela data da baixa |
+| **Fluxo de caixa** | Os gráficos usam a data de vencimento. Os cards Total Entradas e Total Saídas usam a data da baixa |
+| **Tesouraria** | Saldos e posição por conta mostram a posição atual. A movimentação diária usa a data da baixa |
+| **Comparativo** | Os períodos A e B usam a data de negociação |
 
 ## Pontos de atenção
 

@@ -3,7 +3,7 @@ id: "42427274662807"
 titulo: "Como utilizar o Termo de Consentimento da Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427274662807-Como-utilizar-o-Termo-de-Consentimento-da-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T12:52:03Z"
+atualizado_em: "2026-11-11T16:13:02Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328e6e255d6f1912007bb", "sync_hash_77a3e2069e06"]
 ---
 
@@ -44,5 +44,3 @@ Esse termo garante validade ao aceite digital e assegura conformidade no fechame
 
 O Termo de Consentimento é fundamental para oficializar o **uso do aceite virtual do espelho de ponto**, substituindo a coleta de assinaturas em papel e garantindo segurança jurídica para a empresa.
 Lembre-se de coletar e arquivar as assinaturas para assegurar a validade do processo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

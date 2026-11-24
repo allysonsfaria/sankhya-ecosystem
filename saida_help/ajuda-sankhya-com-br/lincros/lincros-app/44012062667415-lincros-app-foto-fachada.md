@@ -3,7 +3,7 @@ id: "44012062667415"
 titulo: "[Lincros APP] Foto Fachada"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012062667415--Lincros-APP-Foto-Fachada"
 trilha: "Lincros > Lincros APP"
-atualizado_em: "2026-10-05T19:18:57Z"
+atualizado_em: "2026-11-11T16:04:02Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434564", "sync_hash_b8246023f0e6"]
 ---
 
@@ -15,8 +15,6 @@ rotulos: ["sync_hc", "lincros", "lincros_13434564", "sync_hash_b8246023f0e6"]
 
 **Considerações**:
 
-- Habilitar parâmetro no Tracking, o parâmetro só poderá ser alterado pelo time Lincros, solicite apoio ao time de Suporte.
-  - Estar na versão WEB 4.32
 - Estar na versão mínima mobile 2.22.0
 
 A tela Foto fachada será apresentada no Lincros APP quando o parâmetro "Exigir Foto Fachada" estiver ativado no sistema Tracking.

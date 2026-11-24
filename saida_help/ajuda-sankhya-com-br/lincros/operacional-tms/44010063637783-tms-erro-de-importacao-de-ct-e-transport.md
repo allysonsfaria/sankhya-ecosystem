@@ -3,7 +3,7 @@ id: "44010063637783"
 titulo: "[TMS] - Erro de importação de CT-e: transportadora do CT-e diferente da transportadora da ordem de coleta"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010063637783--TMS-Erro-de-importa%C3%A7%C3%A3o-de-CT-e-transportadora-do-CT-e-diferente-da-transportadora-da-ordem-de-coleta"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T18:29:26Z"
+atualizado_em: "2026-11-11T16:07:40Z"
 rotulos: ["sync_hc", "lincros_17269534", "lincros", "sync_hash_03eb8f5aba8b"]
 ---
 
@@ -42,6 +42,6 @@ O CT-e veio com uma transportadora diferente da esperada. Na tela de importaçã
 
 A Ordem de Coleta é que está com a transportadora errada. Altere a transportadora diretamente na Ordem de Coleta (ao trocar, o sistema limpa automaticamente os vínculos da transportadora anterior, como o veículo) e depois reimporte o CT-e.
 
-Se não for possível identificar qual transportadora está correta ou a importação continuar bloqueada após o ajuste, abra um chamado informando o número/chave do CT-e, o número do pré-conhecimento e da Ordem de Coleta, e o print da mensagem de importação.
+Se não for possível identificar qual transportadora está correta ou a importação continuar bloqueada após o ajuste, o número do pré-conhecimento e da Ordem de Coleta, e o print da mensagem de importação.
 
 "Em atenção ao cumprimento de nossas políticas de segurança da informação e privacidade, alguns dados serão ocultados e protegidos".

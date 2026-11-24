@@ -3,7 +3,7 @@ id: "44013518955287"
 titulo: "TMS - Configuração para envio dos anexos no e-mail de ordem de coleta ao transportador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44013518955287-TMS-Configura%C3%A7%C3%A3o-para-envio-dos-anexos-no-e-mail-de-ordem-de-coleta-ao-transportador"
 trilha: "Lincros > TMS"
-atualizado_em: "2026-10-05T20:00:14Z"
+atualizado_em: "2026-11-11T16:03:26Z"
 rotulos: ["sync_hc", "lincros", "lincros_13432061", "sync_hash_a552998093c8"]
 ---
 
@@ -33,7 +33,7 @@ Essa aba, registrar toda as possibilidades de arquivos que você pode encaminhar
 4. **Relatório agendamento de notas não entregues:**Encaminha como anexo no E-mail um relatório com NF-es que possuem um agendamento de entrega mas não foram entregues ainda.
 5. **Notas fiscais:**Encaminha como anexo no E-mail um arquivo ZIP com todos os XMLs de NF-es caso houver XML.
 6. **Relatório Minuta de despacho (somente com o módulo Portaria):**Encaminha como anexo no E-mail um relatório contendo a minuta de despacho, funciona apenas com o módulo pátio e portaria do TMS contrato.
-7. **Danfe**: Encaminha como anexo no E-mail um arquivo ZIP com as DANFEs das NF-es vinculadas a ordem de coleta, necessário ativar o parâmetro: enviarEspelhoDANFeOrdemColeta, essa parametrização é ativada apenas pelo time de suporte.
+7. **Danfe**: Encaminha como anexo no E-mail um arquivo ZIP com as DANFEs das NF-es vinculadas a ordem de coleta, necessário ativar o parâmetro: enviarEspelhoDANFeOrdemColeta.
 8. **Arquivos anexados:** Encaminha como anexo no E-mail todos os arquivos contidos no campo "Anexos" do TMS, a seguir eu mostro onde esse campo fica dentro da ordem de coleta:
 9. ![Imagem 3: Arquivos anexados: Encaminha como anexo no E-mail todos os arquivos contidos no campo "Anexos" do TMS, a seguir eu…](https://ajuda.sankhya.com.br/hc/article_attachments/44013529626519)
 

@@ -3,7 +3,7 @@ id: "42950684701975"
 titulo: "Desconto Embutido no Preço Unitário do Item"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42950684701975-Desconto-Embutido-no-Pre%C3%A7o-Unit%C3%A1rio-do-Item"
 trilha: "VIDYA: Vendas externas, televendas e entregas > Central de ajuda > Produtos"
-atualizado_em: "2026-08-24T17:00:57Z"
+atualizado_em: "2026-11-11T16:08:52Z"
 rotulos: ["sync_hc", "vidya", "vidya_593605", "sync_hash_dcb49d9368bc"]
 ---
 
@@ -29,8 +29,6 @@ Ao fechar uma venda, o desconto concedido abate diretamente o valor unitário do
 1. **Auditoria de Promoções:** No Sankhya, cheque o cadastro do produto e da tabela de preços usada pelo cliente para verificar se o desconto não está embutido de fábrica como promocional.
 2. **Completar Cadastro do Vendedor:** No ERP, acesse o usuário do vendedor e garanta o preenchimento exato dos limites permitidos nos campos de **Desconto Máximo** e **Acréscimo Máximo**.
 3. **Uso de Inserção Manual:** Instrua o vendedor a aplicar o abatimento diretamente no campo específico de desconto manual dentro do item no aplicativo, garantindo o destaque visual separado no fechamento do pedido.
-
-💡 **Quando abrir chamado para a VidyaCode**
 
 - Se os parâmetros do vendedor estiverem preenchidos no Sankhya, mas as caixas de desconto manual sumirem ou continuarem inativas no aplicativo.
 - Se houver divergências matemáticas superiores a 1% entre o desconto fixado no app e o valor que o pedido assume após sincronizar com o ERP.

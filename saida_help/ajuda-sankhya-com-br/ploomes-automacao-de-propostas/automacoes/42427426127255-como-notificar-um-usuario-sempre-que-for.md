@@ -3,7 +3,7 @@ id: "42427426127255"
 titulo: "Como notificar um usuário sempre que for criado um cliente?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427426127255-Como-notificar-um-usu%C3%A1rio-sempre-que-for-criado-um-cliente"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:43Z"
+atualizado_em: "2026-11-11T16:11:08Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452248", "sync_hash_7ede5e592dbf"]
 ---
 
@@ -106,5 +106,3 @@ Acesse por aqui: [Cliente.URL do cliente]
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

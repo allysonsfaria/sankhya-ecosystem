@@ -2,8 +2,8 @@
 id: "21042285386391"
 titulo: "Como obter as credenciais do Banco do Brasil"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/21042285386391-Como-obter-as-credenciais-do-Banco-do-Brasil"
-trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Fintech > Banking"
-atualizado_em: "2026-07-29T13:13:12Z"
+trilha: "Manual do Produto > Financeiro e Patrimônio > Sankhya Finance > Banking"
+atualizado_em: "2026-10-29T17:34:03Z"
 rotulos: ["Configuração", "Banco do Brasil", "API", "Credenciais", "Sankhya Fintech"]
 ---
 
@@ -25,7 +25,7 @@ Para adquirir as credenciais do **Banco do Brasil** e ativar os serviços Sankhy
 
 ![Imagem 7: Insira obrigatoriamente o "Nome da Aplicação" e "Descrição" ;](https://ajuda.sankhya.com.br/hc/article_attachments/21042307660183)
 
-![Imagem 8: Selecione as API’S na aba "APIs com contratação online pelo Portal Developers BB" e depois clique em "Criar" no final…](https://ajuda.sankhya.com.br/hc/article_attachments/21042285305495) Selecione **as API’S** na aba "APIs com contratação online pelo Portal Developers BB" e depois clique em "Criar" no final da página (é aconselhável selecionar todas as APIs para que as credenciais possam ser usadas em serviços futuros); 
+![Imagem 8: Selecione as API’S na aba "APIs com contratação online pelo Portal Developers BB" e depois clique em "Criar" no final…](https://ajuda.sankhya.com.br/hc/article_attachments/21042285305495) Selecione **as API’S** na aba "APIs com contratação online pelo Portal Developers BB" e depois clique em "Criar" no final da página (é aconselhável selecionar todas as APIs para que as credenciais possam ser usadas em serviços futuros);
 
 ![Imagem 9: Selecione as API’S na aba "APIs com contratação online pelo Portal Developers BB" e depois clique em "Criar" no final…](https://ajuda.sankhya.com.br/hc/article_attachments/21042307667479)
 
@@ -49,7 +49,7 @@ Que o levará para a Homepage do site;
 
 ![Imagem 19: Diante disso, acesse a parte interna da aplicação em produção e clique na conta configurada, e depois em "Credenciais"…](https://ajuda.sankhya.com.br/hc/article_attachments/21042285361047)
 
-![Imagem 20: Ali será possível visualizar as credenciais necessárias para habilitar sua API . Os dados necessários para isso, serão:…](https://ajuda.sankhya.com.br/hc/article_attachments/21042307698199) Ali será possível visualizar as credenciais necessárias para habilitar sua API. Os dados necessários para isso, serão: **"client\_id"** e **"Client\_secret"**;
+![Imagem 20: Ali será possível visualizar as credenciais necessárias para habilitar sua API. Os dados necessários para isso, serão:…](https://ajuda.sankhya.com.br/hc/article_attachments/21042307698199) Ali será possível visualizar as credenciais necessárias para habilitar sua API. Os dados necessários para isso, serão: **"client\_id"** e **"Client\_secret"**;
 
 **Nota:** lembre-se que, para utilizar as credenciais corretas, utilize somente as informações encontradas na aba **"Produção"**.
 

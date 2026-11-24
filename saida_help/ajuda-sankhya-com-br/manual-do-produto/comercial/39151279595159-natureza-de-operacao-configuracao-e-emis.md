@@ -3,7 +3,7 @@ id: "39151279595159"
 titulo: "Natureza de Operação - Configuração e Emissão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39151279595159-Natureza-de-Opera%C3%A7%C3%A3o-Configura%C3%A7%C3%A3o-e-Emiss%C3%A3o"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-08-07T13:14:39Z"
+atualizado_em: "2026-11-23T13:38:48Z"
 rotulos: ["Configuração", "Fiscal", "Impostos", "Natureza", "Prefeituras", "NFS-e", "Natureza de Operação", "Json", "Natureza de Operação - Configuração e Emissão", "br.com.sankhya.mgecom.NaturezaOperacao"]
 ---
 
@@ -26,6 +26,7 @@ A jornada começa com a criação do catálogo de naturezas de operação que a 
 - **Onde ir:** acesse **Comercial > Arquivo > Cadastros > Natureza de Operação**.
 - **Ação do Usuário:** você visualiza os registros padrões do sistema e pode clicar em **Novo (+)** para cadastrar os códigos específicos exigidos pelo município onde presta serviço.
 - **O que preencher:** além do **Código** e da **Descrição**, você deve configurar o campo **Imune/Isenta**. Marque esta opção como **Sim** sempre que a natureza da operação não for tributada. Para facilitar seu trabalho, o sistema já pré-configura automaticamente como "Sim" as naturezas nacionais conhecidas (como os códigos 05, 09, 3, 4, M, N, R, entre outros), mas você pode alterar essa marcação conforme a orientação fiscal da sua prefeitura.
+- **Exigibilidade suspensa:** se a natureza representa a suspensão da exigibilidade do ISS, selecione **Suspensa por decisão judicial** ou **Suspensa por procedimento administrativo**. Todas as naturezas começam com **Não se aplica**. Esse campo é usado para enviar o tipo da suspensão e o número do processo na NFS-e emitida pelo Nota Gateway. Para configurar o envio, acesse [Como enviar a exigibilidade suspensa do ISS na NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/45237684736663). **{disponível na versão ≥ 4.35}**
 
 #### Fase 2: a parametrização estratégica (vinculação)
 
@@ -61,7 +62,7 @@ Nesta fase, o faturista entra em ação. Ele não precisa se preocupar em preenc
 
 **Inteligência de Imunidade (ISS):** se você utilizar uma natureza configurada como **Imune/Isenta** (na Fase 1), o sistema ativa automaticamente uma regra adicional de conformidade para o Padrão Nacional. Ele busca o **Tipo de Imunidade ISS** no cadastro do **Parceiro** (Aba Fiscal) para preencher a tag específica no JSON.
 
-| **Dica**  Se você emitir uma nota imune ou isenta, mas o cadastro do parceiro estiver com o tipo de imunidade vazio, o sistema assume automaticamente o código **"1 - Patrimônio, renda ou serviços, uns dos outros"**. Essa automação evita que a prefeitura rejeite a sua nota por omissão de informação. |
+| **💡 Dica**  Se você emitir uma nota imune ou isenta, mas o cadastro do parceiro estiver com o tipo de imunidade vazio, o sistema assume automaticamente o código **"1 - Patrimônio, renda ou serviços, uns dos outros"**. Essa automação evita que a prefeitura rejeite a sua nota por omissão de informação. |
 | --- |
 
 - **Resultado final:** o JSON recebe o código exato da natureza e, se aplicável, o tipo de imunidade correspondente. Assim, a nota é autorizada sem rejeições e sem a necessidade de intervenção manual no momento da emissão.

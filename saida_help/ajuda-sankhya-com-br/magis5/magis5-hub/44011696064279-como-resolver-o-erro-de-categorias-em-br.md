@@ -3,7 +3,7 @@ id: "44011696064279"
 titulo: "Como resolver o erro de categorias em branco durante cadastro de produto simples?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011696064279-Como-resolver-o-erro-de-categorias-em-branco-durante-cadastro-de-produto-simples"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:08:28Z"
+atualizado_em: "2026-11-11T16:04:14Z"
 rotulos: ["sync_hc", "magis5", "sync_hash_45da7f42f5dc", "magis5_204055215222"]
 ---
 
@@ -18,5 +18,3 @@ rotulos: ["sync_hc", "magis5", "sync_hash_45da7f42f5dc", "magis5_204055215222"]
 2. Reinicie seu computador e faça o login no Magis5 Hub novamente.
 
 Verifique após fazer o novo login se as categorias voltaram a aparecer na tela de cadastro de produto simples.
-
-Caso o problema não tenha sido resolvido pelo processo demonstrado anteriormente, [por favor entre em contato com nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).

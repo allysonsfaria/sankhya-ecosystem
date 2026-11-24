@@ -3,13 +3,11 @@ id: "42427703908631"
 titulo: "Como ativar a Biblioteca"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427703908631-Como-ativar-a-Biblioteca"
 trilha: "PLOOMES: Automação de propostas  > Biblioteca"
-atualizado_em: "2026-08-10T18:08:31Z"
+atualizado_em: "2026-11-11T16:09:17Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452269", "sync_hash_e3f084e727a2"]
 ---
 
 # Como ativar a Biblioteca
-
-O módulo de arquivos é oferecido à parte; para contratá-lo, entre em contato com seu gerente de conta ou com o time de suporte.
 
 Uma vez contratado, siga o caminho para a ativação:
 Administração - Módulos do sistema - Arquivos - Ativar módulo

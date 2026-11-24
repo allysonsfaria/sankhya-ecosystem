@@ -3,7 +3,7 @@ id: "360059085273"
 titulo: "Requisições: visão geral"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es-vis%C3%A3o-geral"
 trilha: "Manual do Produto > Pessoas+ > Autoatendimento: Portal RH, App e Requisições > Requisições"
-atualizado_em: "2026-10-19T14:47:23Z"
+atualizado_em: "2026-11-09T13:14:33Z"
 rotulos: ["Configuração", "Admissão", "Afastamento", "Colaborador", "Transferência", "br.com.sankhya.rh.Requisicoes", "Inclusão de Dependente", "Benefício", "Ajuste de Ponto", "Alteração de Cargos e Salários", "Alteração Temporária de Carga Horária", "Rescisão", "Férias", "FPABONO", "FPEXIBCAMDIVERS", "Centralização de Requisições no Pessoal+", "Pessoal+"]
 ---
 
@@ -443,7 +443,7 @@ Todo funcionário com carteira assinada tem direito a férias depois de 12 meses
 As principais regras são:
 
 - o funcionário tem direito a 30 dias de férias por ano;
-- as férias podem ser divididas em até três períodos, se o trabalhador e a empresa concordarem. Um dos períodos deve ter pelo menos 14 dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um.;
+- as férias podem ser divididas em até três períodos, se o trabalhador e a empresa concordarem. Um dos períodos deve ter pelo menos 14 dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um. Quando a convenção coletiva do sindicato permite outra divisão, é possível dispensar o mínimo de 14 dias (consulte [Férias parceladas conforme a convenção coletiva](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es-vis%C3%A3o-geral#FeriasParceladasCCT));
 - o início das férias não pode ocorrer nos dois dias que antecedem feriado ou o dia de repouso semanal remunerado (DSR);
 - o funcionário pode solicitar o abono pecuniário (venda de férias) com o máximo de dez dias e o adiantamento do 13° salário;
 - o pagamento das férias deve ser feito até dois dias antes do início das férias;
@@ -466,6 +466,33 @@ Depois, selecione o **"Funcionário"** que deseja realizar a programação de um
 Clique em cada card para indicar a data de **"Início das férias"**, a quantidade de **"Dias de férias"** e **"Dias de abono"**, além de informar se deseja **"Adiantar 13º?"**. Em seguida, confirme as alterações.
 
 ![Imagem 41: Clique em cada card para indicar a data de "Início das férias" , a quantidade de "Dias de férias" e "Dias de abono" ,…](https://ajuda.sankhya.com.br/hc/article_attachments/16311257879319)
+
+### Datas disponíveis no calendário de Início das férias
+
+As datas que podem ser selecionadas no card **"Início das férias"** dependem da situação do período aquisitivo do funcionário:
+
+- **Período aquisitivo ainda não vencido**: o calendário libera apenas datas até o fim do período concessivo. Datas posteriores não podem ser selecionadas, para evitar que as férias sejam concedidas fora do prazo e gerem pagamento em dobro;
+- **Período aquisitivo vencido**: o DP e o líder podem solicitar as férias normalmente pela tela Requisições, selecionando a data no calendário.
+
+| **⚠️ Atenção**  Ao solicitar férias de um período já vencido, o sistema apresenta uma mensagem de aviso informando que, nessa situação, será exigido o **pagamento em dobro da remuneração** das férias. O aviso não impede a solicitação. |
+| --- |
+
+### Férias parceladas conforme a convenção coletiva
+
+Quando as férias são divididas em mais de um período, o sistema segue a regra da CLT: um dos períodos precisa ter pelo menos 14 dias. Se a solicitação não atender a essa regra, é apresentada a mensagem:
+
+**"Período solicitado não obedece à regra de férias parceladas."**
+
+Algumas convenções coletivas permitem outra divisão, por exemplo, três períodos de 10 dias. Para dispensar o mínimo de 14 dias para os funcionários de determinados sindicatos:
+
+1. Acesse a tela **Preferências** (Configurações > Avançado) e pesquise o parâmetro **"Sindicatos sem minimo 14 dias parcel. ferias - FPSINDSEMPARC"**.
+2. No campo **Texto**, informe os códigos dos sindicatos, separados por vírgula (exemplo: 1,5,12). Use o código do sindicato informado no cadastro do funcionário.
+3. Salve a alteração.
+
+Para os funcionários desses sindicatos, o sistema aceita o parcelamento sem exigir um período de 14 dias. Exemplo: 30 dias de férias divididos em 10 + 10 + 10 dias.
+
+| **⚠️ Atenção**   - Mesmo com o sindicato no parâmetro, o saldo de dias que sobra após cada solicitação deve ser zero ou de pelo menos 5 dias. Os dias de abono pecuniário entram nessa conta. - Com o parâmetro em branco, a regra dos 14 dias vale para todos os funcionários. |
+| --- |
 
 ---
 
@@ -491,118 +518,20 @@ Também é possível cancelar a requisição. Para isso, basta clicar no botão 
 
 ![Imagem 44: Também é possível cancelar a requisição. Para isso, basta clicar no botão "Cancelar requisição" .](https://ajuda.sankhya.com.br/hc/article_attachments/16311601229719)
 
+| **⚠️ Atenção**  Quem fez a solicitação pode cancelá-la mesmo depois da aprovação do líder e/ou do Departamento Pessoal, desde que as férias ainda não tenham sido calculadas.   - Com as férias já calculadas, o sistema bloqueia o cancelamento. - Ao cancelar uma requisição já aprovada, a programação de férias volta a ser como era antes da solicitação. |
+| --- |
+
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es-vis%C3%A3o-geral#top)
 
 ## Alteração de Cargos e Salários
 
-Por meio desta requisição, o líder de uma área ou o Departamento Pessoal pode solicitar a mudança de cargo/função e/ou de salário de **um ou vários funcionários de uma só vez**. As alterações informadas são aplicadas igualmente a todos os funcionários selecionados e o sistema gera **uma requisição individual para cada funcionário**, que segue normalmente para aprovação.
+Use a requisição de Alteração de Cargos e Salários para solicitar a mudança de cargo, de salário ou de ambos para um ou vários colaboradores ao mesmo tempo, inclusive de empresas e departamentos diferentes.
 
-Para utilizar esta requisição, é necessário:
+O cargo e o salário são informados uma única vez e aplicados a todos os colaboradores selecionados. O sistema gera uma requisição individual para cada colaborador, que segue o fluxo de aprovação da empresa dele.
 
-- Fazer parte de um [Grupo de Decisores](https://ajuda.sankhya.com.br/hc/pt-br/articles/14999187265559-Painel-de-Configura%C3%A7%C3%B5es#gruposdedecisores) com alçada para este tipo de requisição;
-- Ter permissão para visualizar informações salariais. Se o grupo de acesso do usuário estiver com a opção **"Bloqueia visão de Salário em cards"** ativa (menu **Painel de Configurações > Configuração de permissão > Requisições**), o sistema não permitirá abrir a requisição.
+A requisição pode ser feita pelo Departamento Pessoal, para as empresas que o usuário tem permissão de acessar, e pelo líder, para os colaboradores da sua hierarquia de liderados.
 
-Os funcionários disponíveis para seleção dependem do perfil do usuário: o **Departamento Pessoal** visualiza todos os funcionários das empresas e departamentos escolhidos, enquanto o **líder** visualiza apenas os seus liderados. Funcionários afastados também são listados.
-
-Para iniciar, selecione o card **"Alteração de Cargos e Salários"**. A requisição é dividida nas etapas descritas a seguir; utilize os botões **"Avançar"** e **"Voltar"** para navegar entre elas.
-
-### Etapa 1 – Empresas
-
-Selecione uma ou mais empresas dos funcionários que terão as alterações. É obrigatório selecionar pelo menos uma empresa para prosseguir.
-
-### Etapa 2 – Departamentos
-
-Selecione um ou mais departamentos das empresas escolhidas. É obrigatório selecionar pelo menos um departamento para prosseguir.
-
-### Etapa 3 – Funcionários
-
-Serão exibidos os cards dos funcionários das empresas e departamentos selecionados. Marque **todos os funcionários** que devem receber a alteração. É obrigatório selecionar pelo menos um funcionário.
-
-Para facilitar a localização, é possível:
-
-- **Pesquisar** por nome, matrícula, código, cargo ou empresa;
-- **Ordenar** por nome, empresa ou cargo;
-- **Ocultar** o salário base exibido nos cards.
-
-Cada card apresenta a situação, o cargo, a empresa, o departamento, o salário base e o tempo de casa do funcionário, além de indicar se ele é seu liderado.
-
-**Importante:** se você alterar a seleção de empresas ou departamentos depois de avançar, a seleção de funcionários será desfeita e precisará ser refeita.
-
-### Etapa 4 – Alterações
-
-Nesta etapa, defina os dados que serão aplicados a **todos os funcionários selecionados**. Marque ao menos uma das opções abaixo: é possível alterar somente o cargo/função, somente o salário ou ambos.
-
-#### Alterar cargo ou função
-
-Marque a opção **"Alterar cargo"** ou **"Alterar função"** e informe o novo cargo ou a nova função. A opção exibida depende da configuração do parâmetro **"Onde Utiliza o CBO? - FPUTILIZACBO"**.
-
-Em seguida, informe os dados da ocorrência que comporá o histórico do funcionário:
-
-- **Histórico de Ocorrências**: selecione a ocorrência que será registrada. Para utilizar uma ocorrência diferente das apresentadas, é necessário cadastrá-la previamente na tela [Ocorrências](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044610494);
-- **Qual a Descrição?**: preenchida automaticamente com o novo cargo/função (por exemplo, "Alteração de Cargo: Supervisor de Vendas"). O texto pode ser ajustado, com limite de 180 caracteres.
-
-#### Alterar salário
-
-Marque a opção **"Alterar salário"** e escolha o **"Tipo de reajuste"**:
-
-- **Por valor**: informe o **"Novo salário"**. O mesmo valor será aplicado a todos os funcionários selecionados;
-- **Por porcentagem**: informe a **"Porcentagem de reajuste"**. O percentual é aplicado sobre o salário atual de cada funcionário, ou seja, cada um terá o seu novo salário calculado individualmente.
-
-Se necessário, informe também o **"Salário mínimo da classe"**.
-
-Quando houver **apenas um funcionário selecionado**, o sistema exibe uma simulação do salário atual e do novo salário após o reajuste. Com mais de um funcionário, a simulação não é exibida, pois o resultado varia para cada um.
-
-Defina o **"Arredondamento"** do novo salário:
-
-- **Nenhum**: o valor calculado é mantido, com duas casas decimais;
-- **Para cima** ou **Para baixo**: arredonda o valor conforme o nível escolhido na barra deslizante: **1** arredonda para a dezena de centavos, **2** para o real inteiro e **3** para a dezena de reais.
-
-Por fim, informe os dados da ocorrência salarial que comporá o histórico do funcionário:
-
-- **Histórico de Ocorrências**: selecione a ocorrência que será registrada;
-- **Qual a Descrição?**: preenchida automaticamente com o valor ou o percentual do reajuste. O salário anterior e o novo salário são incluídos automaticamente no histórico. O texto pode ser ajustado, com limite de 180 caracteres.
-
-### Etapa 5 – Observações
-
-Esta etapa é opcional. Caso queira deixar algum comentário para o DP, utilize o campo **"Observação"** e, em **"Urgência de atendimento"**, informe a prioridade: **Normal**, **Alta** ou **Muito alta**. As informações são replicadas em todas as requisições geradas.
-
-### Etapa 6 – Resumo
-
-Confira a mensagem de confirmação com as alterações que serão aplicadas e a lista dos funcionários selecionados (empresa, código e nome). Se estiver tudo certo, clique em **"Confirmar"**.
-
-### Resultado do processamento
-
-Após a confirmação, o sistema processa cada funcionário separadamente e exibe o pop-up **"Processamento concluído"**, com a quantidade de funcionários processados com **sucesso** e a quantidade de **funcionários removidos**.
-
-Um funcionário é removido do lote, sem impedir o processamento dos demais, nas seguintes situações:
-
-| Motivo | Quando ocorre |
-| --- | --- |
-| Funcionário desligado ou transferido. | O funcionário está com a situação de desligado ou transferido. |
-| O funcionário não possui salário base. | Foi solicitada alteração de salário, mas o funcionário não tem salário base cadastrado. |
-| A alteração resultaria em redução salarial. | O novo salário é menor ou igual ao salário atual do funcionário. A redução salarial não é permitida, pois configura alteração contratual lesiva. |
-| Funcionário não encontrado. | Não foi possível localizar os dados do funcionário. |
-| Erro inesperado no processamento. | Ocorreu uma falha ao gerar a requisição do funcionário. |
-
-A lista de **"Funcionários não processados"** apresenta o código, o nome e o motivo de cada remoção. Clique em **"Baixar relação"** para obter essa lista em um arquivo CSV.
-
-**Atenção:** como o reajuste **Por valor** aplica o mesmo salário a todos, os funcionários que já recebem um valor igual ou superior ao informado serão removidos do lote por redução salarial.
-
-Ao clicar em **"Fechar"**, o sistema retorna para a seleção do tipo de requisição.
-
-### Aprovação das requisições
-
-Cada requisição gerada com sucesso é enviada para aprovação do Departamento Pessoal ou do responsável definido nas [Configurações de Processos](https://ajuda.sankhya.com.br/hc/pt-br/articles/14999187265559-Painel-de-Configura%C3%A7%C3%B5es#Configura%C3%A7%C3%A3odeprocessos), e quem estiver envolvido no fluxo é notificado. O status ficará como **"Aguardando** **ação"** e, assim que a requisição for aprovada, o status será alterado para **"Concluído"**. Como as requisições são individuais, cada uma é aprovada, recusada ou cancelada separadamente.
-
-Então, quando o DP realizar a aprovação da requisição, o pop-up **"Registro 2205 - Alteração Contratual do Funcionário - eSocial"** será exibido para que seja informada a **"Data Alteração"**. Além disso, é preciso indicar se essa alteração é uma nova inclusão ou uma retificação de algo que já foi enviado.
-
-Para determinar se é inclusão ou retificação, o sistema irá verificar se o funcionário em questão já possui um evento S-2205, S-2206 ou S-2306 enviado com sucesso dentro da referência da alteração preenchida; se a data informada no pop-up for igual a de um evento finalizado com sucesso, o S-2205, S-2206 ou S-2306 será gerado como **"Retificação"**, caso esta data seja diferente, o evento será gerado como **"Inclusão"**.
-
-Exemplo 1: O funcionário exercia o cargo de Vendedor até o dia 30/11/2022. A partir de dezembro/2022 será feita a alteração do cargo para Gerente de Vendas, portanto, ao realizar a alteração do cargo surgirá o pop-up que deverá ser preenchido com a data de 01/12/2022. Por ser a primeira alteração de cargo dentro do mês será enviado um evento S-2206 como Inclusão.
-
-Exemplo 2: No decorrer do mês de dezembro, foi identificado que o cargo correto do funcionário do exemplo 1 é Supervisor de Vendas, e não Gerente de Vendas conforme enviado em 01/12. O cargo deverá ser corrigido e a data da alteração informada novamente. Colocando 01/12, o evento será enviado como uma Retificação. Caso indique uma data diferente de 01/12, o evento será gerado como uma nova Inclusão. Lembrando que, é de responsabilidade do usuário fazer o apontamento coerente com o que está de fato acontecendo.
-
-**Observação:** os eventos S-2205 e S-2206 serão gerados para as alterações realizadas após o fechamento da folha de pagamento do mês de admissão. Para as alterações dentro do mês de admissão será gerado um S-2200 de retificação.
+📚 Para saber mais, acesse: [Alteração de Cargos e Salários: como solicitar para um ou vários colaboradores](https://ajuda.sankhya.com.br/hc/pt-br/articles/44211092450967).
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273-Requisi%C3%A7%C3%B5es-vis%C3%A3o-geral#top)
 

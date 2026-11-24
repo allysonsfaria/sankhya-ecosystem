@@ -3,7 +3,7 @@ id: "42427399471639"
 titulo: "Como criar uma automação para alterar o estágio do negócio e criar uma tarefa ao gerar uma proposta em determinado funil?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427399471639-Como-criar-uma-automa%C3%A7%C3%A3o-para-alterar-o-est%C3%A1gio-do-neg%C3%B3cio-e-criar-uma-tarefa-ao-gerar-uma-proposta-em-determinado-funil"
 trilha: "PLOOMES: Automação de propostas  > Automações"
-atualizado_em: "2026-08-10T18:00:48Z"
+atualizado_em: "2026-11-11T16:11:05Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_14993512", "sync_hash_7069d9ead9dc"]
 ---
 
@@ -79,5 +79,3 @@ Automatizar ações após a criação de propostas ajuda a padronizar processos 
 ---
 
 **Este artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

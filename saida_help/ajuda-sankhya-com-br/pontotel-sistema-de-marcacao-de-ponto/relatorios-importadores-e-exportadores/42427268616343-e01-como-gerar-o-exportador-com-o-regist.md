@@ -3,7 +3,7 @@ id: "42427268616343"
 titulo: "E01 - Como gerar o exportador com o registro de pontos dos empregados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427268616343-E01-Como-gerar-o-exportador-com-o-registro-de-pontos-dos-empregados"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:51:00Z"
+atualizado_em: "2026-11-11T16:13:33Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_13d790ddea1f", "pontotel_6a332852e448e05ba5b05278"]
 ---
 
@@ -50,7 +50,7 @@ Se preferir receber o arquivo diretamente no e-mail, marque a opção **Enviar o
 
 2. Com os filtros configurados, clique em **Gerar arquivo** para iniciar a exportação.
 
-> 💡 Dica: o botão "Gerar arquivo beta" gera uma versão alternativa do mesmo relatório, com melhorias em andamento. Utilize-o caso o time de suporte oriente nesse sentido.
+> 💡 Dica: o botão "Gerar arquivo beta" gera uma versão alternativa do mesmo relatório, com melhorias em andamento.
 
 3. Após o processamento, o arquivo será disponibilizado para download ou enviado por e-mail, conforme a opção escolhida.
 
@@ -63,5 +63,3 @@ O E01 é exportado em formato de texto (`.txt`), com registros em largura fixa. 
 ![Imagem 3: O E01 é exportado em formato de texto ( .txt ), com registros em largura fixa. Cada linha representa uma batida de…](https://storage.crisp.chat/users/helpdesk/website/-/c/e/8/7/ce87d16ae4000000/image_k8svdm.png)
 
 ---
-
-Se precisar de auxílio ou tiver dúvidas sobre a exportação do E01, entre em contato com o nosso time pelo Chat integrado na plataforma ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700)!

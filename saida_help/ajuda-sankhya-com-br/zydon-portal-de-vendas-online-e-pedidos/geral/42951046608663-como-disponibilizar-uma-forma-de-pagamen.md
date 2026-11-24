@@ -3,7 +3,7 @@ id: "42951046608663"
 titulo: "Como disponibilizar uma forma de pagamento no Portal?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951046608663-Como-disponibilizar-uma-forma-de-pagamento-no-Portal"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:51:47Z"
+atualizado_em: "2026-11-11T16:08:49Z"
 rotulos: ["zydon", "sync_hc", "sync_hash_a0ce7c4ea1a1", "zydon_213266005393"]
 ---
 
@@ -48,8 +48,6 @@ Ideal para ampliar a acessibilidade da forma de pagamento e aumentar as chances 
 
 **Posso combinar as duas opções?**
 Sim. Você pode ter formas de pagamento disponíveis universalmente (Opção B) e outras disponíveis apenas para clientes específicos (Opção A) ao mesmo tempo.
-
-Se precisar de ajuda adicional, entre em contato com o suporte da Zydon.
 
 ---
 

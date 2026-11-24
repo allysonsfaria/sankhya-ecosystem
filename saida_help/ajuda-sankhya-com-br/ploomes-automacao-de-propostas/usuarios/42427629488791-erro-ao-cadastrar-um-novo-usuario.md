@@ -3,7 +3,7 @@ id: "42427629488791"
 titulo: "Erro ao cadastrar um novo usuário"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427629488791-Erro-ao-cadastrar-um-novo-usu%C3%A1rio"
 trilha: "PLOOMES: Automação de propostas  > Usuários"
-atualizado_em: "2026-08-11T16:14:16Z"
+atualizado_em: "2026-11-11T16:09:39Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452361", "sync_hash_65be710d72e8"]
 ---
 
@@ -61,5 +61,3 @@ Veja também: [O que significa o erro "Existem erros no formulário!"?](https://
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

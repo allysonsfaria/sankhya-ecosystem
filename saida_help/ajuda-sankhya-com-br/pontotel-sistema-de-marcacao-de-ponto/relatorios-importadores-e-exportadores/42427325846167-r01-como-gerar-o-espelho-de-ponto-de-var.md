@@ -3,7 +3,7 @@ id: "42427325846167"
 titulo: "R01 - Como gerar o espelho de ponto de vários colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427325846167-R01-Como-gerar-o-espelho-de-ponto-de-v%C3%A1rios-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T13:29:33Z"
+atualizado_em: "2026-11-11T16:12:10Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edeb4c9ca3458ae83eef", "sync_hash_9b6c73d45909"]
 ---
 
@@ -140,5 +140,3 @@ Ao finalizar o processo de geração do relatório, será disponibilizado um arq
 ---
 
 O **relatórioR01** é uma ferramenta essencial para consolidar e analisar os registros de jornada. Com a possibilidade de personalização por filtros, opções adicionais e organização dos dados, ele oferece um controle completo e detalhado, auxiliando na identificação de pendências e nos cálculos dos apontamentos para pagamento aos colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

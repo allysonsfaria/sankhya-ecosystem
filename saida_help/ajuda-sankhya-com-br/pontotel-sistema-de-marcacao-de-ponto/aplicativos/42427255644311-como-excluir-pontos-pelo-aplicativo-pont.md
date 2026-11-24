@@ -3,7 +3,7 @@ id: "42427255644311"
 titulo: "Como excluir pontos pelo aplicativo Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427255644311-Como-excluir-pontos-pelo-aplicativo-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-07T16:17:51Z"
+atualizado_em: "2026-11-11T16:13:17Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328d9e9ca870e6ec48cc5", "sync_hash_18c21252cbc2"]
 ---
 
@@ -53,5 +53,3 @@ Precisa remover um registro de ponto lançado incorretamente? O aplicativo Ponto
 ---
 
 A exclusão de pontos incorretos pelo app Pontotel Gestão é rápida e segura, mantendo a folha sempre alinhada à realidade da jornada.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

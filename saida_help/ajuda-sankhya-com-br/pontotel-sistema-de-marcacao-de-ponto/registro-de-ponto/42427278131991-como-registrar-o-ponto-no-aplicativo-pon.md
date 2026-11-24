@@ -3,7 +3,7 @@ id: "42427278131991"
 titulo: "Como registrar o ponto no aplicativo Pontotel Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427278131991-Como-registrar-o-ponto-no-aplicativo-Pontotel-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:52:51Z"
+atualizado_em: "2026-11-11T16:12:32Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329e2996918bbf68b4739", "sync_hash_909df487e3b0"]
 ---
 
@@ -44,5 +44,3 @@ Você pode baixar o comprovante ou finalizar o processo.
 ---
 
 O app Gestão oferece mobilidade e praticidade para o registro de ponto em qualquer lugar, além de possibilitar a gestão da própria folha.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

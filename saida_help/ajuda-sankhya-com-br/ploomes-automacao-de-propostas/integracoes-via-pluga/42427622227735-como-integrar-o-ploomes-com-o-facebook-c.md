@@ -3,7 +3,7 @@ id: "42427622227735"
 titulo: "Como integrar o Ploomes com o Facebook Custom Audiences (via Pluga)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427622227735-Como-integrar-o-Ploomes-com-o-Facebook-Custom-Audiences-via-Pluga"
 trilha: "PLOOMES: Automação de propostas  > Integrações via Pluga"
-atualizado_em: "2026-08-10T18:06:28Z"
+atualizado_em: "2026-11-11T16:09:36Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_11680664", "sync_hash_3ea5d99f9763"]
 ---
 
@@ -12,8 +12,6 @@ rotulos: ["sync_hc", "ploomes", "ploomes_11680664", "sync_hash_3ea5d99f9763"]
 **Observação:**
 
 Essa integração foi desenvolvida pelo nosso parceiro Pluga. Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co).
 
 ## Pluga | Como integrar o Ploomes com o Facebook Custom Audiences
 
@@ -86,5 +84,3 @@ Caso queira, você ainda pode adicionar mais ferramentas em seu fluxo de trabalh
 ---
 
 Caso tenha ficado com alguma dúvida, o time da Pluga estará à disposição para te ajudar.
-
-É só enviar um e-mail para [suporte@pluga.co](mailto:suporte@pluga.co) ou acessar [https://pluga.zendesk.com/hc/pt-br/requests/new.](https://pluga.zendesk.com/hc/pt-br/requests/new)

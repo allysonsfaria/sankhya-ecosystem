@@ -3,7 +3,7 @@ id: "42951115349527"
 titulo: "Como efetuar um pedido no Portal?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951115349527-Como-efetuar-um-pedido-no-Portal"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:54:57Z"
+atualizado_em: "2026-11-11T16:08:42Z"
 rotulos: ["zydon", "sync_hc", "zydon_213266014767", "sync_hash_ec8c5cefa9a1"]
 ---
 
@@ -104,8 +104,6 @@ Após a confirmação, você verá a lista de detalhes do pedido realizado
 **Dica:** sempre que realizar um pedido de teste, anote possíveis inconsistências ou sugestões de melhoria para otimizar a experiência de clientes e vendedores antes do lançamento oficial.
 
 **Aviso:** As imagens e o uso do portal apresentados neste artigo são meramente ilustrativos e não existem de fato.
-
-Se você tiver dúvidas ou encontrar dificuldades em qualquer etapa, entre em contato com nosso suporte.
 
 Estamos à disposição para auxiliar na configuração e lançamento do seu portal.
 

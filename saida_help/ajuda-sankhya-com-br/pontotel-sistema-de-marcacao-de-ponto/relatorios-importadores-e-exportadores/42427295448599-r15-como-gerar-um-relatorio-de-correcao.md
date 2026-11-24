@@ -3,7 +3,7 @@ id: "42427295448599"
 titulo: "R15 - Como gerar um relatório de correção de pontos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427295448599-R15-Como-gerar-um-relat%C3%B3rio-de-corre%C3%A7%C3%A3o-de-pontos"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:18Z"
+atualizado_em: "2026-11-11T16:12:17Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_d71af67cfa0f", "pontotel_6a3329f743befeb85350d5fc"]
 ---
 
@@ -72,5 +72,3 @@ Foque na interpretação das seguintes colunas na planilha:
 ---
 
 Com o R15, você tem o controle total sobre as alterações da folha de ponto, garantindo a segurança e a transparência da sua **gestão** e facilitando auditorias.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

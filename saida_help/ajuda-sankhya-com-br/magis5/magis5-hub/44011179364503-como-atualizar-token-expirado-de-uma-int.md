@@ -3,7 +3,7 @@ id: "44011179364503"
 titulo: "Como atualizar token expirado de uma integração com o Bling ERP no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011179364503-Como-atualizar-token-expirado-de-uma-integra%C3%A7%C3%A3o-com-o-Bling-ERP-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T18:56:40Z"
+atualizado_em: "2026-11-11T16:04:45Z"
 rotulos: ["sync_hc", "magis5", "magis5_204051670197", "sync_hash_da278db77e86"]
 ---
 
@@ -57,5 +57,3 @@ Você será automaticamente redirecionado para a página de login do **Bling**, 
 Após clicar em **"Entrar"** e concluir a **autorização**, você será redirecionado ao Magis5. Caso todos os passos anteriores tenham sido seguidos corretamente, o sistema exibirá uma mensagem de sucesso e o status do **token** será atualizado para **"Ativo".**![Imagem 9: Você será automaticamente redirecionado para a página de login do Bling , onde deverá acessar com o usuário Master e…](https://ajuda.sankhya.com.br/hc/article_attachments/44011181088279)
 
 **Importante:** O **token** da integração não será ativado caso existam pendências no painel no ERP BLING, como, por exemplo, **pendências de pagamento.**Assim que as pendências forem resolvidas, a atualização do token poderá ser  concluída com sucesso.
-
-Caso, mesmo após seguir todo o processo, você ainda não consiga reativar o token expirado, [entre em contato com nosso suporte.](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br)

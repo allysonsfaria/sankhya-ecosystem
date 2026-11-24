@@ -3,7 +3,7 @@ id: "42427280714007"
 titulo: "I05 - Como cadastrar férias em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427280714007-I05-Como-cadastrar-f%C3%A9rias-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:53:24Z"
+atualizado_em: "2026-11-11T16:12:13Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33eddfee50a65bb47e1302", "sync_hash_ffaf4022445a"]
 ---
 
@@ -68,5 +68,3 @@ O importador de férias segue o mesmo fluxo dos importadores de empregados e de 
 ---
 
 Seguindo todos os passos, asseguramos que o sistema reflita de forma precisa os períodos de descanso da equipe, mantendo a gestão de férias transparente e confiável.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

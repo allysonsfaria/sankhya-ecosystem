@@ -3,7 +3,7 @@ id: "42427571819927"
 titulo: "Como personalizar a identidade visual da conta?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427571819927-Como-personalizar-a-identidade-visual-da-conta"
 trilha: "PLOOMES: Automação de propostas  > Geral"
-atualizado_em: "2026-08-11T16:14:29Z"
+atualizado_em: "2026-11-11T16:09:45Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5597333", "sync_hash_f07e00a1a61a"]
 ---
 
@@ -71,7 +71,6 @@ Para contratar o módulo **White Label**, entre em contato com:
 - a pessoa responsável pelo seu relacionamento com o Ploomes (**CS**).
 
   ou
-- nosso time de suporte (para ter direcionamentos).
 
 Veja também:
 
@@ -90,5 +89,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

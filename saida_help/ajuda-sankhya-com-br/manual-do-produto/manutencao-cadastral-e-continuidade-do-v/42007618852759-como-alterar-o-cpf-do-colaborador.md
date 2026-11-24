@@ -3,19 +3,19 @@ id: "42007618852759"
 titulo: "Como alterar o CPF do colaborador"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42007618852759-Como-alterar-o-CPF-do-colaborador"
 trilha: "Manual do Produto > Pessoas+ > Colaboradores > Manutenção Cadastral e Continuidade do Vínculo"
-atualizado_em: "2026-10-02T15:19:02Z"
-rotulos: ["Eventos", "eSocial", "Configuração Funcionários", "Cadastro", "Pessoal+", "evento S-2200 - Admissão", "evento S-2299 - Desligamento", "S-2399 — Término do vínculo", "S-2300 — Novo cadastramento do trabalhador"]
+atualizado_em: "2026-11-03T18:47:27Z"
+rotulos: ["Eventos", "S-2299", "eSocial", "Configuração Funcionários", "Cadastro", "Pessoal+", "S-2200", "evento S-2200 - Admissão", "evento S-2299 - Desligamento", "S-2399 — Término do vínculo", "S-2300 — Novo cadastramento do trabalhador", "Descartar alteração CPF", "Mudança de CPF", "ID: br.com.sankhya.rh.ConfiguracaoFuncionarios", "indCPFDesvinc", "TFPALTCPF", "Alterar CPF", "CPF novo sem vínculo na base da RFB", "NT 07/2026"]
 ---
 
 # Como alterar o CPF do colaborador
 
 **Módulo:** Pessoal+
-**Caminho de acesso:** Pessoal+ > Cadastros > Configuração Funcionários > Outras Ações > Alterar CPF
+**Caminho de Acesso:** Pessoal+ > Cadastros > Configuração Funcionários > Outras Opções > Alterar CPF
 **ID da Tela:** br.com.sankhya.rh.ConfiguracaoFuncionarios
 
 ---
 
-## Descrição e Usabilidade
+### O que é e para que serve
 
 A rotina **Alterar CPF** permite realizar a alteração do CPF de colaboradores que já possuem vínculo registrado no eSocial, atendendo às regras estabelecidas pelo governo para esse tipo de alteração.
 
@@ -35,7 +35,7 @@ A alteração somente poderá ser realizada quando todas as condições abaixo f
 - inexistência de eventos aguardando retorno do governo;
 - inexistência de alterações posteriores à data informada para a mudança do CPF.
 
-### Pré-requisitos
+### Antes de começar
 
 Antes de iniciar o processo, verifique se:
 
@@ -45,18 +45,20 @@ Antes de iniciar o processo, verifique se:
 
 ### Jornada de Uso
 
-#### **(1)** Alterar CPF
+#### Alterar CPF
 
-[GIF animado: Imagem 1: (1) Alterar CPF](https://ajuda.sankhya.com.br/hc/article_attachments/42009313064471)
+![Alteração de CPF com o campo CPF novo sem vínculo na base da RFB](https://ajuda.sankhya.com.br/hc/article_attachments/44747242297879)
 
 | **⚠️** **Atenção**  A alteração de CPF somente deve ser realizada quando todos os dados do trabalhador permanecerem os mesmos, alterando-se apenas o número do CPF.  Caso existam outras alterações cadastrais ou contratuais, elas deverão ser realizadas pelas rotinas específicas após a conclusão da alteração do CPF. |
 | --- |
 
 1. Acesse a tela **Configuração Funcionários** (Pessoal+ > Cadastros);
 2. Localize a **Empresa** e o **Colaborador** desejado;
-3. Clique no botão **Outras Opções** e, posteriomente, selecione **Alterar CPF**;
+3. Clique no botão **Outras Opções** e, posteriormente, selecione **Alterar CPF**;
 4. Informe:
+
    - o **Novo** **CPF**;
+   - se for o caso, marque o campo **CPF novo sem vínculo na base da RFB**. Marque esse campo somente quando o novo CPF não tiver vínculo com o CPF anterior na base da Receita Federal (RFB). Nessa situação, o eSocial exige essa confirmação para aceitar a alteração. Nos demais casos, deixe o campo desmarcado. Para ver essa orientação na tela, passe o cursor sobre o ícone de ajuda ao lado do campo;
    - a **Data Alteração**;
    - a **Nova Matrícula** do colaborador;
    - opcionalmente, preencha o campo **Observação** para registrar informações complementares sobre a alteração do CPF.
@@ -75,9 +77,10 @@ Antes de iniciar o processo, verifique se:
 
          O evento **S-2299** é gerado com as seguintes informações:
 
-         - **Motivo de desligamento E-Social**: **36 – Mudança de CPF**.
+         - **Motivo de desligamento E-Social**:**36 – Mudança de CPF**.
          - identificação do trabalhador pelo CPF anterior;
          - novo CPF informado no campo **Novo CPF**;
+         - **Indicativo de casos especiais de mudança de CPF** (`indCPFDesvinc`) com o valor **9 – CPF novo não possui CPFs vinculados na base da RFB**, somente quando o campo **CPF novo sem vínculo na base da RFB** estiver marcado. Com o campo desmarcado, essa informação não é enviada;
          - **Data de Desligamento** da aba **Afastamento** definida automaticamente como **o dia imediatamente anterior à data da alteração do CPF**.
 
            **Exemplo**
@@ -105,10 +108,11 @@ Antes de iniciar o processo, verifique se:
 
              ![Imagem 3: data da alteração do CPF.](https://ajuda.sankhya.com.br/hc/article_attachments/42009352816535)
        - para trabalhadores sem vínculo empregatício (TSVE):
+
          - **S-2399 — Término do vínculo**;
          - **S-2300 — Novo cadastramento do trabalhador**.
 
-#### **(1)** Descartar alteração CPF
+#### Descartar alteração CPF
 
 Caso a alteração tenha sido realizada indevidamente, clique na opção **Descartar alteração CPF** e confirme a reversão.
 
@@ -121,52 +125,52 @@ A reversão somente será permitida quando:
 
 Caso existam eventos já transmitidos ao eSocial, será necessário excluí-los antes de desfazer a alteração.
 
-### Ponto de Atenção
+### Pontos de Atenção
 
 - A alteração de CPF deve ser realizada exclusivamente por meio da rotina **Alterar CPF**.
 - O cadastro anterior é preservado para manter o histórico das informações já transmitidas ao eSocial.
 - O eSocial não permite reutilizar a matrícula vinculada ao CPF anterior. Por isso, uma nova matrícula é criada para o colaborador.
 - A data enviada no **S-2299** corresponde sempre ao dia imediatamente anterior à data informada para a alteração do CPF.
 - O **S-2200** mantém a data original de admissão do colaborador.
+- O campo **CPF novo sem vínculo na base da RFB** é opcional e não bloqueia a confirmação da alteração. Antes de marcá-lo, verifique se o novo CPF realmente não tem vínculo com o CPF anterior na base da Receita Federal.
+- A marcação do campo **CPF novo sem vínculo na base da RFB** não dispensa as validações do **Novo CPF**. Se o CPF informado for inválido, igual ao CPF do empregador ou igual ao CPF atual do trabalhador, a alteração continua bloqueada.
+- O indicativo de CPF sem vínculo na base da RFB é enviado apenas no evento **S-2299**.
+- Ao executar **Descartar alteração CPF**, a marcação do campo **CPF novo sem vínculo na base da RFB** também é descartada junto com a alteração.
 
-## Perguntas Frequentes (FAQ)
+### Perguntas frequentes
 
-**1. Posso alterar o CPF de qualquer colaborador?**
+**Posso alterar o CPF de qualquer colaborador?**
 
-Não.
+Não. A rotina somente estará disponível quando todas as validações do sistema forem atendidas.
 
-A rotina somente estará disponível quando todas as validações do sistema forem atendidas.
+**Posso alterar o CPF diretamente no cadastro do colaborador?**
 
-**2. Posso alterar o CPF diretamente no cadastro do colaborador?**
+Não. A alteração deve ser realizada pelo botão **Outras Opções > Alterar CPF**, pois essa rotina gera automaticamente os eventos necessários ao eSocial e preserva a consistência das informações trabalhistas e previdenciárias.
 
-Não.
+**O cadastro antigo é excluído?**
 
-A alteração deve ser realizada pelo botão **Outras Opções > Alterar CPF**, pois essa rotina gera automaticamente os eventos necessários ao eSocial e preserva a consistência das informações trabalhistas e previdenciárias.
+Não. O sistema preserva o cadastro anterior para manter o histórico das informações já enviadas ao eSocial.
 
-**3. O cadastro antigo é excluído?**
+**A alteração gera novos eventos para o eSocial?**
 
-Não.
+Sim. O sistema gera automaticamente os eventos necessários para encerrar o vínculo associado ao CPF anterior e criar o novo vínculo utilizando o CPF atualizado.
 
-O sistema preserva o cadastro anterior para manter o histórico das informações já enviadas ao eSocial.
-
-**4. A alteração gera novos eventos para o eSocial?**
-
-Sim.
-
-O sistema gera automaticamente os eventos necessários para encerrar o vínculo associado ao CPF anterior e criar o novo vínculo utilizando o CPF atualizado.
-
-**5. A data de desligamento é igual à data da alteração do CPF?**
+**A data de desligamento é igual à data da alteração do CPF?**
 
 Não. O sistema envia automaticamente no evento S-2299 a data correspondente ao dia imediatamente anterior à alteração do CPF.
 
-**6. A matrícula do colaborador permanece a mesma?**
+**A matrícula do colaborador permanece a mesma?**
 
 Não. Conforme as regras do eSocial, uma nova matrícula deve ser atribuída ao colaborador após a alteração do CPF.
 
-**7. A data de admissão é alterada?**
+**A data de admissão é alterada?**
 
 Não. O evento S-2200 mantém a data original de admissão do colaborador.
 
-**8. Posso desfazer uma alteração de CPF?**
+**Posso desfazer uma alteração de CPF?**
 
 Sim, desde que o novo cadastro ainda não possua movimentações nem eventos enviados ao eSocial.
+
+**O novo CPF não tem vínculo com o CPF anterior na base da Receita Federal. Como evitar a rejeição do evento no eSocial?**
+
+Na rotina **Alterar CPF**, marque o campo **CPF novo sem vínculo na base da RFB** antes de confirmar a alteração. Assim, o evento **S-2299** é enviado com o indicativo exigido pelo eSocial para esse caso.

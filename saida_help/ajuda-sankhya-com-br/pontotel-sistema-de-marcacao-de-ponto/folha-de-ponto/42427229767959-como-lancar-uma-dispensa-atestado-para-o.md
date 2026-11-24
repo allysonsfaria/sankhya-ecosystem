@@ -3,7 +3,7 @@ id: "42427229767959"
 titulo: "Como lançar uma dispensa/atestado para o dia todo ou vários dias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427229767959-Como-lan%C3%A7ar-uma-dispensa-atestado-para-o-dia-todo-ou-v%C3%A1rios-dias"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:58Z"
+atualizado_em: "2026-11-11T16:13:39Z"
 rotulos: ["sync_hc", "pontotel_6a3329d0428fadef7e7c0344", "sync_hash_b2ef76bebf79", "pontotel"]
 ---
 
@@ -129,5 +129,3 @@ A inteligência artificial foi incorporada ao processo de lançamento de dispens
 ---
 
 Com essa nova estrutura, o processo de lançamento de dispensas torna-se mais ágil e preciso, além de reduzir erros no preenchimento das informações.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

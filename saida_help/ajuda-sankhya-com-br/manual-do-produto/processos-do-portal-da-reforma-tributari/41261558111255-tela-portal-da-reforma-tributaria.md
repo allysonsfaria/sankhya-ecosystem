@@ -3,7 +3,7 @@ id: "41261558111255"
 titulo: "Tela Portal da Reforma Tributária"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria"
 trilha: "Manual do Produto > Fiscal e Contábil > Reforma Tributária > Comece por aqui > Processos do Portal da Reforma Tributária"
-atualizado_em: "2026-10-21T14:36:00Z"
+atualizado_em: "2026-11-12T21:46:06Z"
 rotulos: ["Configuração", "Livros Fiscais", "IBS", "CBS", "Reforma Tributária", "br.com.sankhya.mgeliv.reforma.portal", "DeRE"]
 ---
 
@@ -19,17 +19,17 @@ rotulos: ["Configuração", "Livros Fiscais", "IBS", "CBS", "Reforma Tributária
 
 Neste artigo
 
-- [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#o-que-e)
-- [Como usar o portal](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#como-usar)
-- [Habilitar módulos por](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#habilitar-modulos)
-- [empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#habilitar-modulos)
-- [Módulos disponíveis](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#modulos-disponiveis)
-- [Tributação Integral](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#tributacao-integral)
-- [DeRE — Declaração de Regimes Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#dere)
-- [Exceção de Alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#excecao-aliquota)
-- [Movimentações](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#movimentacoes)
-- [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#pontos-atencao)
-- [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#faq)
+- [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#o-que-%C3%A9-e-para-que-serve)
+- [Como usar o portal](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#como-usar-o-portal)
+- [Habilitar módulos por empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#como-habilitar-m%C3%B3dulos-por-empresa)
+- [Módulos disponíveis](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#m%C3%B3dulos-dispon%C3%ADveis)
+- [Tributação Integral](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#tributa%C3%A7%C3%A3o-integral)
+- [DeRE — Declaração de Regimes Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#dere--declara%C3%A7%C3%A3o-de-regimes-espec%C3%ADficos)
+- [Exceção de Alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#exce%C3%A7%C3%A3o-de-al%C3%ADquota)
+- [Movimentações](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#movimenta%C3%A7%C3%B5es)
+- [Dashboard](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#dashboard)
+- [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#pontos-de-aten%C3%A7%C3%A3o)
+- [Perguntas frequentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#perguntas-frequentes)
 
 Relacionado a este artigo
 
@@ -52,8 +52,8 @@ Ao abrir o portal, você encontra dois componentes principais:
 - **Menu de Navegação Central** — painel lateral para alternar entre os módulos disponíveis no portal.
 - **Painel de Entrada** — área com cards de resumo e status de cada módulo ativo.
 
-**ℹ️ Nota**
-A navegação para rotinas nativas do Sankhya Om a partir do portal (Deep Linking) mantém a sessão ativa — você não precisa autenticar novamente ao alternar entre o portal e as telas do ERP.
+| **ℹ️ Nota**  A navegação para rotinas nativas do Sankhya Om a partir do portal (Deep Linking) mantém a sessão ativa — você não precisa autenticar novamente ao alternar entre o portal e as telas do ERP. |
+| --- |
 
 ## Como habilitar módulos por empresa
 
@@ -69,8 +69,8 @@ Cada módulo do portal precisa ser habilitado individualmente por empresa. Sem e
 
 [GIF animado: Imagem 2: Clique em Confirmar . O sistema exibe "Configurações aplicadas com sucesso!" com o número de empresas atualizadas.](https://ajuda.sankhya.com.br/hc/article_attachments/41605043598103)
 
-**ℹ️ Nota**
-Você pode filtrar a grade de empresas pelos campos Empresa, DeRE Habilitada e Regime Tributário para localizar registros específicos antes de selecionar.
+| **ℹ️ Nota**  Você pode filtrar a grade de empresas pelos campos Empresa, DeRE Habilitada e Regime Tributário para localizar registros específicos antes de selecionar. |
+| --- |
 
 ## Módulos disponíveis
 
@@ -78,8 +78,8 @@ Você pode filtrar a grade de empresas pelos campos Empresa, DeRE Habilitada e R
 
 O módulo Tributação Integral disponibiliza o Assistente de Configuração da Tributação Integral IBS e CBS, uma ferramenta guiada que parametriza automaticamente os tributos IBS e CBS da Reforma Tributária no Sankhya Om.
 
-**💡 Dica**
-Para instruções completas sobre como configurar os tributos IBS e CBS, acesse [Assistente de Configuração da Tributação Integral IBS e CBS (Reforma Tributária)](https://ajuda.sankhya.com.br/hc/pt-br/articles/36231337491479-Assistente-de-Configura%C3%A7%C3%A3o-da-Tributa%C3%A7%C3%A3o-integral-IBS-e-CBS-Reforma-Tribut%C3%A1ria).
+| **💡 Dica**  Para instruções completas sobre como configurar os tributos IBS e CBS, acesse [Assistente de Configuração da Tributação Integral IBS e CBS (Reforma Tributária)](https://ajuda.sankhya.com.br/hc/pt-br/articles/36231337491479-Assistente-de-Configura%C3%A7%C3%A3o-da-Tributa%C3%A7%C3%A3o-integral-IBS-e-CBS-Reforma-Tribut%C3%A1ria). |
+| --- |
 
 ### DeRE — Declaração de Regimes Específicos
 
@@ -91,20 +91,27 @@ O módulo Exceção de Alíquota disponibiliza o Assistente de Exceções IBS/CB
 
 Periodicamente, o módulo executa a rotina de atualização de alíquotas (Job -22005 / Atualização de Tabelas RTC), que sincroniza as tabelas oficiais de NCM e NBS com o CFF/SVRS via mTLS. O CNPJ usado nessa comunicação é determinado automaticamente pelo Sankhya Om: o sistema busca no cadastro de empresas (`TSIEMP`) a empresa configurada como matriz (`CODEMPMATRIZ` nulo ou igual ao próprio `CODEMP`). Se houver mais de uma matriz, usa a empresa definida no parâmetro Empresa padrão para utilização do certificado digital (`EMPPADCERTDIG`).
 
-**⚠️ Atenção**
-As regras gravadas pelo assistente têm efeito imediato: todas as notas fiscais emitidas após a configuração passam a calcular IBS/CBS com os novos parâmetros. Revise as seleções com atenção antes de confirmar.
-
-A rotina de atualização de alíquotas exige um certificado digital válido (e-CNPJ/e-NF) cadastrado no **Console NFe** da empresa responsável (matriz ou `EMPPADCERTDIG`). Sem ele, a rotina aborta com a mensagem "CFF: certificado nao encontrado para CNPJ=XXXXXXXXXX" — confirme a validade do certificado antes de executar a atualização.
+| **⚠️ Atenção**  As regras gravadas pelo assistente têm efeito imediato: todas as notas fiscais emitidas após a configuração passam a calcular IBS/CBS com os novos parâmetros. Revise as seleções com atenção antes de confirmar.  A rotina de atualização de alíquotas exige um certificado digital válido (e-CNPJ/e-NF) cadastrado no **Console NFe** da empresa responsável (matriz ou `EMPPADCERTDIG`). Sem ele, a rotina aborta com a mensagem "CFF: certificado nao encontrado para CNPJ=XXXXXXXXXX" — confirme a validade do certificado antes de executar a atualização. |
+| --- |
 
 ### Movimentações
 
 O menu **Movimentações** reúne as telas de consulta aos títulos financeiros e aos documentos fiscais relacionados à Reforma Tributária, organizadas em três submenus: **Receitas**, **Despesas** e **Documentos**. Em todos eles você acessa o título ou o documento de origem e visualiza os tributos CBS e IBS calculados para cada um. Este menu não precisa ser habilitado por empresa.
 
 - **Receitas:** consulte os títulos a receber e os tributos CBS e IBS incidentes sobre cada um. Para saber mais, acesse a [tela Movimento de Receitas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44032913295639-Tela-Movimento-de-Receitas).
+- **Multa e Juros:** consulte os títulos a receber liquidados com multa e juros e acompanhe a emissão das Notas de Débito de IBS e CBS geradas pela automação. Para saber mais, acesse a [tela Multa e Juros de Receitas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44618889765655-Tela-Multa-e-Juros-de-Receitas).
 - **Despesas:** consulte os títulos a pagar e os tributos CBS e IBS incidentes sobre cada um. Para saber mais, acesse a [tela Movimento de Despesas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44032956912407-Tela-Movimento-de-Despesas).
 - **Documentos:** consulte os documentos fiscais eletrônicos e os títulos financeiros vinculados a eles. Para saber mais, acesse a [tela Movimento de Documentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/44033006681751-Tela-Movimento-de-Documentos).
 
-Ao longo da transição para a Reforma Tributária, novas rotinas serão incorporadas a este menu, como a automação de multa e juros e de antecipação.
+Ao longo da transição para a Reforma Tributária, novas rotinas serão incorporadas a este menu, como a automação de antecipação.
+
+### Dashboard
+
+O **Dashboard** centraliza os alertas e os indicadores importantes para o seu acompanhamento no Portal da Reforma Tributária.
+
+- **Alertas Pendentes:** consulte as pendências fiscais sinalizadas pelos módulos do portal e navegue diretamente para o registro de origem de cada uma. Para saber mais, acesse a [tela Alertas Pendentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/44618837953559-Tela-Alertas-Pendentes).
+
+Ao longo da transição para a Reforma Tributária, novos indicadores serão incorporados a este menu.
 
 ## Pontos de atenção
 

@@ -3,7 +3,7 @@ id: "42862840302615"
 titulo: "Como incluir dependentes no processo trabalhista"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42862840302615-Como-incluir-dependentes-no-processo-trabalhista"
 trilha: "Manual do Produto > Pessoas+ > Processos Trabalhistas > Processo Trabalhista no eSocial"
-atualizado_em: "2026-10-02T17:47:12Z"
+atualizado_em: "2026-10-28T18:28:56Z"
 rotulos: ["Processo Trabalhista", "br.com.sankhya.ProcessoTrabalhista", "Trabalhador contratado pelo declarante", "Importar novo Dependente", "Incluir novo Dependente", "Informações do Trabalhador"]
 ---
 
@@ -38,35 +38,37 @@ A inclusão deve considerar os dependentes e as informações reconhecidas ou de
 1. Acesse a tela **Processo Trabalhista** (Pessoal+ > Rotinas Folha).
 2. No menu **Informações do Trabalhador**, localize a seção referente aos dependentes.
 
-   A inclusão é realizada de acordo com a forma de contratação do trabalhador.
+A inclusão é realizada de acordo com a forma de contratação do trabalhador.
 
-   - **Trabalhador contratado pelo declarante**
+- **Trabalhador contratado pelo declarante**
 
-     [GIF animado: Imagem 1: Trabalhador contratado pelo declarante](https://ajuda.sankhya.com.br/hc/article_attachments/42865522621079)
+  [GIF animado: Imagem 1: Trabalhador contratado pelo declarante](https://ajuda.sankhya.com.br/hc/article_attachments/42865522621079)
 
-     Quando a marcação **Trabalhador contratado pelo declarante** estiver habilitada:
+  Quando a marcação **Trabalhador contratado pelo declarante** estiver habilitada:
 
-     - Clique em **Importar novo Dependente**.
-     - Selecione os dependentes vinculados ao trabalhador que deseja incluir no Processo Trabalhista.
-     - Clique em **Importar**.
+  - Clique em **Importar novo Dependente**.
+  - Selecione os dependentes vinculados ao trabalhador que deseja incluir no Processo Trabalhista.
+  - Clique em **Importar**.
 
-       Os dados dos dependentes cadastrados para o trabalhador serão importados para o processo.
-   - **Trabalhador não contratado pelo declarante**
+    Os dados dos dependentes cadastrados para o trabalhador serão importados para o processo.
+- **Trabalhador não contratado pelo declarante**
 
-     [GIF animado: Imagem 2: Trabalhador não contratado pelo declarante](https://ajuda.sankhya.com.br/hc/article_attachments/42865742544919)
+  [GIF animado: Imagem 2: Trabalhador não contratado pelo declarante](https://ajuda.sankhya.com.br/hc/article_attachments/42865742544919)
 
-     Quando a marcação **Trabalhador contratado pelo declarante** estiver desabilitada:
+  Quando a marcação **Trabalhador contratado pelo declarante** estiver desabilitada:
 
-     - Clique em **Incluir novo Dependente**.
-     - No pop-up apresentado, informe:
-       - **Nome do Dependente**;
-       - **CPF do Dependente**;
-       - **Data de nascimento**;
-       - **Dependente IRRF** ou em **Idade Escolar**;
-       - **Tipo** **de Dependente**.
+  - Clique em **Incluir novo Dependente**.
+  - No pop-up apresentado, informe:
 
-         Caso selecione **99 - Agregado/Outros** no campo **Tipo** **de Dependente**, informe também a **Descrição da dependência**.
-     - Clique em **Salvar**.
+    - **Nome do Dependente**;
+    - **CPF do Dependente**;
+    - **Data de nascimento**;
+    - **Dependente IRRF** ou em **Idade Escolar**;
+    - **Tipo** **de Dependente**.
+
+      Caso selecione **99 - Agregado/Outros** no campo **Tipo** **de Dependente**, informe também a **Descrição da dependência**.
+  - Clique em **Salvar**.
+
 3. Repita o procedimento para cada dependente que deverá ser informado no processo.
 
 ### 4. Pontos de Atenção
@@ -83,6 +85,7 @@ A inclusão deve considerar os dependentes e as informações reconhecidas ou de
 - Antes de realizar a importação, confira se os dependentes estão corretamente cadastrados para o trabalhador.
 - Na inclusão manual, confira principalmente o **CPF** e o **Tipo de dependência**.
 - Quando o tipo de dependência for **99 - Agregado/Outros**, descreva corretamente a relação do dependente.
+- Para conferir as deduções por dependentes e a pensão alimentícia informadas no S-2501, use o [**Relatório de Conferência de Tributos e FGTS do Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/44601288480535).
 
 ## Perguntas Frequentes (FAQ)
 

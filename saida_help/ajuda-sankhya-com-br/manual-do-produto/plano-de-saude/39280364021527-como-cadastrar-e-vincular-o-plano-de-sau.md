@@ -3,15 +3,15 @@ id: "39280364021527"
 titulo: "Como cadastrar e vincular o plano de saúde"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde"
 trilha: "Manual do Produto > Pessoas+ > Benefícios > Plano de Saúde"
-atualizado_em: "2026-10-02T15:50:03Z"
+atualizado_em: "2026-10-30T12:26:18Z"
 rotulos: ["Configuração", "DIRF", "eSocial", "Folha de Pagamento", "ID: br.com.sankhya.rh.PlanoSaude", "Cadastro", "Pessoal+", "Cadastro de Plano de Saúde"]
 ---
 
 # Como cadastrar e vincular o plano de saúde
 
-**Módulo:**Pessoal+
+**Módulo:** Pessoal+
 **Caminho de Acesso:** Pessoal+ > Cadastros
-**ID da Tela:**br.com.sankhya.rh.PlanoSaude
+**ID da Tela:** br.com.sankhya.rh.PlanoSaude
 
 ---
 
@@ -22,9 +22,11 @@ rotulos: ["Configuração", "DIRF", "eSocial", "Folha de Pagamento", "ID: br.com
 1. [Descrição da Funcionalidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJC5K8C883Z1YXATRCC3A7H)
 2. [Pré-requisitos](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJC5K8G983B3M7HWNS9GKQ6)
 3. [Jornada de Uso](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJC5K8KA22CXV6V6NPAZJY7)
-   - [Cadastrar Operadora de Plano de Saúde](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJR7YQ3R89C7A962WQHRT5R)
-   - [Vincular Plano ao Funcionário (Titular)](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJR83VVCEQSYYCEXCWH6PDB)
-   - [Vincular Plano aos Dependentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJR896VGGX9V81M6AGV6R1G)
+
+- [Cadastrar Operadora de Plano de Saúde](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJR7YQ3R89C7A962WQHRT5R)
+- [Vincular Plano ao Funcionário (Titular)](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJR83VVCEQSYYCEXCWH6PDB)
+- [Vincular Plano aos Dependentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJR896VGGX9V81M6AGV6R1G)
+
 4. [Pontos de Atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJC5K9PCT785VCH5VPXRQ0N)
 5. [Dicas de Usabilidade](https://ajuda.sankhya.com.br/hc/pt-br/articles/39280364021527-Como-cadastrar-e-vincular-o-plano-de-sa%C3%BAde#h_01KMJC5K9SRAM6ZDSE3J86Y36F)
 
@@ -78,31 +80,34 @@ Antes de realizar o cadastro, verifique:
 
 ### 3. Jornada de Uso
 
-#### **(1)** Cadastrar Operadora de Plano de Saúde
+#### Imagem 1: Cadastrar Operadora de Plano de Saúde Cadastrar Operadora de Plano de Saúde
 
-![Imagem 1: (1) Cadastrar Operadora de Plano de Saúde](https://ajuda.sankhya.com.br/hc/article_attachments/39280869784471)
+![Imagem 2: Cadastrar Operadora de Plano de Saúde](https://ajuda.sankhya.com.br/hc/article_attachments/39280869784471)
 
 1. Acesse a tela **Plano de Saúde** (Pessoal+ > Cadastros).
-2. Clique em **Cadastrar Plano de Saúde.**
+2. Clique em ![Imagem 3: Clique em Cadastrar Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280444745367) **Cadastrar Plano de Saúde.**
 3. Preencha:
-   - **Código** (controle interno);
-   - **Razão Social** (nome do plano).
-4. Na aba **Geral**, informe:
-   - **CNPJ**;
-   - **Registro na ANS**;
-   - **Tipo** de plano;
-   - **Eventos de desconto**;
 
-     ⚠️ Somente eventos de desconto para o colaborador.
-   - **Eventos de reembolso** (se houver);
-   - **Eventos de reembolso anterior** (se aplicável);
-   - **Evento de reembolso anterior**.
+- **Código** (controle interno);
+- **Razão Social** (nome do plano).
+
+4. Na aba **Geral**, informe:
+
+- **CNPJ**;
+- **Registro na ANS**;
+- **Tipo** de plano;
+- **Eventos de desconto**;
+
+  ⚠️ Somente eventos de desconto para o colaborador.
+- **Eventos de reembolso** (se houver);
+- **Eventos de reembolso anterior** (se aplicável);
+- **Evento de reembolso anterior**.
 
 ⚠️ Informe apenas o **código numérico dos eventos**, sem descrição ou caractere especial.
 
-5. Clique em ![Imagem 2: Clique em Salvar (F7) .](https://ajuda.sankhya.com.br/hc/article_attachments/39280444747159) **Salvar [F7]**.
+5. Clique em ![Imagem 4: Clique em Salvar (F7) .](https://ajuda.sankhya.com.br/hc/article_attachments/39280444747159) **Salvar [F7]**.
 
-**Validações realizadas pelo sistema**
+![Imagem 5: Validações realizadas pelo sistema](https://ajuda.sankhya.com.br/hc/article_attachments/39290089307415) **Validações realizadas pelo sistema**
 
 Ao informar os eventos de desconto do plano de saúde, o sistema valida automaticamente se o evento possui configuração compatível com o eSocial.
 
@@ -144,7 +149,7 @@ Mensagem apresentada:
 >
 > **Para continuar, informe um código de ANS diferente."**
 
-#### **(2)** Vincular Plano ao Funcionário (Titular)
+#### Imagem 6: Vincular Plano ao Funcionário (Titular) Vincular Plano ao Funcionário (Titular)
 
 O vínculo de Plano de Saúde nessa tela permite associar o colaborador a um plano de saúde com suas respectivas faixas etárias, percentuais de contribuição e valores.
 
@@ -153,57 +158,64 @@ O sistema utiliza as Tabelas de Faixas para calcular automaticamente o valor do 
 1. Acesse o cadastro do colaborador na tela **Configuração Funcionários** (Pessoal+ > Cadastros).
 2. Na aba **Contrato**, marque a opção **Possui Plano de Saúde**.
 
-   ![Imagem 3: Na aba Contrato , marque a opção Possui Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280681672727)
+![Imagem 7: Na aba Contrato , marque a opção Possui Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280681672727)
+
 3. Acesse a aba **Plano de Saúde**.
 
-   ![Imagem 4: Acesse a aba Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280980228375)
-4. Clique em **Cadastrar Plano de Saúde**.
+![Imagem 8: Acesse a aba Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280980228375)
+
+4. Clique em ![Imagem 9: Clique em Cadastrar Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280444745367) **Cadastrar Plano de Saúde**.
 5. O campo **Sequência** será preenchido automaticamente com o valor **"0"**, que significa que esse plano é do colaborador/titular.
 6. Preencha:
-   - **Código do Convênio**: cadastrado previamente na tela **Plano de Saúde**.
-   - **Referência Inicial:** início de vigência do vínculo do colaborador com o plano de saúde.
-   - **Referência Final** (opcional): define até quando o plano será descontado (ex: rescisão, mudança de plano).
 
-     Se deixado em branco, assume que plano é vigente indefinidamente.
+- **Código do Convênio**: cadastrado previamente na tela **Plano de Saúde**.
+- **Referência Inicial:** início de vigência do vínculo do colaborador com o plano de saúde.
+- **Referência Final** (opcional): define até quando o plano será descontado (ex: rescisão, mudança de plano).
 
-     Ao incluir **um novo plano de saúde** com o **mesmo código do convênio** para o colaborador, sem informar a **Referência Final** no registro anterior, o sistema realizará o **encerramento automático** do plano anterior.
+  Se deixado em branco, assume que plano é vigente indefinidamente.
 
-     | ℹ️ **Nota**  As datas de **Referência Inicial** e **Referência Final** são usadas também para validar o [lançamento de eventos de plano de saúde na folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/38299661897239). Um lançamento com referência anterior à Referência Inicial ou posterior à Referência Final será bloqueado pelo sistema. Por isso, mantenha essas datas sempre atualizadas para evitar bloqueios indevidos. |
-     | --- |
+  ![Imagem 10: Ao incluir um novo plano de saúde com o mesmo código do convênio para o colaborador, sem informar a Referência Final no…](https://ajuda.sankhya.com.br/hc/article_attachments/39290089307415)Ao incluir **um novo plano de saúde** com o **mesmo código do convênio** para o colaborador, sem informar a **Referência Final** no registro anterior, o sistema realizará o **encerramento automático** do plano anterior.
 
-     ⚠️ Os campos **Tabela de Faixa**, **Código da Faixa** e **Faixa do Provento** são preenchidos em planos de saúde que utiliza [**Tabela de Faixas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/39626660634519)**.**
-   - **Tabela de Faixa**: referencia a tabela de faixas etárias/rendimento configurada para o plano.
-   - **Código da Faixa**: identifica a faixa específica dentro da tabela de faixas e determina o valor/percentual a ser aplicado na folha.
-   - **Percentual da Empresa**: valor percentual da contribuição que a empresa arcará.
+  | ℹ️ **Nota**  As datas de **Referência Inicial** e **Referência Final** são usadas também para validar o [lançamento de eventos de plano de saúde na folha](https://ajuda.sankhya.com.br/hc/pt-br/articles/38299661897239). Um lançamento com referência anterior à Referência Inicial ou posterior à Referência Final será bloqueado pelo sistema. Por isso, mantenha essas datas sempre atualizadas para evitar bloqueios indevidos. |
+  | --- |
 
-     Se deixar vazio, assume padrão configurado no plano.
-   - **Faixa do Provento**: define a faixa de rendimento mensal do colaborador.
+  ⚠️ Os campos **Tabela de Faixa**, **Código da Faixa** e **Faixa do Provento** são preenchidos em planos de saúde que utiliza [**Tabela de Faixas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/39626660634519)**.**
+- **Tabela de Faixa**: referencia a tabela de faixas etárias/rendimento configurada para o plano.
+- **Código da Faixa**: identifica a faixa específica dentro da tabela de faixas e determina o valor/percentual a ser aplicado na folha.
+- **Percentual da Empresa**: valor percentual da contribuição que a empresa arcará.
 
-     Utilizada para planos com precificação diferenciada por salário.
+  Se deixar vazio, assume padrão configurado no plano.
+- **Faixa do Provento**: define a faixa de rendimento mensal do colaborador.
 
-     - Se o plano é variável por salário, campo é obrigatório;
-     - Se o plano é fixo por idade, campo fica desabilitado.
+  Utilizada para planos com precificação diferenciada por salário.
+
+  - Se o plano é variável por salário, campo é obrigatório;
+  - Se o plano é fixo por idade, campo fica desabilitado.
+
 7. A seção **Valor Plano Saúde** é preenchida automaticamente com a **Referência**, **Valor do Plano** e **Tipo de Folha**.
 8. Salve o cadastro.
 
-#### **(3)** Vincular Plano aos Dependentes
+#### Imagem 11: Vincular Plano aos Dependentes Vincular Plano aos Dependentes
 
 1. Na aba **Dependentes**, acesse a sub-aba **Plano de Saúde**.
 
-   ![Imagem 5: Na aba Dependentes , acesse a sub-aba Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39283668015127)
+![Imagem 12: Na aba Dependentes , acesse a sub-aba Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39283668015127)
+
 2. Certifique-se de que a opção **Dependente de Convênio Médico** está ativada na sub-aba **Geral** da aba **Dependentes**.
-3. Com o dependente já cadastrado, clique em **Cadastrar Plano de Saúde**.
+3. Com o dependente já cadastrado, clique em ![Imagem 13: Com o dependente já cadastrado, clique em Cadastrar Plano de Saúde .](https://ajuda.sankhya.com.br/hc/article_attachments/39280444745367) **Cadastrar Plano de Saúde**.
 4. Preencha:
-   - **Código do Convênio**;
-   - **Referência Inicial**;
-   - **Referência Final** (opcional);
-   - **Tabela de Faixa**;
-   - **Código da Faixa**;
-   - **Percentual da Empresa**;
-   - **Faixa do Provento**.
+
+- **Código do Convênio**;
+- **Referência Inicial**;
+- **Referência Final** (opcional);
+- **Tabela de Faixa**;
+- **Código da Faixa**;
+- **Percentual da Empresa**;
+- **Faixa do Provento**.
+
 5. Salve o cadastro.
 
-   ⚠️ Os campos **Tabela de Faixa**, **Código da Faixa** e **Faixa do Provento** são preenchidos em planos de saúde que utiliza [**Tabela de Faixas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/39626660634519)**.**
+⚠️ Os campos **Tabela de Faixa**, **Código da Faixa** e **Faixa do Provento** são preenchidos em planos de saúde que utiliza [**Tabela de Faixas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/39626660634519)**.**
 
 ### 4. Pontos de Atenção
 
@@ -297,7 +309,7 @@ Use quando o plano variar por:
 - categoria;
 - coparticipação.
 
-**10. Posso utilizar o mesmo evento de desconto em dois planos de saúde diferentes?**
+**10.** **Posso utilizar o mesmo evento de desconto em dois planos de saúde diferentes?**
 
 Não. O sistema exige que cada plano de saúde possua seu próprio evento de desconto quando os planos possuírem CNPJ e/ou registro ANS diferentes.
 

@@ -3,7 +3,7 @@ id: "42427352157463"
 titulo: "Por que meu boleto está com a data de vencimento diferente do que foi informada no e-mail?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427352157463-Por-que-meu-boleto-est%C3%A1-com-a-data-de-vencimento-diferente-do-que-foi-informada-no-e-mail"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Financeiro"
-atualizado_em: "2026-08-03T12:54:41Z"
+atualizado_em: "2026-11-11T16:11:29Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f3844c61b0a6417c71cd", "sync_hash_c7fd92a5225f"]
 ---
 
@@ -34,4 +34,4 @@ Se você percebeu que a data de vencimento do seu boleto está diferente da info
 
 ---
 
-Se precisar de suporte adicional, entre em contato com o nosso time pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0). Estamos prontos para te ajudar!
+Estamos prontos para te ajudar!

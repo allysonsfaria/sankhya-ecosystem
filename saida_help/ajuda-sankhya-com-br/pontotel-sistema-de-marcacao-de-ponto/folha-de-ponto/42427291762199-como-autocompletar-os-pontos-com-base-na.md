@@ -3,7 +3,7 @@ id: "42427291762199"
 titulo: "Como autocompletar os pontos com base na jornada esperada"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427291762199-Como-autocompletar-os-pontos-com-base-na-jornada-esperada"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:30Z"
+atualizado_em: "2026-11-11T16:12:46Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329d4a7a6db7e7f94139f", "sync_hash_46b695482540"]
 ---
 
@@ -44,5 +44,3 @@ A função de autocompletar permite preencher rapidamente os registros de ponto 
 ---
 
 O autocompletar é uma solução prática para evitar inconsistências e agilizar o fechamento da folha de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

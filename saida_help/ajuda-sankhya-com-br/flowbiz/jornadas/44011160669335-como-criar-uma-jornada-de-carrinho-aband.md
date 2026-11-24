@@ -3,7 +3,7 @@ id: "44011160669335"
 titulo: "Como criar uma jornada de carrinho abandonado com o WhatsApp API no Jornadas PRO"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011160669335-Como-criar-uma-jornada-de-carrinho-abandonado-com-o-WhatsApp-API-no-Jornadas-PRO"
 trilha: "Flowbiz > Jornadas"
-atualizado_em: "2026-10-05T18:57:18Z"
+atualizado_em: "2026-11-11T16:04:48Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_155", "sync_hash_cf9181da4975"]
 ---
 
@@ -145,4 +145,4 @@ Após a aprovação, reative a jornada normalmente.
 
 Agora você sabe como criar uma jornada de carrinho abandonado com o WhatsApp API no Jornadas PRO!
 
-Se ficar com dúvidas, nossa equipe de Suporte está pronta para ajudar você pelo Chat. Entre em contato!
+Entre em contato!

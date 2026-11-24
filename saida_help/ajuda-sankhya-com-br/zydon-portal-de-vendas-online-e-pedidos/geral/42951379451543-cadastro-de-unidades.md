@@ -3,7 +3,7 @@ id: "42951379451543"
 titulo: "Cadastro de Unidades"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951379451543-Cadastro-de-Unidades"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:02:02Z"
+atualizado_em: "2026-11-11T16:08:28Z"
 rotulos: ["zydon", "sync_hc", "zydon_213269702706", "sync_hash_53b3abde0b43"]
 ---
 
@@ -56,8 +56,6 @@ Caso deseje excluir uma unidade de medida, é possível fazer isso utilizando o 
 A exclusão de unidades de medida é uma ação irreversível. Tenha certeza antes de concluir esta operação, pois as unidades excluídas não poderão ser recuperadas.
 
 ---
-
-Para obter mais informações sobre o uso da tela de cadastro de unidades ou qualquer outra dúvida, entre em contato com nossa equipe de suporte.
 
 ---
 

@@ -3,7 +3,7 @@ id: "38767444361239"
 titulo: "Parâmetros do Pessoas+"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/38767444361239-Par%C3%A2metros-do-Pessoas"
 trilha: "Manual do Produto > Pessoas+ > Conheça o Pessoas+ > Recursos Gerais do Pessoas+"
-atualizado_em: "2026-10-21T18:46:23Z"
+atualizado_em: "2026-11-09T13:14:34Z"
 rotulos: ["Configuração", "Parâmetros", "Folha de Pagamento", "ID: br.com.sankhya.rh.CentralAjuda", "Pessoal+", "Central de Ajuda Pessoal + Pessoal+ » Consultas » Central de Ajuda Pessoal + ID: br.com.sankhya.rh.CentralAjuda", "RH", "FPRELACORDRSC"]
 ---
 
@@ -40,10 +40,10 @@ Antes de alterar um parâmetro, verifique:
 3. Selecione o grupo correspondente ao processo desejado ou utilize a pesquisa.
 4. Para localizar um parâmetro, pesquise por:
 
-   - **Chave** (ex.: FPCODHIS)
-   - **Descrição** (palavra ou trecho do nome do parâmetro)
+- **Chave** (ex.: FPCODHIS)
+- **Descrição** (palavra ou trecho do nome do parâmetro)
 
-   [GIF animado: Imagem 1: Descrição (palavra ou trecho do nome do parâmetro)](https://ajuda.sankhya.com.br/hc/article_attachments/38767389532311)
+[GIF animado: Imagem 1: Descrição (palavra ou trecho do nome do parâmetro)](https://ajuda.sankhya.com.br/hc/article_attachments/38767389532311)
 
 **Exemplos de configuração**
 
@@ -52,7 +52,9 @@ Antes de alterar um parâmetro, verifique:
   - Exibe o campo **Número Inteiro** para informar o código desejado.
 - **Libera cálculo de autônomos - FPCALAUTONOMOS**
 
-  - Apresenta a opção **Ligado/Desligado** para ativar ou desativar o cálculo.![Imagem 2: Apresenta a opção Ligado/Desligado para ativar ou desativar o cálculo.](https://ajuda.sankhya.com.br/hc/article_attachments/38767389534359)
+  - Apresenta a opção **Ligado/Desligado** para ativar ou desativar o cálculo.
+
+  ![Imagem 2: Apresenta a opção Ligado/Desligado para ativar ou desativar o cálculo.](https://ajuda.sankhya.com.br/hc/article_attachments/38767389534359)
 
 #### Lista de parâmetros
 
@@ -104,6 +106,7 @@ Antes de alterar um parâmetro, verifique:
 | FPPROVFERPAQUIS | Provisiona média de férias por período aquisitivo | Provê a média de férias por período aquisitivo.  **Ligado**: provisiona as médias das férias por período aquisitivo.  **Desligado**: é feita a provisão das médias com base nos últimos 12 meses. |
 | FPOCOPRORROGADO | Dias afastados altera fim do período concessivo | Define se os períodos de afastamento do colaborador devem prorrogar o fim do período concessivo de férias.  **Ligado**: os afastamentos vão estender o fim do período concessivo, ajustando automaticamente a data limite para concessão das férias, permitindo que o direito às férias seja preservado conforme as regras aplicáveis.  **Desligado**: os afastamentos não alteram o fim do período concessivo. O sistema mantém a data original para concessão das férias.  ⚠️ Essa configuração impacta diretamente o controle do vencimento das férias e a apuração de férias em dobro, sendo recomendada a validação dos períodos de afastamento e das datas de retorno antes do processamento das férias do colaborador. |
 | FPABONOLIMITADO | Proporcionaliza abono por período gozado | **Ligado**: o número de dias de abono fica limitado a 1/3 da quantidade de dias de férias efetivamente gozados pelo colaborador.  **Desligado**: o sistema não aplica a limitação proporcional baseada nos dias de gozo das férias, seguindo as regras padrão de cálculo do abono pecuniário. |
+| FPSINDSEMPARC | Sindicatos sem minimo 14 dias parcel. ferias | Informe os códigos dos sindicatos, separados por vírgula (exemplo: 1,5,12), cuja convenção coletiva dispensa o mínimo de 14 dias em um dos períodos do parcelamento de férias.  Para os funcionários desses sindicatos, a solicitação de férias aceita o parcelamento sem um período de 14 dias, por exemplo, 10 + 10 + 10 dias. O saldo que sobra após cada solicitação deve ser zero ou de pelo menos 5 dias.  Em branco: a regra dos 14 dias vale para todos os funcionários.  📚 Consulte [**Requisições de Férias**](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059085273#FeriasParceladasCCT). |
 | FPQUITAFERABERT | Quita férias na abertura para afastados | Controla a execução da quitação automática de férias e décimo terceiro salário para colaboradores afastados há mais de 180 dias durante a abertura do sistema.  **Ligado**: realiza automaticamente a quitação de férias e 13º para colaboradores afastados a mais de 180 dias. Ao realizar o cálculo, uma mensagem é exibida na aba **Avisos** da tela **Cálculos**, informando que a quitação automática foi realizada.  **Desligado**: a quitação automática de férias e 13º salário não é executada na abertura do sistema. |
 | FPLISTEVFERDEST | Lista dos eventos de férias do processo antigo | Utilizado para desativar eventos antigos de férias.  **Nota:** quando houver cálculo de folha complementar, caso tenha eventos desativados que deverão ser recalculados, o sistema os ativará para seguir com o cálculo. |
 | **Cálculos** | FPTABELASTESTE | Se utiliza as tabelas teste do cálculo | Tem por finalidade realizar o cálculo de folha em formato de teste, os dados calculados são inseridos nas tabelas TFPFOLTESTE e TFPBASTESTE.  Após a fase de implantação, as tabelas mencionadas devem ser apagadas e o parâmetro deve permanecer desligado. |
@@ -160,6 +163,10 @@ Antes de alterar um parâmetro, verifique:
 | FPHESABDSR | Hr extra Feriado incidente no Sáb. com % de DSR | Permite que a as horas trabalhadas aos sábados sejam consideradas como DSR. |
 | FPPERCDESCMAX | Percentual para desconto máximo em folha | Permite o usuário configurar o percentual de desconto maximo permitido na folha do colaborador. |
 | FPRATEIOUNICO | Permite rateio para único CR/Projeto | Quando o rateio de um funcionário for cadastrado para um único Centro de Resultado ou Projeto (100% concentrado em um só CR), esse parâmetro deve ser ligado.  Esse parâmetro garante que, ao realizar a integração financeira, o sistema reconheça esse rateio e aplique o Centro de Resultado correto, em vez de ignorar o rateio, por ter um único CR, e usar por engano o Centro de Resultado do departamento ou da empresa do funcionário.  Esse parâmetro não interfere em rateios com mais de um Centro de Resultado ou Projeto, nesses casos, o sistema já considera o centro de resultado do próprio rateio na integração financeira da folha. |
+| CALCULOTHREAD | Hab. uso de threads no calculo? | **Ligado**: no cálculo em primeiro plano, os lotes de folhas são calculados em paralelo por até 10 processos (ou 5, com o parâmetro FPLIMTHREADCALC ligado). O cálculo termina mais rápido, mas usa mais CPU, memória e conexões com o banco de dados ao mesmo tempo.  **Desligado**: os lotes são calculados um depois do outro. O cálculo fica mais lento e pesa menos no servidor.  **Nota:** não tem efeito no cálculo em segundo plano (FPCALCFOLASYNC ligado). Veja [Como calcular a folha em segundo plano](https://ajuda.sankhya.com.br/hc/pt-br/articles/25939506530327). |
+| FPLIMTHREADCALC | Limita o cálculo em 5 threads | **Ligado**: reduz de 10 para 5 a quantidade de processos usados pelo parâmetro CALCULOTHREAD no cálculo em primeiro plano.  **Desligado**: o cálculo em primeiro plano usa até 10 processos. |
+| FPQTDPROCALCFOL | Qtd. Max. processos para cálculo de folha | Define o máximo de processos que calculam lotes de folhas ao mesmo tempo no cálculo em segundo plano. O padrão é 10.  O sistema usa o menor valor entre o parâmetro, a quantidade de núcleos de CPU do servidor menos 1 e a quantidade de lotes do cálculo, sempre entre 2 e 20 processos.  Veja [Como calcular a folha em segundo plano](https://ajuda.sankhya.com.br/hc/pt-br/articles/25939506530327). |
+| FPTAMLOTCALCFOL | Tamanho do lote para cálculo de folha | Define quantas folhas cada processo calcula por vez no cálculo em segundo plano. O valor recomendado é 20.  Lotes menores geram mais lotes, e mais processos chegam a ser usados ao mesmo tempo. Lotes maiores geram menos lotes e usam mais memória por lote.  Não tem efeito no cálculo em primeiro plano, em que cada lote tem sempre 20 folhas. Veja [Como calcular a folha em segundo plano](https://ajuda.sankhya.com.br/hc/pt-br/articles/25939506530327). |
 | **Relatórios e Integrações** | FPPASTAPADRAO | Caminho da pasta padrao de relatorios folha | Define o diretório utilizado pelo sistema para gerar e armazenar temporariamente os arquivos de relatórios da folha de pagamento, como holerites, recibos e demais documentos emitidos pelas rotinas do Pessoal+.  Informe o caminho conforme o sistema operacional utilizado pelo servidor:   - para o sistema operacional Windows, deve ser utilizado o caminho, exemplo:  C:\suapasta\sankhya-om\jboss\bin\ - já, para o sistema operacional Linux, utilize o caminho, exemplo:  /home/suapasta/relatorios/   Caso exista dúvida sobre o diretório a ser informado, acesse a tela **Administração do Servidor** (Configurações > Avançado > Administração do Servidor) e localize o campo **JAVA HOME**.  Utilize o caminho apresentado até o diretório da instalação do Java, conforme a estrutura adotada no ambiente. |
 | FPRELPADFUNC | Relatório padrão de Funcionários | Define qual relatório será usado para emitir a Ficha de Registro Padrão.  Se o campo **Inteiro** contiver o código de um relatório personalizado cadastrado em **Relatórios Formatados**, o sistema usará esse relatório para gerar um **layout personalizado**.  Se não preenchido, o sistema usará o relatório padrão Sankhya: **"Ficha\_Registro.jrxml" / "Ficha\_Registro\_Dependentes.jrxml"** ou **"Ficha\_Registro\_SQL.jrxml" / "Ficha\_Registro\_Dependentes\_SQL.jrxml"**. |
 | FPRELATVERSOF | Verso da ficha de reg. do Func. | Define qual relatório será usado para o verso da Ficha de Registro Padrão.  Se o campo **Inteiro** contiver o código de um relatório personalizado cadastrado em **Relatórios Formatados**, o sistema usará esse relatório para gerar um **layout personalizado** do aviso prévio.  Se não estiver preenchido, o sistema usará automaticamente o relatório padrão Sankhya: **"verso\_ficha\_registro.jrxml", "verso\_ficha\_registro\_ferias\_sub.jrxml", "verso\_ficha\_reg\_cont\_sind\_sub.jrxml", "verso\_ficha\_registro\_acid\_trab\_sub.jrxml", "verso\_ficha\_reg\_alt\_car\_sal\_sub.jrxml"**. |

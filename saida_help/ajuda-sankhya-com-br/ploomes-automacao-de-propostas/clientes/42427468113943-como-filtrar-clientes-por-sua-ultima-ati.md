@@ -3,7 +3,7 @@ id: "42427468113943"
 titulo: "Como filtrar clientes por sua última atividade?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427468113943-Como-filtrar-clientes-por-sua-%C3%BAltima-atividade"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-11T16:14:51Z"
+atualizado_em: "2026-11-11T16:10:35Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452145", "sync_hash_7ad99c071ae5"]
 ---
 
@@ -74,5 +74,3 @@ Veja também:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

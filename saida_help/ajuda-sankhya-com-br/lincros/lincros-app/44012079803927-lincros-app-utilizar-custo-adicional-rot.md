@@ -3,7 +3,7 @@ id: "44012079803927"
 titulo: "[Lincros APP] Utilizar Custo Adicional Rota"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012079803927--Lincros-APP-Utilizar-Custo-Adicional-Rota"
 trilha: "Lincros > Lincros APP"
-atualizado_em: "2026-10-05T19:19:44Z"
+atualizado_em: "2026-11-11T16:04:02Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_715890ec4f0f", "lincros_13434553"]
 ---
 
@@ -15,7 +15,6 @@ rotulos: ["sync_hc", "lincros", "sync_hash_715890ec4f0f", "lincros_13434553"]
 
 ## Considerações:
 
-- Possuir parâmetro de custos adicionais habilitado (Apenas o time de Suporte poderá habilitar este parâmetro)
 - Ser usuário administrador
 - Possuir acesso ao APP;
 - Possuir acesso a aba de cadastro de custos adicionais

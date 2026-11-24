@@ -3,7 +3,7 @@ id: "42427219985815"
 titulo: "I05 - Como cadastrar ou atualizar jornadas em massa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427219985815-I05-Como-cadastrar-ou-atualizar-jornadas-em-massa"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:51:06Z"
+atualizado_em: "2026-11-11T16:13:29Z"
 rotulos: ["sync_hc", "pontotel_6a33285603ecb83cff1a88c8", "sync_hash_55dec95465ca", "pontotel"]
 ---
 
@@ -117,5 +117,3 @@ Para isso, basta utilizar a palavra reservada **`<APAGAR>`** na célula correspo
 ---
 
 Com o Importador I05, cadastrar jornadas em lote se torna muito mais rápido e prático. Essa funcionalidade contribui para uma gestão mais eficiente e padronizada da jornada de trabalho de seus colaboradores.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

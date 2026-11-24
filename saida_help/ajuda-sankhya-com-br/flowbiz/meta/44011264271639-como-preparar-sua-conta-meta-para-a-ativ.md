@@ -3,7 +3,7 @@ id: "44011264271639"
 titulo: "Como Preparar sua Conta Meta para a Ativação do WhatsApp"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011264271639-Como-Preparar-sua-Conta-Meta-para-a-Ativa%C3%A7%C3%A3o-do-WhatsApp"
 trilha: "Flowbiz > Meta"
-atualizado_em: "2026-10-05T18:59:17Z"
+atualizado_em: "2026-11-11T16:04:30Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_1174", "sync_hash_d1397cddfd51"]
 ---
 
@@ -29,7 +29,7 @@ A Meta precisa confirmar que a empresa é real e que você tem a posse dos canai
 **3.E-mail Corporativo e Perfil**
 E-mails gratuitos (Gmail, Hotmail, etc.) reduzem a confiabilidade da sua conta perante a Meta.
 
-- **E-mail de Contato:** Na seção "Informações do Contato do Perfil" (no final da página), insira um e-mail com o domínio da sua empresa (ex: [`suporte@suaempresa.com.br`](mailto:suporte@suaempresa.com.br)) ou o e-mail exato que consta na Junta Comercial.
+- **E-mail de Contato:** Na seção "Informações do Contato do Perfil" (no final da página).
 - **Verificação de E-mail:** Após salvar, acesse a sua caixa de entrada e clique no link da Meta para verificar o e-mail inserido.
 
 **4.Segurança e Limpeza (Centro de Segurança)**

@@ -3,7 +3,7 @@ id: "44009045527831"
 titulo: "04. Foto dos Participantes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009045527831-04-Foto-dos-Participantes"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:02:17Z"
+atualizado_em: "2026-11-11T16:08:03Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200945847969", "sync_hash_63b7b6671c4c"]
 ---
 
@@ -26,5 +26,3 @@ As fotos devem seguir algumas regras antes de serem importadas para o sistema, c
 - **As fotos devem ser quadradas:** nunca edite o formato das fotos, pois o próprio Full faz isso.
 
 - **SE A IMPORTAÇÃO DER ERRO, O QUE POSSO FAZER?**
-
-Se as fotos estiverem no formato solicitado e mesmo assim, der erro, [entre em contato com o nosso time de suporte](https://suporte.mindsight.com.br/03.-como-entrar-em-contato-com-o-suporte-da-mindsight).

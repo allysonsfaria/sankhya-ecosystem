@@ -3,7 +3,7 @@ id: "42427489877399"
 titulo: "Como inserir um botão de criação de proposta, documento ou venda numa checklist?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427489877399-Como-inserir-um-bot%C3%A3o-de-cria%C3%A7%C3%A3o-de-proposta-documento-ou-venda-numa-checklist"
 trilha: "PLOOMES: Automação de propostas  > Negócios e funis"
-atualizado_em: "2026-08-11T16:14:38Z"
+atualizado_em: "2026-11-11T16:09:57Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_13764630", "sync_hash_ec504f9bb0bd"]
 ---
 
@@ -43,5 +43,3 @@ Ao clicar, o usuário será redirecionado à tela de criação da entidade e, de
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

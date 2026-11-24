@@ -3,7 +3,7 @@ id: "38858116404503"
 titulo: "Cadastro de Carga Horária"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/38858116404503-Cadastro-de-Carga-Hor%C3%A1ria"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Jornada, Escalas e Calendário"
-atualizado_em: "2026-09-30T17:31:43Z"
+atualizado_em: "2026-10-30T12:26:33Z"
 rotulos: ["Configuração", "Carga Horária", "Jornada de Trabalho", "br.com.sankhya.rh.CargaHoraria", "eSocial", "Folha de Pagamento", "Pessoal+"]
 ---
 
@@ -11,7 +11,7 @@ rotulos: ["Configuração", "Carga Horária", "Jornada de Trabalho", "br.com.san
 
 **Módulo:** Pessoal+
 **Caminho de Acesso:** Pessoal+ > Cadastros
-**ID da Tela:**br.com.sankhya.rh.CargaHoraria
+\*\*ID da Tela:\*\*br.com.sankhya.rh.CargaHoraria
 
 ---
 
@@ -145,7 +145,7 @@ Na aba **Horário**, são definidos os horários de entrada e saída para cada d
 
 Para cadastrar:
 
-1. Clique em **Cadastrar Configurações de Ponto**.
+1. Clique em ![Imagem 4: Clique em Cadastrar Configurações de Ponto .](https://ajuda.sankhya.com.br/hc/article_attachments/38902142902423) **Cadastrar Configurações de Ponto**.
 2. Informe:
 
    - **Dia da semana ou sequência da escala**
@@ -160,8 +160,8 @@ Para cadastrar:
 - **Duração da jornada para o eSocial**.
 
 3. Caso existam pausas durante o turno, utilize a **sub-aba Paradas Programadas** para registrar esses períodos.
-4. Para agilizar o cadastro de outros dias ou turnos, utilize o botão **Duplicar**.
-5. Após finalizar as configurações, clique em ![Imagem 4: Após finalizar as configurações, clique em Salvar (F7) .](https://ajuda.sankhya.com.br/hc/article_attachments/38901729799319) **Salvar [F7]**.
+4. Para agilizar o cadastro de outros dias ou turnos, utilize o botão ![Imagem 5: Para agilizar o cadastro de outros dias ou turnos, utilize o botão Duplicar .](https://ajuda.sankhya.com.br/hc/article_attachments/38902169389591) **Duplicar**.
+5. Após finalizar as configurações, clique em ![Imagem 6: Após finalizar as configurações, clique em Salvar (F7) .](https://ajuda.sankhya.com.br/hc/article_attachments/38901729799319) **Salvar [F7]**.
 
 ### 4. Pontos de Atenção
 

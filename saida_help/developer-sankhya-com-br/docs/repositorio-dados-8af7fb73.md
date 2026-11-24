@@ -2,12 +2,10 @@
 id: "https://developer.sankhya.com.br/docs/repositorio-dados"
 titulo: "🗃️ A Camada de Repositório (`@Repository`)"
 url: "https://developer.sankhya.com.br/docs/repositorio-dados"
-atualizado_em: "2026-09-08T19:13:48.000Z"
+trilha: "Docs > Repositorio Dados"
 ---
 
 # 🗃️ A Camada de Repositório (`@Repository`)
-
-<br />
 
 # 🗃️ A Camada de Repositório (`@Repository`)
 
@@ -15,13 +13,13 @@ O padrão **Repository** no SDK Sankhya é uma abstração poderosa que simplifi
 
 ## 🤔 Por que usar Repositórios?
 
-* ✅ **Implementação Automática:** Você define a interface, e o SDK escreve o código de acesso a dados para você em tempo de compilação.
-* ✅ **CRUD Gratuito:** Métodos como `save()`, `findByPK()`, `findAll()` e `delete()` já vêm prontos para uso.
-* ✅ **Consultas Declarativas:** Escreva consultas complexas com anotações (`@Criteria`), utilizando parametros nomeados.
-* ✅ **Segurança de Tipos (Type-Safety):** Chega de "strings mágicas". Parâmetros e retornos são fortemente tipados, e erros são pegos em tempo de compilação, não em execução.
-* ✅ **Código Limpo e Testável:** A camada de acesso a dados fica completamente isolada, permitindo que seus serviços sejam testados facilmente com repositórios *mock*.
+- ✅ **Implementação Automática:** Você define a interface, e o SDK escreve o código de acesso a dados para você em tempo de compilação.
+- ✅ **CRUD Gratuito:** Métodos como `save()`, `findByPK()`, `findAll()` e `delete()` já vêm prontos para uso.
+- ✅ **Consultas Declarativas:** Escreva consultas complexas com anotações (`@Criteria`), utilizando parametros nomeados.
+- ✅ **Segurança de Tipos (Type-Safety):** Chega de "strings mágicas". Parâmetros e retornos são fortemente tipados, e erros são pegos em tempo de compilação, não em execução.
+- ✅ **Código Limpo e Testável:** A camada de acesso a dados fica completamente isolada, permitindo que seus serviços sejam testados facilmente com repositórios mock.
 
-***
+---
 
 ## 📊 Abordagem Antiga vs. Nova
 
@@ -29,7 +27,7 @@ O padrão **Repository** no SDK Sankhya é uma abstração poderosa que simplifi
 
 O padrão DAO (Data Access Object) com Jape manual é verboso, propenso a erros de digitação e vulnerável a SQL Injection.
 
-```java
+```
 // Código legado: verboso, inseguro e difícil de manter
 public class VeiculoDAO {
     public Optional<Veiculo> buscarPorPlaca(String placa) throws Exception {
@@ -54,7 +52,7 @@ public class VeiculoDAO {
 
 Com o SDK, você apenas define a interface. O código é limpo, seguro e declarativo.
 
-```java
+```
 // Código moderno: seguro, declarativo e sem boilerplate
 @Repository
 public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
@@ -92,16 +90,16 @@ public class VeiculoService {
 }
 ```
 
-***
+---
 
 ## 📝 Como Criar um Repositório
 
 Um repositório no SDK é uma **interface** que estende `JapeRepository<T, ID>`.
 
-* `T`: A classe da sua entidade (ex: `Veiculo`).
-* `ID`: O tipo da chave primária da sua entidade (ex: `Long`).
+- `T`: A classe da sua entidade (ex: `Veiculo`).
+- `ID`: O tipo da chave primária da sua entidade (ex: `Long`).
 
-```java
+```
 import br.com.sankhya.sdk.data.repository.JapeRepository;
 import br.com.sankhya.studio.stereotypes.Repository;
 
@@ -115,15 +113,15 @@ public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
 
 Ao estender `JapeRepository`, sua interface herda automaticamente os seguintes métodos:
 
-| Método                       | Descrição                                                          |
-| :--------------------------- | :----------------------------------------------------------------- |
-| `save(T entity)`             | Salva uma nova entidade ou atualiza uma existente.                 |
-| `findByPK(ID id)`            | Busca uma entidade pela sua chave primária. Retorna `Optional<T>`. |
-| `findAll()`                  | Retorna todas as instâncias da entidade.                           |
-| `findAll(Pageable pageable)` | Retorna uma página de resultados com ordenação. Retorno `Page<T>`  |
-| `delete(T entity)`           | Remove uma entidade do banco de dados.                             |
+| Método | Descrição |
+| --- | --- |
+| `save(T entity)` | Salva uma nova entidade ou atualiza uma existente. |
+| `findByPK(ID id)` | Busca uma entidade pela sua chave primária. Retorna `Optional<T>`. |
+| `findAll()` | Retorna todas as instâncias da entidade. |
+| `findAll(Pageable pageable)` | Retorna uma página de resultados com ordenação. Retorno `Page<T>` |
+| `delete(T entity)` | Remove uma entidade do banco de dados. |
 
-***
+---
 
 ## 🔍 Criando Consultas Customizadas
 
@@ -133,14 +131,14 @@ A anotação `@Criteria` permite definir consultas de busca (SELECT) personaliza
 
 #### Características Principais
 
-* **Declarativa**: Define a consulta através de anotação
-* **Parâmetros Nomeados**: Vincula parâmetros do método à query
-* **Flexível**: Suporta funções SQL e macros Sankhya
-* **Type-Safe**: Retorno tipado (entidade ou lista de entidades)
+- **Declarativa**: Define a consulta através de anotação
+- **Parâmetros Nomeados**: Vincula parâmetros do método à query
+- **Flexível**: Suporta funções SQL e macros Sankhya
+- **Type-Safe**: Retorno tipado (entidade ou lista de entidades)
 
 #### Sintaxe Básica
 
-```java
+```
 @Criteria(clause = "CAMPO = :parametro")
 ReturnType nomeDoMetodo(TipoParametro parametro);
 ```
@@ -151,21 +149,21 @@ A anotação `@NativeQuery` permite executar consultas SQL nativas diretamente e
 
 #### Quando Usar
 
-* **Consultas complexas**: JOINs múltiplos, subqueries, window functions e outras operações específicas do banco de dados.
-* **Otimização de performance**: Quando é necessário escrever uma consulta altamente otimizada.
-* **Relatórios e agregações**: Consultas que realizam cálculos complexos (GROUP BY, HAVING) e retornam DTOs personalizados.
+- **Consultas complexas**: JOINs múltiplos, subqueries, window functions e outras operações específicas do banco de dados.
+- **Otimização de performance**: Quando é necessário escrever uma consulta altamente otimizada.
+- **Relatórios e agregações**: Consultas que realizam cálculos complexos (GROUP BY, HAVING) e retornam DTOs personalizados.
 
 #### Características Principais
 
-* **SQL nativo**: Permite escrever consultas completas e específicas do banco.
-* **Segurança**: Suporte a parâmetros nomeados (`:nome`) para evitar SQL Injection.
-* **Mapeamento flexível**: Conversão automática para interfaces (DTOs), listas ou tipos Java simples (`String`, `Boolean`, `Long`, etc.).
-* **Gerenciamento de transações**: Integração com `JdbcWrapper` para reutilização de conexões existentes.
-* **Sankhya Macros**: É possível utilizar Macros Sankhya (ex: `dbDate()`) como em qualquer outro lugar.
+- **SQL nativo**: Permite escrever consultas completas e específicas do banco.
+- **Segurança**: Suporte a parâmetros nomeados (`:nome`) para evitar SQL Injection.
+- **Mapeamento flexível**: Conversão automática para interfaces (DTOs), listas ou tipos Java simples (`String`, `Boolean`, `Long`, etc.).
+- **Gerenciamento de transações**: Integração com `JdbcWrapper` para reutilização de conexões existentes.
+- **Sankhya Macros**: É possível utilizar Macros Sankhya (ex: `dbDate()`) como em qualquer outro lugar.
 
 #### Sintaxe Básica
 
-```java
+```
 @NativeQuery("SELECT CAMPO1, CAMPO2 FROM MINHA_TABELA WHERE CAMPO = :parametro")
 List<MeuDTO> nomeDoMetodo(@Parameter("parametro") TipoParametro parametro);
 ```
@@ -174,11 +172,11 @@ List<MeuDTO> nomeDoMetodo(@Parameter("parametro") TipoParametro parametro);
 
 A anotação `@NativeQuery` pode retornar tanto interfaces (DTOs) quanto tipos Java simples.
 
-* **Interfaces (DTOs)**
+- **Interfaces (DTOs)**
 
   Interfaces que representam o resultado da consulta devem ser anotadas com `@NativeQuery.Result`. Cada método deve seguir o padrão de getter (`getCampo`) e corresponder exatamente ao nome da coluna ou alias retornado pela query.
 
-  ```java
+  ```
   // DTO para representar o resultado
   @NativeQuery.Result
   public interface ResumoProdutoDTO {
@@ -186,7 +184,7 @@ A anotação `@NativeQuery` pode retornar tanto interfaces (DTOs) quanto tipos J
       String getDescricao();
       BigDecimal getPreco();
   }
-
+  
   // Repositório com a consulta
   @Repository
   public interface ProdutoRepository extends JapeRepository<Produto, Long> {
@@ -196,35 +194,34 @@ A anotação `@NativeQuery` pode retornar tanto interfaces (DTOs) quanto tipos J
   ```
 
   > **Atenção:** O nome dos getters no DTO deve coincidir **exatamente** com os nomes (ou aliases) das colunas na query. Qualquer divergência resultará em `null` no campo correspondente.
-
-* **Tipos Java Simples**
+- **Tipos Java Simples**
 
   Também é possível retornar tipos Java diretamente, como `String`, `Long`, `Integer`, `BigDecimal`, etc.
 
-  ```java
+  ```
   @NativeQuery("SELECT DESCRPROD FROM TGFPRO WHERE CODPROD = :codigo")
   String buscarDescricaoPorCodigo(@Parameter("codigo") Long codigo);
-
+  
   @NativeQuery("SELECT CODPROD FROM TGFPRO WHERE ATIVO = 'S'")
   List<Long> listarCodigosDeProdutosAtivos();
-
+  
   @NativeQuery("SELECT COUNT(1) FROM TGFPRO")
   Long contarTotalDeProdutos();
   ```
 
-  <Callout icon="⚠️" theme="warn">
-    ### **Importante:** Consultas que retornam tipos Java simples devem garantir que o resultado contenha **exatamente uma (1) coluna**. Caso a consulta retorne mais de uma coluna, será lançada a exceção `ResultHasMoreThanOneColumnException`.
-
-    ✅ **Exemplo válido:** `SELECT NOME FROM TGFPAR`
-
-    ❌ **Exemplo inválido:** `SELECT CODPARC, NOME FROM TGFPAR`
-  </Callout>
+  > ⚠️
+  >
+  > ### Importante: Consultas que retornam tipos Java simples devem garantir que o resultado contenha exatamente uma (1) coluna. Caso a consulta retorne mais de uma coluna, será lançada a exceção `ResultHasMoreThanOneColumnException`.
+  >
+  > ✅ **Exemplo válido:** `SELECT NOME FROM TGFPAR`
+  >
+  > ❌ **Exemplo inválido:** `SELECT CODPARC, NOME FROM TGFPAR`
 
 #### Métodos Ambíguos do ResultSet
 
 Internamente, o `@NativeQuery` utiliza `java.sql.ResultSet` para ler os dados. Em raras situações, pode haver ambiguidade entre métodos com o mesmo tipo de retorno (por exemplo, `getString()` e `getNString()`). Para resolver isso, utilize o atributo `method` da anotação:
 
-```java
+```
 @NativeQuery(value = "SELECT CAMPO_NVARCHAR FROM MINHA_TABELA", method = ResultSetMethods.GET_N_STRING)
 String buscarComNString();
 
@@ -238,7 +235,7 @@ String buscarComString();
 
 O `@NativeQuery` permite receber um `JdbcWrapper` como argumento no método do repositório. Isso é essencial ao executar consultas dentro de contextos transacionais já existentes (como em um `@Listener`), pois garante o reaproveitamento da conexão, evitando problemas de performance e vazamento de conexões.
 
-```java
+```
 @Repository
 public interface PedidoRepository extends JapeRepository<Pedido, Long> {
     @NativeQuery("SELECT COUNT(1) FROM TGFCAB WHERE STATUS = 'P'")
@@ -268,20 +265,20 @@ Para executar operações de modificação de dados (UPDATE, INSERT, DELETE) com
 
 #### Quando Usar
 
-* **Atualizações em massa**: Modificar vários registros de uma vez sem precisar carregá-los em memória.
-* **Exclusões em massa**: Deletar registros com base em critérios complexos.
-* **Operações de alta performance**: Executar uma instrução DML diretamente no banco de dados.
+- **Atualizações em massa**: Modificar vários registros de uma vez sem precisar carregá-los em memória.
+- **Exclusões em massa**: Deletar registros com base em critérios complexos.
+- **Operações de alta performance**: Executar uma instrução DML diretamente no banco de dados.
 
 #### Características Principais
 
-* **SQL nativo**: Suporte a `UPDATE`, `INSERT` e `DELETE` através da `@NativeQuery`.
-* **Segurança**: Usa parâmetros nomeados (`:nome`) para prevenir SQL Injection.
-* **Retorno**: O método deve retornar `int` ou `Integer` para indicar o número de registros afetados. Retornar `void` também é suportado.
-* **Transacional**: As operações devem ser executadas dentro de um método anotado com `@Transactional`.
+- **SQL nativo**: Suporte a `UPDATE`, `INSERT` e `DELETE` através da `@NativeQuery`.
+- **Segurança**: Usa parâmetros nomeados (`:nome`) para prevenir SQL Injection.
+- **Retorno**: O método deve retornar `int` ou `Integer` para indicar o número de registros afetados. Retornar `void` também é suportado.
+- **Transacional**: As operações devem ser executadas dentro de um método anotado com `@Transactional`.
 
 #### Sintaxe Básica
 
-```java
+```
 @Modifying
 @NativeQuery("UPDATE TGFPRO SET ATIVO = 'N' WHERE CODGRUPOPROD = :grupo")
 int desativarProdutosPorGrupo(@Parameter("grupo") Long grupo);
@@ -289,21 +286,21 @@ int desativarProdutosPorGrupo(@Parameter("grupo") Long grupo);
 
 #### Exemplos Práticos
 
-* **Atualização em Massa**
+- **Atualização em Massa**
 
-  ```java
+  ```
   @Repository
   public interface ProdutoRepository extends JapeRepository<Produto, Long> {
       @Modifying
       @NativeQuery("UPDATE TGFPRO SET VLRVENDA = VLRVENDA * :fator WHERE CODGRUPOPROD = :grupo")
       int reajustarPrecoPorGrupo(@Parameter("fator") BigDecimal fator, @Parameter("grupo") Long grupo);
   }
-
+  
   @Component
   public class ProdutoService {
       private final ProdutoRepository repository;
       // ...
-
+  
       @Transactional
       public void aplicarReajuste(Long grupo, BigDecimal fator) {
           int afetados = repository.reajustarPrecoPorGrupo(fator, grupo);
@@ -311,10 +308,9 @@ int desativarProdutosPorGrupo(@Parameter("grupo") Long grupo);
       }
   }
   ```
+- **Exclusão em Massa**
 
-* **Exclusão em Massa**
-
-  ```java
+  ```
   @Repository
   public interface LogRepository extends JapeRepository<Log, Long> {
       @Modifying
@@ -325,13 +321,13 @@ int desativarProdutosPorGrupo(@Parameter("grupo") Long grupo);
 
 ### Boas Práticas
 
-* **Prefira interfaces (DTOs)** para consultas com múltiplas colunas.
-* **Evite&#x20;**`SELECT *`: Mapeie apenas os campos necessários para melhor performance.
-* **Verifique os aliases**: Garanta que o nome dos getters no DTO coincida exatamente com os nomes/aliases das colunas retornadas pela query.
-* **Use&#x20;**`@Transactional` para todas as operações de escrita (`@Modifying`).
-* **Não utilize palavras reservadas como nome de colunas**: Ao mapear uma `@Column`, não utilize palavras reservadas pelo banco de dados como `nome` da coluna. Ex: Não chame uma coluna de `TIMESTAMP`, ou de `DECIMAL` e etc...
+- **Prefira interfaces (DTOs)** para consultas com múltiplas colunas.
+- **Evite** `SELECT *`: Mapeie apenas os campos necessários para melhor performance.
+- **Verifique os aliases**: Garanta que o nome dos getters no DTO coincida exatamente com os nomes/aliases das colunas retornadas pela query.
+- **Use** `@Transactional` para todas as operações de escrita (`@Modifying`).
+- **Não utilize palavras reservadas como nome de colunas**: Ao mapear uma `@Column`, não utilize palavras reservadas pelo banco de dados como `nome` da coluna. Ex: Não chame uma coluna de `TIMESTAMP`, ou de `DECIMAL` e etc...
 
-***
+---
 
 ## 📁 Queries SQL Externas
 
@@ -341,10 +337,10 @@ Para queries SQL complexas (100+ linhas), múltiplos JOINs ou queries que precis
 
 **Problemas com SQL inline:**
 
-* Queries complexas poluem o código Java
-* Duplicação de queries entre múltiplos repositórios
-* Difícil manutenção quando a query tem 300+ linhas
-* Sem suporte nativo para queries específicas por banco
+- Queries complexas poluem o código Java
+- Duplicação de queries entre múltiplos repositórios
+- Difícil manutenção quando a query tem 300+ linhas
+- Sem suporte nativo para queries específicas por banco
 
 **Solução: queries em arquivos externos.**
 
@@ -352,7 +348,7 @@ Para queries SQL complexas (100+ linhas), múltiplos JOINs ou queries que precis
 
 Use o atributo `fromFile = true` na anotação `@NativeQuery`:
 
-```java
+```
 @Repository
 public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
     
@@ -367,7 +363,7 @@ Para queries compatíveis com Oracle e MSSQL, use arquivos `.sql`:
 
 **Arquivo:** `model/src/main/resources/queries/listar-veiculos-ativos.sql`
 
-```sql
+```
 SELECT 
     v.CODVEI,
     v.PLACA,
@@ -382,7 +378,7 @@ ORDER BY v.DESCRICAO
 
 **Uso:**
 
-```java
+```
 @Repository
 public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
     @NativeQuery(value = "queries/listar-veiculos-ativos.sql", fromFile = true)
@@ -399,7 +395,7 @@ Para queries que podem ser compartilhadas entre Oracle e MSSQL, utilize arquivos
 
 **Arquivo:** `model/src/main/resources/queries/relatorio-vendas.xml`
 
-```xml
+```
 <sql>
     <both>
         SELECT 
@@ -416,7 +412,7 @@ Para queries que podem ser compartilhadas entre Oracle e MSSQL, utilize arquivos
 
 **Uso:**
 
-```java
+```
 @NativeQuery(value = "queries/relatorio-vendas.xml", fromFile = true)
 List<RelatorioVendasDTO> gerarRelatorio(
     @Parameter("dataInicio") LocalDate inicio,
@@ -430,7 +426,7 @@ Quando a sintaxe SQL diverge entre Oracle e MSSQL, defina queries separadas:
 
 **Arquivo:** `model/src/main/resources/queries/quantidade-vendida.xml`
 
-```xml
+```
 <sql>
     <oracle>
         SELECT NVL(SUM(ITE.QTDNEG), 0) AS TOTAL
@@ -449,12 +445,12 @@ Quando a sintaxe SQL diverge entre Oracle e MSSQL, defina queries separadas:
 
 ### Prioridade de Seleção (XML)
 
-1. **Tag&#x20;**`<both>` (prioridade máxima): Usada para ambos os bancos
-2. **Tag&#x20;**`<oracle>`**&#x20;ou&#x20;**`<mssql>`: Usada apenas se `<both>` não estiver preenchida
+1. **Tag** `<both>` (prioridade máxima): Usada para ambos os bancos
+2. **Tag** `<oracle>` **ou** `<mssql>`: Usada apenas se `<both>` não estiver preenchida
 
 **Exemplo:**
 
-```xml
+```
 <sql>
     <!-- Prioridade 1: Usada sempre que preenchida -->
     <both>SELECT COUNT(*) FROM TABELA</both>
@@ -471,7 +467,7 @@ Parâmetros funcionam **exatamente igual** com queries inline ou externas:
 
 **Arquivo SQL:**
 
-```sql
+```
 SELECT * FROM TGFVEI 
 WHERE ATIVO = :ativo 
   AND CODVEI > :codVei
@@ -480,7 +476,7 @@ WHERE ATIVO = :ativo
 
 **Uso:**
 
-```java
+```
 @NativeQuery(value = "queries/buscar-veiculos.sql", fromFile = true)
 List<Veiculo> buscar(
     @Parameter("ativo") String ativo, 
@@ -497,7 +493,12 @@ Queries carregadas de arquivos são **automaticamente cacheadas** em memória. N
 
 O SDK valida queries externas **durante a compilação**:
 
-✅ **Arquivo existe:** Erro se arquivo não for encontrado<br />✅ **Arquivo não vazio:** Erro se arquivo .sql estiver vazio<br />✅ **XML válido:** Erro se XML mal formado<br />✅ **Queries definidas:** Erro se todas as tags (`<both>`, `<oracle>`, `<mssql>`) estiverem vazias<br />⚠️ **Warning:** Se apenas Oracle OU MSSQL estiver definida (pode falhar no cliente)<br />✅ **Parâmetros consistentes:** Erro se Oracle usar `:param1` mas MSSQL usar `:param2`
+✅ **Arquivo existe:** Erro se arquivo não for encontrado
+✅ **Arquivo não vazio:** Erro se arquivo .sql estiver vazio
+✅ **XML válido:** Erro se XML mal formado
+✅ **Queries definidas:** Erro se todas as tags (`<both>`, `<oracle>`, `<mssql>`) estiverem vazias
+⚠️ **Warning:** Se apenas Oracle OU MSSQL estiver definida (pode falhar no cliente)
+✅ **Parâmetros consistentes:** Erro se Oracle usar `:param1` mas MSSQL usar `:param2`
 
 **Exemplo de erro:**
 
@@ -510,7 +511,7 @@ O SDK valida queries externas **durante a compilação**:
 
 Se um arquivo desaparecer após o build, exceptions claras são lançadas:
 
-```java
+```
 try {
     List<VeiculoView> veiculos = repository.listarAtivos("S");
 } catch (InvalidQueryFileException e) {
@@ -522,6 +523,7 @@ try {
 ### Boas Práticas com Queries Externas
 
 1. **Organize por contexto de negócio:**
+
    ```
    resources/
    ├── queries/
@@ -532,33 +534,28 @@ try {
    │   │   ├── produtos-baixo-estoque.sql
    │   │   └── movimentacao-periodo.xml
    ```
-
-2. **Use&#x20;**`<both>`**&#x20;quando possível:** Simplifique manutenção mantendo uma query única
-
+2. **Use** `<both>` **quando possível:** Simplifique manutenção mantendo uma query única
 3. **Documente queries complexas:** Adicione comentários SQL explicando lógica de negócio
-
 4. **Prefira parâmetros nomeados:** Mais legível que `?` posicional
-
 5. **Evite queries dinâmicas:** Para lógica condicional, crie múltiplos métodos ou use `@Criteria`
-
 6. **Teste queries manualmente primeiro:** Execute no banco antes de externalizar
 
 ### Troubleshooting
 
-| Problema                    | Causa                                     | Solução                          |
-| --------------------------- | ----------------------------------------- | -------------------------------- |
-| `InvalidQueryFileException` | XML mal formado                           | Validar estrutura XML com schema |
-| Arquivo vazio               | SQL não escrito                           | Adicionar conteúdo ao arquivo    |
-| Query errada para banco     | Apenas Oracle/MSSQL definida              | Preencher ambas ou usar `<both>` |
-| Parâmetros inconsistentes   | Oracle usa `:param1`, MSSQL usa `:param2` | Alinhar nomes de parâmetros      |
+| Problema | Causa | Solução |
+| --- | --- | --- |
+| `InvalidQueryFileException` | XML mal formado | Validar estrutura XML com schema |
+| Arquivo vazio | SQL não escrito | Adicionar conteúdo ao arquivo |
+| Query errada para banco | Apenas Oracle/MSSQL definida | Preencher ambas ou usar `<both>` |
+| Parâmetros inconsistentes | Oracle usa `:param1`, MSSQL usa `:param2` | Alinhar nomes de parâmetros |
 
-***
+---
 
 ### Exemplos Práticos
 
 #### 1. Consulta Simples por Campo
 
-```java
+```
 @Repository
 public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
     
@@ -584,7 +581,7 @@ interface VeiculoDTO {
 
 #### 2. Consultas com Múltiplos Parâmetros
 
-```java
+```
 @Repository
 public interface PedidoRepository extends JapeRepository<Long, Pedido> {
     
@@ -617,7 +614,7 @@ interface PedidoDTO {
 
 #### 3. Consultas com Operadores SQL
 
-```java
+```
 @Repository
 public interface ProdutoRepository extends JapeRepository<Long, Produto> {
     
@@ -647,16 +644,16 @@ interface ProdutoDTO {
 
 Para cenários onde é necessário filtrar por combinações de valores em múltiplas colunas, use o tipo `ParamMatrix`. A sintaxe SQL difere entre Oracle e MSSQL.
 
-<Callout icon="⚠️" theme="warn">
-  ### **Importante:** Devido à diferença de sintaxe entre Oracle e MSSQL para `IN` com múltiplas colunas:
+> ⚠️
+>
+> ### Importante: Devido à diferença de sintaxe entre Oracle e MSSQL para `IN` com múltiplas colunas:
+>
+> - Com `@NativeQuery`: **Recomendado** usar arquivos XML com queries específicas por banco.
+> - Com `@Criteria`: **não é possível** usar uma única query para ambos os bancos. Crie métodos separados para cada banco de dados.
 
-  * Com `@NativeQuery`: **Recomendado** usar arquivos XML com queries específicas por banco.
-  * Com `@Criteria`: **não é possível** usar uma única query para ambos os bancos. Crie métodos separados para cada banco de dados.
-</Callout>
+**Exemplo com** `@NativeQuery` **e arquivo XML:**
 
-**Exemplo com&#x20;**`@NativeQuery`**&#x20;e arquivo XML:**
-
-```java
+```
 @JapeEntity(entity = "demo", table = "DEMO", description = "Entidade para demostrar consultas com ParamMatrix")
 @Data
 public class MyCustomEntity {
@@ -671,7 +668,7 @@ public class MyCustomEntity {
 }
 ```
 
-```java
+```
 @Repository
 public interface MyCustomEntityRepository extends JapeRepository<Long, MyCustomEntity> {
 
@@ -682,7 +679,7 @@ public interface MyCustomEntityRepository extends JapeRepository<Long, MyCustomE
 
 **Arquivo:** `model/src/main/resources/queries/buscar-por-matriz.xml`
 
-```xml
+```
 <sql>
     <oracle>
         SELECT DESCRIPTION FROM DEMO <!-- Onde, DEMO é o nome da tabela -->
@@ -703,7 +700,7 @@ public interface MyCustomEntityRepository extends JapeRepository<Long, MyCustomE
 
 **Uso no serviço:**
 
-```java
+```
 @Component
 public class MyCustomEntityService {
     private final MyCustomEntityRepository repository;
@@ -727,7 +724,7 @@ public class MyCustomEntityService {
 }
 ```
 
-```java
+```
 // Operação com Produto
 @Component
 public class ProdutoService {
@@ -765,9 +762,9 @@ public class ProdutoService {
 }
 ```
 
-**Exemplo com&#x20;**`@Criteria`**&#x20;(métodos separados por banco):**
+**Exemplo com** `@Criteria` **(métodos separados por banco):**
 
-```java
+```
 @Repository
 public interface MyCustomEntityRepository extends JapeRepository<Long, MyCustomEntity> {
 
@@ -783,7 +780,7 @@ public interface MyCustomEntityRepository extends JapeRepository<Long, MyCustomE
 
 **Uso no serviço com detecção de banco:**
 
-```java
+```
 import br.com.sankhya.sdk.data.repository.helper.SqlHelper;
 
 @Component
@@ -811,13 +808,13 @@ public class MyCustomEntityService {
 }
 ```
 
-<Callout icon="💡" theme="default">
-  ### **Dica:** Para portabilidade entre bancos sem lógica condicional no serviço, prefira `@NativeQuery` com arquivos XML que definem queries específicas para cada banco automaticamente.
-</Callout>
+> 💡
+>
+> ### Dica: Para portabilidade entre bancos sem lógica condicional no serviço, prefira `@NativeQuery` com arquivos XML que definem queries específicas para cada banco automaticamente.
 
 #### 4. Consultas com Funções SQL
 
-```java
+```
 @Repository
 public interface NotaRepository extends JapeRepository<Long, Nota> {
     
@@ -839,7 +836,7 @@ interface NotaDTO {
 
 #### 5. Consultas com Macros Sankhya
 
-```java
+```
 @Repository
 public interface MovimentacaoRepository extends JapeRepository<Long, Movimentacao> {
     
@@ -863,7 +860,7 @@ interface MovimentacaoDTO {
 
 > Suportada apenas para `@Criteria`. `@NativeQuery` não suporta paginação.
 
-```java
+```
 @Repository
 public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
     
@@ -873,7 +870,7 @@ public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
 }
 ```
 
-```java
+```
 @Component
 public class VeiculoService {
 
@@ -901,7 +898,7 @@ public class VeiculoService {
 
 #### 7. Entidade Com EmbbededID
 
-```java
+```
 // Chave primária composta
 @Embeddable
 public class ItemNotaPK {
@@ -934,21 +931,21 @@ public interface ItemNotaRepository extends JapeRepository<ItemNota, ItemNotaPK>
 }
 ```
 
-***
+---
 
 ## Operações de Exclusão com @Delete
 
 A anotação `@Delete` foi descontinuada. Utilize `@Modifying` em conjunto com `@NativeQuery` para todas as operações de `DELETE`.
 
-***
+---
 
 ## Limitações e Comportamento Atual
 
-### 1. **Query Methods Não Suportados**
+### 1. Query Methods Não Suportados
 
 O SDK não suporta a criação de queries a partir do nome do método, como no Spring Data JPA.
 
-```java
+```
 // ❌ NÃO SUPORTADO - Query methods do Spring
 public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
     List<Veiculo> findByPlacaStartingWith(String prefix); // Não funciona
@@ -961,11 +958,11 @@ public interface VeiculoRepository extends JapeRepository<Long, Veiculo> {
 }
 ```
 
-### 2. **Controle de Quantidade de Registros**
+### 2. Controle de Quantidade de Registros
 
 Por padrão, as consultas são limitadas pela configuração de sessão do Sankhya (geralmente 500 registros).
 
-```java
+```
 @Repository
 public interface ProdutoRepository extends JapeRepository<Long, Produto> {
     
@@ -977,13 +974,13 @@ public interface ProdutoRepository extends JapeRepository<Long, Produto> {
 
 Para contornar essa limitação em consultas que podem retornar muitos dados, use paginação com `@Criteria` e `Pageable`.
 
-***
+---
 
 ## Boas Práticas
 
-### 1. **Nomenclatura de Métodos**
+### 1. Nomenclatura de Métodos
 
-```java
+```
 // ✅ BOM: Nomes descritivos e consistentes
 @Criteria(clause = "PLACA = :placa")
 Optional<Veiculo> findByPlaca(String placa);
@@ -993,9 +990,9 @@ Optional<Veiculo> findByPlaca(String placa);
 Optional<Veiculo> buscar(String placa);
 ```
 
-### 2. **Uso de Optional para Resultados Únicos**
+### 2. Uso de Optional para Resultados Únicos
 
-```java
+```
 // ✅ BOM: Optional para resultados que podem não existir
 @Criteria(clause = "CODPROD = :codigo")
 Optional<Produto> findByCodigo(String codigo);
@@ -1005,9 +1002,9 @@ Optional<Produto> findByCodigo(String codigo);
 Produto findByCodigo(String codigo);
 ```
 
-### 3. **Validação de Parâmetros no Serviço**
+### 3. Validação de Parâmetros no Serviço
 
-```java
+```
 @Component
 public class VeiculoService {
     private final VeiculoRepository repository;
@@ -1023,13 +1020,13 @@ public class VeiculoService {
 }
 ```
 
-***
+---
 
 ## Anti-Patterns
 
-### 1. **Consultas Muito Genéricas**
+### 1. Consultas Muito Genéricas
 
-```java
+```
 // ❌ RUIM: Consulta pode retornar muitos registros e causar problemas de performance
 @Criteria(clause = "1 = 1")
 List<Produto> findAll();
@@ -1039,9 +1036,9 @@ List<Produto> findAll();
 List<Produto> findAtivosByEmpresa(Long empresa);
 ```
 
-### 2. **Uso Incorreto de @Modifying**
+### 2. Uso Incorreto de @Modifying
 
-```java
+```
 // ❌ RUIM: @Modifying sem transação
 public class LogService {
     public int limparLogsAntigos(LocalDate data) {
@@ -1060,11 +1057,11 @@ public class LogService {
 }
 ```
 
-### 3. **Lógica de Negócio no Repositório**
+### 3. Lógica de Negócio no Repositório
 
 Os repositórios devem se limitar ao acesso a dados. A lógica de negócio pertence à camada de serviço ou componente.
 
-```java
+```
 // ❌ RUIM: Lógica de negócio no repositório
 @Repository
 public interface PedidoRepository extends JapeRepository<Long, Pedido> {
@@ -1087,11 +1084,11 @@ public class PedidoService {
 }
 ```
 
-***
+---
 
 ## Exemplo Completo: Repository de E-commerce
 
-```java
+```
 // --- Entidade ---
 @JapeEntity(entity = "CabecalhoNota", table = "TGFCAB")
 @Data
@@ -1160,20 +1157,26 @@ public class PedidoService {
 }
 ```
 
-***
+---
 
-## 🚀 **Recursos Implementados**
+## 🚀 Recursos Implementados
 
 As seguintes funcionalidades estão disponíveis e testadas:
 
-* ✅ **CRUD Automático**: `save()`, `findByPK()`, `findAll()`, `delete()`
-* ✅ **Consultas com Critérios**: `@Criteria` com parâmetros nomeados e múltiplas condições
-* ✅ **Consultas Nativas**: `@NativeQuery` para SQL complexo e mapeamento para DTOs
-* ✅ **Atualizações Nativas**: `@Modifying` em conjunto com `@NativeQuery` para operações de `UPDATE`, `INSERT` e `DELETE` em massa
-* ✅ **Funções SQL e Macros Sankhya**: Suporte completo em `@Criteria` e `@NativeQuery`
-* ✅ **Type Safety**: Parâmetros e retornos fortemente tipados
-* ✅ **Suporte a&#x20;**`Optional<T>`: Para resultados únicos que podem não existir
-* ✅ **Suporte a&#x20;**`List<T>`: Para múltiplos resultados
-* ✅ **Paginação**: `Page<T>` para resultados paginados com `@Criteria`
+- ✅ **CRUD Automático**: `save()`, `findByPK()`, `findAll()`, `delete()`
+- ✅ **Consultas com Critérios**: `@Criteria` com parâmetros nomeados e múltiplas condições
+- ✅ **Consultas Nativas**: `@NativeQuery` para SQL complexo e mapeamento para DTOs
+- ✅ **Atualizações Nativas**: `@Modifying` em conjunto com `@NativeQuery` para operações de `UPDATE`, `INSERT` e `DELETE` em massa
+- ✅ **Funções SQL e Macros Sankhya**: Suporte completo em `@Criteria` e `@NativeQuery`
+- ✅ **Type Safety**: Parâmetros e retornos fortemente tipados
+- ✅ **Suporte a** `Optional<T>`: Para resultados únicos que podem não existir
+- ✅ **Suporte a** `List<T>`: Para múltiplos resultados
+- ✅ **Paginação**: `Page<T>` para resultados paginados com `@Criteria`
 
 O padrão Repository no SDK Sankhya oferece uma abstração poderosa e flexível para acesso a dados, mantendo a simplicidade e familiaridade com padrões de mercado como Spring Data JPA, enquanto se integra perfeitamente com o ecossistema Sankhya.
+
+Updated 3 months ago
+
+---
+
+Did this page help you?

@@ -3,7 +3,7 @@ id: "42427258683543"
 titulo: "Como desconsiderar a pausa refeição em um dia específico"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427258683543-Como-desconsiderar-a-pausa-refei%C3%A7%C3%A3o-em-um-dia-espec%C3%ADfico"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T12:52:28Z"
+atualizado_em: "2026-11-11T16:12:47Z"
 rotulos: ["sync_hc", "pontotel_6a3329d2d8e40d2d9435212f", "pontotel", "sync_hash_b6531cba5927"]
 ---
 
@@ -35,5 +35,3 @@ Em situações específicas, pode ser necessário desconsiderar a pausa refeiç�
 ---
 
 A opção de desconsiderar a pausa refeição em dias específicos é mais um recurso para garantir flexibilidade e precisão nos ajustes da folha de ponto.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

@@ -3,7 +3,7 @@ id: "44012610438423"
 titulo: "[TMS] - Auditoria Cálculo de ICMS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012610438423--TMS-Auditoria-C%C3%A1lculo-de-ICMS"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T19:34:04Z"
+atualizado_em: "2026-11-11T16:03:51Z"
 rotulos: ["sync_hc", "lincros", "lincros_13433435", "sync_hash_d8681a52250b"]
 ---
 
@@ -28,7 +28,7 @@ rotulos: ["sync_hc", "lincros", "lincros_13433435", "sync_hash_d8681a52250b"]
 
 Quando a opção marcada for Optante pelo Simples, o ICMS não será destacado nos movimentos. Você pode consultar se a transportadora é Optante pelo Simples Nacional [neste link](https://servicos.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp), basta informar o CNPJ da transportadora.
 
-Se a transportadora não for Optante pelo Simples Nacional e essa opção (Simples Nacional) estiver informada no cadastro, você pode entrar em contato com o [atendimento@lincros.com](mailto:atendimento@lincros.com) solicitando alteração. Isso pode acontecer, pois, algumas transportadoras já possuem cadastro na Ferramenta Lincros e posteriormente mudam seu regime de tributação.
+Se a transportadora não for Optante pelo Simples Nacional e essa opção (Simples Nacional) estiver informada no cadastro. Isso pode acontecer, pois, algumas transportadoras já possuem cadastro na Ferramenta Lincros e posteriormente mudam seu regime de tributação.
 
 3.Tipo de Frete não marcado para destacar ICMS por modalidade do responsável pelo frete, nas Taxas Estaduais: Caso os modais CIF e FOB não estiverem com a opção Calcula ICMS marcada, o imposto não será destacado nos movimentos.
 

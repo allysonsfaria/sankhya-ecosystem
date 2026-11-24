@@ -3,7 +3,7 @@ id: "39365426070807"
 titulo: "Erro ao emitir TRCT de rescisão complementar"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/39365426070807-Erro-ao-emitir-TRCT-de-rescis%C3%A3o-complementar"
 trilha: "Solução de Problemas > Pessoal+"
-atualizado_em: "2026-10-19T19:58:38Z"
+atualizado_em: "2026-11-12T14:07:20Z"
 rotulos: ["Configuração", "Eventos", "Folha de Pagamento", "Rescisão", "Erro", "TRCT", "Artigo criado KCS", "Sankhya RH - KCS"]
 ---
 
@@ -19,9 +19,9 @@ Após realizar o cálculo de uma rescisão complementar, o documento **"TRCT"** 
 
 ![Solução](https://ajuda.sankhya.com.br/hc/article_attachments/39365426067479) **Solução**
 
-Para resolver este problema, configure os eventos que foram calculados na rescisão complementar. Existem duas formas de realizar esta configuração:
+Para resolver este problema, configure os eventos que foram calculados na rescisão complementar:
 
-**Configurar o evento na Regra de Cálculo**
+**Configure o evento na Regra de Cálculo**
 
 ![Imagem 4: Acesse a tela "Regras de Cálculo" (Pessoal+ >> Configurações >> Regras de Cálculo).](https://ajuda.sankhya.com.br/hc/article_attachments/39365426067607) Acesse a tela **"Regras de Cálculo"** (Pessoal+ >> Configurações >> Regras de Cálculo).
 

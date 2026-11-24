@@ -3,7 +3,7 @@ id: "42951198652311"
 titulo: "Solicitações de Acesso"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951198652311-Solicita%C3%A7%C3%B5es-de-Acesso"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T13:58:05Z"
+atualizado_em: "2026-11-11T16:08:36Z"
 rotulos: ["zydon", "sync_hc", "zydon_213267688092", "sync_hash_ba1135ec9ce5"]
 ---
 
@@ -76,8 +76,6 @@ Ao clicar em uma solicitação específica, você verá os dados preenchidos no 
 
 **Por que a aprovação automática não está funcionando?**
 Verifique se o e-mail e o CNPJ cadastrados pelo usuário estão corretos — a aprovação automática depende dessa correspondência exata.
-
-Se precisar de mais informações, entre em contato com o suporte Zydon pelo chat disponível no Admin Zydon.
 
 ---
 

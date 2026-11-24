@@ -3,7 +3,7 @@ id: "44009233327127"
 titulo: "🧲 Como usar a Extensão Hunting do LinkedIn – Mindsight"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44009233327127--Como-usar-a-Extens%C3%A3o-Hunting-do-LinkedIn-Mindsight"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T18:07:25Z"
+atualizado_em: "2026-11-11T16:07:57Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200946677838", "sync_hash_91e219031ccc"]
 ---
 
@@ -72,6 +72,3 @@ rotulos: ["sync_hc", "mindsight", "mindsight_200946677838", "sync_hash_91e219031
 - A extensão está disponível para **usuários com perfil de Recrutador** no ATS.
 
   ### 💬 Dúvidas?
-
-  Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-  suporte@mindsight.com.br

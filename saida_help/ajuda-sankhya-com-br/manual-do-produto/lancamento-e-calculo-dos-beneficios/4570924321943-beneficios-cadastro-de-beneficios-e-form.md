@@ -3,15 +3,16 @@ id: "4570924321943"
 titulo: "Benefícios+: cadastro de benefícios e fórmulas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/4570924321943-Benef%C3%ADcios-cadastro-de-benef%C3%ADcios-e-f%C3%B3rmulas"
 trilha: "Manual do Produto > Pessoas+ > Benefícios > Lançamento e Cálculo dos Benefícios"
-atualizado_em: "2026-09-27T18:38:35Z"
+atualizado_em: "2026-11-04T13:48:50Z"
 rotulos: ["Configuração", "Fórmulas", "Financeiro", "Pessoal", "br.com.sankhya.rh.FolhaBeneficios", "Benefícios +", "Pessoal +", "Cadastro de benefícios e fórmulas", "Sub-abas: Geral Fórmulas Funcionários", "Integração financeira e boas práticas", "Benefícios"]
 ---
 
 # Benefícios+: cadastro de benefícios e fórmulas
 
-```
- Módulo: Pessoal + > Cadastros          Versão disponível: A partir da 4.11
-```
+**Módulo:** Pessoal+
+**Versão Mínima:** 4.11
+**Caminho de Acesso:** Pessoal+ > Cadastros
+**ID da Tela:** br.com.sankhya.rh.FolhaBeneficios
 
 ---
 
@@ -122,7 +123,7 @@ Aqui, pode-se visualizar os **Agrupadores** do qual o referido benefício está 
 
 ![Imagem 11: Aqui, pode-se visualizar os Agrupadores do qual o referido benefício está inserido, bem como, agrupá-los para…](https://ajuda.sankhya.com.br/hc/article_attachments/17536329787799)
 
-Adicione os agrupadores por meio do botão **![Imagem 12: Adicione os agrupadores por meio do botão "Adicionar agrupador" , em seguida, informe uma "Descrição" para este e…](https://ajuda.sankhya.com.br/hc/article_attachments/17532998335767) "Adicionar agrupador"**, em seguida, informe uma **"Descrição"** para este e confirme. 
+Adicione os agrupadores por meio do botão **![Imagem 12: Adicione os agrupadores por meio do botão "Adicionar agrupador" , em seguida, informe uma "Descrição" para este e…](https://ajuda.sankhya.com.br/hc/article_attachments/17532998335767) "Adicionar agrupador"**, em seguida, informe uma **"Descrição"** para este e confirme.
 
 Depois, clique sobre o card do agrupador cadastrado para adicionar os benefícios e funcionários desejados.
 
@@ -142,17 +143,17 @@ Em seguida, na aba **Funcionários**, acione o botão **"Adicionar funcionários
 
 ![Imagem 14: Em seguida, na aba Funcionários , acione o botão "Adicionar funcionários ao agrupador" , escolha os que vão participar…](https://ajuda.sankhya.com.br/hc/article_attachments/17563830975127)
 
-**Nota:** caso queira editar o nome do **Agrupador** criado, basta fazê-lo por meio do botão **"Editar agrupador"** presente no canto superior da tela. 
+**Nota:** caso queira editar o nome do **Agrupador** criado, basta fazê-lo por meio do botão ![Imagem 15: Nota: caso queira editar o nome do Agrupador criado, basta fazê-lo por meio do botão "Editar agrupador" presente no…](https://ajuda.sankhya.com.br/hc/article_attachments/17563830981143) **"Editar agrupador"** presente no canto superior da tela.
 
-![Imagem 15: É importante lembrar que os agrupadores não são obrigatórios em seus cadastros, o intuito é facilitar a manutenção de…](https://ajuda.sankhya.com.br/hc/article_attachments/16457015943575) É importante lembrar que os agrupadores não são obrigatórios em seus cadastros, o intuito é facilitar a manutenção de lançamentos de benefícios para um mesmo grupo de funcionários.
+![Imagem 16: É importante lembrar que os agrupadores não são obrigatórios em seus cadastros, o intuito é facilitar a manutenção de…](https://ajuda.sankhya.com.br/hc/article_attachments/16457015943575) É importante lembrar que os agrupadores não são obrigatórios em seus cadastros, o intuito é facilitar a manutenção de lançamentos de benefícios para um mesmo grupo de funcionários.
 
 Quando a inclusão de um benefício é realizada por **Agrupador**, no card do funcionário é apresentado o ícone **"Pertence ao agrupador X"**, e aqueles que foram adicionados por **Benefício** não terão esse ícone no respectivo card.
 
-![Imagem 16: Quando a inclusão de um benefício é realizada por Agrupador , no card do funcionário é apresentado o ícone "Pertence ao…](https://ajuda.sankhya.com.br/hc/article_attachments/17564650477719)
+![Imagem 17: Quando a inclusão de um benefício é realizada por Agrupador , no card do funcionário é apresentado o ícone "Pertence ao…](https://ajuda.sankhya.com.br/hc/article_attachments/17564650477719)
 
-Os benefícios poderão ser excluídos ou duplicados nesta tela, por meio dos botões **"Deletar Benefício"** e **"Duplicar Benefício"**, respectivamente. 
+Os benefícios poderão ser excluídos ou duplicados nesta tela, por meio dos botões **"Deletar Benefício"** e **"Duplicar Benefício"**, respectivamente.
 
-[GIF animado: Imagem 17: Os benefícios poderão ser excluídos ou duplicados nesta tela, por meio dos botões "Deletar Benefício" e "Duplicar…](https://ajuda.sankhya.com.br/hc/article_attachments/21548725559319)
+[GIF animado: Imagem 18: Os benefícios poderão ser excluídos ou duplicados nesta tela, por meio dos botões "Deletar Benefício" e "Duplicar…](https://ajuda.sankhya.com.br/hc/article_attachments/21548725559319)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/4570924321943-Benef%C3%ADcios-cadastro-de-benef%C3%ADcios-e-f%C3%B3rmulas#top)
 
@@ -160,12 +161,12 @@ Os benefícios poderão ser excluídos ou duplicados nesta tela, por meio dos bo
 
 Para criação de fórmulas na **Central de Benefícios** é necessário entender o conceito geral da variável EHBEN, é bem simples:
 
-**IF(EHBEN = 'S',** 
+**IF(EHBEN = 'S',**
 
 - Nesta primeira condição da pergunta **"Se é beneficiário?"**, deve-se criar a fórmula onde vai-se descontar do funcionário sua parcela do benefício;
 - Na segunda condição, no caso a negativa de que não é beneficiário, entra a parte da fórmula em que a empresa arca com o valor do benefício.
 
-Existe uma outra condição também que é a **SEQUÊNCIA**. 
+Existe uma outra condição também que é a **SEQUÊNCIA**.
 
 Essa condição é usada praticamente em plano de saúde e odontológico, onde existe dependentes. A regra geral é que seja a **SEQUENCIA = 0** para titular, e se for **SEQUENCIA > 0**, ou seja, maior que 0, é sempre um dependente, por exemplo:
 
@@ -194,6 +195,9 @@ Desconto do Titular,
 
 Desconto Parte Empresa.
 
+| **⚠️** **Atenção: valores extras não entram na fórmula**  Os valores extras da empresa e do beneficiário, informados na **Central de Benefícios+**, são adicionais ao valor calculado pela fórmula. O sistema já os soma automaticamente no fechamento do benefício.  Por isso, não some nem desconte esses valores na **Fórmula do Valor**. Se a fórmula também os considerar, eles serão contados duas vezes e o valor de fechamento ficará divergente do esperado.  📚 Para saber mais, consulte: [Central de Benefícios+: lançamento e processamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/10591077893015#Lan%C3%A7armovimentosnafolha). |
+| --- |
+
 ---
 
 ### Vale transporte/ Vale alimentação
@@ -208,7 +212,7 @@ DiasTrabProximaReferencia(CODEMP, CODFUNC, DTOC(REFERENCIA))
 
 Exemplos:
 
-![Imagem 18: Sem desconto do valor de recarga:](https://ajuda.sankhya.com.br/hc/article_attachments/16456999097495) Sem desconto do valor de recarga:
+![Imagem 19: Sem desconto do valor de recarga:](https://ajuda.sankhya.com.br/hc/article_attachments/16456999097495) Sem desconto do valor de recarga:
 
 ```
 IF(EHBEN = 'S',0,(PDES('VALOR','TFPVAL','CODEMP='+STR(CODEMP)+' AND CODFUNC='+STR
@@ -241,7 +245,7 @@ Então:
 (PDES 1 * PDES 2) * DIAS ÚTEIS.
 ```
 
-![Imagem 19: Descontando faltas e atestados do valor de recarga:](https://ajuda.sankhya.com.br/hc/article_attachments/16456999103127) Descontando faltas e atestados do valor de recarga:
+![Imagem 20: Descontando faltas e atestados do valor de recarga:](https://ajuda.sankhya.com.br/hc/article_attachments/16456999103127) Descontando faltas e atestados do valor de recarga:
 
 Como esse caso também é comum nos nossos parceiros, tem-se duas funções nativas que já faz essa leitura:
 
@@ -255,7 +259,7 @@ FBM(QueFuncionario.CODEMP,QueFuncionario.CODFUNC,&REFERE,'M','102','I')
 FDiasAbsenteismo(QueFuncionario.CODEMP,QueFuncionario.CODFUNC,&REFERE,'T')
 ```
 
-É uma função que busca os atestados médicos lançados na referência da recarga. 
+É uma função que busca os atestados médicos lançados na referência da recarga.
 
 Mas tem uma diferença, ela analisa exatamente a quantidade de atestados que corresponde a carga horária do funcionário, pois atestados lançados em dias não úteis não são levados em consideração para abatimento da recarga.
 
@@ -274,7 +278,7 @@ A única diferença aqui é que pega a:
 DiasTrabProximaReferencia(CODEMP, CODFUNC, DTOC(REFERENCIA))
 ```
 
-E subtrai os dias úteis encontrados pela soma das faltas e atestados ou seja: 
+E subtrai os dias úteis encontrados pela soma das faltas e atestados ou seja:
 
 ```
 DiasTrabProximaReferencia(CODEMP, CODFUNC, DTOC(REFERENCIA)) -
@@ -284,7 +288,7 @@ DiasTrabProximaReferencia(CODEMP, CODFUNC, DTOC(REFERENCIA)) -
 
 Se o funcionário teria 22 dias úteis, mas tem 3 faltas e 2 dias úteis de atestado, ele ficará com uma recarga de 17 dias.
 
-O que muda para o VA, é que nos PDES utilizados para buscar da TFPVAL o valor e a quantidade, o  TIPO='A'. 
+O que muda para o VA, é que nos PDES utilizados para buscar da TFPVAL o valor e a quantidade, o  TIPO='A'.
 
 - **A** = Alimentação;
 - **T** = Transporte.
@@ -293,7 +297,7 @@ O que muda para o VA, é que nos PDES utilizados para buscar da TFPVAL o valor 
 
 ### Plano de saúde/odontológico
 
-De maneira geral, para a regra de saúde usa-se três artifícios: 
+De maneira geral, para a regra de saúde usa-se três artifícios:
 
 1. A função **"fValorConvenio"** (Análise de Titular)
 2. **"fValorConvenioDPD"** (Análise de dependente)
@@ -309,9 +313,9 @@ fValorConvenio(CODEMP,CODFUNC,99,99,DTOC(REFERENCIA),'A','S')
 
 Pode-se perceber aqui que temos o 3º e 4º parâmetro, 99 e 99. Respectivamente se referem a: Qual tabela de faixa? E qual o número da faixa?
 
-Uma [tabela de faixa](https://ajuda.sankhya.com.br/hc/pt-br/articles/4405167002519) é uma rotina usada em diversos casos onde se quer armazenar valores e posteriormente, buscá-los para que algum cálculo seja efetuado. Nesse caso, comumente nossos parceiros possuem para desconto de plano de saúde através de faixa etária, como segue um exemplo de cadastro:
+Uma [tabela de faixa](https://ajuda.sankhya.com.br/hc/pt-br/articles/36716586861335) é uma rotina usada em diversos casos onde se quer armazenar valores e posteriormente, buscá-los para que algum cálculo seja efetuado. Nesse caso, comumente nossos parceiros possuem para desconto de plano de saúde através de faixa etária, como segue um exemplo de cadastro:
 
-![Imagem 20: Uma tabela de faixa é uma rotina usada em diversos casos onde se quer armazenar valores e posteriormente, buscá-los…](https://ajuda.sankhya.com.br/hc/article_attachments/17613000685719)
+![Imagem 21: Uma tabela de faixa é uma rotina usada em diversos casos onde se quer armazenar valores e posteriormente, buscá-los…](https://ajuda.sankhya.com.br/hc/article_attachments/17613000685719)
 
 - **Limite da Faixa:** é onde informa a idade;
 - **Valor (1,2,3):**  informa-se o valor da mensalidade daquela faixa.
@@ -320,9 +324,9 @@ O trabalho das nossas funções fValorConvenio (Análise de títular) e fValorCo
 
 Entendido isso, observe os exemplos:
 
-![Imagem 21: É comum a empresa arcar com 100% do plano do titular, e o titular arcar com 100% de seus dependentes.](https://ajuda.sankhya.com.br/hc/article_attachments/16456999097495) É comum a empresa arcar com 100% do plano do titular, e o titular arcar com 100% de seus dependentes. 
+![Imagem 22: É comum a empresa arcar com 100% do plano do titular, e o titular arcar com 100% de seus dependentes.](https://ajuda.sankhya.com.br/hc/article_attachments/16456999097495) É comum a empresa arcar com 100% do plano do titular, e o titular arcar com 100% de seus dependentes.
 
-Aqui podemos observar que na parte do beneficiário, quando a SEQUENCIA for maior que 0, ou seja, dependente, vai-se descontar totalmente o valor encontrado, e quando não for, será 0, pois será o titular. (Por isso a ",0"). 
+Aqui podemos observar que na parte do beneficiário, quando a SEQUENCIA for maior que 0, ou seja, dependente, vai-se descontar totalmente o valor encontrado, e quando não for, será 0, pois será o titular. (Por isso a ",0").
 
 ```
 IF(EHBEN = 'S',
@@ -339,7 +343,7 @@ fValorConvenio(CODEMP,CODFUNC,100,1,DTOC(REFERENCIA),'A','S')))
 
 Caso contrário, titular, a empresa arca com 100%.
 
-![Imagem 22: Um outro cenário é quando a empresa arca com um determinado % (exemplo 50%) do valor do plano para o titular, mas ele…](https://ajuda.sankhya.com.br/hc/article_attachments/16456999103127) Um outro cenário é quando a empresa arca com um determinado % (exemplo 50%) do valor do plano para o titular, mas ele ainda continua arcando 100% para seus dependentes:
+![Imagem 23: Um outro cenário é quando a empresa arca com um determinado % (exemplo 50%) do valor do plano para o titular, mas ele…](https://ajuda.sankhya.com.br/hc/article_attachments/16456999103127) Um outro cenário é quando a empresa arca com um determinado % (exemplo 50%) do valor do plano para o titular, mas ele ainda continua arcando 100% para seus dependentes:
 
 ```
 IF(EHBEN = 'S',
@@ -350,7 +354,7 @@ IF(SEQUENCIA > 0,0,
 fValorConvenio(CODEMP,CODFUNC,100,1,DTOC(REFERENCIA),'A','S') * 0.50))
 ```
 
-Aqui, pode-se perceber que a condição do beneficiário na parte do dependente se mantém: 
+Aqui, pode-se perceber que a condição do beneficiário na parte do dependente se mantém:
 
 ```
 IF(EHBEN = 'S',
@@ -376,7 +380,7 @@ Porém para o titular a empresa está arcando com outros 50%:
 fValorConvenio(CODEMP,CODFUNC,100,1,DTOC(REFERENCIA),'A','S') * 0.50)).
 ```
 
-![Imagem 23: Um outro cenário é quando a empresa arca com um determinado %, tanto para o titular quanto para o dependente. Não é…](https://ajuda.sankhya.com.br/hc/article_attachments/16456999106199) Um outro cenário é quando a empresa arca com um determinado %, tanto para o titular quanto para o dependente. Não é muito habitual, mas pode acontecer (exemplo 50%).
+![Imagem 24: Um outro cenário é quando a empresa arca com um determinado %, tanto para o titular quanto para o dependente. Não é…](https://ajuda.sankhya.com.br/hc/article_attachments/16456999106199) Um outro cenário é quando a empresa arca com um determinado %, tanto para o titular quanto para o dependente. Não é muito habitual, mas pode acontecer (exemplo 50%).
 
 ```
 IF(EHBEN = 'S',

@@ -3,7 +3,7 @@ id: "42427318874391"
 titulo: "Novas formas de consultar comprovantes de ponto: WhatsApp e E-mail automático"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427318874391-Novas-formas-de-consultar-comprovantes-de-ponto-WhatsApp-e-E-mail-autom%C3%A1tico"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Novidades da plataforma"
-atualizado_em: "2026-08-03T12:54:26Z"
+atualizado_em: "2026-11-11T16:11:35Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33f343b8b0d61cde24c6ac", "sync_hash_cff2804682d5"]
 ---
 
@@ -94,8 +94,6 @@ O e-mail incluirá:
 - Se não houver pontos registrados no dia, o e-mail não será enviado
 - O envio é organizado por período e não por jornada. Colaboradores com jornadas que atravessam o dia receberão dois e-mails (um para cada dia), contendo os comprovantes da jornada realizada no dia anterior
 
-> 🚨Importante: O envio automático de comprovantes por e-mail é um serviço contratado separadamente. Se sua empresa ainda não possui essa funcionalidade e deseja ativá-la, entre em contato com nosso time comercial através do link: <https://zcal.co/i/CN-K3INs>
+> 🚨Importante: O envio automático de comprovantes por e-mail é um serviço contratado separadamente.
 
 ---
-
-Se precisar de auxílio ou tiver dúvidas sobre a consulta de comprovantes, entre em contato com o nosso time pelo **Chat integrado na plataforma** ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

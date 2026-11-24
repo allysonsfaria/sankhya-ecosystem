@@ -3,13 +3,13 @@ id: "32874835910295"
 titulo: "Como calcular a folha avulsa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/32874835910295-Como-calcular-a-folha-avulsa"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Cálculo da Folha"
-atualizado_em: "2026-10-02T15:35:33Z"
+atualizado_em: "2026-10-30T12:26:21Z"
 rotulos: ["Configuração", "Relatórios", "avulsa", "eSocial", "ID: br.com.sankhya.rh.CalculoIndFolha", "Folha de Pagamento", "Lançamento de Movimento", "Pessoal+ » Rotinas Folha » Cálculos", "Folha avulsa", "Pessoal+", "FPRECIBOFOLAVU"]
 ---
 
 # Como calcular a folha avulsa
 
-**Módulo:** Pessoal+                                          
+**Módulo:** Pessoal+
 
 **Versão mínima:** 5.36
 
@@ -44,15 +44,15 @@ rotulos: ["Configuração", "Relatórios", "avulsa", "eSocial", "ID: br.com.sank
 
 ### 1. Descrição
 
- A **Folha Avulsa** permite lançar e calcular pagamentos específicos para um colaborador em uma competência (mês), **sem impactar a folha mensal padrão**. 
+ A **Folha Avulsa** permite lançar e calcular pagamentos específicos para um colaborador em uma competência (mês), **sem impactar a folha mensal padrão**.
 
-Ela é útil para pagamentos de valores pontuais, como **horas extras, comissões** ou outros pagamentos que precisam ser processados **fora do ciclo mensal regular**. 
+Ela é útil para pagamentos de valores pontuais, como **horas extras, comissões** ou outros pagamentos que precisam ser processados **fora do ciclo mensal regular**.
 
 Essa funcionalidade facilita o controle financeiro e evita erros de duplicidade, pois os valores lançados na folha avulsa são **automaticamente considerados** na folha mensal do colaborador.
 
 ### 2. Pré-requisitos
 
-#### **(1)** Regras da folha avulsa
+#### Marcador 1 FINAL.png Regras da folha avulsa
 
 Antes de iniciar o cálculo, é fundamental entender as regras de funcionamento da **folha avulsa**:
 
@@ -61,7 +61,7 @@ Antes de iniciar o cálculo, é fundamental entender as regras de funcionamento 
 - **Sem envio ao eSocial nesta versão**: a folha avulsa ainda **não possui tributação própria** e, por isso, **não é enviada ao eSocial**.
 - **Valores recalculados na folha mensal**: os eventos lançados na folha avulsa serão **recalculados na folha mensal**, e o valor já pago será **descontado automaticamente** para evitar duplicidade.
 
-#### **(1)** Permissões necessárias
+#### Marcador 1 FINAL.png Permissões necessárias
 
 1. Acesse o **Painel de Configurações** (Pessoal+ > Configurações > Painel de Configurações).
 2. Vá até a seção **Configuração de Permissões**.
@@ -71,13 +71,13 @@ Antes de iniciar o cálculo, é fundamental entender as regras de funcionamento 
 
 ####
 
-#### **(1)** Configurações prévias
+#### Marcador 1 FINAL.png Configurações prévias
 
-(1)** Eventos**
+**![Imagem 2: Eventos](https://ajuda.sankhya.com.br/hc/article_attachments/32875230622103) Eventos**
 
 Certifique na tela **Eventos** (Pessoal+ > Cadastros > Eventos) que os eventos que você precisa estão configurados para a folha avulsa.
 
-Os tipos de eventos permitidos, ou seja, eventos com **gatilho por lançamento de movimento**, são:
+Os tipos de eventos permitidos, ou seja,eventos com **gatilho por lançamento de movimento**, são:
 
 - **horas extras;**
 - **comissões;**
@@ -89,11 +89,11 @@ Caso precise criar um novo evento:
 - o evento deve ser acionado apenas por **lançamento de movimento**;
 - **não marque** o evento como parte de regras automáticas de cálculo para outros tipos de pagamento (mensal, férias);
 
-![Imagem 2: não marque o evento como parte de regras automáticas de cálculo para outros tipos de pagamento (mensal, férias);](https://ajuda.sankhya.com.br/hc/article_attachments/32938744585495)
+![Imagem 3: não marque o evento como parte de regras automáticas de cálculo para outros tipos de pagamento (mensal, férias);](https://ajuda.sankhya.com.br/hc/article_attachments/32938744585495)
 
 - verifique se o evento **possui reflexos**, como DSR, e se estes também estão corretamente configurados.
 
-(2)** Lançamento de movimento**
+**![Imagem 4: Lançamento de movimento](https://ajuda.sankhya.com.br/hc/article_attachments/32875235633815) Lançamento de movimento**
 
 1. Acesse a rotina de **Lançamento de movimento** (Pessoal+ > Rotinas Folha > Lançamento de Movimento) e crie um lançamento do tipo de folha **Avulsa**.
 2. Selecione o funcionário, e na aba Lançamento, escolha o tipo de folha como **Avulso**.
@@ -101,11 +101,11 @@ Caso precise criar um novo evento:
 4. Informe o **valor** ou **índice** conforme o caso.
 5. Salve o lançamento e confira pela aba Visualização.
 
-   ![Imagem 3: Salve o lançamento e confira pela aba Visualização.](https://ajuda.sankhya.com.br/hc/article_attachments/32939312524823)
+   ![Imagem 5: Salve o lançamento e confira pela aba Visualização.](https://ajuda.sankhya.com.br/hc/article_attachments/32939312524823)
 
 📚 Para mais detalhes, consulte o artigo: [Lançamento de Movimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/38268572935319).
 
-**(3)**  **Relatório de Holerite da Folha Avulsa**
+![Imagem 6: Relatório de Holerite da Folha Avulsa](https://ajuda.sankhya.com.br/hc/article_attachments/32938084629271)  **Relatório de Holerite da Folha Avulsa**
 
 Caso deseje utilizar um layout específico para o holerite da Folha Avulsa, configure o parâmetro **Holerite Folha Avulsa - FPRECIBOFOLAVU** com o código de um relatório cadastrado na tela **Relatórios Formatados**.
 
@@ -114,34 +114,34 @@ Caso deseje utilizar um layout específico para o holerite da Folha Avulsa, conf
 
 ### 3. Diagrama de fluxo
 
-![Imagem 4: 3. Diagrama de fluxo](https://ajuda.sankhya.com.br/hc/article_attachments/32895527154199)
+![Imagem 7: 3. Diagrama de fluxo](https://ajuda.sankhya.com.br/hc/article_attachments/32895527154199)
 
 ### 4. Jornada de uso
 
-#### **(1)** Calcular Folha avulsa
+#### 1 FINAL.png Calcular Folha avulsa
 
 1. Após o lançamento dos eventos, acesse a tela de **cálculo** (Pessoal+ > Rotinas Folha > Cálculos).
 2. Clique no card **Avulsa**.
-    ![Imagem 5: Clique no card Avulsa .](https://ajuda.sankhya.com.br/hc/article_attachments/32938929060503)
+    ![Imagem 8: Clique no card Avulsa .](https://ajuda.sankhya.com.br/hc/article_attachments/32938929060503)
 3. Informe a **referência** e **data de pagamento**.
 4. Selecione o(s) funcionário(s) desejado(s).
 5. Execute o cálculo (**individual ou coletivo**) e confirme a folha.
 
-![Imagem 6: Execute o cálculo ( individual ou coletivo ) e confirme a folha.](https://ajuda.sankhya.com.br/hc/article_attachments/32939329114903)
+![Imagem 9: Execute o cálculo ( individual ou coletivo ) e confirme a folha.](https://ajuda.sankhya.com.br/hc/article_attachments/32939329114903)
 
 **Observações**
 
 - A folha avulsa **não terá tributação automática**.
 - É possível **personalizar fórmulas de provisão**, caso deseje calcular descontos legais como INSS ou IRRF.
 
-#### **(2)** Calcular folha mensal
+#### 2 FINAL.png Calcular folha mensal
 
 Depois, calcule normalmente a folha mensal do colaborador, assim:
 
 - os eventos pagos na folha avulsa serão recalculados para gerar as bases de INSS, FGTS e IRRF;
 - o valor líquido já pago na folha avulsa será descontado automaticamente do total da folha mensal.
 
-#### **(3)**  Emitir Holerite da Folha Avulsa
+#### 3 FINAL.png  Emitir Holerite da Folha Avulsa
 
 Depois de confirmar o cálculo da Folha Avulsa, é possível emitir o recibo individual ou coletivo.
 
@@ -205,7 +205,7 @@ A folha mensal não reconhecerá os valores pagos na folha avulsa e poderá gera
 
 **5.** **A folha avulsa é um complemento da folha ou um adiantamento?**
 
-A folha avulsa é um tipo de pagamento flexível que pode ser utilizada tanto como complemento da folha principal quanto como adiantamento salarial em diferentes situações. 
+A folha avulsa é um tipo de pagamento flexível que pode ser utilizada tanto como complemento da folha principal quanto como adiantamento salarial em diferentes situações.
 
 É importante destacar que os proventos pagos por meio da folha avulsa serão incluídos no cálculo da folha mensal regular, e o valor já antecipado será descontado para evitar pagamentos duplicados.
 
@@ -233,7 +233,7 @@ Nativamente, não há eventos configurados para descontos na folha avulsa, mas e
 
 Sim, para comissões. Contudo, nativamente, não há eventos configurados para descontos na folha avulsa, mas existe a possibilidade de cadastrar e configurar um evento para provisionar descontos.
 
-**12. A folha avulsa é enviada para o eSocial?**
+**12.** **A folha avulsa é enviada para o eSocial?**
 
 Não há envio para o eSocial.
 

@@ -3,7 +3,7 @@ id: "44011566778391"
 titulo: "Como reativar token expirado de uma integração Magalu OpenAPI"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011566778391-Como-reativar-token-expirado-de-uma-integra%C3%A7%C3%A3o-Magalu-OpenAPI"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:06:21Z"
+atualizado_em: "2026-11-11T16:04:20Z"
 rotulos: ["sync_hc", "magis5", "magis5_204055206963", "sync_hash_da833fa5d957"]
 ---
 
@@ -28,7 +28,7 @@ Quando o **token**estiver expirado, o status exibido será **"Token Expirado"*
 
 ⚠️ Outros erros também podem indicar um**token expirado**, como a ausência de novos pedidos no Magis5 HUB.
 
-Se precisar de mais ajuda, não deixe de [entrar em contato com o nosso suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br).
+Se precisar de mais ajuda.
 
 ### Como reativar token expirado do Magalu OpenAI
 
@@ -48,7 +48,7 @@ O sistema irá redirecioná-lo para sua conta do Magalu. Selecione a conta que p
 
 ![Imagem 7: O sistema irá redirecioná-lo para sua conta do Magalu. Selecione a conta que precisa ser atualizada no Magis HUB ao…](https://ajuda.sankhya.com.br/hc/article_attachments/44011574120471)
 
-**Se sua conta possuir mais de uma "Pessoa Jurídica"**, por favor, contate o nosso [suporte](https://ajuda.magis5.com.br/como-abrir-um-suporte-por-bate-papo-na-magis5?hsLang=pt-br). Isso é essencial para assegurar que a atualização do token seja aplicada na conta correta.
+Isso é essencial para assegurar que a atualização do token seja aplicada na conta correta.
 
 Após clicar na conta jurídica correta, você será redirecionado novamente para o Magis5 HUB na tela de **"Marketplaces".**
 

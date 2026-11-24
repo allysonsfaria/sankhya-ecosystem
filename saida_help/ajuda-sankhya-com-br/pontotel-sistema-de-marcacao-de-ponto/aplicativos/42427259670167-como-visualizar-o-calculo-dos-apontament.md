@@ -3,7 +3,7 @@ id: "42427259670167"
 titulo: "Como visualizar o cálculo dos apontamentos diários no Aplicativo Gestão"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427259670167-Como-visualizar-o-c%C3%A1lculo-dos-apontamentos-di%C3%A1rios-no-Aplicativo-Gest%C3%A3o"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Aplicativos"
-atualizado_em: "2026-08-03T13:29:39Z"
+atualizado_em: "2026-11-11T16:12:38Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3329dcede6e64be4eb4b22", "sync_hash_91cd0ba8ec99"]
 ---
 
@@ -48,5 +48,3 @@ Veja como consultar:
 ---
 
 Com o App Gestão, você tem o controle da sua folha na palma da mão, podendo auditar os cálculos diariamente e garantir que tudo esteja correto para o fechamento do mês.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

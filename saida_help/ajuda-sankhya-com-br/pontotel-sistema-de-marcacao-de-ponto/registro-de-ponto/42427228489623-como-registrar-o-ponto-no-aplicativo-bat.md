@@ -3,7 +3,7 @@ id: "42427228489623"
 titulo: "Como registrar o ponto no aplicativo BatePonto"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427228489623-Como-registrar-o-ponto-no-aplicativo-BatePonto"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Registro de Ponto"
-atualizado_em: "2026-08-03T12:50:34Z"
+atualizado_em: "2026-11-11T16:13:46Z"
 rotulos: ["sync_hc", "pontotel_6a3329e438b56ff2a303c207", "sync_hash_59fa1fa95021", "pontotel"]
 ---
 
@@ -60,5 +60,3 @@ Veja o passo a passo:
 ---
 
 O registro do ponto pelo app garante autenticidade, praticidade e está em conformidade com as exigências legais.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

@@ -3,7 +3,7 @@ id: "42427267273623"
 titulo: "Como exportar os dados da Pontotel"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427267273623-Como-exportar-os-dados-da-Pontotel"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Relatórios, Importadores e Exportadores"
-atualizado_em: "2026-08-03T12:50:45Z"
+atualizado_em: "2026-11-11T16:13:42Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_1dcdaa5f1e1f", "pontotel_6a3329f4b1fdaa623d0317f5"]
 ---
 
@@ -39,7 +39,7 @@ Gera um relatório completo com todas as marcações de ponto realizadas pelos e
 Reúne informações detalhadas sobre os apontamentos realizados pelos colaboradores, como horas extras, faltas, atrasos, adicionais noturnos, entre outros eventos que afetam diretamente o cálculo da folha.
 Esse arquivo pode ser gerado nos formatos **TXT** ou **CSV**, conforme a necessidade do sistema de destino. No entanto, **é necessário que ele seja configurado previamente pela equipe de atendimento da Pontotel**, pois cada folha de pagamento possui um layout e regras de leitura específicas.
 
-> ⚠️ **Atenção:** A configuração do arquivo E02 é um serviço personalizado que exige análise técnica, validação do layout da folha de pagamento e horas de desenvolvimento para adequação do arquivo às necessidades da empresa, portanto, possui **custos adicionais**. Entre em contato com nossa equipe para consultar valores e solicitar a parametrização.
+> ⚠️ **Atenção:** A configuração do arquivo E02 é um serviço personalizado que exige análise técnica, validação do layout da folha de pagamento e horas de desenvolvimento para adequação do arquivo às necessidades da empresa, portanto, possui **custos adicionais**.
 
 **E03 – Arquivo para importação de banco de horas**
 Exporta as informações do banco de horas dos empregados, incluindo créditos, débitos e saldo final. Esse arquivo pode ser utilizado em sistemas de folha para cálculo automático de compensações.
@@ -79,5 +79,3 @@ Gera arquivo do tipo XLS voltados especificamente ao controle e integração de 
 ---
 
 A exportação dos dados da Pontotel é uma etapa essencial para manter o alinhamento entre o controle de ponto e o processamento da folha de pagamento, garantindo precisão, segurança e praticidade nas rotinas do RH.
-
-Para mais orientações, consulte os artigos do nosso site de suporte, ou entre em contato conosco através do chat integrado ao site Pontotel Gestão, ou ainda pelo nosso [Whatsapp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

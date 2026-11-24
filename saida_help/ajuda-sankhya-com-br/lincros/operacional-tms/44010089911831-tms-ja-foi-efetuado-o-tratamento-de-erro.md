@@ -3,7 +3,7 @@ id: "44010089911831"
 titulo: "[TMS] - Já foi efetuado o tratamento de erro para o conhecimento de transporte \"XXXXX\" e não pode ser reprocessado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010089911831--TMS-J%C3%A1-foi-efetuado-o-tratamento-de-erro-para-o-conhecimento-de-transporte-XXXXX-e-n%C3%A3o-pode-ser-reprocessado"
 trilha: "Lincros > TMS > Operacional - TMS"
-atualizado_em: "2026-10-05T18:29:23Z"
+atualizado_em: "2026-11-11T16:07:42Z"
 rotulos: ["sync_hc", "lincros", "sync_hash_6e07445cffd8", "lincros_13433327"]
 ---
 
@@ -23,7 +23,7 @@ Caso tenha um CT-e já importado no TMS, e clica-se na opção "Tratar erros", e
 
 ![Imagem 1: Caso tenha um CT-e já importado no TMS, e clica-se na opção "Tratar erros", então ao tentar reimportar o arquivo de…](https://ajuda.sankhya.com.br/hc/article_attachments/44010050301335)
 
-A orientação para correção é que neste caso seja enviado para nosso Suporte Lincros através do e-mail: [atendimento@lincros.com](mailto:atendimento@lincros.com) o XML que está sendo importado, para que possamos realizar este procedimento de importação.
+para que possamos realizar este procedimento de importação.
 
 Este processo é necessário, pois nosso usuário possui uma permissão especial que acaba ignorando estes bloqueios a onde o processo de importação ocorrerá sem que seja apresentada a crítica mencionada acima.
 

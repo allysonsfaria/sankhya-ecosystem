@@ -3,7 +3,7 @@ id: "42427442681111"
 titulo: "Fluxos de aprovação"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427442681111-Fluxos-de-aprova%C3%A7%C3%A3o"
 trilha: "PLOOMES: Automação de propostas  > Propostas e documentos"
-atualizado_em: "2026-08-10T18:03:10Z"
+atualizado_em: "2026-11-11T16:10:20Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452296", "sync_hash_1cdfcfb76d94"]
 ---
 
@@ -80,5 +80,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

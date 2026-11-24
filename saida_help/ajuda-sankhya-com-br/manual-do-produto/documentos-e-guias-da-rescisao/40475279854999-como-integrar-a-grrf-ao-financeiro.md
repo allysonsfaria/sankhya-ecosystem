@@ -3,14 +3,14 @@ id: "40475279854999"
 titulo: "Como integrar a GRRF ao financeiro"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/40475279854999-Como-integrar-a-GRRF-ao-financeiro"
 trilha: "Manual do Produto > Pessoas+ > Rescisão > Documentos e Guias da Rescisão"
-atualizado_em: "2026-10-02T15:45:47Z"
+atualizado_em: "2026-11-06T17:14:05Z"
 rotulos: ["Configuração", "Movimentação Financeira", "Financeiro", "Geração de Guias", "GRRF", "FGTS", "Pessoal+", "ID: br.com.sankhya.rh.GeracaoGuias", "Integração Financeira da Guia de Recolhimento Rescisório do FGTS - GRRF", "Valor p/JAM"]
 ---
 
 # Como integrar a GRRF ao financeiro
 
 **Módulo:** Pessoal+
-**Caminho de Acesso:**Pessoal+ > Rotinas Folha > Geração de Guias
+**Caminho de Acesso:** Pessoal+ > Rotinas Folha > Geração de Guias
 **ID da Tela:** br.com.sankhya.rh.GeracaoGuias
 
 ---
@@ -40,51 +40,52 @@ Antes da integração financeira, é necessário:
 
 ### Jornada de Uso
 
-[GIF animado: Imagem 1: Jornada de Uso](https://ajuda.sankhya.com.br/hc/article_attachments/40476542714775)
+![Ação Integração Financeira do card FGTS RESCISÓRIO](https://ajuda.sankhya.com.br/hc/article_attachments/44833196772503)
 
-1. Acesse a tela**Geração de Guias**(Pessoal+ > Rotinas Folha);
-2. Clique no card **GRRF**;
-3. Selecione a ação **Financeiro**;
+1. Acesse a tela **Geração de Guias** (Pessoal+ > Rotinas Folha);
+2. Clique no card **FGTS RESCISÓRIO**;
+3. Selecione a ação **Integração Financeira**;
 4. Utilize a aba **Geral** para configuração das informações da guia:
 
-   - **Informações Gerais**
+- **Informações Gerais**
 
-     Configure os campos:
+  Configure os campos:
 
-     - **Saldo FGTS**;
-     - **Aviso Prévio**;
-     - **Dissídio**: utilize essa marcação quando houver:
+  - **Saldo FGTS**;
+  - **Aviso Prévio**;
+  - **Dissídio**: utilize essa marcação quando houver:
 
-       - diferenças salariais;
-       - folha complementar;
-       - verbas indenizatórias retroativas.
-     - **Imprimir Mês Anterior**: essa marcação só tem efeito se, no cálculo da rescisão, a opção **Calcula Mês Anterior** também tiver sido marcada.
+    - diferenças salariais;
+    - folha complementar;
+    - verbas indenizatórias retroativas.
+  - **Imprimir Mês Anterior**: essa marcação só tem efeito se, no cálculo da rescisão, a opção **Calcula Mês Anterior** também tiver sido marcada.
 
-       Com as duas opções marcadas, você pode escolher se o campo **25 - Mês Anterior a Rescisão** será impresso na guia.
-   - **Dados da Folha**
+    Com as duas opções marcadas, você pode escolher se o campo **25 - Mês Anterior a Rescisão** será impresso na guia.
+- **Dados da Folha**
 
-     Configure:
+  Configure:
 
-     - **Tipo de Folha**;
-     - **Referência**;
-     - **Vencimento**;
-     - **Empresa**;
-     - **Período de demissão**;
-     - **Seleção de funcionários**.
+  - **Tipo de Folha**;
+  - **Referência**;
+  - **Vencimento**;
+  - **Empresa**;
+  - **Período de demissão**;
+  - **Seleção de funcionários**.
 
-       **⚠️ S**elecione corretamente os trabalhadores que devem compor a integração financeira e confirme.
-   - **Encargos e JAM**
+    **⚠️ S**elecione corretamente os trabalhadores que devem compor a integração financeira e confirme.
+- **Encargos e JAM**
 
-     As seções abaixo são utilizadas para cálculos relacionados a pagamentos fora do prazo.
+  As seções abaixo são utilizadas para cálculos relacionados a pagamentos fora do prazo.
 
-     - **Valores**;
-     - **Valor p/JAM**;
-     - **Encargos**.
+  - **Valores**;
+  - **Valor p/JAM**;
+  - **Encargos**.
+
 5. Após preencher as informações, clique em **Gerar Demonstrativo**.
 
-   O sistema exibirá os valores calculados para conferência antes da integração financeira.
+O sistema exibirá os valores calculados para conferência antes da integração financeira.
 
-   Nessa etapa é possível:
+Nessa etapa é possível:
 
 - validar valores;
 - conferir encargos;
@@ -93,7 +94,7 @@ Antes da integração financeira, é necessário:
 
 6. Após conferir os dados, acesse a aba **Integração Financeira**;
 
-   Configure:
+Configure:
 
 - data de negociação;
 - data de vencimento;
@@ -103,7 +104,7 @@ Antes da integração financeira, é necessário:
 
 7. Após preencher as informações financeiras, clique em **Integrar Financeiro.**
 
-   O sistema realizará a geração dos títulos financeiros vinculados à GRRF.
+O sistema realizará a geração dos títulos financeiros vinculados à GRRF.
 
 ### Pontos de Atenção
 

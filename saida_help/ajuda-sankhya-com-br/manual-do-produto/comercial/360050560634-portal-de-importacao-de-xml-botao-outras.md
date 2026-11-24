@@ -3,7 +3,7 @@ id: "360050560634"
 titulo: "Portal de importação de XML - Botão Outras Opções"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-10-15T21:09:12Z"
+atualizado_em: "2026-11-16T13:31:37Z"
 rotulos: ["CT-e", "Configuração", "WMS", "Movimentação Financeira", "XML", "Importação", "TOP", "Importação Configuração Processamento", "Integração Eficiente: Portal de Importação de XML", "RATFRETESELEC"]
 ---
 
@@ -41,7 +41,7 @@ As Notas Fiscais Eletrônicas de Terceiros que são enviadas para o Recebimento,
 
 Ao acionar esta opção, será aberto o pop-up Preferências para importação do CT-e, onde configuram-se as particularidades acerca da importação do CT-e:
 
-![Imagem 2: Ao acionar esta opção, será aberto o pop-up Preferências para importação do CT-e , onde configuram-se as…](https://ajuda.sankhya.com.br/hc/article_attachments/23474825979415)
+![Imagem 2: Ao acionar esta opção, será aberto o pop-up Preferências para importação do CT-e, onde configuram-se as…](https://ajuda.sankhya.com.br/hc/article_attachments/23474825979415)
 
 Os CT-e's importados podem ser:
 
@@ -57,7 +57,8 @@ Nesta aba, na seção **"Movimentação Financeira"** são definidas as preferê
 
 O campo **"Tipo Operação"** é destinado à indicação de Tipos de Operação - TOP configurados com o modelo de documento **"57 - Conhecimento Transporte Rodoviário Eletrônico"**, bem como, o campo **"Tipo Operação CT-e OS"** comportará os **Tipos de Operação - TOP** que compreenderem o modelo de documento **"67 - Conhecimento de transporte eletrônico OS"**. A referida informação é configurada no cadastro de Tipos de Operação - TOP, aba [Livro Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abalivrofiscal), campo **"Modelo do Documento"**.
 
-**Nota:** caso as opções **"Importar CT-e com Cabeçalho"** e **"Central de Compras"** (seção  Nota de Compra, campo **"Tipo de Importação"**) estejam selecionadas, este campo não será de preenchimento obrigatório.
+| **ℹ️ Nota**  Caso as opções **"Importar CT-e com Cabeçalho"** e **"Central de Compras"** (seção  Nota de Compra, campo **"Tipo de Importação"**) estejam selecionadas, este campo não será de preenchimento obrigatório. |
+| --- |
 
 É importante citar que a opção **"Obtenção do CFOP"** indica a forma com que será calculado o CFOP da nota que está sendo importada. Temos duas opções:
 
@@ -85,24 +86,29 @@ Nesta seção, realize as configurações abaixo para que seja possível criar u
 
 Ao efetuar a marcação **"Importar CT-e p/ Central de Compras"**, será habilitada a rotina de criação do Cabeçalho da Nota na Importação do XML do CT-E no Portal de Importação de XML.
 
-**Observação:** para realizar a importação do CT-e sem que este gere parcela no financeiro, basta habilitar a marcação Importar CT-e com Cabeçalho e informar a TOP utilizada na Nota de Compra configurada com a opção **"Não atualizar"** do campo **"Financeiro"** (localizado na aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral) da tela [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TO)), além disso, é preciso ligar o parâmetro **"Validar Top ATUALFIN na imp. XML - VALTOPFINXML"**.
+| **ℹ️ Nota**  Para realizar a importação do CT-e sem que este gere parcela no financeiro, basta habilitar a marcação Importar CT-e com Cabeçalho e informar a TOP utilizada na Nota de Compra configurada com a opção **"Não atualizar"** do campo **"Financeiro"** (localizado na aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral) da tela [Tipos de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TO)), além disso, é preciso ligar o parâmetro **"Validar Top ATUALFIN na imp. XML - VALTOPFINXML"**. |
+| --- |
 
 Você deve assinalar a marcação **"Processar arquivos XML de CT-e com parceiros duplicados"**, para realizar a importação do XML quando existir dois ou mais parceiros cadastrados com o mesmo CNPJ. Sendo que, o Código do Parceiro registrado na grade  será enviado para o [Portal de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045111953).
 
-O campo **"Tipo de Importação"**apresenta as seguintes opções:
+O campo **"Tipo de Importação"** apresenta as seguintes opções:
 
 - **Movimentação Financeira:** a TOP utilizada no Financeiro do CT-e será a que foi informada no grupo Movimentação Financeira e a nota inserida na Central será confirmada;
 - **Central de Compras:** a TOP utilizada no Financeiro do CT-e será a que foi informada no grupo Nota de Compra e a nota inserida na Central não será confirmada automaticamente.
 
 ![Imagem 3: Com a opção Central de Compras selecionada, deve-se também marcar a opção "Exige" ou "Exige confirmada" no campo "Exige…](https://ajuda.sankhya.com.br/hc/article_attachments/24732320689943) Com a opção Central de Compras selecionada, deve-se também marcar a opção **"Exige"** ou **"Exige confirmada"** no campo **"Exige vínculo com notas"**, seção Exigências de vínculos. Além disso, o parâmetro **"Ratear frete apenas c notas selec no P.Importação - RATFRETESELEC"** deve estar ligado para que o cálculo do custo do CT-e seja realizado.
 
-**Nota:** para importar um XML de CT-e emitido pelo sistema Nota Fiscal Fácil, onde a tag **<tpEmis>** contém o valor 3, configure o campo Tipo de Importação com a opção Central de Compras e habilite a marcação Importar CT-e com Cabeçalho. Assim, ao processar o arquivo XML no [Portal de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML), o sistema importará o CT-e para a [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793).
+| **ℹ️ Nota**  Para importar um XML de CT-e emitido pelo sistema Nota Fiscal Fácil, onde a tag **<tpEmis>** contém o valor 3, configure o campo Tipo de Importação com a opção Central de Compras e habilite a marcação Importar CT-e com Cabeçalho. Assim, ao processar o arquivo XML no [Portal de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354-Portal-de-importa%C3%A7%C3%A3o-de-XML), o sistema importará o CT-e para a [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793). |
+| --- |
 
-**Nota:** quando a opção Central de Compras estiver selecionada, realiza-se a conversão e a informação desta irá preencher o campo **"CFOP"** (Tela Portal de Importação de XML, grade **"Itens"**).
+| **ℹ️ Nota**  Quando a opção Central de Compras estiver selecionada, realiza-se a conversão e a informação desta irá preencher o campo **"CFOP"** (Tela Portal de Importação de XML, grade **"Itens"**). |
+| --- |
 
-**Observação:** ao fazer a importação do XML de um CT-e Tomado através do Portal de importação do XML, com o campo Tipo de Importação configurado com a opção **"Central de Compras"**, fará com que o campo **"Chave CT-e referenciada"** seja gravado no campo **"Chave CT-e de Referência"** da tela [Cadastro Livro ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044607874), gerando a informação no livro e, consequentemente, gerada no registro D100 do EFD/ICMS/IPI.
+| **ℹ️ Nota**  Ao fazer a importação do XML de um CT-e Tomado através do Portal de importação do XML, com o campo Tipo de Importação configurado com a opção **"Central de Compras"**, fará com que o campo **"Chave CT-e referenciada"** seja gravado no campo **"Chave CT-e de Referência"** da tela [Cadastro Livro ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044607874), gerando a informação no livro e, consequentemente, gerada no registro D100 do EFD/ICMS/IPI. |
+| --- |
 
-**Nota:** para que o sistema não atualize o valor de frete, o tipo de importação na seção Nota de Compra deve ser igual à Movimentação Financeira. Além disso, o parâmetro **"Validar Top ATUALFIN na imp. XML - VALTOPFINXML"** deve estar ligado.
+| **ℹ️ Nota**  Para que o sistema não atualize o valor de frete, o tipo de importação na seção Nota de Compra deve ser igual à Movimentação Financeira. Além disso, o parâmetro **"Validar Top ATUALFIN na imp. XML - VALTOPFINXML"** deve estar ligado. |
+| --- |
 
 No campo **"Top p/ Cabeçalho CT-e"** insira a operação que será utilizada na criação do Cabeçalho da Nota na Importação do XML do CT-E no Portal de Importação de XML.
 
@@ -110,16 +116,18 @@ O campo **"Tipo de Negociação"** armazenará qual será o Tipo de Negociação
 
 Para que o financeiro do CT-e seja inserido normalmente, o sistema utiliza o valor informado na tag **<vTPrest>**, ou seja, o próprio valor do desdobramento.
 
-**Nota:** não existe uma tag de vencimento, portanto, será definida da seguinte forma:
-O sistema pegará a data de emissão do CT-e **<dhEmi>** e somará com a quantidade de dias o valor salvo no campo **"Prazo**" da primeira parcela de pagamento informada no Tipo de Negociação, utilizada para inserção do CT-e de Terceiros na Central de Compras; caso não exista valor informado, ou seja, valor igual a zero, o vencimento será a própria data de emissão.
+| **ℹ️ Nota**  Não existe uma tag de vencimento, portanto, será definida da seguinte forma: O sistema pegará a data de emissão do CT-e **<dhEmi>** e somará com a quantidade de dias o valor salvo no campo **"Prazo**" da primeira parcela de pagamento informada no Tipo de Negociação, utilizada para inserção do CT-e de Terceiros na Central de Compras; caso não exista valor informado, ou seja, valor igual a zero, o vencimento será a própria data de emissão. |
+| --- |
 
 Insira no campo **"Serviço Padrão"** o código do serviço a ser utilizado na criação do Cabeçalho da Nota e na geração do Item da Nota.
 
-**Observação:** o campo acima será responsável por carregar os valores de CT-e, desde o desdobramento até os impostos e levar até o Cabeçalho da Nota.
+| **ℹ️ Nota**  O campo acima será responsável por carregar os valores de CT-e, desde o desdobramento até os impostos e levar até o Cabeçalho da Nota. |
+| --- |
 
 Após realizar as configurações acima e processar o arquivo, o sistema informará o Nro. Único do Financeiro gerado; assim, caso acione o botão **"Abrir Documento"** do Portal de Importação de XML, o sistema abrirá a Central de Notas para que se realize todas as tratativas gerencias e fiscais relativas ao CT-e de Terceiros.
 
-**Nota:** será possível visualizar os Cabeçalhos de Notas de Conhecimentos de Transportes através do filtro **"Tipo de Movimento"** localizado nos Portais, desde que, você possua as permissões ao Módulo **"Conhecimento de Transporte"** nos **"Controles de Acessos"**. 
+| **ℹ️ Nota**  Será possível visualizar os Cabeçalhos de Notas de Conhecimentos de Transportes através do filtro **"Tipo de Movimento"** localizado nos Portais, desde que, você possua as permissões ao Módulo **"Conhecimento de Transporte"** nos **"Controles de Acessos"**. |
+| --- |
 
 Através do campo **"Buscar Pedido de Frete por"**, você pode definir como será capturado o **"Nro. Único de Pedido de Frete"**, para que possa realizar o vínculo com o CT-e de Terceiros importado. Este campo possui as seguintes opções:
 
@@ -140,9 +148,11 @@ Através do campo **"Buscar Pedido de Frete por"**, você pode definir como ser�
 
 **"Não foi possível determinar o Pedido de Frete pelo Nro. Pedido de Frete ou Parceiro/Valor! Será necessário efetuar a ligação do Pedido de Frete manualmente!".**
 
-**Observação:** assim, caso alguma das opções retorne com problema ou solicite que você realize a vinculação manual, será apresentada na aba **"Pedido de Frete"** uma lista de pedidos de frete, para que seja possível efetuar a vinculação. Assim, bastará que você selecione o pedido desejado e acione o botão **"Ligar Pedido de Frete ao CT-e"**.
+| **ℹ️ Nota**  Assim, caso alguma das opções retorne com problema ou solicite que você realize a vinculação manual, será apresentada na aba **"Pedido de Frete"** uma lista de pedidos de frete, para que seja possível efetuar a vinculação. Assim, bastará que você selecione o pedido desejado e acione o botão **"Ligar Pedido de Frete ao CT-e"**. |
+| --- |
 
-**Nota:** caso a Importação de XML não esteja liberada para reprocessar, será necessário acionar o botão **"Liberar para Reprocessamento"** e refazer o passo a passo de vinculação manual; feito isto, bastará que seja processado o arquivo e, assim, o sistema dará prioridade para o Pedido de Frete ligado manualmente.
+| **ℹ️ Nota**  Caso a Importação de XML não esteja liberada para reprocessar, será necessário acionar o botão **"Liberar para Reprocessamento"** e refazer o passo a passo de vinculação manual; feito isto, bastará que seja processado o arquivo e, assim, o sistema dará prioridade para o Pedido de Frete ligado manualmente. |
+| --- |
 
 **Sub-seção** **Pedido de Frete**
 
@@ -153,12 +163,14 @@ Os campos **"Centro de Resultado"**, **"Natureza"** e **"Projeto"** possuem as s
 - **Usa do Financeiro:** selecionando-se esta opção, o sistema utilizará as configurações realizadas na seção **"Movimentação Financeira"**;
 - **Usa do Pedido de Frete ou do Financeiro:** quando esta opção for selecionada, o sistema utilizará, primeiramente, os valores do pedido de frete; caso não encontre, utilizará as opções configuradas na seção Movimentação Financeira.
 
-**Observação:** para que seja possível encontrar o Cabeçalho de Nota que representa o Pedido de Frete, será utilizada a seguinte sequência:
+| **ℹ️ Nota**  Para que seja possível encontrar o Cabeçalho de Nota que representa o Pedido de Frete, será utilizada a seguinte sequência: |
+| --- |
 
 - Com o XML do CT-e informado, utilize as NF-e's referenciadas àquele CT-e através da tag <infDoc> do arquivo XML.
 - Após a referenciação das NF-e's, será utilizada a Chave de NF-e, sendo que, as NF-e's que não possuem chave de acesso não serão usadas.
 
-**Nota:** caso o sistema não encontre Chaves de NF-e, será exibida a seguinte mensagem:
+| **ℹ️ Nota**  Caso o sistema não encontre Chaves de NF-e, será exibida a seguinte mensagem: |
+| --- |
 
 **"Não foi possível criar o Cabeçalho do CT-e! Verifique se a opção "Exige vínculo com notas" está marcada e se existe(m) NFe(s) referenciada(s) no XML do CT-e".**
 
@@ -171,7 +183,8 @@ As marcações **"Copiar Rateio"** e **"Copiar Observação do Item"** não depe
 
 - Na Observação do Item, caso não encontre item registrado para o Cabeçalho de Pedido de Frete, será apresentada uma mensagem informando que não foi possível copiar as Observações do Item do Pedido de Frete. Da mesma forma, para o Rateio, não sendo encontrado rateio para o Cabeçalho de Pedido de Frete, também apresenta-se a mensagem informando que não fora possível realizar a cópia do rateio.
 
-**Observação:** a validação não impedirá o processamento de importação, apenas não copiará as informações de observação e rateio do Pedido de Frete para o Cabeçalho de CT-e.
+| **ℹ️ Nota**  A validação não impedirá o processamento de importação, apenas não copiará as informações de observação e rateio do Pedido de Frete para o Cabeçalho de CT-e. |
+| --- |
 
 **Seção** **Exigências de vínculos**
 
@@ -181,9 +194,11 @@ Nesta seção, existe o campo Exige vínculo com notas, que possui as seguintes 
 - **Exige:** através desta opção, o Sankhya Om fará a busca de notas pelas chaves de NF-e do arquivo XML.
 - **Exige confirmada:** caso você selecione esta opção, ao processar a importação, as notas que fazem parte deste CT-e deverão obrigatoriamente, estarem com o status confirmada.
 
-**Observação:** selecionando a opção Exige confirmada, se alguma nota vinculada ao CT-e ainda não estiver com status confirmado, o processamento será interrompido, indicando quais as notas que ainda estão pendentes de confirmação.
+| **ℹ️ Nota**  Selecionando a opção Exige confirmada, se alguma nota vinculada ao CT-e ainda não estiver com status confirmado, o processamento será interrompido, indicando quais as notas que ainda estão pendentes de confirmação. |
+| --- |
 
-**Nota:** para que o Financeiro seja gerado com a Origem igual a **"Estoque"** é necessário que a marcação Exige vínculo com notas esteja selecionada.
+| **ℹ️ Nota**  Para que o Financeiro seja gerado com a Origem igual a **"Estoque"** é necessário que a marcação Exige vínculo com notas esteja selecionada. |
+| --- |
 
 **Observações:**
 
@@ -203,7 +218,8 @@ Ainda sobre a seção Exigências de vínculos, existe a marcação **"Vincular 
 4. A Empresa da nota necessita portar o mesmo CNPJ do destinatário do XML do CT-e;
 5. A nota de compra não pode possuir qualquer vínculo com outro CT-e ou financeiro de frete.
 
-**Nota:** ao ligar o parâmetro **"Importar CTE com cabeçalho validando valor frete? - IMPVALFRECTECAB"**, pode-se realizar o vínculo do pedido de frete por meio da seção Pedido de Frete desta tela manualmente,  se esse vínculo não for realizado de maneira automática pelo sistema. Assim, o valor do frete entre o XML e o pedido de frete será validado.
+| **ℹ️ Nota**  Ao ligar o parâmetro **"Importar CTE com cabeçalho validando valor frete? - IMPVALFRECTECAB"**, pode-se realizar o vínculo do pedido de frete por meio da seção Pedido de Frete desta tela manualmente,  se esse vínculo não for realizado de maneira automática pelo sistema. Assim, o valor do frete entre o XML e o pedido de frete será validado. |
+| --- |
 
 **Seção** **Critério para rateio do valor do frete**
 
@@ -215,7 +231,8 @@ Por fim, na seção Tolerância entre pedido de frete e CT-e, temos o campo **"
 
 Temos ainda considerações importantes para tratar a respeito do CT-e; tais informações podem ser acessadas nos tópicos **"Particularidades do CT-e"**, **"CT-e importado com Pedido de Frete"** e **"Rateio do Frete"**, disponíveis mais abaixo nessa documentação.
 
-**Nota:** trabalhando-se no Portal de importação de XML, a Tributação do CT-e quando este é de Terceiros, também será uma informação que o sistema está apto a importar, alimentando a tag **<CST>**. A Tributação do CT-e, sendo este de terceiro, pode ser informada na Movimentação Financeira, no campo Tributação CT-e (este campo é disponibilizado sempre que o documento for um CT-e). Além disso, na geração dos Livros Fiscais por meio da tela [Geração ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045115953), a Tributação do CT-e quando este é de terceiros, também será gerada.
+| **ℹ️ Nota**  Trabalhando-se no Portal de importação de XML, a Tributação do CT-e quando este é de Terceiros, também será uma informação que o sistema está apto a importar, alimentando a tag **<CST>**. A Tributação do CT-e, sendo este de terceiro, pode ser informada na Movimentação Financeira, no campo Tributação CT-e (este campo é disponibilizado sempre que o documento for um CT-e). Além disso, na geração dos Livros Fiscais por meio da tela [Geração ICMS/IPI](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045115953), a Tributação do CT-e quando este é de terceiros, também será gerada. |
+| --- |
 
 ### Aba CT-e de Emissão Própria
 
@@ -225,7 +242,8 @@ Determina-se nesta aba o Tipo de Operação, o Tipo de Negociação e o Serviço
 
 Para realização da importação de CT-e's de Emissão Própria, é essencial que o [Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) utilizado seja do Tipo de Movimento **"Venda"** (aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abageral)); além disso, na aba [Impressão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaimpresso), o campo CT-e deve estar definido com a opção **"Emissão Própria"**.
 
-**Observação:** na grade principal do Portal de Importação de XML, temos o campo **"Tipo de Importação CT-e"**, onde os documentos serão classificados automaticamente de acordo com a situação em que Tomador do Serviço e Emitente se enquadram no sistema, ou ainda, podem ter sua classificação ajustada manualmente, quando for o caso.
+| **ℹ️ Nota**  Na grade principal do Portal de Importação de XML, temos o campo **"Tipo de Importação CT-e"**, onde os documentos serão classificados automaticamente de acordo com a situação em que Tomador do Serviço e Emitente se enquadram no sistema, ou ainda, podem ter sua classificação ajustada manualmente, quando for o caso. |
+| --- |
 
 Ao ativar a marcação **"Preencher o campo Parceiro Entrega CT-e"**, o sistema preencherá automaticamente com o parceiro destinatário do XML a coluna Parceiro Entrega CT-e e irá buscar no XML o município inicio (**<cMunIni>**) e o município fim (**<cMunFim>**) para preencher o **"Cód. Cid. Inicio CT-e"** e **"Cód. Cid. Fim CT-e"** do [Cabeçalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas#gradecabealho) da [Central de Vendas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044612414-Central-de-Vendas).
 
@@ -237,11 +255,13 @@ Ao ativar a marcação **"Importar CT-e como Documento Anterior"**, os campos da
 
 É necessário determinar o Tipo de Negociação a ser utilizado na emissão do CT-e, bem como os Tipos de Operação - TOP utilizados nos casos de Subcontratação, Redespacho e Redespacho Intermediário.
 
-**Observação:** o sistema só permitirá que sejam informadas TOP's que tenham o **"Tipo de serviço CT-e"** da aba [CT-e/MD-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abactemde) preenchido com o tipo de serviço adequado a cada um dos campos. Além disso, a funcionalidade da aba CT-e como Documento Anterior não se aplica as TOP's que tenham o **"Tipo de movimento"** determinado como **"I-Financeiro"**, visto que a partir dessa rotina serão gerados documentos para emissão de CT-e, os quais devem ser provenientes das Centrais de Notas.
+| **ℹ️ Nota**  O sistema só permitirá que sejam informadas TOP's que tenham o **"Tipo de serviço CT-e"** da aba [CT-e/MD-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abactemde) preenchido com o tipo de serviço adequado a cada um dos campos. Além disso, a funcionalidade da aba CT-e como Documento Anterior não se aplica as TOP's que tenham o **"Tipo de movimento"** determinado como **"I-Financeiro"**, visto que a partir dessa rotina serão gerados documentos para emissão de CT-e, os quais devem ser provenientes das Centrais de Notas. |
+| --- |
 
-No modo grade do Portal de Importação de XML, deve-se selecionar a opção **"Documento Anterior"** no campo Tipo de Importação CT-e. Ao indicar um ou mais CT-e's que estejam classificados como Documento Anterior, quando acionar o botão ![Imagem 4: No modo grade do Portal de Importação de XML , deve-se selecionar a opção "Documento Anterior" no campo Tipo de…](https://ajuda.sankhya.com.br/hc/article_attachments/26557946403479) **"Processar Arquivo(s)"** será aberto o pop-up  **"Informações para importar CT-e como Documento Anterior"** para que seja feita a escolha do Tipo do Serviço e a Empresa que serão considerados para todos os documentos que se enquadrem nesta situação. Assim, de acordo com as configurações da TOP, será gerado um documento na Central de Vendas ou Compras para a emissão do novo CT-e com base do CT-e anterior.
+No modo grade do Portal de Importação de XML, deve-se selecionar a opção **"Documento Anterior"** no campo Tipo de Importação CT-e. Ao indicar um ou mais CT-e's que estejam classificados como Documento Anterior, quando acionar o botão ![Imagem 4: No modo grade do Portal de Importação de XML, deve-se selecionar a opção "Documento Anterior" no campo Tipo de…](https://ajuda.sankhya.com.br/hc/article_attachments/26557946403479) **"Processar Arquivo(s)"** será aberto o pop-up  **"Informações para importar CT-e como Documento Anterior"** para que seja feita a escolha do Tipo do Serviço e a Empresa que serão considerados para todos os documentos que se enquadrem nesta situação. Assim, de acordo com as configurações da TOP, será gerado um documento na Central de Vendas ou Compras para a emissão do novo CT-e com base do CT-e anterior.
 
-**Nota:** o documento não será confirmado automaticamente, pois nesse momento, deve-se  acrescentar informações específicas para emissão do CT-e, como, serviço, valor, dados do seguro, dentre outros.
+| **ℹ️ Nota**  O documento não será confirmado automaticamente, pois nesse momento, deve-se  acrescentar informações específicas para emissão do CT-e, como, serviço, valor, dados do seguro, dentre outros. |
+| --- |
 
 Sendo assim, o financeiro será incluído na Movimentação Financeira, de acordo com as configurações da TOP, após a confirmação do documento.
 
@@ -249,7 +269,8 @@ Sendo assim, o financeiro será incluído na Movimentação Financeira, de acord
 
 ## Configuração para liberações de divergências
 
-**Importante:** para utilização desta opção, na tela de [Acessos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044596854-Acessos), a opção **"Configurar"**, correspondente à tela Portal de importação de XML deve estar assinalada para os que poderão efetuar tal procedimento e irá proceder com a análise/liberação através da tela [Liberação de Limites](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601034-Libera%C3%A7%C3%A3o-de-Limites).
+| **⚠️ Atenção**  Para utilização desta opção, na tela de [Acessos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044596854-Acessos), a opção **"Configurar"**, correspondente à tela Portal de importação de XML deve estar assinalada para os que poderão efetuar tal procedimento e irá proceder com a análise/liberação através da tela [Liberação de Limites](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044601034-Libera%C3%A7%C3%A3o-de-Limites). |
+| --- |
 
 Acionando a opção Configuração para liberações de divergências será aberto o pop-up de mesmo nome, onde determinam-se as medidas a serem tomadas quando ao importar-se um XML existam aspectos em desacordo:
 
@@ -257,7 +278,7 @@ Acionando a opção Configuração para liberações de divergências será abe
 
 A marcação **"Exigir liberação p/ impostos"**, quando efetuada, e na importação de um XML existir uma divergência a esse respeito, esta será solucionada apenas com a liberação de um responsável. O liberador deverá ter para ele configurada, a liberação do evento **"76 - Diferença de impostos"** (tela [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios), botão [Outras Opções...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597874-Usu%C3%A1rios#outrasop%C3%A7%C3%B5es), opção **"Limites para Liberação"**).
 
-**Converter a origem dos produtos?:**se essa opção estiver ativada e o XML contiver produtos importados com códigos de origem 1 ou 6, o sistema pode solicitar um evento de liberação de divergências para ajustar diferenças na **"Origem do produto"** dentro do Cadastro de Produtos, na aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abageral). Isso acontece quando a origem informada no XML não corresponde ao que está configurado no sistema.
+**Converter a origem dos produtos?:** se essa opção estiver ativada e o XML contiver produtos importados com códigos de origem 1 ou 6, o sistema pode solicitar um evento de liberação de divergências para ajustar diferenças na **"Origem do produto"** dentro do Cadastro de Produtos, na aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abageral). Isso acontece quando a origem informada no XML não corresponde ao que está configurado no sistema.
 
 Para que a referida marcação esteja ativa, o campo **"Com diferença de NCM, CEST, Origem ou FCI"** deve estar diferente da opção **"Não considerar divergência"**.
 
@@ -297,14 +318,17 @@ Neste pop-up é disponibilizado o campo **"Importar transportadora"** que tem po
 
 Efetuando a marcação **"Atualizar informações de combustível do produto conforme o XML"**, os campos correspondentes às informações de combustível no Cadastro de Produtos (aba [Combustível](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abacombustvel)) serão atualizados, onde o campo **"Percentual de mistura GLP"** receberá o valor da tag **<pGLP>** e o campo Descrição ANP, recebe o valor da tag **<descANP>**; tal atualização irá ocorrer, apenas se o campo **"Gênero"** também presente no Cadastro de Produtos, aba [Impostos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abaimpostos), estiver definido como 27 - Combustíveis minerais, óleos minerais e produtos de sua destilação, matérias betuminosas, ceras minerais.
 
-**Observação:** o sistema irá realizar a importação dos dados correspondentes aos campos **"Percentual de mistura de Gás Natural Nacional"**, **"Percentual de mistura de Gás Natural Importado"** e **"Valor de Partida GLP (sem ICMS)"**; como mencionado acima, para que a importação ocorra, é necessário que o item seja do gênero 27 - Combustíveis minerais, óleos minerais e produtos de sua destilação, matérias betuminosas, ceras minerais (Cadastro de Produtos, aba Impostos, campo Gênero).
+| **ℹ️ Nota**  O sistema irá realizar a importação dos dados correspondentes aos campos **"Percentual de mistura de Gás Natural Nacional"**, **"Percentual de mistura de Gás Natural Importado"** e **"Valor de Partida GLP (sem ICMS)"**; como mencionado acima, para que a importação ocorra, é necessário que o item seja do gênero 27 - Combustíveis minerais, óleos minerais e produtos de sua destilação, matérias betuminosas, ceras minerais (Cadastro de Produtos, aba Impostos, campo Gênero). |
+| --- |
 
 Ao realizar a marcação **"Atualizar código da Anvisa do produto conforme o XML"**, o campo Cód. ANVISA presente na aba [Medicamentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos-#abamedicamentos) do Cadastro de Produtos será atualizado; porém, essa atualização somente irá ocorrer, se o campo Gênero também presente no Cadastro de Produtos, aba Impostos, estiver definido como 30 - Produtos farmacêuticos; este campo irá receber do XML, a informação presente na tag **<cProdANVISA>**.
 
 Quando a marcação **“Utilizar CST calculado pelo sistema habilitada”** estiver habilitada, o sistema a calcula o CST durante a importação da nota fiscal, com base nas regras configuradas.
 
 - Só terá efeito se no campo **"Cálculo de ICMS, IPI e ISS"** da TOP estiver preenchido como **"Calcula e digita"**.
+
 - O CST será realmente calculado apenas se não houver divergência de impostos entre o XML e as regras do sistema.
+
 - Se houver divergência, mesmo com a opção marcada, o sistema manterá o CST do arquivo XML.
 
 Ao habilitar a marcação **"Atualizar Referência do Produto conforme código EAN do XML"** e importar o XML da NF-e de compra onde exista vínculo de produto equivalente, o sistema atualizará a informação do campo **"Referência"** da aba [Geral](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos#abageral) do [Cadastro de Produtos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045112113-Cadastro-de-Produtos) com a informação da tag **<cEAN>** do XML em cada produto.
@@ -313,7 +337,8 @@ Ao realizar a marcação **"Utilizar tributação calculada pelo sistema"**, o s
 
 A marcação **"Converter CST de ST do XML para CST cobrada anteriormente"** determina que o sistema realize a conversão da tributação antes de incluí-la na nota. Esta é uma configuração que atende à ocasiões específicas, em que estas possuam substituição tributária, ou seja, as CST's 010, 030 ou 070 serão convertidas para uma tributação de ST cobrada anteriormente, CST 060.
 
-**Nota:** as duas últimas marcações mencionadas são relacionadas ao tratamento das Divergências de Impostos.
+| **ℹ️ Nota**  As duas últimas marcações mencionadas são relacionadas ao tratamento das Divergências de Impostos. |
+| --- |
 
 Com a marcação **"Desconsiderar validação de divergência de ST com Garantido integra"** habilitada, se o campo do item CODOBSPADRAO(default 0) estiver com o valor igual ao valor do parâmetro CODOBSGARANTIDO(default 0) e a soma de ICMS ST for igual a zero, as divergências de imposto na tela Portal de importação serão anuladas. Portanto, mesmo se ocorrer uma mudança de impostos entre a compra (XML) e o pedido vinculado (Central), não será visualizada pelo usuário.
 
@@ -325,19 +350,23 @@ Se esta opção não for marcada, o sistema não fará a divergência das inform
 
 Quando a marcação **"Permitir selecionar parceiros com mesmo CNPJ do emitente"** for efetuada, será possível realizar a alteração do Parceiro após a importação do arquivo; porém, apenas os Parceiros que encontram-se selecionados como **"Fornecedores"** e que não possuam o mesmo CNPJ correspondente ao XML serão aceitos.
 
-**Observação:** somente será possível realizar a alteração do Parceiro quando a tela estiver em modo grade.
+| **ℹ️ Nota**  Somente será possível realizar a alteração do Parceiro quando a tela estiver em modo grade. |
+| --- |
 
-**Nota:** se o Cód. Parceiro Transportadora que você deseja inserir estiver cadastrado na tela [Central de Certificações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110053-Central-de-Certifica%C3%A7%C3%B5es) o sistema o permitirá que seja salvo, caso contrário, será exibida a seguinte mensagem:
+| **ℹ️ Nota**  Se o Cód. Parceiro Transportadora que você deseja inserir estiver cadastrado na tela [Central de Certificações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045110053-Central-de-Certifica%C3%A7%C3%B5es) o sistema o permitirá que seja salvo, caso contrário, será exibida a seguinte mensagem: |
+| --- |
 
 **"Existe notas que não foram importadas porque o usuário não tem acesso para utilizar o parceiro X".**
 
-**Importante:** apesar de serem apresentados os Parceiros que você possui a permissão de trabalhar, apenas será permitida a alteração destes através da digitação do Código do Parceiro, caso contrário, será exibida a seguinte mensagem:
+| **⚠️ Atenção**  Apesar de serem apresentados os Parceiros que você possui a permissão de trabalhar, apenas será permitida a alteração destes através da digitação do Código do Parceiro, caso contrário, será exibida a seguinte mensagem: |
+| --- |
 
 **"Existe notas que não foram importadas porque o usuário não tem acesso para utilizar o parceiro X".**
 
 Ao selecionar a marcação **"Importar dados do Intermediador?"**, o sistema irá adicionar os dados do XML dos campos **"Indicador de Presença para NF-e/NFC-e"**, **"Indicador de Intermediador/Marketplace"** e **"Intermediador de Transação"** aos campos de mesmo nome no [cabeçalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#gradecabealho) das [Centrais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras).
 
-**Nota:** a informação do campo Indicador de Intermediador/Marketplace, é provinda do XML em formato de CPF/CNPJ, de forma que, o XML do campo mencionado será preenchido com o código do Parceiro. Se o cadastro deste não houver um CPF/CNPJ cadastrado, o campo ficará vazio.
+| **ℹ️ Nota**  A informação do campo Indicador de Intermediador/Marketplace, é provinda do XML em formato de CPF/CNPJ, de forma que, o XML do campo mencionado será preenchido com o código do Parceiro. Se o cadastro deste não houver um CPF/CNPJ cadastrado, o campo ficará vazio. |
+| --- |
 
 No campo **"Modelo de importação para Produtor Rural"** informe o modelo fixo e específico a ser utilizado para importação para parceiros fornecedores que são Produtores Rurais.
 
@@ -361,7 +390,8 @@ O campo **"Opção para Data de Previsão de Entrega"** permite definir como ser
 - Ordenar pela data de previsão de entrega do item da nota;
 - Buscar mais de uma data de previsão de entrega para cada item da nota.
 
-**Nota:** ao realizar o vínculo entre o Pedido de Compra e a Nota de Compra através da Importação do XML e, utilizando o cadastro de **"Unidades Alternativas"** para os Produtos, pode ocorrer algumas divergências de quantidades devido aos arredondamentos, fazendo com que os pedidos encontrem-se pendentes.
+| **ℹ️ Nota**  Ao realizar o vínculo entre o Pedido de Compra e a Nota de Compra através da Importação do XML e, utilizando o cadastro de **"Unidades Alternativas"** para os Produtos, pode ocorrer algumas divergências de quantidades devido aos arredondamentos, fazendo com que os pedidos encontrem-se pendentes. |
+| --- |
 
 Para evitar esse comportamento, localize no pop-up **Preferências para importação de NF-e** o campo **Variação máxima da quantidade em percentual,** que permite criar uma margem de tolerância para pequenas diferenças de quantidade entre o pedido de compra e o XML da nota fiscal. Assim, os pedidos não ficam pendentes por divergências de arredondamento,  especialmente no uso de unidades de medida diferentes.
 
@@ -378,7 +408,8 @@ Informando uma TOP no campo **"Top para simulação de impostos"**, será possí
 
 No campo **"Validar controle adicional"** teremos as opções **"Validar"** e **"Não validar"**, em que a opção Validar buscará informações do controle adicional no item do pedido para realizar o vínculo. Caso você selecione a opção Não validar, o sistema irá vincular o item do pedido sem necessidade do controle adicional.
 
-**Observação:** a opção **"Validar"** só terá efeito se, na TOP de importação do documento, na aba [Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaestoque), estiver ativada a marcação **"Exige conferência"**. Caso contrário, o vínculo não será realizado.
+| **ℹ️ Nota**  A opção **"Validar"** só terá efeito se, na TOP de importação do documento, na aba [Estoque](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abaestoque), estiver ativada a marcação **"Exige conferência"**. Caso contrário, o vínculo não será realizado. |
+| --- |
 
 Os campos **"Centro do Resultado"**, **"Natureza"**, **"Projeto"**, **"Comprador"** e **"Tipo de negociação"** deverão ser configurados para que os mesmos sejam aproveitados do Pedido de Compra na inserção da Nota de Compra pela importação do seu arquivo XML. Desta forma, estes campos possuem as seguintes opções para seleção:
 
@@ -386,14 +417,17 @@ Os campos **"Centro do Resultado"**, **"Natureza"**, **"Projeto"**, **"Comprador
 - **Pedido do XML ou Modelo:** ao importar o XML e esta opção encontrar-se selecionada, fará com que o sistema encontre o Pedido de Compra a partir da tag **<xPed>** e, caso seja localizada a informação em comum entre o(s) pedido(s) disponível(is), a mesma deverá ser utilizada e preenchida na grade do Portal de Importação; de forma contrária, não sendo encontrada, a informação será preenchida de acordo com o Modelo de Importação de XML vinculado às Preferências da Empresa.
 - **Pedido do XML ou Pedido Ligado Manualmente:** caso esta opção esteja selecionada, ao importar o XML, o sistema encontrará o Pedido de Compra a partir da tag **<xPed>** e, caso seja localizada a informação em comum entre o(s) pedido(s) disponível(is), esta deverá ser aproveitada e preenchida na grade do Portal; sendo encontrado mais de um pedido a partir desta tag e estes possuírem informações diferentes, a informação não será preenchida na grade do Portal.
 
-**Nota:** Não sendo encontrado qualquer pedido a partir desta tag, ocorrerão divergências de pedidos ligados e, assim que esta divergência for solucionada, no momento da validação da importação, a informação será aproveitada de acordo com o(s) pedido(s) ligado(s) manualmente na aba Pedidos do Portal de importação de XML, sendo que, poderão ser ligados dois ou mais pedidos.
+| **ℹ️ Nota**  Não sendo encontrado qualquer pedido a partir desta tag, ocorrerão divergências de pedidos ligados e, assim que esta divergência for solucionada, no momento da validação da importação, a informação será aproveitada de acordo com o(s) pedido(s) ligado(s) manualmente na aba Pedidos do Portal de importação de XML, sendo que, poderão ser ligados dois ou mais pedidos. |
+| --- |
 
-**Observação:** A informação apenas será aproveitada caso a mesma seja encontrada de forma comum entre os pedidos; caso os pedidos ligados manualmente não possuam as informações em comum, estas não serão preenchidas na grade do Portal.
+| **ℹ️ Nota**  A informação apenas será aproveitada caso a mesma seja encontrada de forma comum entre os pedidos; caso os pedidos ligados manualmente não possuam as informações em comum, estas não serão preenchidas na grade do Portal. |
+| --- |
 
 - **Pedido do XML ou Pedido Ligado Manualmente ou Modelo:** esta opção quando selecionada, terá o mesmo comportamento da opção anterior, com a diferença de que, no momento em que os pedidos ligados manualmente possuírem informações diferentes, esta será preenchida e aproveitada de acordo com o Modelo de Importação de XML vinculado às Preferências da Empresa.
 - **Pedido do XML ou Pedido Ligado Manualmente ou Rateio:** esta opção se aplica apenas aos campos Centro do Resultado, Natureza e Projeto. Ao selecioná-la, na importação do XML, se encontrado mais de um pedido com número igual ao xPed do XML e estes tiverem informações iguais, os dados do CR, Natureza e Projeto dos pedidos vinculados serão utilizados no cabeçalho da nota e no Portal, sem realização de rateio. Caso os pedidos de compra lançados tenham CR, Natureza e Projeto diferentes, no cabeçalho da nota e no Portal serão usados os dados do pedido de maior valor, configurados no Modelo de importação de XML vinculado às Preferências da Empresa. Além disso, será realizado o rateio proporcionalizado de acordo com os CR, Naturezas e Projetos.
 
-**Importante:** Todos os comportamentos acima mencionados apenas serão executados quando a TOP de Compra exigir ligação de pedido no momento de Importar o XML, Processar o mesmo ou Validar a Importação.
+| **⚠️ Atenção**  Todos os comportamentos acima mencionados apenas serão executados quando a TOP de Compra exigir ligação de pedido no momento de Importar o XML, Processar o mesmo ou Validar a Importação. |
+| --- |
 
 Desta forma, diante do exposto acima, as informações referente à Centro do Resultado, Natureza, Projeto, Comprador e Tipo de negociação poderão ser aproveitadas de forma automática, sem que seja necessário alterar a Nota de Compra após sua inserção na Central de Compras; além disto, estas mesmas informações poderão ser alteradas manualmente no pop-up Preferências para importação de NF-e caso não possam ser obtidas automaticamente através dos Pedidos de Compras.
 
@@ -409,25 +443,30 @@ Em relação ao campo **"Validação do Financeiro"**, este permitirá que você
 - **Usar do sistema:** selecionando esta opção, ao processar o XML, não será validada a divergência financeira, sendo que, a Movimentação Financeira gerada para a nota importada deverá encontrar-se de acordo com o Tipo de Negociação configurado para a nota que será inserida, ou seja, deve-se respeitar a negociação financeira do sistema.
 - **Usar do arquivo:** em relação à esta opção, quando selecionada, realizasse o processamento do XML, não será validada a divergência financeira e, a Movimentação Financeira gerada para a nota importada deverá estar em conformidade com o arquivo XML, ou seja, obedecendo a negociação financeira do XML; caso o XML não possua negociação financeira, será utilizada, automaticamente, a negociação financeira do sistema.
 
-**Nota:** para verificar se o XML possui ou não uma negociação financeira, bastará validar a existência da tag **<cobr>**; existindo, isto indicará que o XML possui negociação financeira, caso contrário, o mesmo não possui.
+| **ℹ️ Nota**  Para verificar se o XML possui ou não uma negociação financeira, bastará validar a existência da tag **<cobr>**; existindo, isto indicará que o XML possui negociação financeira, caso contrário, o mesmo não possui. |
+| --- |
 
 - **Validar:** trata-se de comportamento padrão do sistema. Selecionando esta opção, ao processar o XML, será avaliada a divergência financeira para que o usuário decida qual será importada.
 
-**Importante:** nos casos em que houver geração de Movimentação Financeira na inserção da nota a partir do processamento, esta apenas será gerada caso o Tipo de Operação - TOP usado encontre-se configurado para Atualizar Financeiro; caso contrário, não deverá ser avaliada a divergência financeira existente, mesmo que esteja configurada para isto, tampouco deverá ser gerada qualquer Movimentação Financeira para a nota inserida.
+| **⚠️ Atenção**  Nos casos em que houver geração de Movimentação Financeira na inserção da nota a partir do processamento, esta apenas será gerada caso o Tipo de Operação - TOP usado encontre-se configurado para Atualizar Financeiro; caso contrário, não deverá ser avaliada a divergência financeira existente, mesmo que esteja configurada para isto, tampouco deverá ser gerada qualquer Movimentação Financeira para a nota inserida. |
+| --- |
 
 Através do campo **"Cópia de Rateio"**, no processo de ligação de pedidos feito no Portal de Importação de XML, será possível copiar o(s) rateio(s) do(s) pedido(s) de compra para a nota importada.
 
-**Observação:** esta funcionalidade será aplicada na ligação dos pedidos automáticos feitos pela tag **<xPed>** e na ligação manual realizada, quando ocorrerem divergências de pedidos ligados.
+| **ℹ️ Nota**  Esta funcionalidade será aplicada na ligação dos pedidos automáticos feitos pela tag **<xPed>** e na ligação manual realizada, quando ocorrerem divergências de pedidos ligados. |
+| --- |
 
 O campo **"Valor limite aceitável de divergência de ICMS-ST"** funcionará apenas quando a marcação **"Apura divergência de ICMS-ST"** estiver selecionada. Assim, informe o valor em R$ (reais) aceitável de divergência para o imposto de ICMS-ST.
 
-**Nota:** desta forma, deverão ir para a rotina de [Apuração de Divergências de ICMS-ST](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595094) as notas que possuam as condições abaixo no Portal de Importação do XML:
+| **ℹ️ Nota**  Desta forma, deverão ir para a rotina de [Apuração de Divergências de ICMS-ST](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044595094) as notas que possuam as condições abaixo no Portal de Importação do XML: |
+| --- |
 
 - Item com ST no XML importado X item sem o ST calculado no Sankhya Om;
 - Item sem o ST no XML importado X item com ST calculado no Sankhya Om;
 - Item com ST no XML importado X item com ST calculado no Sankhya Om e que a divergência de valores seja acima de R$0,50.
 
-**Importante:** nosso sistema possui o seguinte comportamento na importação de uma NF-e pelo Portal de Importação de XML:
+| **⚠️ Atenção**  Nosso sistema possui o seguinte comportamento na importação de uma NF-e pelo Portal de Importação de XML: |
+| --- |
 
 - O campo **"Dt. Negociação"** da nota utiliza o valor da tag **<dhEmi>**;
 - Os campos **"Dt. Entrada"** e **"Dt. Saída"** possuem duas regras:
@@ -460,19 +499,21 @@ Através do campo **"Configuração data extemporânea"** você escolhe a quanti
 - Após 30 dias;
 - Após 45 dias;
 
-**Observação:** a contagem é feita a partir da data de negociação caso seja nota de emissão própria e, a partir da data de entrada e saída, se for de terceiro.
+| **ℹ️ Nota**  A contagem é feita a partir da data de negociação caso seja nota de emissão própria e, a partir da data de entrada e saída, se for de terceiro. |
+| --- |
 
 Assim, ao acessar a nota na Central, após a importação/processamento do XML, o campo **"Data extemporânea"** apresentará a data de processamento do XML pelo sistema.
 
 A marcação **"Permitir vinculo Manual para NFe Devolução para NFe Venda"** quando efetuada, determina se o Portal de Importação permitirá o vínculo manualmente das referências entre as NFe de Devolução e NFe de Venda.
 
-**Nota:** durante o processamento do arquivo importado, caso o XML da nota de devolução apresente alguma inconsistência com relação à nota de origem, será exibida a mensagem abaixo:
+| **ℹ️ Nota**  Durante o processamento do arquivo importado, caso o XML da nota de devolução apresente alguma inconsistência com relação à nota de origem, será exibida a mensagem abaixo: |
+| --- |
 
 **"Devolver nota com erro de validação".**
 
 Assim, a aba **"Seleção de notas de venda"** será habilitada na tela Portal de importação de XML, contendo as notas de venda do mesmo parceiro da nota de devolução para serem vinculadas:
 
-![Imagem 8: Assim, a aba "Seleção de notas de venda" será habilitada na tela Portal de importação de XML , contendo as notas de…](https://ajuda.sankhya.com.br/hc/article_attachments/7631791472919)
+![Imagem 8: Assim, a aba "Seleção de notas de venda" será habilitada na tela Portal de importação de XML, contendo as notas de…](https://ajuda.sankhya.com.br/hc/article_attachments/7631791472919)
 
 Ainda nessa aba, na grade **"Itens disponíveis"**, caso você queira editar a quantidade de produtos disponíveis, clique duas vezes sobre a coluna **"Disponível"** e informe o valor desejado.
 
@@ -482,9 +523,12 @@ Para efetuar a importação do arquivo utilizando a opção **"Usar Impostos do 
 
 **A opção “Realizar conversão do CST de IPI do XML” nas Preferências para importação de NF-e está marcada e não foi possível encontrar CST de IPI no XML. Verifique a opção marcada."**
 
-Quando a marcação **"Considerar valores de IPI da nota de Venda na nota da Devolução de Venda"** for habilitada, ao importar uma nota de Devolução de Venda de terceiro com o campo **"Chave NF-e"** do cabeçalho preenchido e, consequentemente esta seja referenciada na tag **<refNFe>**, ao processar a nota o sistema irá recuperar os valores do IPI da nota fiscal da nota de venda e aplicá-las na Devolução desta. 
+Quando a marcação **"Considerar valores de IPI da nota de Venda na nota da Devolução de Venda"** for habilitada, ao importar uma nota de Devolução de Venda de terceiro com o campo **"Chave NF-e"** do cabeçalho preenchido e, consequentemente esta seja referenciada na tag **<refNFe>**, ao processar a nota o sistema irá recuperar os valores do IPI da nota fiscal da nota de venda e aplicá-las na Devolução desta.
 
-**Observação:** o valor do IPI será proporcionalizado em caso de devolução de venda parcial.
+O valor do IPI será proporcionalizado em caso de devolução de venda parcial. A forma como essa proporção é calculada depende do parâmetro **Considerar proporção do IPI por quantidade na devolução de venda? - COMPROPIPIDEV**, descrito em [Parâmetros - Portal de importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360051315453). Com o parâmetro habilitado, a proporção é calculada pela quantidade devolvida, convertida para a unidade de cadastro do produto; com o parâmetro desabilitado, a proporção é calculada pelo valor dos itens.
+
+| **ℹ️ Nota**  Em devoluções integrais, com o parâmetro habilitado, a base de cálculo e o valor do IPI da devolução serão iguais aos da nota de venda de origem, mesmo que a unidade informada no XML do parceiro seja diferente da unidade cadastrada no sistema. |
+| --- |
 
 Caso queira que a tag **<vIPIDevol>** seja gerada e destacada no xml, o sistema deve ser configurado da seguinte maneira:
 
@@ -501,7 +545,8 @@ Com a marcação **"Considerar CFOP de bonificação na importação do XML"** 
 
 Porém, com a marcação acima desligada, ao importar um XML com produtos que contêm a tag **<CFOP>** igual 5910 ou 6910 e abri-lo na [Central de Compras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras), o sistema irá aplicar a regra de conversão e cálculo do CFOP conforme os campos das seções **"CFOP's para FORA do estado"** e **"CFOP's para DENTRO do estado"** do [Cadastro no Tipo de Operação - TOP](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP) (aba [Livro Fiscal](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603114-Tipos-de-Opera%C3%A7%C3%A3o-TOP#abalivrofiscal)).
 
-**Observação:** para que o sistema realize a conversão do CFOP, além da marcação Considerar CFOP de bonificação na importação do XML acionada, o campo **"Tipo NF-e"** da tela [Portal de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354#inclusodosarquivosnoportal) deve ser configurado com a opção **"NF-e Normal Compra"**.
+| **ℹ️ Nota**  Para que o sistema realize a conversão do CFOP, além da marcação Considerar CFOP de bonificação na importação do XML acionada, o campo **"Tipo NF-e"** da tela [Portal de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044594354#inclusodosarquivosnoportal) deve ser configurado com a opção **"NF-e Normal Compra"**. |
+| --- |
 
 A marcação **"Gravar chaves referenciadas não vinculadas"** ativa a gravação das chaves referenciadas inexistentes no sistema, junto ao cabeçalho da nota. Além disso, ela ativa a aba **“Chave Referenciada”** no Cabeçalho do Portal de Importação do XML.
 
@@ -534,27 +579,33 @@ Através deste pop-up serão inseridas as informações que irão possibilitar a
 
 - Na aba [Livros Fiscais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abalivrosfiscais), acione a marcação **"Importa NF-e de emissão própria?"**.
 
-**Importante:** o sistema suportará a importação de NF-e Emissão Própria de empresa optante pelo Simples Nacional via Portal de Importação de XML. Para isso, ressalta-se que além dos XML emitidos com CRT 3 - Regime Normal, o sistema validará também os CRT abaixo:
+| **⚠️ Atenção**  O sistema suportará a importação de NF-e Emissão Própria de empresa optante pelo Simples Nacional via Portal de Importação de XML. Para isso, ressalta-se que além dos XML emitidos com CRT 3 - Regime Normal, o sistema validará também os CRT abaixo: |
+| --- |
 
 1 - Simples Nacional (<CRT>1</CRT>);
 
 2 - Simples Nacional - excesso de sublimite da receita bruta (<CRT>2</CRT>).
 
-**Observação:** o Tipo de Negociação utilizado irá determinar como serão gerados os financeiros das notas importadas.
+| **ℹ️ Nota**  O Tipo de Negociação utilizado irá determinar como serão gerados os financeiros das notas importadas. |
+| --- |
 
 Será possível realizar a importação de NF-e de Compra de Emissão Própria e o Parceiro com CPF/CNPJ iguais e IE diferentes, desde que o campo **"Tipo de Operação para Compra"** encontre-se preenchido com a TOP a ser utilizada e a marcação **"Considera Inscrição Estadual para seleção do parceiro da importação"** esteja efetuada.
 
-Também é possível efetuar a importação de NF-e de Venda de Emissão Própria e o Parceiro com CPF/CNPJ iguais e IE diferentes, desde que o campo **"Tipo de Operação para Venda"** esteja preenchido com a TOP de venda a ser utilizada e a marcação Considera Inscrição Estadual para seleção do parceiro da importação esteja acionada. 
+Também é possível efetuar a importação de NF-e de Venda de Emissão Própria e o Parceiro com CPF/CNPJ iguais e IE diferentes, desde que o campo **"Tipo de Operação para Venda"** esteja preenchido com a TOP de venda a ser utilizada e a marcação Considera Inscrição Estadual para seleção do parceiro da importação esteja acionada.
 
-**Observação:** quando a marcação Considera Inscrição Estadual para seleção do parceiro da importação estiver realizada, o sistema buscará o Parceiro por IE e CPF/CNPJ iguais à informação constante no XML.
+| **ℹ️ Nota**  Quando a marcação Considera Inscrição Estadual para seleção do parceiro da importação estiver realizada, o sistema buscará o Parceiro por IE e CPF/CNPJ iguais à informação constante no XML. |
+| --- |
 
-**Nota:** se a empresa emitente da NF-e possuir a configuração do campo Importa NF-e de emissão própria? e emitir a nota no Portal de Vendas, esta será importada como uma nota de Terceiros. A nota em questão também será importada dessa forma, caso seja emitida no Portal de Importação de XML e confirmada por meio do Portal de Vendas.
+| **ℹ️ Nota**  Se a empresa emitente da NF-e possuir a configuração do campo Importa NF-e de emissão própria? e emitir a nota no Portal de Vendas, esta será importada como uma nota de Terceiros. A nota em questão também será importada dessa forma, caso seja emitida no Portal de Importação de XML e confirmada por meio do Portal de Vendas. |
+| --- |
 
 Ao selecionar a marcação **"Importar dados do Intermediador?"**, o sistema irá adicionar os dados do XML dos campos **"Indicador de Presença para NF-e/NFC-e"**, **"Indicador de Intermediador/Marketplace"** e **"Intermediador de Transação"** aos campos de mesmo nome no [cabeçalho](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras#gradecabealho) das [Centrais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045106793-Central-de-Compras).
 
-**Nota:** a informação do campo Indicador de Intermediador/Marketplace, é provinda do XML em formato de CPF/CNPJ, de forma que, o XML do campo mencionado será preenchido com o código do Parceiro. Se o cadastro deste não houver um CPF/CNPJ cadastrado, o campo ficará vazio.
+| **ℹ️ Nota**  A informação do campo Indicador de Intermediador/Marketplace, é provinda do XML em formato de CPF/CNPJ, de forma que, o XML do campo mencionado será preenchido com o código do Parceiro. Se o cadastro deste não houver um CPF/CNPJ cadastrado, o campo ficará vazio. |
+| --- |
 
-**Observação**: a configuração do campo "Top para simulação de impostos" nas 'Preferências para importação de NF-e' influência diretamente na geração da nota de emissão própria. Caso a nota gerada não seja a configurada com a top  como emissão própria, analisar o campo 'Top para simulação de impostos'
+| **ℹ️ Nota**  A configuração do campo "Top para simulação de impostos" nas 'Preferências para importação de NF-e' influência diretamente na geração da nota de emissão própria. Caso a nota gerada não seja a configurada com a top  como emissão própria, analisar o campo 'Top para simulação de impostos' |
+| --- |
 
 A documentação abaixo foi inserida no artigo Portal de importação de XML - Botão Outras Opções:
 
@@ -563,7 +614,8 @@ Em relação ao campo **"Validação do Financeiro"**, este permitirá que você
 - **Usar do sistema:** selecionando esta opção, ao processar o XML, não será validada a divergência financeira, sendo que, a Movimentação Financeira gerada para a nota importada deverá encontrar-se de acordo com o Tipo de Negociação configurado para a nota que será inserida, ou seja, deve-se respeitar a negociação financeira do sistema.
 - **Usar do arquivo:** em relação a esta opção, quando selecionada, realizasse o processamento do XML, não será validada a divergência financeira e, a Movimentação Financeira gerada para a nota importada deverá estar em conformidade com o arquivo XML, ou seja, obedecendo à negociação financeira do XML; caso o XML não possua negociação financeira, será utilizada, automaticamente, a negociação financeira do sistema.
 
-**Nota:** para verificar se o XML possui ou não uma negociação financeira, bastará validar a existência da tag **<cobr>**; existindo, isto indicará que o XML possui negociação financeira, caso contrário, o mesmo não possui.
+| **ℹ️ Nota**  Para verificar se o XML possui ou não uma negociação financeira, bastará validar a existência da tag **<cobr>**; existindo, isto indicará que o XML possui negociação financeira, caso contrário, o mesmo não possui. |
+| --- |
 
 - **Validar:** trata-se de comportamento padrão do sistema. Selecionando esta opção, ao processar o XML, será avaliada a divergência financeira para que o usuário decida qual será importada.
 
@@ -575,9 +627,11 @@ Ao acionar esta opção, será aberto um pop-up com esta mesma nomenclatura, ond
 
 ![Imagem 10: Ao acionar esta opção, será aberto um pop-up com esta mesma nomenclatura, onde define-se uma equivalência entre o CFOP…](https://ajuda.sankhya.com.br/hc/article_attachments/15239918182039)
 
-**Nota:** no momento da importação do XML, para definição do modelo de importação a ser utilizado, o sistema levará em consideração todas as CFOP's da nota de compra. Caso a nota possua mais de três CFOP's entre os itens, não será possível definir o modelo de importação a partir das combinações de CFOP existentes.
+| **ℹ️ Nota**  No momento da importação do XML, para definição do modelo de importação a ser utilizado, o sistema levará em consideração todas as CFOP's da nota de compra. Caso a nota possua mais de três CFOP's entre os itens, não será possível definir o modelo de importação a partir das combinações de CFOP existentes. |
+| --- |
 
-**Observação:** esta opção só funcionará ao realizar a importação do XML de um Produtor Rural.
+| **ℹ️ Nota**  Esta opção só funcionará ao realizar a importação do XML de um Produtor Rural. |
+| --- |
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
@@ -585,7 +639,8 @@ Ao acionar esta opção, será aberto um pop-up com esta mesma nomenclatura, ond
 
 Quando a marcação **"Validar TOP na importação de XML"** estiver selecionada, no campo **"Cód. Tipo Operação"** será possível selecionar apenas as TOP's pré-definidas no cadastro (sendo esta definição, realizada na tela [Modelo de Notas e Pedidos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360051706514) e posteriormente, vinculado no campo **"Modelos de notas e pedidos"**, aba [Modelo de Importação de XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa#abamodelodeimportaodexml) da tela [Preferências da Empresa](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045114893-Prefer%C3%AAncias-da-Empresa)), não permitindo a utilização de qualquer outro código. Porém, quando desmarcada, o sistema disponibilizará apenas as TOP's ativas, sendo que todas estas poderão ser utilizadas.
 
-**Observação:** a utilização do parâmetro **"TOP a ser utilizada no portal de importação de XML - TOPIMPORTXML"** possibilita a utilização de duas opções, a saber:
+| **ℹ️ Nota**  A utilização do parâmetro **"TOP a ser utilizada no portal de importação de XML - TOPIMPORTXML"** possibilita a utilização de duas opções, a saber: |
+| --- |
 
 - TOP de destino do pedido de compra;
 - Modelo de importação.

@@ -3,7 +3,7 @@ id: "42427344867991"
 titulo: "Como integrar o Google Calendar ao Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427344867991-Como-integrar-o-Google-Calendar-ao-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Tarefas e registros de interação"
-atualizado_em: "2026-08-10T17:59:46Z"
+atualizado_em: "2026-11-11T16:11:22Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452232", "sync_hash_13b67ce7f02c"]
 ---
 
@@ -73,5 +73,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

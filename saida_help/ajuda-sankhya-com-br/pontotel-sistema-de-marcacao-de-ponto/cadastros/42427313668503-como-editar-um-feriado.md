@@ -3,7 +3,7 @@ id: "42427313668503"
 titulo: "Como editar um feriado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427313668503-Como-editar-um-feriado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Cadastros"
-atualizado_em: "2026-08-03T13:29:31Z"
+atualizado_em: "2026-11-11T16:12:08Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a33edf5eccfcaeab628bacd", "sync_hash_54f469ce7772"]
 ---
 
@@ -45,5 +45,3 @@ Siga o passo a passo abaixo para realizar essa ação.
 ---
 
 Editar feriados corretamente é fundamental para garantir a precisão dos cálculos e a conformidade com a legislação e as políticas da empresa. Se tiver dúvidas sobre cadastrar ou excluir feriados, consulte nossos tutoriais relacionados abaixo.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

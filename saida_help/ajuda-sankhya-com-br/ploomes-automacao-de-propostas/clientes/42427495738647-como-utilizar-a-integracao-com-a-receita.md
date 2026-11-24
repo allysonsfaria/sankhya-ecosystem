@@ -3,7 +3,7 @@ id: "42427495738647"
 titulo: "Como utilizar a integração com a Receita Federal?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427495738647-Como-utilizar-a-integra%C3%A7%C3%A3o-com-a-Receita-Federal"
 trilha: "PLOOMES: Automação de propostas  > Clientes"
-atualizado_em: "2026-08-10T18:04:39Z"
+atualizado_em: "2026-11-11T16:09:53Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452388", "sync_hash_68a8de9c74e6"]
 ---
 
@@ -68,5 +68,3 @@ A integração **não é contínua**. Ou seja:
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

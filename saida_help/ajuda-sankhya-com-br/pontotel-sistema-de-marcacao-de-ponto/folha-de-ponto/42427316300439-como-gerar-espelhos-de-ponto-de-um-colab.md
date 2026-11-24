@@ -3,7 +3,7 @@ id: "42427316300439"
 titulo: "Como gerar espelhos de ponto de um colaborador desligado"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427316300439-Como-gerar-espelhos-de-ponto-de-um-colaborador-desligado"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Folha de ponto"
-atualizado_em: "2026-08-03T13:29:27Z"
+atualizado_em: "2026-11-11T16:11:57Z"
 rotulos: ["sync_hc", "pontotel", "sync_hash_9412820efe52", "pontotel_6a33ee23d00daf635742d897"]
 ---
 
@@ -42,5 +42,3 @@ Confira abaixo o passo a passo completo.
 ---
 
 Com a opção de considerar empregados demitidos, a Pontotel permite consultar e exportar facilmente o espelho de ponto de colaboradores desligados sempre que necessário.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

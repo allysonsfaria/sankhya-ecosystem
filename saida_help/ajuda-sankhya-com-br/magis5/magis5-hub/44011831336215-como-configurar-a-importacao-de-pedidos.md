@@ -3,7 +3,7 @@ id: "44011831336215"
 titulo: "Como configurar a importação de pedidos Fulfillment do Casas Bahia Marketplace no Magis5 Hub?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44011831336215-Como-configurar-a-importa%C3%A7%C3%A3o-de-pedidos-Fulfillment-do-Casas-Bahia-Marketplace-no-Magis5-Hub"
 trilha: "Magis5 > Magis5 HUB"
-atualizado_em: "2026-10-05T19:12:02Z"
+atualizado_em: "2026-11-11T16:04:08Z"
 rotulos: ["sync_hc", "magis5", "magis5_204050497928", "sync_hash_b5db5dfcc82e"]
 ---
 
@@ -17,8 +17,6 @@ Caso possua uma conta Casas Bahia Marketplace que esteja no programa [Envvias](h
 Uma integração para o programa Envvias, que é possível acompanhar o passo a passo através [deste link](https://sankhya.zendesk.com/hc/pt-br/articles/44011398314647) e outra para a logística Fulfillment que as instruções estarão no manual abaixo:
 
 **Requisito**
-
-- Abra um chamado pelo [Suporte ao Lojista](https://suportemarketplace.viavarejo.com.br/lojista/) com a categoria 'Token' e o assunto 'Solicitação de token' e solicite o token para os **pedidos Fulfillment**para integração com o Magis5 Hub.
 
 Para isso no Magis5 Hub clique em **"Configurações"** e depois em **"Marketplaces".**
 

@@ -3,7 +3,7 @@ id: "42892126435095"
 titulo: "Processo trabalhista no eSocial: o que é e como funciona"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42892126435095-Processo-trabalhista-no-eSocial-o-que-%C3%A9-e-como-funciona"
 trilha: "Manual do Produto > Pessoas+ > Processos Trabalhistas > Processo Trabalhista no eSocial"
-atualizado_em: "2026-09-27T19:59:24Z"
+atualizado_em: "2026-10-28T18:28:57Z"
 rotulos: ["Processo Trabalhista", "br.com.sankhya.ProcessoTrabalhista", "S-3500 – Exclusão de Eventos de Processo Trabalhista", "S-2500 – Processo Trabalhista", "S-2501 – Informações dos Tributos Decorrentes de Processo Trabalhista", "S-5501 – Informações de Tributos Decorrentes de Processo Trabalhista"]
 ---
 
@@ -73,9 +73,10 @@ De forma geral, o fluxo envolve:
 5. **Confirmação do processo** — após a confirmação, as informações ficam aptas para geração do **S-2500**.
 6. **Informações de tributos** — quando houver contribuição previdenciária ou Imposto de Renda a recolher, informe os dados necessários para geração do **S-2501**.
 7. **Envio ao eSocial** — os eventos são tratados e enviados pela rotina de integração com o eSocial.
+8. **Conferência dos retornos** — após o retorno dos totalizadores **S-5501** e **S-5503**, gere o relatório de conferência para comparar o que foi enviado com o que o eSocial consolidou.
 
-   | **⚠️** **Atenção**  O preenchimento deve considerar as informações determinadas na decisão judicial, ata ou acordo. O Pessoal+ realiza o tratamento dessas informações conforme as regras do sistema e do eSocial. |
-   | --- |
+| **⚠️** **Atenção**  O preenchimento deve considerar as informações determinadas na decisão judicial, ata ou acordo. O Pessoal+ realiza o tratamento dessas informações conforme as regras do sistema e do eSocial. |
+| --- |
 
 Acesse os artigos abaixo para conhecer cada etapa do processo no Pessoal+:
 
@@ -86,6 +87,7 @@ Acesse os artigos abaixo para conhecer cada etapa do processo no Pessoal+:
 | [**Informações do Contrato de Trabalho no Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/42634479723671) | Como cadastrar os contratos e as informações determinadas no processo. |
 | [**Informações de Tributos Decorrentes de Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/42834315267351) | Como informar períodos, bases de cálculo, tributos e referências de pagamento para o S-2501. |
 | [**Consulta e Exclusão de Processos Trabalhistas**](https://ajuda.sankhya.com.br/hc/pt-br/articles/42844767586071) | Como consultar, editar e excluir processos cadastrados. |
+| [**Relatório de Conferência de Tributos e FGTS do Processo Trabalhista**](https://ajuda.sankhya.com.br/hc/pt-br/articles/44601288480535) | Como comparar os tributos e o FGTS enviados no S-2500 e no S-2501 com os retornos S-5501 e S-5503. |
 
 ### Artigos Relacionados
 

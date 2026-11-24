@@ -3,8 +3,8 @@ id: "37887447421463"
 titulo: "Como cadastrar NCM"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/37887447421463-Como-cadastrar-NCM"
 trilha: "Universidade Sankhya > Jornada de Cadastros Globais"
-atualizado_em: "2026-07-22T14:05:22Z"
-rotulos: ["Produtos", "Configuração", "Fiscal", "Impostos", "NCM", "Cadastro"]
+atualizado_em: "2026-11-03T19:32:22Z"
+rotulos: ["Produtos", "Configuração", "Fiscal", "Impostos", "NCM", "Cadastro", "Artigo atualizado KCS", "Fiscal/Contábil - KCS"]
 ---
 
 # Como cadastrar NCM
@@ -15,32 +15,29 @@ O NCM (Nomenclatura Comum do Mercosul) é um código que identifica a natureza d
 
 #### Vídeo de demonstração prática no sistema
 
-[Vídeo: tutorial do artigo](https://player.vimeo.com/video/845285184)
-
 #### Siga o passo a passo para cadastrar NCM em sua base
 
-1. Acesse a tela **Cadastro NCM**
+**(1)** Acesse a tela **"Cadastro NCM"** (Configurações » Cadastros » Cadastro NCM).
 
-**Menu:** Configurações  »  Cadastros »  Cadastro NCM
+**(2)** Inicie um novo cadastro.
 
-2. Inicie um novo cadastro
+- Clique em **"+ Novo Registro"**.
 
-- Clique em **+ Novo Registro**.
-
-3. Preencha os dados no Painel Principal
+**(3)** Preencha os dados no **Painel Principal**.
 
 - Digite o **código NCM** (até 8 dígitos), conforme a tabela TIPI vigente.
 - Preencha a **descrição do NCM**, de acordo com a nomenclatura oficial.
+- Preencha os **demais campos aplicáveis** ao cadastro, como **"Categoria"**, **"Unidade de Tributação"** e **"Alíquota de IPI"**, conforme a tributação e as características do produto.
 - Mantenha as informações **verídicas e atualizadas**.
 
-4. Aba Geral (quando necessário)
+**(4)** Acesse a aba **"Geral"** (quando necessário).
 
-- Para inativar um NCM, preencha o campo **Data Fim Vigência** com uma **data anterior à atual**.
+- Para inativar um NCM, preencha o campo **"Data Fim Vigência"** com uma **data anterior à atual**.
 - Essa ação deve seguir as notas técnicas da SEFAZ.
 
-5. Finalize o cadastro
+**(5)** Finalize o cadastro.
 
-- Clique no botão **Salvar** para concluir.
+- Clique no botão **"Salvar"** para concluir.
 
 #### Observações importantes
 

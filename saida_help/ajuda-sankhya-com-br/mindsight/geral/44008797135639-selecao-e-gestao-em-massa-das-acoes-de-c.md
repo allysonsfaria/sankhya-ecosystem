@@ -3,7 +3,7 @@ id: "44008797135639"
 titulo: "👥 Seleção e Gestão em Massa das Ações de Candidatos"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44008797135639--Sele%C3%A7%C3%A3o-e-Gest%C3%A3o-em-Massa-das-A%C3%A7%C3%B5es-de-Candidatos"
 trilha: "Mindsight > Geral"
-atualizado_em: "2026-10-05T17:56:07Z"
+atualizado_em: "2026-11-11T16:08:19Z"
 rotulos: ["sync_hc", "mindsight", "mindsight_200941332761", "sync_hash_1070c106af69"]
 ---
 
@@ -68,6 +68,3 @@ Utilize a **caixa de seleção simples**, sem clicar na seta ao lado. Assim, som
 ![Ação em massa seleção](https://ajuda.sankhya.com.br/hc/article_attachments/44008773786135)
 
 ## 💬 Dúvidas?
-
-Se precisar de apoio para o reset de testes ou orientação ao candidato, entre em contato com nosso time de suporte.
-suporte@mindsight.com.br

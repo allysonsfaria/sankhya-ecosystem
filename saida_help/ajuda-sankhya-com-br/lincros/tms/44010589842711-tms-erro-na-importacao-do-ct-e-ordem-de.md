@@ -3,7 +3,7 @@ id: "44010589842711"
 titulo: "[TMS] - Erro na importação do CT-e - ORDEM DE COLETA: \"Transportadora diferente da transportadora do conhecimento\""
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010589842711--TMS-Erro-na-importa%C3%A7%C3%A3o-do-CT-e-ORDEM-DE-COLETA-Transportadora-diferente-da-transportadora-do-conhecimento"
 trilha: "Lincros > TMS"
-atualizado_em: "2026-10-05T18:40:49Z"
+atualizado_em: "2026-11-11T16:06:27Z"
 rotulos: ["sync_hc", "lincros", "lincros_16497580", "sync_hash_001662072fcf"]
 ---
 
@@ -66,8 +66,8 @@ Passo a passo detalhado com imagens: [Como alterar Transportadora do Pré-conhec
 ## 6 - Pontos importantes
 
 - Esse bloqueio não tem opção de "forçar" pela tela porque envolve dois documentos fiscais de transportadoras diferentes. A correção precisa ser feita na origem (cadastro do pré-conhecimento) antes da reimportação.
-- Se o CT-e já vinculado ao conhecimento estiver **cancelado**, o sistema trata esse caso de forma um pouco diferente. Se você receber uma mensagem mencionando CT-e cancelado, entre em contato com o suporte para orientação específica.
-- Em casos com grande volume de CT-es afetados pelo mesmo motivo (por exemplo, dezenas ou centenas de documentos), entre em contato com o suporte antes de fazer correções manuais em massa. Pode haver uma causa comum (parametrização ou padrão de emissão) que, corrigida uma vez, evita que o erro se repita nos próximos documentos.
+- Se o CT-e já vinculado ao conhecimento estiver **cancelado**, o sistema trata esse caso de forma um pouco diferente.
+- Em casos com grande volume de CT-es afetados pelo mesmo motivo (por exemplo, dezenas ou centenas de documentos). Pode haver uma causa comum (parametrização ou padrão de emissão) que, corrigida uma vez, evita que o erro se repita nos próximos documentos.
 
 ## 7 - Artigos Relacionados
 

@@ -3,7 +3,7 @@ id: "44012175988887"
 titulo: "[TMS] - Cadastro chave API usuário da empresa"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44012175988887--TMS-Cadastro-chave-API-usu%C3%A1rio-da-empresa"
 trilha: "Lincros > TMS > Sistema - TMS"
-atualizado_em: "2026-10-05T19:21:30Z"
+atualizado_em: "2026-11-11T16:03:59Z"
 rotulos: ["sync_hc", "lincros", "lincros_13434312", "sync_hash_82f369cbe5a4"]
 ---
 
@@ -45,7 +45,7 @@ Dentro deste item, temos as seguintes opções:
 
 **Excluir Chave:** Exclui a atual chave registrada no Usuário;
 
-**Gerar Token Temporário:** Gera um token com validade temporária, aconselhamos entrar em contato com o suporte para utilizar e entender esse recurso e sua utilização caso seja necessário;
+**Gerar Token Temporário:** Gera um token com validade temporária.
 
 **Obs.:** Aconselhamos a utilizar o 'COPIAR CHAVE', para facilitar e diminuir a chance de copiar de maneira o código de chave gerado.
 

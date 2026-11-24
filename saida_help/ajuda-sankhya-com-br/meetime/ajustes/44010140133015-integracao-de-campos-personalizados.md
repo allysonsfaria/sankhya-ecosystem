@@ -3,7 +3,7 @@ id: "44010140133015"
 titulo: "Integração de campos personalizados"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010140133015-Integra%C3%A7%C3%A3o-de-campos-personalizados"
 trilha: "Meetime > Ajustes"
-atualizado_em: "2026-10-05T18:31:02Z"
+atualizado_em: "2026-11-11T16:07:32Z"
 rotulos: ["sync_hc", "meetime", "sync_hash_921da02d2746", "meetime_530"]
 ---
 
@@ -75,9 +75,7 @@ Caso você utilize o RD Station CRM ou Hubspot (marketing e/ou CRM) a associaç�
 
 Para realizar a integração com uma das ferramentas citadas acima, você irá preencher um documento com os campos que deseja associar. Entenda o procedimento de integração com o RD Station CRM [neste artigo](https://cloudchat2.cloudhumans.com/hc/meetime/articles/1768601657-rd-crm-x-meetime-como-funciona-a-integracao) e com o Hubspot [neste.](https://cloudchat2.cloudhumans.com/hc/meetime/articles/1768595752-integracao-hub_spot-meetime-como-ativar-a-integracao)
 
-Após a integração ser finalizada, caso você queira editar ou criar novas associações, deve solicitar ao nosso time de suporte através do e-mail [suporte@meetime.com.br](mailto:suporte@meetime.com.br)
-
-No caso de criação de novos campos, você deve criar o campo no Meetime Flow e na ferramenta integrada e informar ao nosso suporte quais as chaves dos campos criados. Nos artigos mencionados acima orientamos como conseguir essas chaves em cada ferramenta.
+Nos artigos mencionados acima orientamos como conseguir essas chaves em cada ferramenta.
 
 ---
 

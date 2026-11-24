@@ -3,7 +3,7 @@ id: "360045108433"
 titulo: "Portal RH: visão geral"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral"
 trilha: "Manual do Produto > Pessoas+ > Autoatendimento: Portal RH, App e Requisições > Portal RH"
-atualizado_em: "2026-10-21T18:47:13Z"
+atualizado_em: "2026-10-28T15:30:24Z"
 rotulos: ["Configuração", "Consulta", "Impressão", "Requisições", "Usuário", "Extrato", "SPS", "Senha", "Padrão", "FPBLOQPORTALRH", "Hollerit", "Ponto", "Portal RH", "Recuperação", "Portal RH manual", "Folha de Pagamento", "USASERVIMP", "USUPADRAOPORTAL", "FPEXIBCAMDIVERS", "Portal RH: Centralizando Informações para Funcionários Operacionais", "FPBLOQPORTALPTO", "FPLIBINFOREND", "Holerite", "Colaboradores"]
 ---
 
@@ -14,8 +14,6 @@ O **Portal RH** é o ambiente onde você acessa, fora do ERP, informações e so
 O **Portal RH** não substitui a aprovação e o processamento das solicitações pelo Departamento Pessoal: toda requisição enviada por você depende de validação interna antes de gerar efeito na folha ou no seu cadastro.
 
 ![Imagem 1: O Portal RH não substitui a aprovação e o processamento das solicitações pelo Departamento Pessoal: toda requisição…](https://ajuda.sankhya.com.br/hc/article_attachments/25990721646231)
-
-###
 
 ## Pré-requisitos
 
@@ -31,19 +29,19 @@ Antes de utilizar o **Portal RH**, verifique se:
 - O colaborador possui **CPF válido** e **e-mail informado no cadastro**, utilizado para o primeiro acesso e recuperação de senha.
 - [Liberação de processos para o Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/39819047076247) realizada no **Painel de Configurações**.
 
-###
-
 ## Jornada de Uso
 
 ### Como acessar o Portal RH
 
 1. A empresa fornece o endereço de acesso, no formato: **IP/mgepes/Portalrh;**
 
-   | **⚠️** **Atenção**  Se for necessário alterar o link para acesso ao Portal RH, configure o novo link no parâmetro **Endereço para acesso externo ao WGE - ENDACESSEXTWGE**. |
-   | --- |
+| **⚠️** **Atenção**  Se for necessário alterar o link para acesso ao Portal RH, configure o novo link no parâmetro **Endereço para acesso externo ao WGE - ENDACESSEXTWGE**. |
+| --- |
+
 2. No login, informe o **CPF (somente números)**;
 
-   ![Imagem 2: No login, informe o CPF (somente números) ;](https://ajuda.sankhya.com.br/hc/article_attachments/25990728101015)
+![Imagem 2: No login, informe o CPF (somente números) ;](https://ajuda.sankhya.com.br/hc/article_attachments/25990728101015)
+
 3. Para o primeiro acesso ou recuperação de senha, clique em **Esqueceu a senha ou é seu primeiro acesso?**;
 4. Confirme o CPF e clique em **Enviar**;
 5. A senha temporária será enviada para o e-mail informado ao Departamento Pessoal;
@@ -55,7 +53,7 @@ Após o acesso, utilize o menu **Trocar Senha** para definir uma senha pessoal.
 
 ![Imagem 3: Após o acesso, utilize o menu Trocar Senha para definir uma senha pessoal.](https://ajuda.sankhya.com.br/hc/article_attachments/25990728104599)
 
-### Imagem 4: Tela inicial (Timeline)Tela inicial (Timeline)
+### Imagem 4: Tela inicial (Timeline) Tela inicial (Timeline)
 
 Na tela principal do Portal RH, você visualiza dados cadastrais básicos, saldo de horas, horas trabalhadas e as solicitações realizadas com seus respectivos status.
 
@@ -68,13 +66,13 @@ Ao lado esquerdo da tela tem-se os menus do **Portal RH**, onde pode-se realizar
 | [Ponto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#extratodeponto) | [Programação de Férias](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#programacaodeferias) |
 | --- | --- |
 | [Holerite](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#consultadehollerit) | [Histórico de Remuneração](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#evoluosalarial) |
-| [Dados Cadastrais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#DadosCadastrais) | [Benefícios](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#h_01K6DMAM86PHGVWY1AQSWPRQP5) |
+| [Dados Cadastrais](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#DadosCadastrais) | [Benefícios](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Beneficios) |
 | [Afastamentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Afastamentos) | [Alt. Temp. de Carga Horária](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Alt.Temp.deCargaHor%C3%A1ria) |
 | [Outras requisições](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Outrasrequisi%C3%A7%C3%B5es) | [Dependentes](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Dependentes) |
 | [Informe de Rendimentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#InformedeRendimentos) | [Gestão de Ponto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Gest%C3%A3odePonto) |
 | [Bate Ponto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#BatePonto) | [Mindsight](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#Mindsight) |
 
-### ![Imagem 6: Ponto](https://ajuda.sankhya.com.br/hc/article_attachments/25990935981847) Ponto
+### Imagem 6: Ponto Ponto
 
 Exibe o extrato de ponto mensal, com histórico de até um ano.
 
@@ -96,16 +94,16 @@ Permite [solicitar as férias](https://ajuda.sankhya.com.br/hc/pt-br/articles/36
 
 ![Imagem 10: Este menu só fica disponível se a opção Exibe Programação de Férias no Portal RH? estiver habilitada na aba Portal Rh…](https://ajuda.sankhya.com.br/hc/article_attachments/25991311646615)
 
-### ![Imagem 11: Holerite](https://ajuda.sankhya.com.br/hc/article_attachments/42310002369431)Holerite
+### Imagem 11: Holerite Holerite
 
 Disponibiliza os comprovantes de pagamento para consulta, download ou impressão.
 
 ![Imagem 12: Disponibiliza os comprovantes de pagamento para consulta, download ou impressão.](https://ajuda.sankhya.com.br/hc/article_attachments/25991921735831)
 
-| **⚠️** **Atenção**  A visualização deste menu pode ser bloqueada pelo parâmetro **Bloqueia consulta de Hollerit no Portal RH - FPBLOQPORTALRH** quando habilitado. |
+| **⚠️** **Atenção**  Quando o parâmetro **Bloqueia consulta de Hollerit no Portal RH - FPBLOQPORTALRH** está habilitado, o colaborador visualiza somente os holerites liberados pelo DP no **Gerenciador de Folhas**. Cada tipo de folha, como **Dissídio** e **Rescisão Complementar**, é liberado separadamente. Veja como em [Como liberar ou bloquear holerites no Portal RH e app Pessoas+](https://ajuda.sankhya.com.br/hc/pt-br/articles/43873847386647). |
 | --- |
 
-### Imagem 13: Histórico de RemuneraçãoHistórico de Remuneração
+### Imagem 13: Histórico de Remuneração Histórico de Remuneração
 
 Apresenta a evolução salarial do colaborador conforme o período selecionado.
 
@@ -113,7 +111,7 @@ Apresenta a evolução salarial do colaborador conforme o período selecionado.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#MenusdoPortalRH)
 
-### Imagem 15: Dados CadastraisDados Cadastrais
+### Imagem 15: Dados Cadastrais Dados Cadastrais
 
 Permite consultar seus dados pessoais e [solicitar as atualizações](https://ajuda.sankhya.com.br/hc/pt-br/articles/360059245973), como endereço, estado civil e escolaridade.
 
@@ -121,7 +119,7 @@ Permite consultar seus dados pessoais e [solicitar as atualizações](https://aj
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045108433-Portal-RH-vis%C3%A3o-geral#MenusdoPortalRH)
 
-### Imagem 17: BenefíciosBenefícios
+### Imagem 17: Benefícios Benefícios
 
 Permite solicitar inclusão ou exclusão de benefícios, com envio automático para aprovação.
 
@@ -130,7 +128,7 @@ Permite solicitar inclusão ou exclusão de benefícios, com envio automático p
 
 ![Imagem 18: Este menu fica disponível conforme configuração da tela Grupos de Beneficiários .](https://ajuda.sankhya.com.br/hc/article_attachments/35301630478999)
 
-### Imagem 19: AfastamentosAfastamentos
+### Imagem 19: Afastamentos Afastamentos
 
 Utilizado para às [solicitações de afastamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/360057460994), como, atestados médicos, licenças, folgas e compensações de banco de horas.
 
@@ -139,7 +137,7 @@ Utilizado para às [solicitações de afastamento](https://ajuda.sankhya.com.br/
 
 ![Imagem 20: Alguns tipos de afastamento exigem anexo obrigatório do comprovante.](https://ajuda.sankhya.com.br/hc/article_attachments/25992853411991)
 
-### Imagem 21: Alt. Temp. de Carga HoráriaAlt. Temp. de Carga Horária
+### Imagem 21: Alt. Temp. de Carga Horária Alt. Temp. de Carga Horária
 
 Permite solicitar:
 
@@ -148,7 +146,7 @@ Permite solicitar:
 
 ![Imagem 22: Alteração de horários entre dias específicos.](https://ajuda.sankhya.com.br/hc/article_attachments/31057366416919)
 
-### Imagem 23: Outras requisiçõesOutras requisições
+### Imagem 23: Outras requisições Outras requisições
 
 Centraliza solicitações diversas, como:
 
@@ -184,7 +182,7 @@ Disponibiliza o informe anual para declaração do Imposto de Renda, com opção
 
 [GIF animado: Imagem 28: É possível selecionar o ano de referência .](https://ajuda.sankhya.com.br/hc/article_attachments/25993337655319)
 
-### Imagem 29: Gestão de PontoGestão de Ponto
+### Imagem 29: Gestão de Ponto Gestão de Ponto
 
 Disponível apenas para empresas integradas ao [Sankhya RH](https://www.sankhya.com.br/sankhya-rh/), ou seja, quando houver vínculo do **Sankhya Om** com a plataforma da [Pontotel](https://gestao.pontotel.com.br/#/cognito/login).
 
@@ -194,15 +192,15 @@ Através dele, os colaboradores podem fazer os lançamentos de ocorrências, jus
 
 [GIF animado: Imagem 30: Através dele, os colaboradores podem fazer os lançamentos de ocorrências, justificativas para acerto de ponto, dentre…](https://ajuda.sankhya.com.br/hc/article_attachments/26072411170583)
 
-### Imagem 31: Bate PontoBate Ponto
+### Imagem 31: Bate Ponto Bate Ponto
 
 De forma semelhante ao menu **Gestão de Ponto**, este também será apresentado para quem faz parte do [Sankhya RH](https://www.sankhya.com.br/sankhya-rh/).
 
 Desse modo, ao acioná-lo, você será redirecionado para a página correspondente a Pontotel, onde fará seus apontamentos e visualizará as batidas de ponto realizadas.
 
-[GIF animado: Imagem 32: Desse modo, ao acioná-lo, você será redirecionado para a página correspondente a Pontotel , onde fará seus apontamentos…](https://ajuda.sankhya.com.br/hc/article_attachments/26072899931927)
+[GIF animado: Imagem 32: Desse modo, ao acioná-lo, você será redirecionado para a página correspondente a Pontotel, onde fará seus apontamentos…](https://ajuda.sankhya.com.br/hc/article_attachments/26072899931927)
 
-### Imagem 33: MindsightMindsight
+### Imagem 33: Mindsight Mindsight
 
 Disponível para empresas integradas ao [Sankhya RH](https://www.sankhya.com.br/sankhya-rh/), ou seja, quando houver vínculo do **Sankhya Om** com a plataforma da [Mindsight](https://auth.mindsight.com.br/sankhya/accounts/login/?next=/sankhya/). Acionando este menu, a página correspondente será aberta diretamente no navegador de internet.
 
@@ -233,7 +231,7 @@ Para impressão funcionar corretamente, é necessário:
 
 ![Imagem 36: O parâmetro Usar o PrintService para impressão? - USASERVIMP deve estar ativado;](https://ajuda.sankhya.com.br/hc/article_attachments/25993864282391) O parâmetro **Usar o PrintService para impressão? - USASERVIMP** deve estar ativado;
 
-![Imagem 37: Na tela Empresas , aba Modelo de Holerites , no campo Tipo Impressora deve ser informado o nome da impressora que será…](https://ajuda.sankhya.com.br/hc/article_attachments/25993864286615) Na tela Empresas, aba [Modelo de Holerites](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045118293-Empresas#abamodelosdehollerit), no campo **Tipo Impressora** deve ser informado o nome da impressora que será utilizada para impressão:
+![Imagem 37: Na tela Empresas, aba Modelo de Holerites , no campo Tipo Impressora deve ser informado o nome da impressora que será…](https://ajuda.sankhya.com.br/hc/article_attachments/25993864286615) Na tela Empresas, aba [Modelo de Holerites](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045118293-Empresas#abamodelosdehollerit), no campo **Tipo Impressora** deve ser informado o nome da impressora que será utilizada para impressão:
 
 - Se o parâmetro USASERVIMP estiver ligado e não for informado o nome da impressora, quando for feita a tentativa de impressão do holerite detalhado, a seguinte mensagem será apresentada:
 
@@ -241,9 +239,9 @@ Para impressão funcionar corretamente, é necessário:
 
 - Se o referido parâmetro estiver ativado e a impressora cujo nome foi informado na tela Empresas, aba [Portal RH](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045118293-Empresas#abaportalrh) não existir, o sistema apresentará a mensagem **"Documento enviado para impressora!"** e deixará o arquivo como pendente. A lista de impressões pode ser visualizada na tela [Trabalhos de Impressão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600374).
 
-![Imagem 38: Na rotina de Servidores de Impressão , aba Controle de acesso , adicione o usuário padrão do Portal RH que foi definido…](https://ajuda.sankhya.com.br/hc/article_attachments/25993828382871) Na rotina de [Servidores de Impressão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600774), aba [Controle de acesso](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600774#abacontroledeacesso), adicione o usuário padrão do Portal RH que foi definido no parâmetro **Usuário autenticador de sessão para Portal RH – USUPADRAOPORTAL**.
+![Imagem 38: Na rotina de Servidores de Impressão , aba Controle de acesso , adicione o usuário padrão do Portal RH que foi definido…](https://ajuda.sankhya.com.br/hc/article_attachments/25993828382871)Na rotina de [Servidores de Impressão](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600774), aba [Controle de acesso](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600774#abacontroledeacesso), adicione o usuário padrão do Portal RH que foi definido no parâmetro **Usuário autenticador de sessão para Portal RH – USUPADRAOPORTAL**.
 
-![Imagem 39: Ainda na tela Servidores de Impressão , na aba Impressoras , sub-aba "Geral" , informe no campo "Nome Local" , o mesmo…](https://ajuda.sankhya.com.br/hc/article_attachments/25993836170775) Ainda na tela Servidores de Impressão, na aba [Impressoras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600774#abaimpressoras), sub-aba **"Geral"**, informe no campo **"Nome Local"**, o mesmo nome de impressora que foi informado na aba Portal RH da Empresa.
+![Imagem 39: Ainda na tela Servidores de Impressão, na aba Impressoras , sub-aba "Geral" , informe no campo "Nome Local" , o mesmo…](https://ajuda.sankhya.com.br/hc/article_attachments/25993836170775) Ainda na tela Servidores de Impressão, na aba [Impressoras](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044600774#abaimpressoras), sub-aba **"Geral"**, informe no campo **"Nome Local"**, o mesmo nome de impressora que foi informado na aba Portal RH da Empresa.
 
 ## Pontos de Atenção
 

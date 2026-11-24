@@ -3,7 +3,7 @@ id: "42427281992343"
 titulo: "Guia Completo: Gestão de Férias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427281992343-Guia-Completo-Gest%C3%A3o-de-F%C3%A9rias"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-03T13:29:52Z"
+atualizado_em: "2026-11-11T16:13:24Z"
 rotulos: ["sync_hc", "pontotel_6a33285ade1116dd764124dc", "pontotel", "sync_hash_2bd3bb2a27ac"]
 ---
 
@@ -177,5 +177,3 @@ Visualização do status da solicitação e da jornada esperada na folha de pont
 ---
 
 O módulo de Gestão de Férias elimina planilhas paralelas e trocas intermináveis de e-mail, centralizando tudo na plataforma Pontotel com segurança jurídica e agilidade.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

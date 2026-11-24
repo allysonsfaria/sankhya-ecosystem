@@ -3,7 +3,7 @@ id: "42427243238807"
 titulo: "O registro de ponto por aplicativo (REP-P) é legal?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427243238807-O-registro-de-ponto-por-aplicativo-REP-P-%C3%A9-legal"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Dúvidas frequentes"
-atualizado_em: "2026-08-03T12:52:13Z"
+atualizado_em: "2026-11-11T16:12:56Z"
 rotulos: ["sync_hc", "pontotel", "pontotel_6a3328ec2285daa37f1498a2", "sync_hash_43a08d23cfed"]
 ---
 
@@ -58,5 +58,3 @@ O sistema gera o Espelho de Ponto (Relatório R01) com todas as informações da
 ---
 
 O registro de ponto digital via REP-P (como o da Pontotel) não é apenas uma **evolução** na **gestão** de jornada, mas a modalidade mais moderna e completa prevista na legislação atual. Ao utilizar nossa plataforma, sua empresa está 100% em conformidade com a Portaria 671.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

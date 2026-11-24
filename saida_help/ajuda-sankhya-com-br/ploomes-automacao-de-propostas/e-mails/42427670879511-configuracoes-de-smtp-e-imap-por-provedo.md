@@ -3,7 +3,7 @@ id: "42427670879511"
 titulo: "Configurações de SMTP e IMAP por provedor"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427670879511-Configura%C3%A7%C3%B5es-de-SMTP-e-IMAP-por-provedor"
 trilha: "PLOOMES: Automação de propostas  > E-mails"
-atualizado_em: "2026-08-11T16:14:10Z"
+atualizado_em: "2026-11-11T16:09:26Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_8348252", "sync_hash_ed64d0706bc6"]
 ---
 
@@ -13,7 +13,7 @@ Para entender como integrar seu e-mail ao Ploomes utilizando **SMTP** ou **IMAP*
 
 Neste artigo, reunimos as configurações de **Porta**, **Endereço** e **Segurança (SSL)** dos provedores de e-mail mais utilizados.
 Essas informações são definidas pelos próprios provedores e podem sofrer alterações sem aviso prévio.
-Caso a configuração abaixo não funcione para concluir a integração, recomendamos validar diretamente com o provedor do seu e-mail ou entrar em contato com o nosso suporte.
+Caso a configuração abaixo não funcione para concluir a integração.
 
 ## Gmail
 

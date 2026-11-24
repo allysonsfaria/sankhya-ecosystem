@@ -3,7 +3,7 @@ id: "44010586218391"
 titulo: "Como integrar a Irroba com a Flowbiz."
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010586218391-Como-integrar-a-Irroba-com-a-Flowbiz"
 trilha: "Flowbiz > Integrações"
-atualizado_em: "2026-10-05T18:42:01Z"
+atualizado_em: "2026-11-11T16:06:19Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_109", "sync_hash_4000ee1b766e"]
 ---
 
@@ -32,5 +32,3 @@ Pesquise por **"Habilitar Newsletter no Cadastro"** e confirme que a opção est
 Após preencher os campos de Email, Usuário e Gerar a senha, clique em **Salvar**. Assim, você poderá copiar o **usuário** e a **senha gerada** para utilizar na integração aqui com a Flowbiz!
 
 Prontinho! 👏
-
-Basta encaminhar ao time de suporte técnico, pelo e-mail: [tokens@flowbiz.com.br](mailto:tokens@flowbiz.com.br)

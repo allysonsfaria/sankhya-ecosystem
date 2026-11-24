@@ -3,7 +3,7 @@ id: "44010816864023"
 titulo: "Novo layout do recurso Campanhas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44010816864023-Novo-layout-do-recurso-Campanhas"
 trilha: "Flowbiz > Campanhas"
-atualizado_em: "2026-10-05T18:47:20Z"
+atualizado_em: "2026-11-11T16:05:48Z"
 rotulos: ["sync_hc", "flowbiz", "flowbiz_144", "sync_hash_b8c5d14da114"]
 ---
 
@@ -37,5 +37,3 @@ O módulo de **Campanhas da Flowbiz** passou por um redesign completo: telas m
 **4.** Mostrador de E-mails enviados
 
 **5.** Botão com as opções da campanha
-
-Em caso de duvidas sobre o redesign, não hesite em acionar nosso time de suporte via chat da ferramenta!

@@ -3,7 +3,7 @@ id: "42228740888727"
 titulo: "Como fazer a integração contábil da provisão de férias e 13º"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42228740888727-Como-fazer-a-integra%C3%A7%C3%A3o-cont%C3%A1bil-da-provis%C3%A3o-de-f%C3%A9rias-e-13%C2%BA"
 trilha: "Manual do Produto > Pessoas+ > Integração Contábil e Financeira > Execução das Integrações Contábil e Financeira"
-atualizado_em: "2026-10-02T17:51:11Z"
+atualizado_em: "2026-10-30T12:26:15Z"
 rotulos: ["br.com.sankhya.rh.GerenciadorFolha", "Integração Contábil da Provisão de Férias e 13º Salário", "Provisão de Férias e 13º"]
 ---
 
@@ -61,49 +61,54 @@ Antes de realizar a integração contábil das provisões, verifique se:
 3. No pop-up **Provisões de Férias e 13º Salário**, selecione **Integração Contábil Provisões**.
 4. Informe o código da **Empresa** e a **Referência**;
 
-   O sistema utiliza essas informações para localizar as provisões já calculadas na folha da referência informada.
+O sistema utiliza essas informações para localizar as provisões já calculadas na folha da referência informada.
+
 5. Em **Considerar provisão**, marque **Férias** e/ou **13º Salário** — a contabilização de ambos pode ser feita no mesmo lote ou separadamente: essa decisão depende das regras definidas pela contabilidade da empresa, e não de uma regra fixa do sistema;
 6. Informe o **Lote Contábil** (normalmente indicado pela contabilidade) e a **Data Movimento Contábi**l;
 7. Em **Contabilizar por**, selecione como as provisões serão agrupadas nos lançamentos contábeis: por **Empresa**, **Funcionário**, **Departamento** ou **Centro de Resultado** (opção mais utilizada).
 8. Marque as opções que devem compor o histórico contábil dos lançamentos.
 
-   As opções disponíveis variam conforme o critério escolhido na etapa anterior:
+As opções disponíveis variam conforme o critério escolhido na etapa anterior:
 
-   - **Empresa** ou **Centro de Resultado**: permite apenas **Histórico Padrão**, **Referência** e **Descrição Evento**;
-   - **Funcionário**: permite todas as composições disponíveis;
-   - **Departamento**: permite todas, exceto **Nome do Funcionário**.
+- **Empresa** ou **Centro de Resultado**: permite apenas **Histórico Padrão**, **Referência** e **Descrição Evento**;
+- **Funcionário**: permite todas as composições disponíveis;
+- **Departamento**: permite todas, exceto **Nome do Funcionário**.
+
 9. Use o botão **Filtros** para restringir os dados que serão contabilizados por **Departamentos**, **Cargos**, **Vínculos** ou **Funcionários**.
 
-   Para contabilizar apenas colaboradores específicos, selecione o filtro **Funcionários** e clique em **+**, marque os colaboradores desejados e clique em **Aplicar Filtros**.
+Para contabilizar apenas colaboradores específicos, selecione o filtro **Funcionários** e clique em **+**, marque os colaboradores desejados e clique em **Aplicar Filtros**.
 
-   É possível combinar vários filtros ou não aplicar nenhum, quando a contabilização deve considerar todos os colaboradores da referência.
+É possível combinar vários filtros ou não aplicar nenhum, quando a contabilização deve considerar todos os colaboradores da referência.
+
 10. Clique em **Gerar**.
 
-    O sistema exibirá um resumo em tela com todos os lançamentos contábeis das provisões, permitindo a conferência antes da efetivação.
+O sistema exibirá um resumo em tela com todos os lançamentos contábeis das provisões, permitindo a conferência antes da efetivação.
 
-    | ℹ️ **Nota**  O crédito da provisão é sempre lançado no tipo de contabilização de Provisão de Férias ou de Provisão de 13º Salário, e a baixa é sempre lançada no tipo de contabilização normal. Essa associação é fixa e não pode ser alterada nesta tela. |
-    | --- |
+| ℹ️ **Nota**  O crédito da provisão é sempre lançado no tipo de contabilização de Provisão de Férias ou de Provisão de 13º Salário, e a baixa é sempre lançada no tipo de contabilização normal. Essa associação é fixa e não pode ser alterada nesta tela. |
+| --- |
+
 11. Após conferir os lançamentos, clique em **Efetivar**. A integração contábil das provisões de férias e 13º salário fica concluída para a empresa e referência informadas.
 
-    | 🚨 **Risco operacional**  A efetivação gera os lançamentos contábeis das provisões na empresa informada. Confira atentamente o resumo antes de efetivar, pois o processo tem impacto direto na contabilidade da empresa. |
-    | --- |
+| 🚨 **Risco operacional**  A efetivação gera os lançamentos contábeis das provisões na empresa informada. Confira atentamente o resumo antes de efetivar, pois o processo tem impacto direto na contabilidade da empresa. |
+| --- |
+
 12. Para **recalcular provisões de uma competência, respeite a ordem cronológica dos cálculos.**
 
-    Caso existam provisões calculadas em competências posteriores à referência que será recalculada, exclua primeiro as provisões das referências futuras, seguindo a ordem inversa dos períodos.
+Caso existam provisões calculadas em competências posteriores à referência que será recalculada, exclua primeiro as provisões das referências futuras, seguindo a ordem inversa dos períodos.
 
-    Após excluir as provisões posteriores, exclua a provisão da competência que precisa ser corrigida e realize novamente o cálculo.
+Após excluir as provisões posteriores, exclua a provisão da competência que precisa ser corrigida e realize novamente o cálculo.
 
-    Essa sequência é necessária para que o sistema considere corretamente os saldos anteriores das provisões e mantenha a consistência das informações apresentadas no cálculo e nos relatórios.
+Essa sequência é necessária para que o sistema considere corretamente os saldos anteriores das provisões e mantenha a consistência das informações apresentadas no cálculo e nos relatórios.
 
-    **Exemplo:**
+**Exemplo:**
 
-    Se for necessário recalcular a provisão de **06/2026** e já existirem provisões calculadas para **07/2026 e 08/2026**, a exclusão deve ocorrer nesta ordem:
+Se for necessário recalcular a provisão de **06/2026** e já existirem provisões calculadas para **07/2026 e 08/2026**, a exclusão deve ocorrer nesta ordem:
 
-    1. Excluir a provisão de **08/2026**;
-    2. Excluir a provisão de **07/2026**;
-    3. Excluir a provisão de **06/2026**;
-    4. Recalcular a provisão de **06/2026**;
-    5. Calcular novamente as competências posteriores, seguindo a ordem cronológica.
+1. Excluir a provisão de **08/2026**;
+2. Excluir a provisão de **07/2026**;
+3. Excluir a provisão de **06/2026**;
+4. Recalcular a provisão de **06/2026**;
+5. Calcular novamente as competências posteriores, seguindo a ordem cronológica.
 
 #### 2.2 Conferir o relatório de provisões
 
@@ -117,8 +122,8 @@ Para conferência das provisões calculadas:
 15. Defina também o **formato de impressão** e a **ordenação**;
 16. Clique em **Confirmar** para gerar o relatório da provisão selecionada.
 
-    | **⚠️** **Atenção**  A coluna **Bx. Provisão** do relatório de provisão de férias só é preenchida corretamente quando existe, na configuração do evento, um cálculo por fórmula associado ao tipo de contabilização Provisão de Férias. Sem essa configuração, a coluna pode ficar em branco ou apresentar valores incorretos. |
-    | --- |
+| **⚠️** **Atenção**  A coluna **Bx. Provisão** do relatório de provisão de férias só é preenchida corretamente quando existe, na configuração do evento, um cálculo por fórmula associado ao tipo de contabilização Provisão de Férias. Sem essa configuração, a coluna pode ficar em branco ou apresentar valores incorretos. |
+| --- |
 
 ### 3. Pontos de Atenção
 

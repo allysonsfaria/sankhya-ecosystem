@@ -3,7 +3,7 @@ id: "42427203131671"
 titulo: "Saiba tudo sobre a regra de cálculo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427203131671-Saiba-tudo-sobre-a-regra-de-c%C3%A1lculo"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Administração"
-atualizado_em: "2026-08-03T12:50:29Z"
+atualizado_em: "2026-11-11T16:13:49Z"
 rotulos: ["sync_hc", "pontotel_6a3328df0081a70a1de6c5bf", "sync_hash_9ae6df99a299", "pontotel"]
 ---
 
@@ -19,7 +19,7 @@ Neste artigo, você vai entender como funcionam os principais tipos de cálculo,
 ### ⚠️ Importante:
 
 - A edição de regra de cálculo será aplicada a 100% dos colaboradores vinculados a essa regra, e vai gerar o recálculo de todas as folhas que estiverem **destravadas**. Antes de realizar qualquer alteração, recomendamos que todas as folhas já fechadas e pagas sejam **travadas**, evitando que apontamentos passados sejam modificados.
-- Recomendamos fortemente que você entre em [contato](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0) com o nosso **time de Suporte** da Pontotel (ou com seu ponto de contato) antes de realizar qualquer alteração nas regras de cálculo. Como essas configurações impactam globalmente o processamento das horas dos colaboradores, modificações manuais podem gerar inconsistências graves e dificultar o fechamento da folha. Nossa equipe está à disposição para analisar sua necessidade e validar as mudanças com segurança.
+- Como essas configurações impactam globalmente o processamento das horas dos colaboradores, modificações manuais podem gerar inconsistências graves e dificultar o fechamento da folha. Nossa equipe está à disposição para analisar sua necessidade e validar as mudanças com segurança.
 - As alterações realizadas pelo usuário administrador da empresa são de total responsabilidade da própria empresa, que assume integralmente as mudanças e impactos que serão refletidos no sistema a partir da aplicação da nova configuração.
 
 ---
@@ -122,5 +122,3 @@ No menu “Apontamentos”, é possível configurar quais registros serão exibi
 ---
 
 O sistema Pontotel permite que cada empresa defina suas próprias regras de cálculo, assegurando que os apontamentos, folhas e relatórios estejam sempre em conformidade com as políticas internas e a legislação vigente. A tela de Regra de Cálculo está disponível para usuários administradores e pode ser editada conforme necessidade. No entanto, recomendamos máxima cautela ao realizar qualquer alteração nas regras já configuradas.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Pontotel Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0)!

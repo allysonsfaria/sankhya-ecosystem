@@ -3,7 +3,7 @@ id: "42951413074583"
 titulo: "Configurações - Checkout"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42951413074583-Configura%C3%A7%C3%B5es-Checkout"
 trilha: "ZYDON: Portal de vendas online e pedidos B2B > Geral"
-atualizado_em: "2026-08-24T14:02:53Z"
+atualizado_em: "2026-11-11T16:08:26Z"
 rotulos: ["zydon", "sync_hc", "zydon_219372220798", "sync_hash_d03c7f2f42aa"]
 ---
 
@@ -68,7 +68,6 @@ Na listagem, clique no menu de três pontinhos (**⋮**) na coluna **Ações** d
 ### Dicas Extras
 
 - Combine os tipos de condição com clientes e segmentos para criar regras específicas - por exemplo, um pedido mínimo maior para um segmento de clientes com condições comerciais diferenciadas.
-- Revise periodicamente os requisitos **Ativos**: regras esquecidas podem bloquear pedidos legítimos no checkout sem que o motivo fique claro para o time de suporte.
 
 ### Perguntas Frequentes
 

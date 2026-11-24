@@ -3,7 +3,7 @@ id: "42427389768343"
 titulo: "Como criar tarefas?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427389768343-Como-criar-tarefas"
 trilha: "PLOOMES: Automação de propostas  > Tarefas e registros de interação"
-atualizado_em: "2026-08-10T17:59:54Z"
+atualizado_em: "2026-11-11T16:11:18Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452236", "sync_hash_983494e616a8"]
 ---
 
@@ -129,5 +129,3 @@ Abaixo, você confere sugestões de conteúdos disponíveis em nossa plataforma 
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

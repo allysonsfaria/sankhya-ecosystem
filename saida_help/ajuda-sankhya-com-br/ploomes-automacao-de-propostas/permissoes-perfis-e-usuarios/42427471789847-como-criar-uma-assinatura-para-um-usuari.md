@@ -3,7 +3,7 @@ id: "42427471789847"
 titulo: "Como criar uma assinatura para um usuário no Ploomes?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427471789847-Como-criar-uma-assinatura-para-um-usu%C3%A1rio-no-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Permissões, perfis e usuários"
-atualizado_em: "2026-08-10T18:03:04Z"
+atualizado_em: "2026-11-11T16:10:23Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452307", "sync_hash_d90ffdef2a93"]
 ---
 
@@ -63,5 +63,3 @@ A imagem não permanecerá visível no campo **Assinatura**, mas será exibida c
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).

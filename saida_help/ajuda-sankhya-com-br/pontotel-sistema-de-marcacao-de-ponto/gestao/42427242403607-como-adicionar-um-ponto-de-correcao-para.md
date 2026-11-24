@@ -3,7 +3,7 @@ id: "42427242403607"
 titulo: "Como adicionar um ponto de correção para vários colaboradores"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427242403607-Como-adicionar-um-ponto-de-corre%C3%A7%C3%A3o-para-v%C3%A1rios-colaboradores"
 trilha: "PONTOTEL: Sistema de marcação de ponto > Gestão"
-atualizado_em: "2026-08-07T16:17:49Z"
+atualizado_em: "2026-11-11T16:13:04Z"
 rotulos: ["sync_hc", "sync_hash_9a6fc6f004c9", "pontotel", "pontotel_6a3328e429f33463bf85a674"]
 ---
 
@@ -44,5 +44,3 @@ Em situações como treinamentos, reuniões, eventos internos ou atrasos gerais,
 ---
 
 Esse recurso otimiza o tempo da equipe de RH e garante que todos os colaboradores envolvidos tenham o ponto registrado corretamente e de maneira padronizada.
-
-Caso ainda tenha dúvidas ou precise de auxílio, entre em contato com o nosso time de Suporte pelo chat integrado ao [site Gestão](https://gestao.pontotel.com.br/#/cognito/login) ou pelo [WhatsApp](https://api.whatsapp.com/send/?phone=551131852700&text&type=phone_number&app_absent=0).

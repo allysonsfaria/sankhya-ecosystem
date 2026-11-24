@@ -3,7 +3,7 @@ id: "42427558639383"
 titulo: "Modularização do Ploomes"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427558639383-Modulariza%C3%A7%C3%A3o-do-Ploomes"
 trilha: "PLOOMES: Automação de propostas  > Geral"
-atualizado_em: "2026-08-11T16:14:28Z"
+atualizado_em: "2026-11-11T16:09:44Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_10753142", "sync_hash_db32828ad5ec"]
 ---
 
@@ -296,8 +296,6 @@ Não há pre-requisitos, todas as contas já são modularizadas por padrão.
 
    Os cadastros salvos no Ploomes enquanto o módulo estava habilitado continuam salvos e ficarão disponíveis no caso de uma habilitação futura.
 2. #### Como faço para liberar um módulo que ainda não tenho?
-
-   No caso de contas já ativas e contratação de módulos adicionais, solicite contato pela tela do módulo ou entre em contato diretamente com nosso Suporte ou CS da sua conta.
 
 ## 6) Glossário
 

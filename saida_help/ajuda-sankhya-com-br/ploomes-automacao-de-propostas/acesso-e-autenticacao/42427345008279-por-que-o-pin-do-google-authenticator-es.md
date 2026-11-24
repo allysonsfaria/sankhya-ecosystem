@@ -3,7 +3,7 @@ id: "42427345008279"
 titulo: "Por que o pin do Google Authenticator está inválido?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/42427345008279-Por-que-o-pin-do-Google-Authenticator-est%C3%A1-inv%C3%A1lido"
 trilha: "PLOOMES: Automação de propostas  > Acesso e autenticação"
-atualizado_em: "2026-08-10T17:59:49Z"
+atualizado_em: "2026-11-11T16:11:21Z"
 rotulos: ["sync_hc", "ploomes", "ploomes_5452417", "sync_hash_4b79d914b263"]
 ---
 
@@ -28,5 +28,3 @@ Existem alguns erros esperados do próprio Google Authenticator. Você pode veri
 ---
 
 **Esse artigo te ajudou?** Deixe seu retorno abaixo para continuarmos sempre melhorando nossa base de conhecimento. 😊
-
-**Ficou com alguma dúvida?** Não hesite em chamar o Suporte pelo chat da plataforma ou pelo e-mail [suporte@ploomes.com](mailto:suporte@ploomes.com).
