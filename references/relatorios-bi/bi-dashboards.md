@@ -41,18 +41,3 @@ ORDER BY TOTAL_FATURADO DESC
 ## 3. Importação e Exportação de XML de BI
 - Todo painel de BI pode ser exportado em formato XML pelo Construtor de Componentes de BI.
 - Para implantar o dashboard em outro ambiente ou cliente, basta importar o XML na tela **Importação de Componentes de BI**.
-
----
-
-## 4. Componentes HTML5 (JSP com `<snk:load/>` ou HTML)
-
-### Moldura do Sankhya
-O Sankhya desenha uma moldura em volta de todo componente HTML5: barra cinza de título com ícones, botão de configuração GWT (`.chartConfigButton`), faixa vertical de 20px (`.VCompactBar`), deslocamento de 27px no topo e, aberto por lançador, o rodapé "Você está em uma tela personalizada". O Sankhya mede a área do gadget ao abrir, com a moldura visível, então esconder só a barra por CSS deixa faixa em branco e a última coluna cortada até maximizar.
-
-Para remover por completo (com relayout via `resize` e `MutationObserver`), use a skill **sankhya-bi-molduraoff**: https://github.com/allysonsfaria/sankhya-bi-molduraoff
-
-### Teto silencioso de linhas
-- `executeQuery` do `<snk:load/>` devolve no máximo ~1000 linhas por chamada e descarta o resto **sem erro**.
-- `JX.consultar` (`DbExplorerSP`) corta em 5000 linhas, também sem erro.
-- Consultas que crescem (notas, títulos, metas) devem paginar com `ROW_NUMBER() OVER (ORDER BY <chave única>)` em páginas de 500 até chegar uma incompleta. Código pronto em `references/limite-executequery.md` da skill sankhya-bi-molduraoff.
-- Em Oracle, `ORDER BY` pelo alias de `TO_CHAR(data, 'DD/MM/YYYY')` ordena pelo texto; ordene por uma coluna `TO_CHAR(data, 'YYYYMMDDHH24MISS')`.
