@@ -3,7 +3,7 @@ id: "360051315453"
 titulo: "Parâmetros - Portal de importação de XML"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360051315453-Par%C3%A2metros-Portal-de-importa%C3%A7%C3%A3o-de-XML"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-11-16T13:31:38Z"
+atualizado_em: "2026-11-26T19:39:11Z"
 rotulos: ["Configuração", "NF-e", "XML", "Importação", "USACRPROJNATCAB", "VALCHAVETERC", "CONCNPJIEIMPXML", "DHSAIENTIMPXML", "TOPIMPORTXML", "VALBONIFPEDNOT", "Parâmetros", "br.com.sankhya.cac.ImportacaoXMLNota", "Parâmetros - Portal de importação de XML", "NATPADIMPCTEP", "CRPADIMPCTEP", "CFOPLIGNFEIXML", "TPVMODIMPDEVVEN", "IMPZIPMODFAST", "TOPDIGIMPXMLCTE", "IMPCTEIMPITERE", "IMPCOMVENMESBAS", "STPORDATA", "PERMALTTOPXML", "LIGPEDPARCMAT", "CALBCICMSXMLLOT", "Portal de Importação Parâmetros Validação", "Configurações e Opções", "Parâmetros do Portal de Importação de XML", "CTEALTVLRFREXNT", "CONFDIGICMSIPI", "Comercial"]
 ---
 
@@ -223,5 +223,18 @@ Com o parâmetro desabilitado, o sistema mantém o comportamento anterior, calcu
 O parâmetro **CONFDIGICMSIPI ("Confere ICMS e IPI digitados?")** controla se o Sankhya deve validar e recalcular automaticamente os campos de ICMS e IPI quando esses valores são alterados manualmente durante o lançamento de itens em Notas Fiscais de Compra.
 
 Este parâmetro atua como uma camada adicional de proteção, garantindo consistência matemática entre os campos de imposto, mesmo quando o usuário faz alterações manuais na tela, independente do tipo de cálculo configurado na Tipo de Operação (TOP).
+
+**Habilita importação de NFS-e de serviços tomados - APISERVASTREQ:** liga a integração NFS-e do Sankhya Tax e a entrada dessas notas no Portal de importação de XML. É o único parâmetro para os dois casos e vem desligado por padrão.
+
+**APISERVTOMIMP:** define quais impostos da NFS-e importada vêm do arquivo.
+
+- **Ligado (padrão):** o sistema assume do arquivo o ISS e as retenções (IR, INSS, PIS, COFINS e CSLL).
+- **Desligado:** só o ISS vem da NFS-e; o ERP calcula os demais impostos. O Portal exibe o aviso "Apenas o ISS foi importado da NFS-e. Os demais impostos foram calculados pelo sistema, conforme o parâmetro APISERVTOMIMP."
+
+Também influenciam o lançamento da NFS-e os parâmetros:
+
+- **Lista Tip.Mov. sem validação EXIGNATCFR/EXIGCRCFR - TPVSEMVALNATCUS:** os Tipos de Movimento da lista ficam isentos da obrigatoriedade de Natureza e Centro de Resultado.
+- **Exigir CR na central/financeiro/rateio? - EXIGCRCFR:** define se o Centro de Resultado é obrigatório.
+- **Exigir natureza na central/financeiro/rateio? - EXIGNATCFR:** define se a Natureza é obrigatória.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360051315453-Par%C3%A2metros-Portal-de-importa%C3%A7%C3%A3o-de-XML#top)

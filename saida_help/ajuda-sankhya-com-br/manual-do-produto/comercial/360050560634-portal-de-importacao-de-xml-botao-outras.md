@@ -3,7 +3,7 @@ id: "360050560634"
 titulo: "Portal de importação de XML - Botão Outras Opções"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es"
 trilha: "Manual do Produto > Comercial e Vendas > Comercial > Comercial"
-atualizado_em: "2026-11-16T13:31:37Z"
+atualizado_em: "2026-11-26T19:39:10Z"
 rotulos: ["CT-e", "Configuração", "WMS", "Movimentação Financeira", "XML", "Importação", "TOP", "Importação Configuração Processamento", "Integração Eficiente: Portal de Importação de XML", "RATFRETESELEC"]
 ---
 
@@ -25,6 +25,7 @@ O botão **"Outras Opções..."** no [Portal de importação de XML](https://aju
 | [Preferências para importação de NF-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#prefer%C3%AAnciasparaimporta%C3%A7%C3%A3odenf-e) |
 | [Prefer. para import. de NF-e de Emissão...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#pref.paraimport.denf-edeemiss%C3%A3o...) |
 | [Config. de Modelo p/ NF-e Compra...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#config.demodelop/nf-ecompra...) |
+| [Preferências para importação de NFS-e](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#preferenciasparaimportacaodenfse) |
 | [Validar TOP na importação do XML](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#validartopnaimporta%C3%A7%C3%A3odoxml) |
 | [Desconsiderar Ped. de Venda na Importação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#DesconsiderarPed.deVendanaImporta%C3%A7%C3%A3o) |
 | [Ajustar notas para DRCST...](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#ajustarnotasparadrcst(chaveesequ%C3%AAnciafiscal)) |
@@ -621,11 +622,54 @@ Em relação ao campo **"Validação do Financeiro"**, este permitirá que você
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
 
+## Preferências para importação de NFS-e
+
+Define de onde vêm os dados que o sistema usa ao lançar a NFS-e recebida do Sankhya Tax. A configuração é única e vale para todas as empresas. Ao acionar a opção, o sistema abre o modal **Preferências para importação de NFS-e**. Ajuste os campos e clique em **Salvar**; **Cancelar** descarta as alterações.
+
+![Menu do botão Outras Opções com o item Preferências para importação de NFS-e em destaque](https://ajuda.sankhya.com.br/hc/article_attachments/45336153748887)
+
+Item Preferências para importação de NFS-e no menu Outras Opções. Captura: 11/2026
+
+Nos campos com as opções **Modelo** e **Pedido**:
+
+- **Modelo:** o valor vem da Nota Modelo vinculada ao CNPJ do prestador no Sankhya Tax (**Conectores › Sankhya › NFS-e › Nota Modelo**), cadastrada na tela **Modelo de Notas e Pedidos**.
+- **Pedido:** o valor vem do pedido de compra vinculado manualmente na aba **Pedidos**.
+
+| Campo | Opções | Padrão | Sem pedido vinculado |
+| --- | --- | --- | --- |
+| **Usar como Dt. Faturamento** | **Usar data de emissão**; **Usar data do processamento** | **Usar data de emissão** | — |
+| **Centro de resultado** | **Modelo**; **Pedido** | **Modelo** | Fica vazio |
+| **Natureza** | **Modelo**; **Pedido** | **Modelo** | Fica vazio |
+| **Projeto** | **Modelo**; **Pedido** | **Modelo** | Fica vazio |
+| **Comprador** | **Modelo**; **Pedido** | **Pedido** | Fica vazio |
+| **Tipo de Negociação** | **Modelo**; **Pedido** | **Modelo** | Usa o **Modelo** (campo obrigatório) |
+| **Cópia de Rateio** | **Realizar**; **Não Realizar** | **Não Realizar** | Sem efeito: não há rateio para copiar |
+| **Processar automaticamente** | **Sim**; **Não** | **Não** | — |
+
+**Cópia de Rateio.** Com **Realizar**, ao processar uma NFS-e com pedido de compra vinculado, o sistema copia o rateio do pedido (natureza, centro de resultado, projeto e percentual) para o financeiro da nota. Com **Não Realizar**, nada é copiado. A dica do campo diz: "Com Realizar, o rateio do pedido de compra vinculado é copiado para a NFS-e importada."
+
+Para receber o rateio, a TOP da nota precisa atualizar o financeiro. Se não atualizar, o sistema bloqueia o processamento e exibe a mensagem "Não há financeiro na nota para receber o rateio do pedido. Verifique se a TOP atualiza o financeiro." Pedido vinculado sem rateio gera a nota normalmente, sem rateio.
+
+| **ℹ️ Nota**  Se você usava a opção **Cópia de Rateio** da tela **Serviços Tomados** (aba **Preferências para processar NFS-e**, configuração por usuário), saiba que, no Portal, essa configuração não é mais considerada. Vale apenas a **Cópia de Rateio** das **Preferências para importação de NFS-e**. |
+| --- |
+
+![Modal Preferências para importação de NFS-e com os campos Usar como Dt. Faturamento, Centro de resultado, Natureza,…](https://ajuda.sankhya.com.br/hc/article_attachments/45336169072791)
+
+Modal Preferências para importação de NFS-e. Captura: 11/2026
+
+Com **Processar automaticamente** em **Sim**, o sistema processa a NFS-e sem ação sua quando as três condições ocorrem juntas: a nota chegou, não há divergência e a TOP não exige pedido. Para isso funcionar, a Nota Modelo do prestador precisa estar configurada no Sankhya Tax.
+
+As opções da NF-e que dependem do pedido informado no XML não existem para a NFS-e, pois o arquivo da NFS-e não traz número de pedido.
+
+Com o parâmetro **Usar o mesmo CR/Projeto/Natureza da nota?** (`USACRPROJNATCAB`) ligado, as parcelas do financeiro herdam o **Centro de Resultado**, a **Natureza** e o **Projeto** do cabeçalho da nota.
+
+[[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360050560634-Portal-de-importa%C3%A7%C3%A3o-de-XML-Bot%C3%A3o-Outras-Op%C3%A7%C3%B5es#top)
+
 ## Configuração de Modelo p/ NF-e Compra por CFOP
 
 Ao acionar esta opção, será aberto um pop-up com esta mesma nomenclatura, onde define-se uma equivalência entre o CFOP da Nota de Compra e o modelo de importação. Para cada combinação de CFOP realizada neste pop-up, é preciso que exista um modelo de importação.
 
-![Imagem 10: Ao acionar esta opção, será aberto um pop-up com esta mesma nomenclatura, onde define-se uma equivalência entre o CFOP…](https://ajuda.sankhya.com.br/hc/article_attachments/15239918182039)
+![Imagem 12: Ao acionar esta opção, será aberto um pop-up com esta mesma nomenclatura, onde define-se uma equivalência entre o CFOP…](https://ajuda.sankhya.com.br/hc/article_attachments/15239918182039)
 
 | **ℹ️ Nota**  No momento da importação do XML, para definição do modelo de importação a ser utilizado, o sistema levará em consideração todas as CFOP's da nota de compra. Caso a nota possua mais de três CFOP's entre os itens, não será possível definir o modelo de importação a partir das combinações de CFOP existentes. |
 | --- |

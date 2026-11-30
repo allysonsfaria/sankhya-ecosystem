@@ -3,8 +3,8 @@ id: "43675418901271"
 titulo: "Reajuste Salarial - Impossível gravar data de alteração posterior à competência de efeito com folha calculada"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43675418901271-Reajuste-Salarial-Imposs%C3%ADvel-gravar-data-de-altera%C3%A7%C3%A3o-posterior-%C3%A0-compet%C3%AAncia-de-efeito-com-folha-calculada"
 trilha: "Dúvidas Frequentes > Pessoal+"
-atualizado_em: "2026-10-27T18:58:45Z"
-rotulos: ["Artigo criado KCS", "Sankhya RH - KCS"]
+atualizado_em: "2026-11-26T13:37:40Z"
+rotulos: ["Artigo criado KCS", "Artigo atualizado KCS", "Sankhya RH - KCS"]
 ---
 
 # Reajuste Salarial - Impossível gravar data de alteração posterior à competência de efeito com folha calculada
@@ -12,6 +12,8 @@ rotulos: ["Artigo criado KCS", "Sankhya RH - KCS"]
 **MENSAGEM**
 
 Impossível gravar data de alteração posterior à competência de efeito com folha calculada.
+
+Na alteração salarial por promoção, o sistema também pode exibir a mensagem: "Existem folhas de pagamento para o respectivo funcionário na referência ou posterior da data de alteração definida, há a necessidade de exclusão das folhas para concluir as alterações."
 
 **SITUAÇÃO**
 
@@ -29,12 +31,10 @@ Para realizar o reajuste salarial quando já existe folha calculada para a compe
 
 **(4)** Recalcule as folhas das competências excluídas, garantindo que o novo salário seja considerado.
 
-**(5)** Caso não seja possível excluir as folhas, por fechamento contábil ou outros motivos, realize o reajuste na competência atual.
-
-**(6)** Após o ajuste, gere e envie novamente o evento **"S-2206"** ao eSocial, certificando-se de que a data de vigência informada seja a correta.
+**(5)** Após o ajuste, gere e envie novamente o evento **"S-2206"** ao eSocial, certificando-se de que a data de vigência informada seja a correta.
 
 **Observação:** É necessário calcular a folha de dissídio para apurar e pagar as diferenças salariais retroativas referentes ao período entre a data-base e a referência em que o reajuste foi aplicado.
 
-  **CAUSA**
+**CAUSA**
 
-O sistema bloqueia o lançamento de alterações salariais retroativas quando já existem folhas calculadas para a competência de efeito ou posteriores, para evitar inconsistências nos cálculos e divergências de informações enviadas ao eSocial. Isso garante que o histórico salarial e os eventos enviados estejam alinhados com a folha processada, evitando retrabalho e possíveis advertências no eSocial.
+O sistema bloqueia o lançamento de alterações salariais retroativas quando já existem folhas calculadas para a competência de efeito ou posteriores, para evitar inconsistências nos cálculos e divergências de informações enviadas ao eSocial. Isso ocorre porque, ao calcular a folha, o sistema grava o histórico salarial do colaborador. Para salvar a alteração em uma referência anterior, é necessário excluir os cálculos. Isso garante que o histórico salarial e os eventos enviados estejam alinhados com a folha processada, evitando retrabalho e possíveis advertências no eSocial.

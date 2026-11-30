@@ -3,7 +3,7 @@ id: "43546216270487"
 titulo: "Divergência na Base de FGTS em relação ao valor apresentado no Totalizador do FGTS no Resumo de Folha"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43546216270487-Diverg%C3%AAncia-na-Base-de-FGTS-em-rela%C3%A7%C3%A3o-ao-valor-apresentado-no-Totalizador-do-FGTS-no-Resumo-de-Folha"
 trilha: "Melhores Práticas > Pessoal+"
-atualizado_em: "2026-11-09T20:21:14Z"
+atualizado_em: "2026-11-26T13:38:25Z"
 rotulos: ["Artigo criado KCS", "Artigo atualizado KCS", "Sankhya RH - KCS", "KCS OUT_26"]
 ---
 
@@ -73,3 +73,14 @@ O estado do campo **"Calcula Mês Anterior"** define onde o FGTS da competência
 **A partir da versão 5.136.0 do módulo Pessoal**, no cálculo da rescisão, o sistema marca o campo **"Calcula Mês Anterior"** automaticamente quando o dia da data de rescisão é **menor que 10**, seguindo a regra do FGTS Digital. O campo **não é bloqueado**, então o usuário pode desmarcá-lo.
 
 Se o desligamento não gerar direito ao saque do FGTS, como ocorre em um desligamento a pedido (motivo **quebra de contrato a pedido**), desmarque o campo e recalcule a rescisão. Assim, o valor do FGTS da competência anterior permanece na folha mensal e o Resumo da Folha fica de acordo com o FGTS Digital.
+
+### Duplicidade de FGTS quando a guia mensal é paga separadamente da rescisão
+
+O valor do FGTS mensal pode ficar **duplicado** quando a rescisão tem **"Calcula Mês Anterior"** marcado (o valor segue para o resumo da rescisão), mas a **guia mensal é paga separadamente** da rescisão no **FGTS Digital**. Se o Resumo da Folha mensal estiver sem o valor de FGTS, consulte o FGTS Digital e confirme como as guias foram pagas.
+
+Para corrigir, **reabra a rescisão** e **desmarque o campo "Calcula Mês Anterior"**. Em seguida, recalcule a rescisão. O valor do FGTS passa a ser apresentado no **Resumo da Folha mensal**.
+
+Siga estas orientações para evitar o problema:
+
+- **Rescisões com FGTS a receber:** pague o valor mensal do FGTS **junto com a rescisão**. Assim, o relatório rescisório fica correto.
+- **Rescisões sem FGTS a receber, realizadas até o dia 9:** **desmarque** o campo **"Calcula Mês Anterior"**, para que o valor não seja retirado indevidamente do Resumo da Folha mensal.

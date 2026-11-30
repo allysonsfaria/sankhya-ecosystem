@@ -3,8 +3,8 @@ id: "44918961912983"
 titulo: "Como personalizar um relatório no Vlow"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44918961912983-Como-personalizar-um-relat%C3%B3rio-no-Vlow"
 trilha: "Vixting > Admissão Digital"
-atualizado_em: "2026-11-10T15:37:48Z"
-rotulos: ["sync_hc", "vixting", "sync_hash_c72304cf27ec", "vixting_9155453"]
+atualizado_em: "2026-11-27T14:08:21Z"
+rotulos: ["sync_hc", "vixting", "vixting_9155453", "sync_hash_bedd5ce83179"]
 ---
 
 # Como personalizar um relatório no Vlow
@@ -15,7 +15,7 @@ rotulos: ["sync_hc", "vixting", "sync_hash_c72304cf27ec", "vixting_9155453"]
 
 No menu "Configurações", clique em "Personalização". Em seguida, selecione "Modelos de Exportação" e clique em "Novo".
 
-![Imagem 1: No menu "Configurações", clique em "Personalização". Em seguida, selecione "Modelos de Exportação" e clique em "Novo".](https://ajuda.sankhya.com.br/hc/article_attachments/44919002138519)
+![Imagem 1: No menu "Configurações", clique em "Personalização". Em seguida, selecione "Modelos de Exportação" e clique em "Novo".](https://ajuda.sankhya.com.br/hc/article_attachments/45350557598871)
 
 **2. DEFINA AS INFORMAÇÕES PARA O MODELO DE EXPORTAÇÃO**
 
@@ -25,7 +25,7 @@ No menu "Configurações", clique em "Personalização". Em seguida, selecione "
 
 **✅ Categoria:** Selecione uma categoria existente.
 
-![Imagem 2: ✅ Categoria: Selecione uma categoria existente.](https://ajuda.sankhya.com.br/hc/article_attachments/44918972270487)
+![Imagem 2: ✅ Categoria: Selecione uma categoria existente.](https://ajuda.sankhya.com.br/hc/article_attachments/45350619593495)
 
 **✅** Escolha os elementos (colunas) da tabela que deseja incluir.
 
@@ -41,7 +41,7 @@ Após criar um modelo de exportação, vamos utiliza-lo. E para exportar é simp
 
 ### 1. Em colaboradores, localize a seta para baixo ao lado do botão "novo" e selecione a opção "Exportar colaboradores".
 
-![Imagem 3: 1. Em colaboradores, localize a seta para baixo ao lado do botão "novo" e selecione a opção "Exportar colaboradores".](https://ajuda.sankhya.com.br/hc/article_attachments/44918978165655)
+![Imagem 3: 1. Em colaboradores, localize a seta para baixo ao lado do botão "novo" e selecione a opção "Exportar colaboradores".](https://ajuda.sankhya.com.br/hc/article_attachments/45350575643927)
 
 **✅** Preencha o formulário com as informações necessárias e clique em "Salvar".
 

@@ -3,8 +3,8 @@ id: "44918990561559"
 titulo: "Como reprovar um documento"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44918990561559-Como-reprovar-um-documento"
 trilha: "Vixting > Admissão Digital"
-atualizado_em: "2026-11-10T15:38:32Z"
-rotulos: ["sync_hc", "vixting", "vixting_9385555", "sync_hash_4ed514100d48"]
+atualizado_em: "2026-11-27T14:09:02Z"
+rotulos: ["sync_hc", "vixting", "vixting_9385555", "sync_hash_d75d696a9611"]
 ---
 
 # Como reprovar um documento
@@ -15,7 +15,7 @@ Durante o processo de admissão, é fundamental que todos os documentos estejam 
 
 ## 1. LOCALIZE O COLABORADOR
 
-![Imagem 1: 1. LOCALIZE O COLABORADOR](https://ajuda.sankhya.com.br/hc/article_attachments/44919009060631)
+![Imagem 1: 1. LOCALIZE O COLABORADOR](https://ajuda.sankhya.com.br/hc/article_attachments/45350644369815)
 
 ✅ Na barra de pesquisa digite o nome do colaborador;
 
@@ -23,7 +23,7 @@ Durante o processo de admissão, é fundamental que todos os documentos estejam 
 
 ## 2. NAVEGUE ATÉ A SEÇÃO ONDE SE ENCONTRA O DOCUMENTO.
 
-![Imagem 2: 2. NAVEGUE ATÉ A SEÇÃO ONDE SE ENCONTRA O DOCUMENTO.](https://ajuda.sankhya.com.br/hc/article_attachments/44918981334551)
+![Imagem 2: 2. NAVEGUE ATÉ A SEÇÃO ONDE SE ENCONTRA O DOCUMENTO.](https://ajuda.sankhya.com.br/hc/article_attachments/45350628390935)
 
 ✅Localize o documento;
 
@@ -33,7 +33,7 @@ Durante o processo de admissão, é fundamental que todos os documentos estejam 
 
 ## 3. DEFINA UM PRAZO PARA A CORREÇÃO
 
-![Imagem 3: 3. DEFINA UM PRAZO PARA A CORREÇÃO](https://ajuda.sankhya.com.br/hc/article_attachments/44919006846743)
+![Imagem 3: 3. DEFINA UM PRAZO PARA A CORREÇÃO](https://ajuda.sankhya.com.br/hc/article_attachments/45350644939671)
 
 ✅Clique em "Sessões reprovadas";
 

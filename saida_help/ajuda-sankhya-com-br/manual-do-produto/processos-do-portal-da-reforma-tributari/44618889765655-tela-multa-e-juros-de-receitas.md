@@ -3,7 +3,7 @@ id: "44618889765655"
 titulo: "Tela Multa e Juros de Receitas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44618889765655-Tela-Multa-e-Juros-de-Receitas"
 trilha: "Manual do Produto > Fiscal e Contábil > Reforma Tributária > Comece por aqui > Processos do Portal da Reforma Tributária"
-atualizado_em: "2026-11-13T14:41:39Z"
+atualizado_em: "2026-11-30T18:10:16Z"
 ---
 
 # Tela Multa e Juros de Receitas
@@ -63,9 +63,9 @@ Cada linha representa um título, com uma marcação para seleção e uma coluna
 
 ### Ações da grade
 
-Marque a marcação de um ou mais títulos para habilitar as ações a seguir, na barra acima da grade.
+Marque um título para habilitar as ações a seguir, na barra acima da grade.
 
-- **Processar** — aciona imediatamente o Cálculo de Rateio para os títulos marcados que ainda não foram calculados, sem aguardar o ciclo automático
+- **Processar** — aciona imediatamente o Cálculo de Rateio para o título marcado, quando ainda não foi calculado, sem aguardar o ciclo automático
 - **Reprocessar** — substitui o botão Processar quando o título marcado já tem o Cálculo de Rateio concluído, e aciona o cálculo novamente
 - **Detalhar** — abre o detalhe completo do título marcado
 
@@ -260,3 +260,7 @@ Não. O corte é 01/01/2026, data de início da vigência do IBS e do CBS. Além
 ### Como habilitar o cálculo automático para o cliente?
 
 Configurando a TOP no Assistente de Nota de Débito de Multa e Juros. Sem essa etapa, nenhuma ação fiscal é executada nesta tela.
+
+### Posso usar Processar ou Reprocessar para vários títulos de uma vez?
+
+Não. As ações **Processar** e **Reprocessar** agem sobre um título por vez: marque o título desejado na grade e use a ação correspondente. Use **Processar** quando o Cálculo de Rateio desse título ainda não foi feito, e **Reprocessar** quando ele já está concluído e você precisa recalcular. As duas acionam o cálculo imediatamente, sem esperar o próximo ciclo do job **-22010**.

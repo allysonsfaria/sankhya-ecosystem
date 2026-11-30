@@ -3,7 +3,7 @@ id: "36716586861335"
 titulo: "Cadastro de Tabelas de Faixas"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/36716586861335-Cadastro-de-Tabelas-de-Faixas"
 trilha: "Manual do Produto > Pessoas+ > Configurações e Cadastros > Eventos e Regras de Cálculo"
-atualizado_em: "2026-10-30T12:26:31Z"
+atualizado_em: "2026-11-26T14:35:50Z"
 rotulos: ["Configuração", "INSS", "Folha de Pagamento", "Como cadastrar tabelas de faixas", "ID: br.com.sankhya.rh.TabelaDeFaixa", "Pessoal+", "Códigos de Tabelas", "Tabelas de Faixas", "Tipo de Tabela de INSS/IRRF/SAL.FAM", "IRRF", "Tabelas de Faixa"]
 ---
 
@@ -166,6 +166,9 @@ A Lei nº 15.270/2025 criou a isenção do IRRF para rendimentos tributáveis de
 
 A nova regra vale para folhas com **data de pagamento** a partir de 01/01/2026. Folhas com data de pagamento até 31/12/2025 seguem a regra anterior, mesmo que a competência seja de 2026.
 
+| **⚠️ Atenção: a data de pagamento define a regra do IRRF**  O sistema escolhe a regra do IRRF pela data de pagamento da folha, e não pela competência.   - Informe sempre a data em que o valor foi ou será realmente pago ao colaborador. - Não altere a data de pagamento apenas para aplicar a isenção. Uma data diferente da real gera retenção de IRRF incorreta. - A data de pagamento também é enviada ao eSocial no evento S-1210 (Pagamentos de Rendimentos do Trabalho). - Se precisar corrigir a data depois do cálculo, ajuste-a e recalcule a folha para que o IRRF seja apurado novamente. - Isso vale também para férias: confira a data de pagamento do recibo de férias antes do cálculo. |
+| --- |
+
 Para conferir a tabela:
 
 1. Acesse a tela **Tabelas de Faixas** (Pessoal+ > Cadastros).
@@ -175,7 +178,7 @@ Para conferir a tabela:
 5. Se os valores existirem apenas para 01/2026, replique-os para as demais referências do ano: clique em **Replicar para outras referências**, informe em **De** a referência 01/2026 e em **Até** a última referência desejada, e clique em **Duplicar valores**.
 6. Calcule a folha novamente.
 
-| ℹ️ **Nota**  O cálculo do IRRF 2026 está disponível a partir da versão 5.72.4 do Pessoal+. Se a tabela estiver correta e o imposto continuar sendo calculado pela regra anterior, confira a versão do módulo.  📚 Para saber mais, acesse: [Erro no Cálculo do IRRF 2026 - Sistema Busca Valores de Dezembro/2025](https://ajuda.sankhya.com.br/hc/pt-br/articles/39364067429143). |
+| ℹ️ **Nota**  O cálculo do IRRF 2026 está disponível a partir da versão 5.72.2 do Pessoal+. Se a tabela estiver correta e o imposto continuar sendo calculado pela regra anterior, confira a versão do módulo.  📚 Para saber mais, acesse: [Erro no Cálculo do IRRF 2026 - Sistema Busca Valores de Dezembro/2025](https://ajuda.sankhya.com.br/hc/pt-br/articles/39364067429143). |
 | --- |
 
 ### 5. Pontos de Atenção

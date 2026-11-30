@@ -3,14 +3,14 @@ id: "36626761293591"
 titulo: "Relatório S-5003 (FGTS por trabalhador)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/36626761293591-Relat%C3%B3rio-S-5003-FGTS-por-trabalhador"
 trilha: "Manual do Produto > Pessoas+ > eSocial > Totalizadores e Conferência do eSocial"
-atualizado_em: "2026-10-22T16:53:14Z"
+atualizado_em: "2026-11-30T18:07:43Z"
 rotulos: ["Conferência", "Relatórios", "eSocial", "Central do eSocial", "FGTS", "FGTS mensal", "FGTS rescisório", "Pessoal+", "Depósito Indenizatório (eSocial)", "Base Rescisória (eSocial)", "Base 13º (eSocial)", "FGTS do 13º Salário", "FGTS Indenizatório", "Base Indenizatória (eSocial)", "Base 13º Rescisório (eSocial)", "FGTS do 13º Rescisório", "Relatório S-5003 – Conferência de Informações do FGTS por Trabalhador", "ID: br.com.sankhya.mgepes.rh.DashEsocial5003"]
 ---
 
 # Relatório S-5003 (FGTS por trabalhador)
 
 **Módulo:** Pessoal+
-**Versão Mínima:** 5.66.0 
+**Versão Mínima:** 5.66.0
 **Caminho de Acesso:** Pessoal+ > Consultas
 **ID da Tela:** br.com.sankhya.mgepes.rh.DashEsocial5003
 
@@ -29,10 +29,10 @@ O **Relatório S-5003 -Conferência de Informações do FGTS por Trabalhador** a
 O relatório é organizado da seguinte forma:
 
 - **FGTS Mensal e seus Depósitos**
-- **FGTS do 13º Salário e seus Depósitos**
-- **FGTS Rescisório e seus Depósitos**
-- **FGTS do 13º Rescisório e seus Depósitos**
-- **FGTS Indenizatório e seus Depósitos**
+- **FGTS do 13º Salário** **e seus Depósitos**
+- **FGTS Rescisório** **e seus Depósitos**
+- **FGTS do 13º Rescisório** **e seus Depósitos**
+- **FGTS Indenizatório** **e seus Depósitos**
 - **FGTS Mensal Suspenso**
 - **FGTS 13º Suspenso**
 - **FGTS Aviso Indenizado Suspenso**
@@ -55,7 +55,7 @@ Os valores são exibidos somente para trabalhadores que atendem às regras defin
 #### Permissões necessárias
 
 - Deve ter permissão para **consultar dados dos colaboradores.**
-- Deve **ter acesso liberado para a tela do dashboard**. Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
+- Deve **ter acesso liberado para a tela do** **dashboard**. Essa liberação é feita na tela **Acessos** (Configurações > Controle de Acesso), pelo administrador do sistema.
 
 #### Configurações relacionadas
 
@@ -70,16 +70,17 @@ Os valores são exibidos somente para trabalhadores que atendem às regras defin
 
 ### 4. Jornada de Uso
 
-**(1)** O dashboard **S-5003 - Conferência de Informações do FGTS por Trabalhador** (Pessoal+ > Consultas) pode ser acessado de duas maneiras:
+![Imagem 3: O dashboard S-5003 - Conferência de Informações do FGTS por Trabalhador (Pessoal+ > Consultas) pode ser acessado de…](https://ajuda.sankhya.com.br/hc/article_attachments/37247054896023) O dashboard **S-5003 - Conferência de Informações do FGTS por Trabalhador** (Pessoal+ > Consultas) pode ser acessado de duas maneiras:
 
 1. Diretamente pela barra de pesquisa do Sankhya Om;
 
-   ![Imagem 3: Diretamente pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/36692568431255)
+![Imagem 4: Diretamente pela barra de pesquisa do Sankhya Om;](https://ajuda.sankhya.com.br/hc/article_attachments/36692568431255)
+
 2. Pela **Central do eSocial** (Pessoal+ > Rotinas Folha), clicando no botão **Dashboard de Conferência**, ao lado inferior direito da tela.
 
-   [GIF animado: Imagem 4: Pela Central do eSocial (Pessoal+ > Rotinas Folha), clicando no botão Dashboard de Conferência , ao lado inferior…](https://ajuda.sankhya.com.br/hc/article_attachments/37856371315607)
+[GIF animado: Imagem 5: Pela Central do eSocial (Pessoal+ > Rotinas Folha), clicando no botão Dashboard de Conferência , ao lado inferior…](https://ajuda.sankhya.com.br/hc/article_attachments/37856371315607)
 
-**(2)** Ao acessar a tela, **use os filtros** para localizar as informações e clique em **Atualizar**:
+![Imagem 6: Ao acessar a tela, use os filtros para localizar as informações e clique em Atualizar :](https://ajuda.sankhya.com.br/hc/article_attachments/37247028176407) Ao acessar a tela, **use os filtros** para localizar as informações e clique em **Atualizar**:
 
 - **Empresa;**
 - **Período;**
@@ -97,14 +98,14 @@ Entram no cálculo os **trabalhadores** com:
 - **Motivo Desligamento eSocial:** **diferente de** ('02','03','05','06','14','17','23','26','27','33','47','48','49') - para empregados.
 - **Ou** trabalhadores com **situação diferente** de **demitido.**
 
-A **Base Mensal (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos classificados como **proventos**, deduzidos os valores dos eventos classificados como **descontos**, considerado neste cálculo, apenas os eventos que estão devidamente configurados, atendendo simultaneamente aos seguintes critérios: 
+A **Base Mensal (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos classificados como **proventos**, deduzidos os valores dos eventos classificados como **descontos**, considerado neste cálculo, apenas os eventos que estão devidamente configurados, atendendo simultaneamente aos seguintes critérios:
 
 - **Evento** esteja marcado o campo **Outros = FGTS**;
 
-  ![Imagem 5: Evento esteja marcado o campo Outros = FGTS ;](https://ajuda.sankhya.com.br/hc/article_attachments/37277025438487)
+  ![Imagem 7: Evento esteja marcado o campo Outros = FGTS ;](https://ajuda.sankhya.com.br/hc/article_attachments/37277025438487)
 - **Evento** com codIncFGTS = 11 - Base de cálculo do FGTS mensal.
 
-  ![Imagem 6: Evento com codIncFGTS = 11 - Base de cálculo do FGTS mensal.](https://ajuda.sankhya.com.br/hc/article_attachments/37277025439255)
+  ![Imagem 8: Evento com codIncFGTS = 11 - Base de cálculo do FGTS mensal.](https://ajuda.sankhya.com.br/hc/article_attachments/37277025439255)
 
 ---
 
@@ -114,11 +115,11 @@ A **Base Mensal eSocial** é apurada pelo retorno do **S-5003** através do grup
 
 - **INDINCID =** 1 (Indicativo de incidência de FGTS)
 - **REMFGTS** (Remuneração - valor da base de cálculo do FGTS)
-- **tpValor =** {11, 13, 15, 17}
+- **tpValor =**  {11, 13, 15, 17}
 
-**XML de Retorno** vai identificar o retorno na tag <tot tipo="**S5003**">
+**XML de Retorno** vai identificar o retorno na tag
 
-![Imagem 7: XML de Retorno vai identificar o retorno na tag <tot tipo=" S5003 ">](https://ajuda.sankhya.com.br/hc/article_attachments/37277043953047)
+![Imagem 9: XML de Retorno vai identificar o retorno na tag](https://ajuda.sankhya.com.br/hc/article_attachments/37277043953047)
 
 ---
 
@@ -126,10 +127,10 @@ A **Base Mensal eSocial** é apurada pelo retorno do **S-5003** através do grup
 
 Os mesmos critérios aplicados para a **Base Mensal (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo do **depósito**.
 
-O **Depósito Mensal (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurados, atendendo simultaneamente aos seguintes critérios: 
+O **Depósito Mensal (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurados, atendendo simultaneamente aos seguintes critérios:
 
 - Característica = **FGTSNORMAL**
-- Identificação do evento = **102 – FGTS Mensal**
+- Identificação do evento = **102 –** **FGTS Mensal**
 - Natureza da rubrica = **9908**
 
 | ℹ️ **Nota**  Na configuração padrão, o evento com essas características é o **995 – FGTS NORMAL**, calculado por colaborador e truncado em duas casas decimais. Por isso, a soma da coluna **Depósito Mensal (Sistema)** acompanha a soma do evento 995 no corpo do Resumo da Folha. Ela pode ficar alguns centavos abaixo do total de **Dados FGTS** da seção **Total Guia** do Resumo da Folha, que aplica o percentual sobre a base total de FGTS.  📚 Para saber mais, acesse o artigo [**Geração do Resumo da Folha**](https://ajuda.sankhya.com.br/hc/pt-br/articles/17268960280727), etapa de conferência dos valores de FGTS no corpo e no rodapé do resumo. |
@@ -143,7 +144,7 @@ A **Base Mensal eSocial** é apurada pelo retorno do **S-5003** através do grup
 
 - **INDINCID =** 1 (Indicativo de incidência de FGTS)
 - **DPSFGTS** **(FGTS a ser depositado)**
-- **tpValor =** {11, 13, 15, 17}
+- **tpValor** **=** {11, 13, 15, 17}
 
 ---
 
@@ -157,7 +158,7 @@ Entram no cálculo os **trabalhadores** com:
 - **Motivo Desligamento eSocial:** **diferente de** ('02','03','05','06','14','17','23','26','27','33','47','48','49') - para empregados.
 - **Ou** trabalhadores com **situação diferente** de **demitido.**
 
-A **Base 13º (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos classificados como **proventos**, deduzidos os valores dos eventos classificados como **descontos**, considerado neste cálculo, apenas os eventos que estão devidamente configurados, atendendo ao seguinte critério: 
+A **Base 13º (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos classificados como **proventos**, deduzidos os valores dos eventos classificados como **descontos**, considerado neste cálculo, apenas os eventos que estão devidamente configurados, atendendo ao seguinte critério:
 
 - **Evento** esteja marcado campo **Outros** = **FGTS 13°**;
 - **Evento** com **codIncFGTS** = 12 - Base de cálculo do FGTS 13º salário.
@@ -178,7 +179,7 @@ A **Base 13º eSocial** é apurada pelo retorno do **S-5003** através do grupo 
 
 Os mesmos critérios aplicados para o **Base 13º (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo do **depósito**.
 
-O **Depósito 13º (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurados, atendendo simultaneamente aos seguintes critérios: 
+O **Depósito 13º (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurados, atendendo simultaneamente aos seguintes critérios:
 
 - Característica = **FGTS13SALARIO**
 - Identificação do evento = **105 – Evento FGTS 13º Sal.Empregados**
@@ -206,9 +207,9 @@ Entram no cálculo os **trabalhadores** com:
 - **Motivo Desligamento eSocial:** **igual a** ('02','03','05','06','14','17','23','26','27','33','47','48','49') - para empregados.
 - **Ou** trabalhadores com **Situação igual a demitido**.
 
-A **Base Rescisória (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos classificados como **proventos**, deduzidos os valores dos eventos classificados como **descontos**, considerado neste cálculo, apenas os eventos que estão devidamente configurados, atendendo ao seguinte critério: 
+A **Base Rescisória (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos classificados como **proventos**, deduzidos os valores dos eventos classificados como **descontos**, considerado neste cálculo, apenas os eventos que estão devidamente configurados, atendendo ao seguinte critério:
 
-- **Evento** esteja marcado campo **Outros** =**FGTS**;
+- **Evento** esteja marcado campo **Outros** =  **FGTS**;
 - **Evento** com **codIncFGTS** = 11 - Base de cálculo do FGTS mensal.
 
 ---
@@ -227,7 +228,7 @@ A **Base Rescisória eSocial** é apurada pelo retorno do **S-5003** através do
 
 Os mesmos critérios aplicados para a **Base Rescisória (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo do **depósito**.
 
-O **Depósito Rescisório (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo simultaneamente aos seguintes critérios: 
+O **Depósito Rescisório (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo simultaneamente aos seguintes critérios:
 
 - Característica = **FGTSNORMAL**
 - Identificação do evento = **102 – Evento FGTS**
@@ -249,9 +250,9 @@ O **Depósito Rescisório eSocial** é apurado pelo retorno do **S-5003** atrav�
 
 Os mesmos critérios aplicados para a **Base Rescisória (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo da **Base 13º Rescisória**.
 
-A **Base 13º Rescisória (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo ao seguinte critério: 
+A **Base 13º Rescisória (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo ao seguinte critério:
 
-- **Evento** esteja marcado campo **Outros** =**FGTS 13°**;
+- **Evento** esteja marcado campo **Outros** =  **FGTS 13°**;
 - **Evento** com **codIncFGTS** = 12 - Base de cálculo do FGTS 13° salário.
 
 ---
@@ -270,7 +271,7 @@ A **Base 13º Rescisória eSocial** é apurada pelo retorno do **S-5003** atrav�
 
 Os mesmos critérios aplicados para a **Base Rescisória (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo do **Depósito 13º Rescisório.**
 
-O **Depósito 13º Rescisório (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo simultaneamente aos seguintes critérios: 
+O **Depósito 13º Rescisório (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo simultaneamente aos seguintes critérios:
 
 - Característica = **FGTS13SALARIO**
 - Identificação do evento = **105 - Evento FGTS 13° Sal.Empregados**
@@ -292,7 +293,7 @@ O **Depósito 13º Rescisório eSocial** é apurado pelo retorno do **S-5003** a
 
 Os mesmos critérios aplicados para a **Base Rescisória (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo da **Base Indenizatória.**
 
-A **Base Indenizatória (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo ao seguinte critério: 
+A **Base Indenizatória (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo ao seguinte critério:
 
 - **Evento** esteja marcado campo **Outros** = **FGTS Rescisão**;
 - **Evento** com **codIncFGTS = 21** - Base de cálculo do FGTS aviso prévio indenizado.
@@ -313,7 +314,7 @@ A **Base Indenizatória eSocial** é apurada pelo retorno do **S-5003** através
 
 Os mesmos critérios aplicados para a **Base Rescisória (Sistema)** são utilizados para **identificar os trabalhadores elegíveis** ao cálculo do **Depósito Indenizatório.**
 
-O **Depósito Indenizatório (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo simultaneamente aos seguintes critérios: 
+O **Depósito Indenizatório (Sistema)** do relatório **S-5003** corresponde à soma dos valores dos eventos que estão devidamente configurado, atendendo simultaneamente aos seguintes critérios:
 
 - Característica = **FGTSRESCISORIO**
 - Identificação do evento = **207 - Evento FGTS Indenizações**
@@ -457,8 +458,13 @@ Para cada estrutura do relatório S-5003, há uma coluna de **Diferença** que c
   📚 Para conferir as incidências vigentes no eSocial, acesse: [Relatório de Conferência de Rubricas (S-1010)](https://ajuda.sankhya.com.br/hc/pt-br/articles/41258999019159). Se a incidência de FGTS do evento foi alterada e ainda não foi reenviada, reenvie o S-1010 antes de analisar novamente a divergência.
 - **Sistema com valor maior que o Valor do eSocial**
   Indica a necessidade de verificar:
+
   - O que foi efetivamente considerado no cálculo pelo Sistema.
   - As configurações dos eventos que possuem incidência de **FGTS**, garantindo que a mesma incidência e classificação estejam corretamente configuradas para parte folha e eSocial.
+  - Em competências com folha de dissídio, se os eventos de depósito de FGTS estão com a opção **Tem seus valores recalculados** desmarcada.
+
+| **⚠️** **Importante**  Em competências com folha de dissídio, os depósitos (Sistema) podem ficar maiores que os valores do eSocial quando os eventos de depósito de FGTS, como o **995 – FGTS NORMAL** e os eventos de depósito do 13º e rescisório, estão com a opção **Tem seus valores recalculados** marcada na aba **Avançado** do cadastro de **Eventos**. Com a opção marcada, o sistema calcula o depósito cheio e também um valor para cada referência de origem do dissídio, e o depósito é somado em duplicidade no relatório.  Por padrão, essa opção fica desmarcada nos eventos de depósito de FGTS. Para corrigir, desmarque a opção nesses eventos e recalcule a folha de dissídio.  📚 Consulte o artigo [**Cálculo de Dissídio (Folha Complementar)**](https://ajuda.sankhya.com.br/hc/pt-br/articles/40279701222935) para conferir a configuração dos eventos do dissídio. |
+| --- |
 
 ---
 
@@ -501,7 +507,7 @@ O evento S-5003 também retorna dados sobre descontos da parcela do crédito do 
 
 Para isso, basta dá um duplo na linha do funcionário e o relatório será exibido.
 
-[GIF animado: Imagem 8: Para isso, basta dá um duplo na linha do funcionário e o relatório será exibido.](https://ajuda.sankhya.com.br/hc/article_attachments/37220076886807)
+[GIF animado: Imagem 10: Para isso, basta dá um duplo na linha do funcionário e o relatório será exibido.](https://ajuda.sankhya.com.br/hc/article_attachments/37220076886807)
 
 Para saber mais detalhes, acesse: [Envio da folha como eConsignado para o eSocial](https://ajuda.sankhya.com.br/hc/pt-br/articles/35831517422871-Lan%C3%A7amento-do-Cr%C3%A9dito-do-Trabalhador-no-Pessoal#h_01K88QC05E6H9YS8G26AW1ZYQ9).
 

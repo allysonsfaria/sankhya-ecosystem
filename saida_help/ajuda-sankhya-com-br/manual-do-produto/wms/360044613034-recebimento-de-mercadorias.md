@@ -3,7 +3,7 @@ id: "360044613034"
 titulo: "Recebimento de Mercadorias"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias"
 trilha: "Manual do Produto > Suprimentos e Estoque > WMS"
-atualizado_em: "2026-07-29T14:14:03Z"
+atualizado_em: "2026-11-26T19:58:22Z"
 rotulos: ["Produtos", "AJUDA DO SKW", "manual", "Configuração", "WMS", "Parceiro", "WMSVALCODVOLUSU", "Recebimento", "Estoque", "CODRELRECONTA", "IMPMAPARECONTA", "Avaria", "Direfença", "Falta", "Item", "Recebimento de Mercadorias", "Recontar", "br.com.sankhya.recebimento", "Recebimento de Mercadorias manual", "Gerenciamento do Recebimento de Mercadorias no WMS", "WMSPRODNAOREC"]
 ---
 
@@ -93,7 +93,7 @@ Como mencionamos, através do botão Confirmar você realiza a tentativa de conf
 
 #### Botão "Tratar Divergência"
 
-Ao acionar o botão **Tratar divergência**, é exibido o **modal**a seguir.
+Ao acionar o botão **Tratar divergência**, é exibido o **modal** a seguir.
 
 ![Imagem 6: Ao acionar o botão Tratar divergência , é exibido o modal a seguir.](https://ajuda.sankhya.com.br/hc/article_attachments/36442456162711)
 
@@ -111,7 +111,7 @@ Ao acionar o botão **Tratar divergência**, é exibido o **modal**a seguir.
 
 A utilização dessa opção é apenas para os recebimentos que estejam na situação **"Armazenado"**; Ao ser liberada, a situação assume o status de **"Concluído"**. Caso seja solicitada a liberação da doca, mas o recebimento não esteja corretamente finalizado, será exibida uma mensagem informando que a doca não pode ser liberada.
 
-| ``` Dica: Caso o parâmetro "Liberação Automática de doca de entrada no WMS - LIBAUTDOCENTWMS"  esteja ligado, após armazenar todos os produtos a doca de entrada será liberada automaticamente. ``` |
+| ``` Dica: Caso o parâmetro "Liberação Automática de doca de entrada no WMS - LIBAUTDOCENTWMS" esteja ligado, após armazenar todos os produtos a doca de entrada será liberada automaticamente. ``` |
 | --- |
 
 **Cancelar Recebimento**
@@ -144,7 +144,7 @@ O botão **"Gerar Tarefas"** será habilitado quando o recebimento for conferido
 
 #### Divergência
 
-O botão **"Divergência"** será disponibilizado para os recebimentos que apresentarem alguma divergência durante a sua conferência. Quando você acioná-lo, será apresentado o pop-up **"Divergências na Conferência"**, mostrando as conferências que estão com alguma divergência. 
+O botão **"Divergência"** será disponibilizado para os recebimentos que apresentarem alguma divergência durante a sua conferência. Quando você acioná-lo, será apresentado o pop-up **"Divergências na Conferência"**, mostrando as conferências que estão com alguma divergência.
 
 Através do pop-up de divergência do recebimento e por meio das colunas da primeira grade do pop-up, você poderá ainda visualizar as seguintes informações:
 
@@ -158,9 +158,9 @@ Através do pop-up de divergência do recebimento e por meio das colunas da prim
 
 ![Imagem 10: Qtde. Shelflife S/ Avaria; entre outros.](https://chat.google.com/u/0/api/get_attachment_url?url_type=FIFE_URL&content_type=image%2Fpng&attachment_token=AOo0EEUoGTXg%2FvZycDNhkisoOFDuaGafktPIbDRv6BuVkMomLHI7XN6W3hv4mqVLL6xlJ9lHMB4meSGhr3Lxqwyhcl18VHWW7ggvEmGjqJNd2mfBYyqERvf%2FADLqfocSeZLU5yV4bx3Biwv8bZNYqFhyQvxtJ%2BNahzA0hPTNzf5dinU2ivOK1J5oj2LwRW6wOBlinPBEptiWHk8f3WeLdf8QOF2%2Bzqt37rECOs82BVBl2eCQWLehQrdjExCdddYM4EGT2obJqxDj3ecq76FVYDRJm4%2F6Rzdw44NnmY%2B%2Bvv%2FMUJ9uhr7lwcsR67IxEmCvmTwG5orDz7f9E6479GNM3wenNbIAObTUFIqK3mOEqOFYcL%2FwBlOzyAl6zugG%2B5sSEh0xp3n1XhFf7UtNWgzlwhE0zLs8RTPMCWvJzCXNkeh%2F7TVP2VZiDisGoLMwmsmcnd1aXDf8Pek6awbIh1s%2FtpzPA7Mw5cN4lrwqIjcb7VmED3jHEfApY0NH0lemevIpL49rvlkRCrvhx%2B7L%2FxDQSLsLRUwJNlhFvfrDJz9yV007VlNM4uir%2FdlhHpn1Gmt6tHlrBy5EfqgpcPPItvF7KOiFOxYXseSq%2F3cEz34bYnzrILfNrkU%3D&allow_caching=true&sz=w1919-h969-rw)
 
-Na parte superior do pop-up, estão localizados os botões para que o gestor do armazém escolha qual a melhor ação a ser tomada para cada divergência. As informações do recebimento com divergência são apresentadas nas grades. 
+Na parte superior do pop-up, estão localizados os botões para que o gestor do armazém escolha qual a melhor ação a ser tomada para cada divergência. As informações do recebimento com divergência são apresentadas nas grades.
 
-**Nota:** é necessário que o lote informado no momento da conferência seja o mesmo informado na Nota Fiscal e, assim, caso a quantidade seja menor ou menor do que a negociada na Nota Fiscal, o sistema apresentará a divergência ao processar o recebimento. 
+**Nota:** é necessário que o lote informado no momento da conferência seja o mesmo informado na Nota Fiscal e, assim, caso a quantidade seja menor ou menor do que a negociada na Nota Fiscal, o sistema apresentará a divergência ao processar o recebimento.
 
 Cada botão realiza uma ação diferente para a divergência. Abaixo, trouxemos sobre o comportamento de cada um:
 
@@ -171,7 +171,7 @@ Cada botão realiza uma ação diferente para a divergência. Abaixo, trouxemos 
 | [Aceita Falta e Avaria](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#aceitafaltaeavaria) |  | [Diferença](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#diferenaaceitardiferena) |
 | [Avaria](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#avariaaceitaravaria) |  | [Falta (Aceitar Falta)](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#faltaaceitarfalta) |
 
-**Recontar**
+\*\*\*\***Recontar**
 
 Esse botão é utilizado em casos que você deseja que o item seja recontado, para confirmar se realmente existem diferenças ou se ocorreu algum erro humano na contagem. O mesmo produto pode ser recontado quantas vezes o gestor do armazém desejar ou até que ele não tenha mais divergência com a quantidade informada na Nota Fiscal.
 
@@ -211,15 +211,15 @@ Assim, quando houver uma conferência que apresentar divergência de falta, voc�
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#divergncia) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#top)
 
-**Falta e Avaria** **(Devolver Falta e Avaria)**
+\*\*\*\***Falta e Avaria** **(Devolver Falta e Avaria)**
 
 O sistema irá exibir a informação de proposta de devolução da quantidade dada como falta e avaria na conferência comparada à quantidade em falta quando você passar o mouse em cima do referido botão.
 
-Dessa forma, nos casos em que a conferência apresente quantidade avariada e também quantidade faltante para um determinado produto, ao utilizar o botão **"Falta e Avaria"**, fará com que o sistema aceite a quantidade conferida e gere uma nota de devolução de compra com a quantidade avariada somada à quantidade que está em falta. 
+Dessa forma, nos casos em que a conferência apresente quantidade avariada e também quantidade faltante para um determinado produto, ao utilizar o botão **"Falta e Avaria"**, fará com que o sistema aceite a quantidade conferida e gere uma nota de devolução de compra com a quantidade avariada somada à quantidade que está em falta.
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#divergncia) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#top)
 
-**Aceita Falta e Avaria**
+\*\*\*\***Aceita Falta e Avaria**
 
 Através desse botão você poderá tratar divergências simultâneas no processo de recebimento de devoluções de venda, ou seja, ao realizar a conferência dos produtos, poderá aceitar uma falta parcial e uma avaria de um item simultaneamente, onde, ao concluir a tratativa, ela será enviada para a tela [Tarefa de Recebimento](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613334-Tarefas-de-Recebimento) e os armazenamentos poderão ser realizados em seus devidos locais, podendo ser um endereço de perda, avaria e armazenamento dos produtos.
 
@@ -271,9 +271,9 @@ Ao realizar uma devolução de divergência ou qualquer outro tipo de devoluçã
 
 [[voltar ao subtítulo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#divergncia) [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#top)
 
-**Falta (Aceitar Falta)**
+\*\*\*\***Falta (Aceitar Falta)**
 
-![Imagem 12: Falta (Aceitar Falta)](https://ajuda.sankhya.com.br/hc/article_attachments/1500001892862)
+![Imagem 12: ** ** Falta (Aceitar Falta)](https://ajuda.sankhya.com.br/hc/article_attachments/1500001892862)
 
 Esse botão apenas será exibido quando o recebimento de mercadorias for decorrente de um pedido de devolução de venda. Dessa forma, será possível Aceitar a Falta de produtos quando ocorrer a divergência na conferência do recebimento.
 
@@ -311,7 +311,7 @@ Acionando o botão **"Ver Peso e** **M3"**, será aberto um pop-up conforme exib
 
 #### Exportar grade para PDF
 
-O botão **"Exportar grade para PDF"** disponibiliza as opções de **"Exportar para PDF"**, **"Exportar para Planilha"** e **"Exportar para Cubo"**.
+O botão \*\*"\*\***Exportar grade para PDF"** disponibiliza as opções de **"Exportar para PDF"**, **"Exportar para Planilha"** e **"Exportar para Cubo"**.
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#top)
 
@@ -331,11 +331,11 @@ Ao acionar esse botão, será aberto o pop-up **"Detalhes Itens Conferências"**
 
 #### Atualização Automática
 
-Através do botão **"Atualização Automática"** você poderá configurar o tempo em segundos para atualização da tela Recebimento de Mercadorias.
+Através do botão ![Imagem 16: Através do botão "Atualização Automática" você poderá configurar o tempo em segundos para atualização da tela…](https://ajuda.sankhya.com.br/hc/article_attachments/16922860889367) **"Atualização Automática"** você poderá configurar o tempo em segundos para atualização da tela Recebimento de Mercadorias.
 
 ⚠️ Observação Importante: Este botão e sua funcionalidade de temporizador não estão disponíveis no novo layout da tela (Design System - DS).
 
-![Imagem 16: ⚠️ Observação Importante: Este botão e sua funcionalidade de temporizador não estão disponíveis no novo layout da tela…](https://ajuda.sankhya.com.br/hc/article_attachments/4406664463639)
+![Imagem 17: ⚠️ Observação Importante: Este botão e sua funcionalidade de temporizador não estão disponíveis no novo layout da tela…](https://ajuda.sankhya.com.br/hc/article_attachments/4406664463639)
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#top)
 
@@ -377,9 +377,11 @@ Ao ativar o parâmetro **"Habilita tratamento especial para Produto Não Rece - 
 
 Com o parâmetro **"Movimentação por unitizador (UMA)? - WMSMOVUNIUMA"** ligado, o coletor irá solicitar a doca no recebimento que possui uma recontagem pendente. Assim, informe a UMA em seu referido campo para realizar a recontagem. Porém, com este desabilitado, o coletor será direcionado diretamente para a tela de **"Recontagem"** do **"Registro de Conferência"**.
 
+Com o parâmetro **"Permite nova UMA na recontagem por lastro/camada? - WMSNOVAUMAREC"** habilitado, quando a quantidade recontada ultrapassar a capacidade da UMA (lastro × camada), o coletor permite criar uma nova UMA para o excedente. Veja como funciona em [Recontagem de conferência de entrada](https://ajuda.sankhya.com.br/hc/pt-br/articles/9813125446295#h_01HCATTVZM8190ZP6JSA5TT3PN). O parâmetro vem desabilitado; sem ele, a recontagem funciona como antes.
+
 ---
 
-![Imagem 17: Informações adicionais referente ao uso do parâmetro WMSMOVUNIUMA na Movimentação pró-ativa:](https://ajuda.sankhya.com.br/hc/article_attachments/18337803091351) **Informações adicionais referente ao uso do parâmetro WMSMOVUNIUMA na Movimentação pró-ativa:**
+![Imagem 18: Informações adicionais referente ao uso do parâmetro WMSMOVUNIUMA na Movimentação pró-ativa:](https://ajuda.sankhya.com.br/hc/article_attachments/18337803091351) **Informações adicionais referente ao uso do parâmetro WMSMOVUNIUMA na Movimentação pró-ativa:**
 
 **(1)** Com o parâmetro WMSMOVUNIUMA habilitado, ao realizar movimentações com UMA's o sistema irá validar se o produto movimentado está em um endereço e/ou UMA para, então, realizar a movimentação. Então, se o produto não for reconhecido, o sistema exibirá a mensagem:
 
@@ -399,13 +401,13 @@ Além disso, caso o item não pertença à UMA, o sistema o informará por meio 
 
 **(2)** O item não pode ser movimentado para uma UMA já armazenada utilizada em outro endereço;
 
-- - Se utilizado o botão ![Imagem 18: Se utilizado o botão "Confirmar" , a UMA a ser movimentada poderá ser destinada ao seu novo endereço;](https://ajuda.sankhya.com.br/hc/article_attachments/18370576621975) **"Confirmar"**, a UMA a ser movimentada poderá ser destinada ao seu novo endereço;
+- - Se utilizado o botão ![Imagem 19: Se utilizado o botão "Confirmar" , a UMA a ser movimentada poderá ser destinada ao seu novo endereço;](https://ajuda.sankhya.com.br/hc/article_attachments/18370576621975) **"Confirmar"**, a UMA a ser movimentada poderá ser destinada ao seu novo endereço;
   - A quantidade máxima de UMA's previstas no endereço deve ser respeitada;
   - Ao realizar essa movimentação, há algumas restrições, como, por exemplo, se o produto pertence a um grupo de produtos, se a sua área de armazenamento é pré-determinada, se o endereço está bloqueado, entre outros.
 
 **(2)** Porém, se o endereço de destino estiver parcialmente ocupado, tem-se que:
 
-- - Se utilizado o botão ![Imagem 19: Se utilizado o botão Confirmar sem informar a "UMA de destino" , então a mesma UMA de origem pode ser destinada ao novo…](https://ajuda.sankhya.com.br/hc/article_attachments/18370576621975) Confirmar sem informar a **"UMA de destino"**, então a mesma UMA de origem pode ser destinada ao novo endereço;
+- - Se utilizado o botão ![Imagem 20: Se utilizado o botão Confirmar sem informar a "UMA de destino" , então a mesma UMA de origem pode ser destinada ao novo…](https://ajuda.sankhya.com.br/hc/article_attachments/18370576621975) Confirmar sem informar a **"UMA de destino"**, então a mesma UMA de origem pode ser destinada ao novo endereço;
   - A quantidade máxima de UMA's previstas no endereço deve ser respeitada;
   - Ao realizar essa movimentação, há algumas restrições, como, por exemplo, se o produto pertence a um grupo de produtos, se a sua área de armazenamento é pré-determinada, se o endereço está bloqueado, entre outros.
 
@@ -415,7 +417,7 @@ Além disso, caso o item não pertença à UMA, o sistema o informará por meio 
 
 [[voltar ao topo]](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613034-Recebimento-de-Mercadorias#top)
 
-![Imagem 20: Acesse também:](https://ajuda.sankhya.com.br/hc/article_attachments/16922878725143) Acesse também:
+![Imagem 21: Acesse também:](https://ajuda.sankhya.com.br/hc/article_attachments/16922878725143) Acesse também:
 
 [Conferência Parcial de Entrada no Recebimento de Mercadorias](https://ajuda.sankhya.com.br/hc/pt-br/articles/1500013006861-WMS-Confer%C3%AAncia-Parcial-de-Entrada-no-Recebimento-de-Mercadorias-)
 

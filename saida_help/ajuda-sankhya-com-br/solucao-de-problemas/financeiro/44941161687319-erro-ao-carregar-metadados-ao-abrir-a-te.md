@@ -3,8 +3,8 @@ id: "44941161687319"
 titulo: "Erro ao carregar metadados ao abrir a tela Movimentação Financeira (br/com/sankhya/modelcore/dynaform/MovimentacaoFinanceiraDynaformHelper)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44941161687319-Erro-ao-carregar-metadados-ao-abrir-a-tela-Movimenta%C3%A7%C3%A3o-Financeira-br-com-sankhya-modelcore-dynaform-MovimentacaoFinanceiraDynaformHelper"
 trilha: "Solução de Problemas > Financeiro"
-atualizado_em: "2026-11-19T18:13:02Z"
-rotulos: ["Artigo criado KCS", "Financeiro - KCS", "Pode ser publicado"]
+atualizado_em: "2026-11-26T18:12:16Z"
+rotulos: ["Artigo criado KCS", "Artigo atualizado KCS", "Financeiro - KCS", "Pode ser publicado"]
 ---
 
 # Erro ao carregar metadados ao abrir a tela Movimentação Financeira (br/com/sankhya/modelcore/dynaform/MovimentacaoFinanceiraDynaformHelper)
@@ -42,3 +42,5 @@ Se o erro continuar, verifique se há **filtros padrão** configurados na tela q
 **Causa**
 
 Os metadados das telas do Design System estão desatualizados em relação à versão instalada do módulo **BFF Financeiro**. Isso gera incompatibilidade na carga da tela **"Movimentação Financeira"** e causa o erro ao carregar os metadados.
+
+O erro também ocorre quando o próprio módulo **BFF Financeiro** está **desatualizado**. Nesses casos, a **atualização do módulo** pelo usuário **"SUP"** normaliza a exibição da tela.

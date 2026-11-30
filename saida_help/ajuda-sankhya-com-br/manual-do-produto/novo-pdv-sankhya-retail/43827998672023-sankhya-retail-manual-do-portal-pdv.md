@@ -3,7 +3,7 @@ id: "43827998672023"
 titulo: "Sankhya Retail: Manual do Portal PDV"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV"
 trilha: "Manual do Produto > Comercial e Vendas > Vendas > Novo PDV – Sankhya Retail"
-atualizado_em: "2026-10-01T13:56:21Z"
+atualizado_em: "2026-11-25T12:05:05Z"
 ---
 
 # Sankhya Retail: Manual do Portal PDV
@@ -13,21 +13,23 @@ atualizado_em: "2026-10-01T13:56:21Z"
 
 **Você encontra neste artigo:**
 
-| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#oque) [Acesso e Segurança](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#acesso) [Perfis de PDV](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#perfis) [Gestão de PDV](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#gestao) | [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#usuarios) [Certificados Digitais](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#certificados) [Integrações](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#integracoes) |
+| [O que é e para que serve](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#oque) [Acesso e Segurança](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#acesso) [Dashboard](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#dashboard) [Perfis de PDV](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#perfis) [Auditoria](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#auditoria) | [Gestão de PDV](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#gestao) [Usuários](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#usuarios) [Certificados Digitais](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#certificados) [Integrações](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#integracoes) |
 | --- | --- |
 
 ## O que é e para que serve
 
-O **Portal PDV** é onde administradores e gerentes configuram e acompanham a operação de Sankhya Retail: perfis de operação, os PDVs (caixas) da loja, os usuários que acessam o Portal ou operam o caixa, os certificados digitais usados na emissão fiscal e as integrações com o ERP, gateways de pagamento e sistemas fiscais. O Portal **não é onde a venda acontece** — isso é feito na Frente de Caixa (PDV); veja o [Manual da Frente de Caixa](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827988337815).
+O **Portal PDV** é onde administradores e gerentes configuram e acompanham a operação de Sankhya Retail: a situação dos caixas, as aprovações feitas no PDV, perfis de operação, os PDVs (caixas) da loja, os usuários que acessam o Portal ou operam o caixa, os certificados digitais usados na emissão fiscal e as integrações com o ERP e os gateways de pagamento. O Portal **não é onde a venda acontece** — isso é feito na Frente de Caixa (PDV); veja o [Manual da Frente de Caixa](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827988337815).
 
 | **Jornada** | **Para que serve** |
 | --- | --- |
 | **Acesso e Segurança** | Controlar quem entra no Portal e proteger sua sessão |
+| **Dashboard** | Acompanhar a situação dos PDVs e as vendas e os cancelamentos do período |
 | **Perfis de PDV** | Definir o que cada operador pode fazer no caixa |
+| **Auditoria** | Consultar e exportar as aprovações feitas no PDV |
 | **Gestão de PDV** | Cadastrar e manter os caixas em funcionamento com licenças ativas |
 | **Usuários** | Cadastrar as pessoas que acessam o Portal e vinculá-las a papéis e empresas |
 | **Certificados Digitais** | Manter atualizados os certificados usados na emissão fiscal |
-| **Integrações** | Conectar o Portal ao ERP, aos gateways de pagamento e ao sistema fiscal |
+| **Integrações** | Conectar o Portal ao ERP e aos gateways de pagamento |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#inicio)
 
@@ -68,13 +70,51 @@ Exemplos: um Gerente que acabou de logar vê o dashboard e a barra lateral compl
 
 ---
 
+## Dashboard
+
+O Dashboard mostra a situação dos PDVs cadastrados no Portal: quantos usuários existem em cada papel, quantos PDVs há em cada ambiente e situação de licença, e as vendas e os cancelamentos de cada caixa no período. A tela é só de consulta: nada do que você faz nela altera os PDVs.
+
+### Como acessar
+
+No menu lateral, clique em **Dashboard**. Essa também é a tela que o Portal abre depois do login.
+
+### Cartões de resumo
+
+Os cartões mostram a quantidade de usuários em cada papel (Operador, Supervisor, Gerente e Administrador). O cartão **PDVs por ambiente e licença** mostra a quantidade de PDVs em cada ambiente (**Produção** ou **Homologação**) e em cada situação da licença: **Ativo**, **Revogado**, **Não registrado**, **Aguardando PIN**, **Em conflito** ou **Suspenso**.
+
+### Lista de caixas
+
+A lista mostra 10 caixas por página, com a sessão mais recente de cada PDV, o total de vendas e o total de cancelamentos. A coluna **Caixa** mostra se o caixa está **Aberto** ou **Fechado**.
+
+Para filtrar a lista:
+
+- **Período:** informe as datas ou use os atalhos **Hoje** e **Últimos 7 dias**.
+- **Situação de atualização:** escolha **Todos**, **Atualizados**, **Desatualizados** ou **Sem dados recebidos**.
+
+> **ℹ️ Nota**
+>
+> O PDV que deixou de enviar dados de caixa ao Portal, ou que só enviou sinal, sem dados de caixa, aparece na lista como **Desatualizado**. O PDV que nunca enviou nada ao Portal aparece como **Sem dados**. O PDV em dia não recebe indicação.
+
+### Mensagens
+
+| Mensagem | O que fazer |
+| --- | --- |
+| "Consulta não permitida" / "Seu usuário não tem permissão para consultar o dashboard." | Fale com o administrador do Portal. |
+| "Nenhum PDV cadastrado" | Clique em **Ir para Gestão de PDV** e cadastre um PDV. Os caixas aparecem no Dashboard depois que o PDV envia os primeiros dados. |
+| "Nenhum PDV encontrado" | Clique em **Limpar filtros** ou mude os filtros. |
+| "Não foi possível carregar o dashboard" | Clique em **Tentar novamente**. A falha não altera nada nos PDVs. |
+
+[↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#inicio)
+
+---
+
 ## Perfis de PDV
 
-Um Perfil de PDV é um conjunto de regras que define o que os operadores podem fazer no caixa: aplicar descontos, cancelar vendas, excluir itens, entre outras ações.
+Um Perfil de PDV é um conjunto de regras que define o que os operadores podem fazer no caixa (aplicar descontos, cancelar vendas, excluir itens, entre outras ações) e quais operações precisam de aprovação do gerente.
 
 ### Como funciona
 
-Ao abrir **Perfis de PDV**, você vê a lista de perfis cadastrados. Para criar um, clique em **Novo** e preencha o formulário; para editar ou excluir, selecione um perfil na lista e clique em **Editar** ou **Excluir** (a exclusão pede confirmação).
+Ao abrir **Perfis de PDV**, você vê a lista de perfis cadastrados. Para criar um, clique em **Cadastrar Perfil** e preencha o formulário; para editar ou excluir, selecione um perfil na lista e clique em **Editar** ou **Excluir** (a exclusão pede confirmação).
 
 #### Descrição do perfil
 
@@ -96,11 +136,59 @@ Ao abrir **Perfis de PDV**, você vê a lista de perfis cadastrados. Para criar 
 
 **Como funciona:** ao **criar**, o perfil é sempre gravado como **ativo**, independentemente do que você marcar no formulário. Ao **editar**, o estado ativo/inativo respeita o que você escolher.
 
+#### Operações com aprovação do gerente
+
+**Onde fica:** no grupo **Necessário aprovação do gerente (senha)** do formulário do perfil.
+
+**Como funciona:** o grupo reúne as caixas de seleção **Sangria**, **Suprimento**, **Desconto acima do limite**, **Excluir item da venda**, **Cancelamento de venda**, **Troca e devolução**, **Alterar qtd. na venda** e **Liberação por crachá**. A opção **Liberação por crachá** vem desmarcada.
+
 **ℹ️ Nota**
 
 Se o servidor rejeitar o cadastro (ex.: descrição duplicada ou falha ao criar), o formulário permanece aberto com os dados preenchidos, e nada é perdido.
 
 Exemplos: um perfil "Operador Padrão" sem nenhuma permissão de desconto, exclusão ou cancelamento; um perfil "Supervisor Loja" com desconto por item (até 10%), exclusão de itens e cancelamento de venda.
+
+[↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#inicio)
+
+---
+
+## Auditoria
+
+A Auditoria reúne as operações do PDV que passaram por aprovação: quando aconteceram, em qual PDV, quem operava, quem autorizou e qual foi o resultado.
+
+### Como acessar
+
+No menu lateral, clique em **Auditoria**.
+
+### Consultar aprovações
+
+1. Informe o PDV, o usuário ou os dois.
+2. Informe o período. Use os atalhos **Hoje**, **7 dias** ou **30 dias**, ou escolha as datas. O período pode ter até 93 dias.
+3. Se quiser, filtre por tipo de operação.
+4. Clique em **Buscar**.
+
+A lista mostra 20 registros por página, com as colunas **Data/hora**, **ID do PDV**, **Nome do PDV**, **Operador**, **Autorizador**, **Tipo de operação**, **Situação**, **ID da operação** e **Detalhe da operação**.
+
+Entre os tipos de operação estão **Sangria**, **Suprimento**, **Cancelamento de item**, **Desconto no item**, **Desconto no total**, **Troca/devolução**, **Cancelamento de venda**, **Redefinição de PIN** e **Alteração de configuração**.
+
+A coluna **Situação** mostra **Aprovada**, **Não aprovada**, **Não permitida** ou **Cancelada**.
+
+### Exportar a consulta
+
+1. Faça a consulta com o período e os filtros que quer exportar.
+2. Clique em **Exportar .csv**.
+
+O arquivo traz até 10.000 registros, separados por ponto e vírgula (;), em UTF-8, com as datas de início e de fim do período no nome.
+
+### Mensagens
+
+| Mensagem | O que fazer |
+| --- | --- |
+| "Consulta não permitida" / "Seu usuário não tem permissão para consultar a auditoria." | Fale com o administrador do Portal. |
+| "Faça uma busca" | Informe o PDV, o usuário ou os dois e o período, e clique em **Buscar**. |
+| "Nenhum evento encontrado" | Clique em **Limpar filtros** ou mude o período e os filtros. |
+| "Não foi possível carregar a auditoria" | Busque de novo em instantes. |
+| "Foram exportados os primeiros 10.000 registros. Refine os filtros para exportar o restante." | Reduza o período ou filtre por tipo de operação e exporte de novo. |
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#inicio)
 
@@ -112,7 +200,7 @@ A Gestão de PDV é onde você cadastra e administra os pontos de venda (caixas)
 
 ### Como funciona
 
-Ao abrir **Gestão de PDV**, você vê quatro cartões no topo (quantidade de licenças em cada estado: **Licenças Ativas**, **Aguardando ativação**, **Não registrado** e **Licenças Inativas**) e a lista de caixas cadastrados. Para criar um novo, clique em **Novo PDV**.
+Ao abrir **Gestão de PDV**, você vê quatro cartões no topo (quantidade de licenças em cada estado: **Licenças Ativas**, **Aguardando ativação**, **Não registrado** e **Licenças Inativas**) e a lista de caixas cadastrados. Para criar um novo, clique em **Cadastrar PDV**.
 
 #### PDV ID (identificador)
 
@@ -154,7 +242,7 @@ A tela de Usuários é onde você cadastra as pessoas que acessam o Portal ou op
 
 ### Como funciona
 
-A lista mostra os cadastros identificados pelo e-mail. Para criar, clique em **Novo Usuário** e preencha nome, sobrenome, CPF, celular (apenas números), e-mail, **papel** (Administrador, Gerente, Operador ou Supervisor) e as empresas vinculadas.
+A lista mostra os cadastros identificados pelo e-mail. Para criar, clique em **Cadastrar Usuário** e preencha nome, sobrenome, CPF, celular (apenas números), e-mail, **papel** (Administrador, Gerente, Operador ou Supervisor) e as empresas vinculadas.
 
 #### Cadastro em três etapas
 
@@ -178,6 +266,24 @@ A lista mostra os cadastros identificados pelo e-mail. Para criar, clique em **N
 
 O papel selecionado é sempre reenviado ao salvar, mesmo sem troca, para garantir que o vínculo permaneça correto.
 
+#### Crachá de liberação
+
+**Como funciona:** o botão **Gerar crachá** fica no formulário do usuário, abaixo do bloco do PIN, na edição de um usuário já salvo.
+
+Para gerar o crachá:
+
+1. Na lista de usuários, selecione o usuário e clique em **Editar**.
+2. Na janela **Editar Usuário**, clique em **Gerar crachá**.
+3. Na janela **Crachá de liberação**, confira a etiqueta e clique em **Imprimir**. O Portal abre a impressão do navegador. Para sair sem imprimir, clique em **Fechar**.
+
+O crachá traz o nome do usuário em letras maiúsculas, o número do crachá e o código de barras, em etiqueta de 85 x 54 mm.
+
+> **⚠️ Atenção**
+>
+> Gerar um novo crachá invalida o anterior. Antes de gerar, o Portal pede confirmação: "Ao gerar um novo crachá, o crachá anterior deixa de valer. Deseja continuar?"
+
+Se a geração falhar, o Portal mostra "Não foi possível gerar o crachá. Tente novamente." Clique em **Gerar crachá** de novo.
+
 Exemplos: cadastrar "Ana Oliveira" como Gerente vinculada à Matriz e à Filial; tentar um e-mail duplicado e ver "E-mail já cadastrado no sistema"; adicionar a Filial a um usuário que só tinha a Matriz — o Portal envia a lista completa (Matriz + Filial) ao salvar.
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#inicio)
@@ -190,13 +296,21 @@ Gerencie os certificados digitais A1 usados pelas empresas para emissão de nota
 
 ### Como funciona
 
-A lista mostra os certificados cadastrados, identificados pelo alias. Para cadastrar, clique em **Novo Certificado** e preencha o arquivo do certificado (.pfx), a senha, a empresa vinculada, o **ID do CSC** e o **Token do CSC**.
+A lista mostra os certificados cadastrados, identificados pelo alias. Para cadastrar, clique em **Cadastrar Certificado** e preencha o arquivo do certificado (.pfx, com até 10 MB), **Senha do Certificado**, **Empresa**, **CSC ID** e **CSC Token**.
 
 **⚠️ Atenção**
 
 O botão **Enviar** só fica habilitado depois de você selecionar um arquivo — sem arquivo, mesmo forçando o clique, nada é transmitido. Todos os campos (senha, empresa, CSC ID e CSC Token) são obrigatórios.
 
 Se o servidor rejeitar o envio (erro ou timeout), a janela permanece aberta com os dados preenchidos e a lista não muda — você pode tentar novamente sem preencher tudo de novo. Para excluir, selecione um certificado, clique em **Excluir** e confirme; só o certificado selecionado é removido.
+
+#### Mensagens
+
+| Mensagem | O que fazer |
+| --- | --- |
+| "Apenas arquivos .pfx são permitidos" | Escolha o arquivo do certificado no formato .pfx. |
+| "Arquivo muito grande" | Escolha um arquivo de até 10 MB. |
+| "Arquivo vazio" | Escolha outro arquivo .pfx: o selecionado não tem conteúdo. |
 
 Exemplos: renovar o certificado da Empresa Matriz enviando o novo .pfx; cadastrar um certificado por filial; tentar enviar com senha errada e ver a janela permanecer aberta para correção.
 
@@ -206,26 +320,25 @@ Exemplos: renovar o certificado da Empresa Matriz enviando o novo .pfx; cadastra
 
 ## Integrações
 
-Cadastre as conexões do Portal com outros sistemas: ERP Sankhya, gateways de pagamento e sistemas fiscais.
+Cadastre as conexões do Portal com outros sistemas: ERP Sankhya e gateways de pagamento.
 
 ### Como funciona
 
-O menu lateral organiza as integrações em três subitens — **ERP Sankhya**, **Gateway de Pagamento** e **Fiscal** — e cada um mostra só as integrações daquele tipo. Para cadastrar, clique em **Novo** e preencha a descrição e os campos específicos do tipo:
+O menu lateral organiza as integrações em dois subitens — **ERP Sankhya** e **Gateway de Pagamento** — e cada um mostra só as integrações daquele tipo. Para cadastrar, clique em **Cadastrar Integração Sankhya** (em **ERP Sankhya**) ou **Cadastrar Integração de Pagamento** (em **Gateway de Pagamento**) e preencha a descrição e os campos específicos do tipo:
 
 | **Tipo** | **Campos específicos** |
 | --- | --- |
 | **ERP Sankhya** | xToken, tentativas, timeout |
 | **Gateway de Pagamento** | URL, provedor, apiKey, apiSecret |
-| **Fiscal** | ID da empresa |
 
 #### Campos sensíveis na edição
 
-**Como funciona:** para proteger informações críticas, alguns campos ficam **bloqueados** ao editar, mesmo visíveis: xToken (ERP Sankhya); apiKey e apiSecret (Gateway de Pagamento); idempresa (Fiscal).
+**Como funciona:** para proteger informações críticas, alguns campos ficam **bloqueados** ao editar, mesmo visíveis: xToken (ERP Sankhya); apiKey e apiSecret (Gateway de Pagamento).
 
 **Impacto no sistema:** para trocar um campo sensível, o caminho é excluir a integração e cadastrar uma nova com as credenciais atualizadas — não há edição direta desses campos.
 
 Ao excluir uma integração, só o registro daquele tipo é removido; os demais tipos e registros continuam intactos.
 
-Exemplos: cadastrar uma integração ERP Sankhya com 3 tentativas e timeout de 30s; trocar a apiKey de um gateway excluindo e recriando a integração; excluir uma integração fiscal antiga sem afetar as demais.
+Exemplos: cadastrar uma integração ERP Sankhya com 3 tentativas e timeout de 30s; trocar a apiKey de um gateway excluindo e recriando a integração; excluir uma integração de pagamento antiga sem afetar as demais.
 
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/43827998672023-Sankhya-Retail-Manual-do-Portal-PDV#inicio)

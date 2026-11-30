@@ -3,7 +3,7 @@ id: "40279701222935"
 titulo: "Como calcular o dissídio (folha complementar)"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/40279701222935-Como-calcular-o-diss%C3%ADdio-folha-complementar"
 trilha: "Manual do Produto > Pessoas+ > Folha Mensal > Reajustes Salariais e Dissídio"
-atualizado_em: "2026-10-30T12:26:25Z"
+atualizado_em: "2026-11-30T18:07:44Z"
 rotulos: ["Configuração", "Eventos", "Impostos", "ID: br.com.sankhya.rh.ReajusteSalarial", "br.com.sankhya.rh.RegrasCalculo", "Folha de Pagamento", "Dissídio", "ID: br.com.sankhya.rh.Sindicato", "Reajuste Salarial", "Pessoal+", "ID: br.com.sankhya.rh.CadastroEventos", "Reajuste Salarial CCT", "Cálculo de Dissídio (Folha Complementar)", "FPCALCDISSMEM"]
 ---
 
@@ -49,7 +49,10 @@ Antes de calcular o dissídio, é essencial validar as configurações abaixo:
 1. Acesse a tela [**Eventos**](https://ajuda.sankhya.com.br/hc/pt-br/articles/33041194565911) (Pessoal+ > Cadastros) e confira se todos os eventos que deverão participar do cálculo de dissídio estão:
 
 - ativos;
-- com o checkbox **Tem seus valores recalculados** marcado na aba **Avançado**;
+- com o checkbox **Tem seus valores recalculados** marcado na aba **Avançado**, exceto os eventos de depósito de FGTS, como o **995 – FGTS NORMAL** e os eventos de depósito do 13º e rescisório, que devem ficar com essa opção desmarcada (padrão do sistema);
+
+  | **⚠️** **Importante**  Se um evento de depósito de FGTS estiver com **Tem seus valores recalculados** marcado, o sistema calcula o depósito cheio e também um valor para cada referência de origem do dissídio. Com isso, o relatório **S-5003** soma o depósito em duplicidade e apresenta divergência com o eSocial. Para corrigir, desmarque a opção e recalcule a folha de dissídio. |
+  | --- |
 - em casos de recálculo de rescisão, onde serão pagas as diferenças de verbas indenizadas, observar também se o checkbox **Evento de indenização integrante do Aviso Prévio Indenizado** está marcado;
 - verifique se as bases de cálculo dos impostos (INSS, IRRF, FGTS) estão com a opção **Complementar** no campo **Evento como regra em cálculo de** na aba **Básico**.
 
@@ -203,7 +206,7 @@ Verifique se:
 
 - o evento está ativo;
 - o evento possui incidência correta;
-- o campo **Tem seus valores recalculados** está marcado;
+- o campo **Tem seus valores recalculados** está marcado (exceto nos eventos de depósito de FGTS, em que deve ficar desmarcado);
 - existe um **Evento de Diferença/RRA** vinculado;
 - o reajuste salarial foi efetivado antes do cálculo da folha de dissídio.
 
@@ -409,6 +412,14 @@ Os principais fatores são:
 - referências inconsistentes.
 
 Sempre valide as configurações antes de iniciar o cálculo.
+
+**21. Por que o relatório S-5003 mostra depósito de FGTS maior que o eSocial depois do dissídio?**
+
+Isso acontece quando o evento de depósito de FGTS, como o **995 – FGTS NORMAL** ou os eventos de depósito do 13º e rescisório, está com a opção **Tem seus valores recalculados** marcada na aba **Avançado** do cadastro de **Eventos**. Com a opção marcada, o sistema calcula o depósito cheio e também um valor para cada referência de origem, e o depósito da folha de dissídio é somado em duplicidade no relatório.
+
+Desmarque a opção nesses eventos (padrão do sistema) e recalcule a folha de dissídio.
+
+📚 Consulte o artigo [Relatório S-5003 (FGTS por trabalhador)](https://ajuda.sankhya.com.br/hc/pt-br/articles/36626761293591) para conferir as regras de apuração do relatório.
 
 ### Artigos Relacionados
 

@@ -458,7 +458,7 @@ Isso signfica que caracteres especiais (acentos, cedilha, etc.) não são suport
 - Nunca use prefixo `AD_` (reservado do sistema).
 - Sempre revise os scripts antes de aplicar em ambientes produtivos.
 
-Updated about 2 months ago
+Updated 2 months ago
 
 ---
 

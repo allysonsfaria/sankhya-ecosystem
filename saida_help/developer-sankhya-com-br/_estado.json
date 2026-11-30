@@ -142,14 +142,14 @@
   },
   "https://developer.sankhya.com.br/docs/01_dicionario-de-dados": {
    "versao": null,
-   "hash": "12487a6464581d9c385ddca4a723f1c04b38d922",
+   "hash": "b9543a7f5633f442a42204865030e606865038a6",
    "arquivo": "docs/01-dicionario-de-dados-34244cf4.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/docs/02_autoddl": {
    "versao": null,
-   "hash": "dc4cbb1c5b59fc6476c293ec55e900e2a2ae70cb",
+   "hash": "b5b5780ceb6b382f5784b2441ad8cd28879852e8",
    "arquivo": "docs/02-autoddl-7d1e3077.md",
    "etag": null,
    "last_modified": null
@@ -191,7 +191,7 @@
   },
   "https://developer.sankhya.com.br/docs/02_scripts": {
    "versao": null,
-   "hash": "a0e09152c35a8492abcf17ace3c80369c2b628e9",
+   "hash": "a56687edbdabb9979c0f959bb7878cc9993d0f38",
    "arquivo": "docs/02-scripts-0e494c8e.md",
    "etag": null,
    "last_modified": null
@@ -240,7 +240,7 @@
   },
   "https://developer.sankhya.com.br/docs/09_service": {
    "versao": null,
-   "hash": "666ec74212494fdb0adac3713454c21d54b0e17b",
+   "hash": "77af42ac9f34b8c8b5c6221c0416b512d6bbb3e2",
    "arquivo": "docs/09-service-7184c733.md",
    "etag": null,
    "last_modified": null
@@ -359,7 +359,7 @@
   },
   "https://developer.sankhya.com.br/docs/autodd-geração-automática-do-dicionário-de-dados-data-dictionary": {
    "versao": null,
-   "hash": "693f4ff867756f61470b500433cd80f79dc0ebcc",
+   "hash": "490cb9279661f3b45ad7be21992e269e15b10e71",
    "arquivo": "docs/autodd-geracao-automatica-do-dicionario-19c61360.md",
    "etag": null,
    "last_modified": null
@@ -387,7 +387,7 @@
   },
   "https://developer.sankhya.com.br/docs/merge-on-root-estendendo-uma-tabela-sem-adicionar-campos-nela": {
    "versao": null,
-   "hash": "f8ecdb92d8e12e78d6fd76fa3f27205c24d5ccde",
+   "hash": "e9ffe203d819b7cae599bdf55eb2daeefdd6a7ec",
    "arquivo": "docs/merge-on-root-estendendo-uma-tabela-sem-320e1f11.md",
    "etag": null,
    "last_modified": null
@@ -408,7 +408,7 @@
   },
   "https://developer.sankhya.com.br/docs/guia-de-boas-praticas": {
    "versao": null,
-   "hash": "1c0be9f9847a166f1e6a88a942500362022a85a4",
+   "hash": "bb44fee8796a469fa1c2cd9b0aa037f02799c24e",
    "arquivo": "docs/guia-de-boas-praticas-3cb22a24.md",
    "etag": null,
    "last_modified": null
@@ -2039,119 +2039,119 @@
   },
   "https://developer.sankhya.com.br/reference/postveiculo": {
    "versao": null,
-   "hash": "875f0a59ce0f9799dab28798a74a834c2e91a59e",
+   "hash": "337d3b186d4bf81036c5ba6fc1602a3c9f29a308",
    "arquivo": "reference/postveiculo-dbaf7bdc.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/postempresasveiculo": {
    "versao": null,
-   "hash": "831199b868adf51fca8d1ed1ca6ef77130f085c3",
+   "hash": "df4144265d45fd6a3707e9f7449a61fd95cc6703",
    "arquivo": "reference/postempresasveiculo-fec4db4b.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/deleteempresaveiculo": {
    "versao": null,
-   "hash": "f057f14df8a8bd5cfb1765a173ce5cce512c129e",
+   "hash": "8a00457d719d9aa73cd079d11c173d2b68be014d",
    "arquivo": "reference/deleteempresaveiculo-9de691ac.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/post_v1-pessoal-movimentos": {
    "versao": null,
-   "hash": "4e075078b1c3397dfd1255490da0419a7d0450c4",
+   "hash": "d802468d4c770684527e6fce0b4f512ca0892483",
    "arquivo": "reference/post-v1-pessoal-movimentos-654f149c.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/getempresasmotorista": {
    "versao": null,
-   "hash": "1c1bfb970ee36a9c4d9439df1128642325e78850",
+   "hash": "bcfb70d34cee2927b167335143b221a0d394eb86",
    "arquivo": "reference/getempresasmotorista-0dd2ca48.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/putempresasmotorista": {
    "versao": null,
-   "hash": "3d54352fe263d44c9d5d272c99889abb483e7f02",
+   "hash": "685996e0ad9224a2ebd929bf8b971d879eeede53",
    "arquivo": "reference/putempresasmotorista-b9eef267.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/listarmanifestostransporte": {
    "versao": null,
-   "hash": "0746b704de79d847c4039fd8028d8f6bcb1b67df",
+   "hash": "65d6f95afc12045513280a9404d4b3056eaec157",
    "arquivo": "reference/listarmanifestostransporte-6fcb6319.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/incluirmanifestotransporte": {
    "versao": null,
-   "hash": "58290997dce0ca4e9702d22bf41c86a8656b81e5",
+   "hash": "f14a2d430d3bca8a8bcdc17dfb15511fa2b1fff0",
    "arquivo": "reference/incluirmanifestotransporte-80285d56.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/detalharmanifestotransporte": {
    "versao": null,
-   "hash": "4b295941e69458b6ce1fd3361efe4c34f0ea0f9a",
+   "hash": "2293fc8b18d9b665d76fa24722f008950a9f9df6",
    "arquivo": "reference/detalharmanifestotransporte-52214b17.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/atualizarmanifestotransporte": {
    "versao": null,
-   "hash": "7e3a27831aa43f432bda194a4168c31ecbeffeba",
+   "hash": "86864c7d5a6285228ce1c70bd8400ac95e0c8e1f",
    "arquivo": "reference/atualizarmanifestotransporte-287340b5.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/vinculardocumentosmanifestotransporte": {
    "versao": null,
-   "hash": "812f319b07ed0196add1a59d0eb2d6d7536c47c5",
+   "hash": "cf74c54778680addd8640fcbd608101953e3314e",
    "arquivo": "reference/vinculardocumentosmanifestotransporte-87eea778.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/desvinculardocumentosmanifestotransporte": {
    "versao": null,
-   "hash": "65a53c4eeea1ffce8b7e11f11098146de88b07aa",
+   "hash": "d92722bffb3b811097c48574d4886c168ff902bd",
    "arquivo": "reference/desvinculardocumentosmanifestotransporte-dd1c0d4e.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/ordenardocumentosmanifestotransporte": {
    "versao": null,
-   "hash": "27b42c4f413f824065b2507853929ae6f23bdde9",
+   "hash": "f060eb50d61ee075a5fd73ca85391874610cdb4f",
    "arquivo": "reference/ordenardocumentosmanifestotransporte-a414a42b.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/alterarsituacaomanifestotransporte": {
    "versao": null,
-   "hash": "7186833b4d59b4f64859dc97e9542012dc772b3f",
+   "hash": "872f6904a8939c68be747ff79bea4bf2f6db57be",
    "arquivo": "reference/alterarsituacaomanifestotransporte-84ea8097.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/excluirmanifestotransporte": {
    "versao": null,
-   "hash": "b2456bf7d1426cfb5142647a2c1da3215ac1db41",
+   "hash": "52105d41bc84d506a0b8eb8921b8a6e5517bedcc",
    "arquivo": "reference/excluirmanifestotransporte-07424aca.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/listarimagensalternativasproduto": {
    "versao": null,
-   "hash": "a9091a213433f9b7d071d1f26c8e5d7ea990fddb",
+   "hash": "bb5dbb8ea5cbbbdf29622712890dbc9a5d79f664",
    "arquivo": "reference/listarimagensalternativasproduto-2d47b046.md",
    "etag": null,
    "last_modified": null
   },
   "https://developer.sankhya.com.br/reference/baixarimagemalternativaproduto": {
    "versao": null,
-   "hash": "7c86197772964ab4572d335912d17a249a182cff",
+   "hash": "0a0f7c0f32f5b4dd60169f24cffe89c1d25159f8",
    "arquivo": "reference/baixarimagemalternativaproduto-8d01faf2.md",
    "etag": null,
    "last_modified": null
@@ -2214,7 +2214,7 @@
   },
   "https://developer.sankhya.com.br/docs/ts": {
    "versao": null,
-   "hash": "12487a6464581d9c385ddca4a723f1c04b38d922",
+   "hash": "b9543a7f5633f442a42204865030e606865038a6",
    "arquivo": "docs/ts-6063189a.md",
    "etag": null,
    "last_modified": null
@@ -2417,7 +2417,7 @@
   },
   "https://developer.sankhya.com.br/reference/vendas-produtos": {
    "versao": null,
-   "hash": "a9091a213433f9b7d071d1f26c8e5d7ea990fddb",
+   "hash": "bb5dbb8ea5cbbbdf29622712890dbc9a5d79f664",
    "arquivo": "reference/vendas-produtos-f128f62a.md",
    "etag": null,
    "last_modified": null

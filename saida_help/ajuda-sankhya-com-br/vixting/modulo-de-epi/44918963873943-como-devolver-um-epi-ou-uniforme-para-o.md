@@ -3,8 +3,8 @@ id: "44918963873943"
 titulo: "Como devolver um EPI ou uniforme para o estoque?"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/44918963873943-Como-devolver-um-EPI-ou-uniforme-para-o-estoque"
 trilha: "Vixting > Módulo de EPI"
-atualizado_em: "2026-11-10T15:38:05Z"
-rotulos: ["sync_hc", "vixting", "sync_hash_8c937c8104f2", "vixting_9490820"]
+atualizado_em: "2026-11-27T14:08:36Z"
+rotulos: ["sync_hc", "vixting", "vixting_9490820", "sync_hash_362fc32cb381"]
 ---
 
 # Como devolver um EPI ou uniforme para o estoque?
@@ -15,11 +15,11 @@ Antes de realizar a devolução, o item deve ser inspecionado para verificar sua
 
 ## 1. BUSQUE PELO NOME DO COLABORADOR E CLIQUE EM "VER EPIS".
 
-![Imagem 1: 1. BUSQUE PELO NOME DO COLABORADOR E CLIQUE EM "VER EPIS".](https://ajuda.sankhya.com.br/hc/article_attachments/44919004078615)
+![Imagem 1: 1. BUSQUE PELO NOME DO COLABORADOR E CLIQUE EM "VER EPIS".](https://ajuda.sankhya.com.br/hc/article_attachments/45350620609815)
 
 ## 2. EM SEGUIDA, LOCALIZE O ITEM A SER DEVOLVIDO E SELECIONE O CAMPO "DEVOLVER".
 
-![Imagem 2: 2. EM SEGUIDA, LOCALIZE O ITEM A SER DEVOLVIDO E SELECIONE O CAMPO "DEVOLVER".](https://ajuda.sankhya.com.br/hc/article_attachments/44919004393111)
+![Imagem 2: 2. EM SEGUIDA, LOCALIZE O ITEM A SER DEVOLVIDO E SELECIONE O CAMPO "DEVOLVER".](https://ajuda.sankhya.com.br/hc/article_attachments/45350559177751)
 
 ✅Insira o nome do equipamento.
 

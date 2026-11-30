@@ -118,7 +118,7 @@ O mesmo resultado com `@JapeEntity` está em [Merge-on-root](https://developer.s
 - **Adicionar Campos em Tabelas Nativas**: Não use `<nativeTable />` para criar campos numa tabela nativa (ex: `TGFPAR`). Isso exige migração numa tabela de alta carga, o que pode derrubar o SankhyaOM. Crie uma tabela de extensão (ex: `SGT_INFOPARCEXTRA`) com a mesma chave primária e ligue-a à entidade nativa com [merge-on-root](https://developer.sankhya.com.br/11_sdk_sankhya/16_merge_on_root.md).
 - **Ignorar o XSD**: Escrever o XML "no bloco de notas" sem a ajuda do `metadados.xsd` é uma receita para erros de sintaxe e estrutura que só serão descobertos em tempo de deploy.
 
-Updated about 2 months ago
+Updated 2 months ago
 
 ---
 

@@ -1,8 +1,8 @@
 ---
 name: sankhya-ecosystem
 description: |
-  Guia definitivo e hub especialista em desenvolvimento, arquitetura, customizações, integrações e funcionamento de telas no ecossistema do ERP Sankhya OM.
-  Use SEMPRE que o usuário mencionar desenvolvimento no Sankhya, criação de Add-on ou Módulo Java, persistência com JAPE (JapeSession, DynamicVO, JapeFactory, NativeSql), consultas ao Dicionário de Dados (metamodelo TDDTAB, TDDCAM e entidades nativas como TGFPAR, TGFCAB, TGFITE, TGFFIN, TGFPRO, TGFEST, TGFTOP), integração via APIs REST oficiais ou barramento tradicional (/mge/service.sbr, MobileLoginSP, CRUDServiceProvider.loadRecords, saveRecord), dúvidas sobre como funciona qualquer tela do sistema (Parceiros, Central de Vendas, Financeiro, Estoque, Fiscal, etc.), personalizações com Sankhya Design System (ez-*), campos calculados (#type.sql#), relatórios JasperReports (iReport 4.0.1), componentes de BI, elaboração de escopos e documentos de entrega técnica, ou pedidos para atualizar o acervo/documentação do Sankhya (update de manuais, sincronizar help).
+  Hub especialista em desenvolvimento, arquitetura, integrações e telas do ERP Sankhya OM, com acervo offline dos manuais.
+  Use SEMPRE que o usuário mencionar Sankhya: Add-on ou Módulo Java, JAPE (JapeSession, DynamicVO, JapeFactory, NativeSql), Dicionário de Dados (TDDTAB, TDDCAM, TGFPAR, TGFCAB, TGFITE, TGFFIN), APIs REST ou /mge/service.sbr (MobileLoginSP, loadRecords, saveRecord), como funciona uma tela (Central de Vendas, Financeiro, Estoque, Fiscal), Design System (ez-*), campos calculados (#type.sql#), JasperReports, componentes de BI, escopos e entregas técnicas, ou atualizar o acervo de manuais.
 ---
 
 # Hub Especialista no Ecossistema Sankhya OM

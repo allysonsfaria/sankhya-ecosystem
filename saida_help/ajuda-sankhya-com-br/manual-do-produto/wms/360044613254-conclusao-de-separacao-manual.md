@@ -3,14 +3,14 @@ id: "360044613254"
 titulo: "Conclusão de Separação Manual"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613254-Conclus%C3%A3o-de-Separa%C3%A7%C3%A3o-Manual"
 trilha: "Manual do Produto > Suprimentos e Estoque > WMS"
-atualizado_em: "2026-07-29T14:14:33Z"
+atualizado_em: "2026-11-26T20:10:07Z"
 rotulos: ["AJUDA DO SKW", "manual", "Conferência", "Configuração", "WMS", "WMSVALCODVOLUSU", "BUSCAMANTARSEP", "Conclusão de Separação Manual", "PROIBEDIGCOLWMS", "UTILDIGCONWMS", "UTILDIGINVENWMS", "WMSOCULTCODBART", "WMSTMINDIG", "WMSVALCHKCONFPD", "br.com.sankhya.wms.conclusaoseparacaomanual", "Conclusão de Separação Manual manual", "Rotinas", "Estoque", "Configurações Iniciais para Separação Manual", "Parâmetros para Execução da Separação", "Validação e Configuração de Parâmetros no WMS"]
 ---
 
 # Conclusão de Separação Manual
 
 ```
-![Imagem 1](https://ajuda.sankhya.com.br/hc/article_attachments/42311547908887) Módulo: WMS > Rotinas
+![Módulo 36x36 FINAL.png](https://ajuda.sankhya.com.br/hc/article_attachments/16840520969623) Módulo: WMS > Rotinas
 ```
 
 ---
@@ -21,13 +21,15 @@ Neste artigo, trataremos sobre os comportamentos da tela Conclusão de Separaç�
 - [Pedir confirmação na execução da tarefa de separação](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613254-Conclus%C3%A3o-de-Separa%C3%A7%C3%A3o-Manual#pedirconfirma%C3%A7%C3%A3onaexecu%C3%A7%C3%A3odatarefadesepara%C3%A7%C3%A3o)
 - [Parâmetros relacionados a esta rotina](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613254-Conclus%C3%A3o-de-Separa%C3%A7%C3%A3o-Manual#par%C3%A2metrosrelacionadosaestarotina)
 
-![Imagem 2: Parâmetros relacionados a esta rotina](https://ajuda.sankhya.com.br/hc/article_attachments/360061028554)
+![Imagem 1: Parâmetros relacionados a esta rotina](https://ajuda.sankhya.com.br/hc/article_attachments/360061028554)
 
 ## Configurações Iniciais
 
 Informe nesta tela a Área de Separação (área de conferência), a **"Empresa"**, a **"Ordem de Carga"**, o **"Número do Pedido"** e **"Executante"** que é o usuário que está concluindo a tarefa de separação.
 
 Para concluir a Separação Por Pedido, será necessário informar o **"Endereço de Checkout"**, para onde a separação foi levada. O Endereço de Checkout é onde o pedido será conferido, e deverá ser o mesmo encontrado no campo **"Endereço"** do [Cadastro de Endereços](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044602274). Desta forma, quando o usuário clicar no botão **"Concluir tarefas"** o sistema substituirá o endereço indefinido, que estava no destino da tarefa, pelo endereço que foi informado na tela.
+
+**Observação:** quando todos os itens ainda abertos da separação já tiverem um endereço de checkout definido (por exemplo, associado na geração do mapa pelo parâmetro **"Associar checkout na geração do mapa de separação - CHECKMAPAWMS"**, veja [Entrega Automática de Mapas](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045159614)), não é necessário informar o Endereço de Checkout ao concluir a separação **"Por Pedido"**. Itens cancelados ou finalizados não entram nessa verificação.
 
 **Importante:** para conclusão desta tarefa, quando a separação for **"Por Produto"** não será necessário informar a **"Área de Separação"**, mesmo sendo de áreas de separação diferentes, mas para separações **"Por Pedido"** a informação da Área de Separação é obrigatória para conclusão da rotina.
 
@@ -83,7 +85,7 @@ Agora, com o parâmetro ativado:
 
 Na realização de alguma ação no coletor, se o sistema estiver aguardando a resposta do servidor, será exibida a mensagem:
 
-**"Busca Próxima Tarefa. Tentando Conexão..."**
+**"Busca Próxima Tarefa.** **Tentando Conexão..."**
 
 É verificada pelo sistema a quantidade de segundos que se deve aguardar, sendo que este tempo é configurado no parâmetro **"Tempo em seg. p/ timeout de conexão do coletor WMS - WMSTIMEOUTCON"**; ao final deste tempo, não obtendo resposta, será exibida a seguinte mensagem:
 

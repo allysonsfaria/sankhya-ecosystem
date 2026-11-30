@@ -3,7 +3,7 @@ id: "45213448643479"
 titulo: "Configuração das Regras de Cálculo"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/45213448643479-Configura%C3%A7%C3%A3o-das-Regras-de-C%C3%A1lculo"
 trilha: "Universidade Sankhya > Jornada Pessoas+ > Configuração das Regras de Cálculo"
-atualizado_em: "2026-11-24T14:26:18Z"
+atualizado_em: "2026-11-26T02:18:49Z"
 ---
 
 # Configuração das Regras de Cálculo
@@ -24,7 +24,7 @@ A **Regra de Cálculo** reúne as configurações que definem como o sistema pro
 
 Defina os critérios gerais utilizados na folha mensal, em férias, 13º salário, rescisões, provisões, reajustes sindicais e folha complementar, conforme sua empresa.
 
-- Tipo de Mês: (**Comercial (30 Dias):** todos os meses são tratados com 30 dias. **Real (28, 29, 30 e 31):** considera a quantidade de dias do calendário.)
+- **Tipo de Mês**: (**Comercial (30 Dias):** todos os meses são tratados com 30 dias. **Real (28, 29, 30 e 31):** considera a quantidade de dias do calendário.)
 - Calcula resíduo de admissões em meses que não possuem 30 dias: (Marcada: no mês da admissão, o salário é dividido pela quantidade de dias do mês (28, 29 ou 31). Desmarcada: o salário é dividido por 30.)
 - Calcula resíduo de rescisão em meses que não possuem 30 dias: (Marcada: no mês da rescisão, o saldo de salário é dividido pela quantidade de dias do mês (28, 29 ou 31). Desmarcada: o saldo de salário é dividido por 30, exceto no desligamento no último dia de um mês de 31 dias.)
 - Calcula resíduo de afastamento em meses que não possuem 30 dias:(Marcada: nos meses com afastamento, o salário é dividido pela quantidade de dias do mês. Desmarcada: o salário é dividido por 30. Quando o colaborador fica afastado o mês inteiro, sem nenhum dia trabalhado na referência, o sistema usa a quantidade de dias do mês mesmo com a opção desmarcada.)
@@ -36,9 +36,9 @@ Defina os critérios gerais utilizados na folha mensal, em férias, 13º salári
 
 **Valores e arredondamentos**
 
-- Centavos nos Valores (Define se os cálculos consideram centavos.)
-- Arredondamento do Salário Líquido(**0** = sem arredondamento (mantém os centavos exatos e **1** = com arredondamento (ajuste para valor inteiro conforme o tipo de arredondamento)
-- Tipo de Arredondamento: (**Arredondar para Maior:** o líquido é arredondado para cima (exemplo: R$ 100,99 → R$ 101,00). **Arredondar para Menor:** o líquido é arredondado para baixo (exemplo: R$ 100,99 → R$ 100,00.)
+- **Centavos nos Valores** (Define se os cálculos consideram centavos.)
+- **Arredondamento do Salário Líquido**(**0** = sem arredondamento (mantém os centavos exatos e **1** = com arredondamento (ajuste para valor inteiro conforme o tipo de arredondamento)
+- **Tipo de Arredondamento:** (**Arredondar para Maior:** o líquido é arredondado para cima (exemplo: R$ 100,99 → R$ 101,00). **Arredondar para Menor:** o líquido é arredondado para baixo (exemplo: R$ 100,99 → R$ 100,00.)
 - **Projetar 13° salário até dezembro:**  (Considera os avos até dezembro no pagamento da primeira parcela.)
 - **Excluir os admitidos no ano da projeção do 13º salário:** (Exibida somente quando a projeção está marcada. Quando marcada, os admitidos no próprio ano não têm os meses futuros projetados, e a primeira parcela considera apenas os avos já adquiridos.)
 - **Dia limite para considerar dependentes no imposto de renda:** ( O sistema monta uma data com esse dia e o mês e ano da data de pagamento. O dependente é considerado quando a data limite dele é maior ou igual a essa data. Exemplo: dia 20 e pagamento em 07/04/2026 → data 20/04/2026. Com 0, 1, 30 ou 31, o sistema considera o mês completo.)

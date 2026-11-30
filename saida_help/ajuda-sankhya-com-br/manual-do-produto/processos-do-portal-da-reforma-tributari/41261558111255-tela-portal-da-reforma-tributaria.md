@@ -3,7 +3,7 @@ id: "41261558111255"
 titulo: "Tela Portal da Reforma Tributária"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria"
 trilha: "Manual do Produto > Fiscal e Contábil > Reforma Tributária > Comece por aqui > Processos do Portal da Reforma Tributária"
-atualizado_em: "2026-11-12T21:46:06Z"
+atualizado_em: "2026-11-30T12:36:41Z"
 rotulos: ["Configuração", "Livros Fiscais", "IBS", "CBS", "Reforma Tributária", "br.com.sankhya.mgeliv.reforma.portal", "DeRE"]
 ---
 
@@ -26,6 +26,7 @@ Neste artigo
 - [Tributação Integral](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#tributa%C3%A7%C3%A3o-integral)
 - [DeRE — Declaração de Regimes Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#dere--declara%C3%A7%C3%A3o-de-regimes-espec%C3%ADficos)
 - [Exceção de Alíquota](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#exce%C3%A7%C3%A3o-de-al%C3%ADquota)
+- [Notas de Débito IBS/CBS](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#notas-de-d%C3%A9bito-ibscbs)
 - [Movimentações](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#movimenta%C3%A7%C3%B5es)
 - [Dashboard](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#dashboard)
 - [Pontos de atenção](https://ajuda.sankhya.com.br/hc/pt-br/articles/41261558111255-Tela-Portal-da-Reforma-Tribut%C3%A1ria#pontos-de-aten%C3%A7%C3%A3o)
@@ -36,6 +37,7 @@ Relacionado a este artigo
 - [Assistente de Configuração da Tributação Integral IBS e CBS (Reforma Tributária)](https://ajuda.sankhya.com.br/hc/pt-br/articles/36231337491479-Assistente-de-Configura%C3%A7%C3%A3o-da-Tributa%C3%A7%C3%A3o-integral-IBS-e-CBS-Reforma-Tribut%C3%A1ria)
 - [Processo DeRE — Declaração de Regimes Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos)
 - [Processo Assistente de Exceções IBS/CBS](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605814716695-Processo-Assistente-de-Exce%C3%A7%C3%B5es-IBS-CBS)
+- [Processo Configuração de Notas de Débito IBS/CBS](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS)
 
 ## O que é e para que serve
 
@@ -83,25 +85,43 @@ O módulo Tributação Integral disponibiliza o Assistente de Configuração da 
 
 ### DeRE — Declaração de Regimes Específicos
 
-O módulo DeRE é o ponto central para cumprir a Declaração de Regimes Específicos (DeRE), obrigação acessória instituída pela Lei Complementar nº 214/2025 para apuração do IBS e CBS em setores com regras tributárias diferenciadas. Por meio dele, você gera, assina digitalmente e transmite os eventos obrigatórios à Receita Federal, além de acompanhar o status de cada envio com rastreabilidade completa dentro do Sankhya Om. Para instruções completas sobre como usar o módulo, acesse [Processo DeRE — Declaração de Regimes Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos).
+O módulo DeRE é o ponto central para cumprir a Declaração de Regimes Específicos (DeRE), obrigação acessória instituída pela Lei Complementar nº 214/2025 para apuração do IBS e CBS em setores com regras tributárias diferenciadas. Por meio dele, você gera, assina digitalmente e transmite os eventos obrigatórios à Receita Federal, além de acompanhar o status de cada envio com rastreabilidade completa dentro do Sankhya Om.
+
+| **💡 Dica**  Para instruções completas sobre como usar o módulo, acesse [Processo DeRE — Declaração de Regimes Específicos](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605230701079-Processo-DeRE-Declara%C3%A7%C3%A3o-de-Regimes-Espec%C3%ADficos). |
+| --- |
 
 ### Exceção de Alíquota
 
-O módulo Exceção de Alíquota disponibiliza o Assistente de Exceções IBS/CBS, uma ferramenta guiada que configura as exceções tributárias de IBS e CBS para os produtos e serviços da sua empresa. O assistente analisa o histórico real de documentos fiscais emitidos, identifica automaticamente quais NCMs e NBS precisam de atenção e sugere a classificação tributária correta com base nas tabelas oficiais do governo. O módulo não realiza o cálculo do IBS/CBS nas notas fiscais, não substitui a parametrização de alíquotas gerais e não cobre créditos presumidos. Para instruções completas sobre como configurar exceções de alíquota, acesse [Processo Assistente de Exceções IBS/CBS](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605814716695-Processo-Assistente-de-Exce%C3%A7%C3%B5es-IBS-CBS).
+O módulo Exceção de Alíquota disponibiliza o Assistente de Exceções IBS/CBS, uma ferramenta guiada que configura as exceções tributárias de IBS e CBS para os produtos e serviços da sua empresa. O assistente analisa o histórico real de documentos fiscais emitidos, identifica automaticamente quais NCMs e NBS precisam de atenção e sugere a classificação tributária correta com base nas tabelas oficiais do governo. O módulo não realiza o cálculo do IBS/CBS nas notas fiscais, não substitui a parametrização de alíquotas gerais e não cobre créditos presumidos.
+
+| **💡 Dica**  Para instruções completas sobre como configurar exceções de alíquota, acesse [Processo Assistente de Exceções IBS/CBS](https://ajuda.sankhya.com.br/hc/pt-br/articles/41605814716695-Processo-Assistente-de-Exce%C3%A7%C3%B5es-IBS-CBS). |
+| --- |
 
 Periodicamente, o módulo executa a rotina de atualização de alíquotas (Job -22005 / Atualização de Tabelas RTC), que sincroniza as tabelas oficiais de NCM e NBS com o CFF/SVRS via mTLS. O CNPJ usado nessa comunicação é determinado automaticamente pelo Sankhya Om: o sistema busca no cadastro de empresas (`TSIEMP`) a empresa configurada como matriz (`CODEMPMATRIZ` nulo ou igual ao próprio `CODEMP`). Se houver mais de uma matriz, usa a empresa definida no parâmetro Empresa padrão para utilização do certificado digital (`EMPPADCERTDIG`).
 
 | **⚠️ Atenção**  As regras gravadas pelo assistente têm efeito imediato: todas as notas fiscais emitidas após a configuração passam a calcular IBS/CBS com os novos parâmetros. Revise as seleções com atenção antes de confirmar.  A rotina de atualização de alíquotas exige um certificado digital válido (e-CNPJ/e-NF) cadastrado no **Console NFe** da empresa responsável (matriz ou `EMPPADCERTDIG`). Sem ele, a rotina aborta com a mensagem "CFF: certificado nao encontrado para CNPJ=XXXXXXXXXX" — confirme a validade do certificado antes de executar a atualização. |
 | --- |
 
+### Notas de Débito IBS/CBS
+
+O módulo Notas de Débito IBS/CBS disponibiliza o assistente de configuração das Notas de Débito do IBS e da CBS, guiando a definição dos Tipos de Operação (TOPs), das empresas e séries e das exceções de alíquota usadas na emissão. Hoje o assistente cobre os subtipos 04 (Multa e juros) e 06 (Pagamento antecipado); os demais aparecem no painel com a marca **Em breve**. Esta configuração é habilitadora: ela prepara o Portal para gerar as notas, mas não emite nem monitora nenhuma delas.
+
+| **💡 Dica**  Para instruções completas sobre como configurar as Notas de Débito IBS/CBS, acesse [Processo Configuração de Notas de Débito IBS/CBS](https://ajuda.sankhya.com.br/hc/pt-br/articles/44410252261527-Processo-Configura%C3%A7%C3%A3o-de-Notas-de-D%C3%A9bito-IBS-CBS). |
+| --- |
+
 ### Movimentações
 
-O menu **Movimentações** reúne as telas de consulta aos títulos financeiros e aos documentos fiscais relacionados à Reforma Tributária, organizadas em três submenus: **Receitas**, **Despesas** e **Documentos**. Em todos eles você acessa o título ou o documento de origem e visualiza os tributos CBS e IBS calculados para cada um. Este menu não precisa ser habilitado por empresa.
+O menu **Movimentações** reúne as telas de consulta aos títulos financeiros e aos documentos fiscais relacionados à Reforma Tributária, organizadas em quatro submenus: **Receitas**, **Multa e Juros**, **Despesas** e **Documentos**. Em todos eles você acessa o título ou o documento de origem e visualiza os tributos CBS e IBS calculados para cada um. Este menu não precisa ser habilitado por empresa.
 
 - **Receitas:** consulte os títulos a receber e os tributos CBS e IBS incidentes sobre cada um. Para saber mais, acesse a [tela Movimento de Receitas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44032913295639-Tela-Movimento-de-Receitas).
 - **Multa e Juros:** consulte os títulos a receber liquidados com multa e juros e acompanhe a emissão das Notas de Débito de IBS e CBS geradas pela automação. Para saber mais, acesse a [tela Multa e Juros de Receitas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44618889765655-Tela-Multa-e-Juros-de-Receitas).
 - **Despesas:** consulte os títulos a pagar e os tributos CBS e IBS incidentes sobre cada um. Para saber mais, acesse a [tela Movimento de Despesas](https://ajuda.sankhya.com.br/hc/pt-br/articles/44032956912407-Tela-Movimento-de-Despesas).
 - **Documentos:** consulte os documentos fiscais eletrônicos e os títulos financeiros vinculados a eles. Para saber mais, acesse a [tela Movimento de Documentos](https://ajuda.sankhya.com.br/hc/pt-br/articles/44033006681751-Tela-Movimento-de-Documentos).
+
+Estas telas também reconhecem títulos renegociados no Sankhya Om, de receita e de despesa: a parcela renegociada aparece como um título comum, mantém o vínculo com o documento fiscal de origem e tem os valores de IBS e CBS redistribuídos proporcionalmente entre as parcelas geradas pela renegociação.
+
+| **⚠️ Atenção**  O Portal da Reforma Tributária reconhece títulos renegociados a partir da versão 5.30.0 do ERP Core. Nesta versão, o Portal reconhece só os títulos renegociados que atendem a estes requisitos:   - Cobre só um nível de renegociação — parcela renegociada novamente não é reconhecida pelo Portal. - Exige uma única nota fiscal de origem — eventos com mais de uma nota vinculada ficam fora. - Cobre apenas títulos originados a partir de 2026 — a competência fiscal segue a data de negociação do título original, não a data da renegociação. - O fluxo de Multa e Juros cobre só receita — despesa renegociada com encargos aparece normalmente em Movimentações › Despesas, mas não nesse fluxo. |
+| --- |
 
 Ao longo da transição para a Reforma Tributária, novas rotinas serão incorporadas a este menu, como a automação de antecipação.
 
@@ -133,3 +153,19 @@ Não. A ativação do portal é automática na atualização da versão do Sankh
 **Quais módulos estarão disponíveis no futuro?**
 
 O portal receberá novos módulos conforme as etapas da Reforma Tributária entram em vigor. Acompanhe as notas de versão do Sankhya Om para saber quais rotinas serão incorporadas.
+
+**O Portal reconhece títulos renegociados do Sankhya Om?**
+
+Sim. Títulos de receita e de despesa renegociados aparecem em Movimentações › Receitas, Despesas e Documentos como títulos comuns, com o vínculo ao documento fiscal de origem preservado e os valores de IBS e CBS redistribuídos proporcionalmente entre as parcelas. O reconhecimento é automático — não há configuração adicional em Configurações › Empresas para isso.
+
+**Toda renegociação aparece no Portal?**
+
+Não. O Portal reconhece apenas renegociações com uma única nota fiscal de origem, em um nível — a parcela renegociada novamente não é reconhecida — e originadas a partir de 2026. Fora desses casos, o título renegociado não aparece.
+
+**Por que uma parcela renegociada aparece no módulo financeiro, mas não no Portal da Reforma Tributária?**
+
+A competência fiscal da parcela segue a data de negociação do título original, não a data da renegociação. Se o título original foi negociado antes do início da Reforma Tributária, a parcela fica fora da janela do Portal mesmo que o vencimento ou a renegociação sejam posteriores — esse é o comportamento esperado.
+
+**Despesas renegociadas com multa e juros aparecem no fluxo de Multa e Juros?**
+
+Não nesta versão. A despesa renegociada aparece normalmente em Movimentações › Despesas, mas o fluxo de Multa e Juros cobre apenas receita.

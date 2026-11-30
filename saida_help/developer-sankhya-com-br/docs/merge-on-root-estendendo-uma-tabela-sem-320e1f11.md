@@ -111,7 +111,7 @@ Os campos de `CNX_INTEGRACAO_PARCEIRO` aparecem dentro da tela de Parceiros, na 
 - **Raiz nativa:** `@IgnoreAutoDD` **em todos os campos, exceto no relacionamento de merge-on-root.** Sem isso, cada `@Column` vira uma coluna nova na tabela nativa. Não coloque `@IgnoreAutoDD` na classe: ele remove a entidade inteira do dicionário, e o merge-on-root some junto.
 - **Só 1:1.** Um `@OneToMany` não se funde na entidade raiz: ele aparece como uma aba separada na tela.
 
-Updated about 2 months ago
+Updated 2 months ago
 
 ---
 

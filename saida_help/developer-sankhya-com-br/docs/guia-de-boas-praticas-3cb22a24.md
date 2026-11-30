@@ -1197,7 +1197,7 @@ Seguir estas boas práticas garantirá que seus add-ons sejam:
 
 Este guia é vivo e deve evoluir com o ecossistema. Se você tem sugestões de melhorias ou novos tópicos, contribua através do repositório do projeto.
 
-Updated 7 months ago
+Updated 8 months ago
 
 ---
 

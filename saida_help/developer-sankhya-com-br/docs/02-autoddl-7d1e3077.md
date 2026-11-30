@@ -137,7 +137,7 @@ Se seu projeto já tem tabelas criadas com `dbscript`, siga estes passos para mi
 4. **Faça o Deploy**: Execute `./gradlew clean deployAddon`.
 5. **Verifique e Teste**: Confirme que nenhuma mudança inesperada ocorreu no banco e que sua aplicação continua funcionando perfeitamente.
 
-Updated about 2 months ago
+Updated 2 months ago
 
 ---
 

@@ -3,7 +3,7 @@ id: "360044613234"
 titulo: "Tela Configuração de Armazenagem"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613234-Tela-Configura%C3%A7%C3%A3o-de-Armazenagem"
 trilha: "Manual do Produto > Suprimentos e Estoque > WMS"
-atualizado_em: "2026-11-19T21:50:51Z"
+atualizado_em: "2026-11-26T21:45:31Z"
 rotulos: ["AJUDA DO SKW", "manual", "Configuração", "WMS", "Estoque", "WMSINCEXPAUTO", "Armazenagem Seletiva", "Configuração de Armazenagem", "Indefinido", "WMSDIGLOTARMEXP", "br.com.sankhya.configuracao.armazenagem", "Configuração de Armazenagem manual", "Configuração de estratégias de armazenagem", "Geração de tarefas para endereço indefinido", "Mensagens personalizadas no coletor de dados", "Squad WMS", "Armazenagem"]
 ---
 
@@ -154,6 +154,10 @@ Com a marcação habilitada, ao gerar as [tarefas de armazenagem](https://ajuda.
 
 Para usar somente endereços específicos, selecione **Exclusivo** no campo **Produtos Relacionados** da aba [Produto](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045120313-Endere%C3%A7o-de-Armazenamento#abaproduto) do [Endereço de Armazenamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045120313).
 
+#### Unidade prioritária para Picking
+
+O campo **Unidade prioritária para Picking** também está disponível nesta regra e funciona como descrito em [Completar Endereços › Unidade prioritária para Picking](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613234-Tela-Configura%C3%A7%C3%A3o-de-Armazenagem#unidade-priorit%C3%A1ria-para-picking-1).
+
 [↑ Voltar ao início](https://ajuda.sankhya.com.br/hc/pt-br/articles/360044613234-Tela-Configura%C3%A7%C3%A3o-de-Armazenagem#sumario)
 
 ---
@@ -180,6 +184,25 @@ Determina a ordem em que o sistema apresenta os endereços disponíveis para arm
 
 - **Maior proximidade ao picking** — usa a ordem de picking para apresentar os endereços; os mais próximos aos pickings dos produtos são preferidos.
 - **Com maior disponibilidade** — ordena pela capacidade do endereço, considerando peso máximo, cubagem e a quantidade do produto já armazenada nele.
+
+#### Unidade prioritária para Picking
+
+**O que faz**
+
+Quando o produto tem mais de um endereço de picking (por exemplo, um para unidade e outro para caixa), define qual deles serve de referência para a **"Maior proximidade ao picking"**. Disponível em **Completar Endereços** e **Endereços Vazios**; fica habilitado só quando **Preferir Endereços** está em **"Maior proximidade ao picking"**.
+
+**Como funciona**
+
+- **Ordem do endereço (padrão)** — mantém o comportamento anterior: usa o picking da menor embalagem do produto.
+- **Maior Un.Alternativa** — usa o picking da unidade alternativa de maior quantidade.
+- **Menor Un.Alternativa** — usa o picking da unidade alternativa de menor quantidade; a unidade padrão não entra na comparação.
+- **Unidade padrão do produto** — usa o picking da unidade padrão.
+
+Nas três opções por unidade, só são considerados pickings ativos, não bloqueados e analíticos, vinculados ao produto.
+
+**Proximidade pela hierarquia do endereço**
+
+Nas três opções por unidade, com o parâmetro **"Máscara para Endereços WMS - MASCENDWMS"** configurado, o sistema prefere o pulmão que tem mais níveis do endereço em comum com o picking; no empate, o de menor diferença numérica no primeiro nível em que eles diferem. Se houver mais de um picking na unidade escolhida, vale o mais próximo do primeiro pulmão disponível. Picking cujo endereço não segue a máscara não é considerado. Sem a máscara, ou com **"Ordem do endereço (padrão)"**, a proximidade continua medida pelo campo **Ordem** do [Endereço de Armazenamento](https://ajuda.sankhya.com.br/hc/pt-br/articles/360045120313).
 
 #### Usar lastro x camada
 

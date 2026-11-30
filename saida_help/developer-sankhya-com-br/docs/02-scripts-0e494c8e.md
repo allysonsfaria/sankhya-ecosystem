@@ -176,7 +176,7 @@ Durante a execução, o log no terminal e no servidor Sankhya exibirá mensagens
 
 Isso identifica que seus scripts foram processados sem nenhum erro. Acesse o banco de dados e confirme que seus objetos foram criados conforme o esperado.
 
-Updated about 2 months ago
+Updated 2 months ago
 
 ---
 

@@ -3,7 +3,7 @@ id: "4403065244439"
 titulo: "Parâmetros do sistema que influenciam na rotina de WMS"
 url: "https://ajuda.sankhya.com.br/hc/pt-br/articles/4403065244439-Par%C3%A2metros-do-sistema-que-influenciam-na-rotina-de-WMS"
 trilha: "Melhores Práticas > WMS"
-atualizado_em: "2026-07-22T15:24:02Z"
+atualizado_em: "2026-11-26T17:28:09Z"
 rotulos: ["Configuração", "WMS", "TOP", "Parâmetros", "Estoque", "#validadoRonald", "Configuração de TOPs para entrada e devolução no WMS", "Parâmetros para movimentação e separação no WMS", "Reabastecimento ajustes e cortes automáticos no WMS", "Squad WMS"]
 ---
 
@@ -31,6 +31,10 @@ Ao finalizar a conferência, se houver divergência na conferência de entrada, 
 (1)** "Unidade Alternativa para Palete no WMS - UNALTPAWMS":** Este parâmetro é utilizado no processo da produção. Informe a sigla da unidade que é considerada como Palete. Apresentar complemento do produto? (APRCOMPLPROD): Quando habilitado, apresentará no coletor o campo “Complemento do produto” concatenando com a “Descrição do Produto”.
 
 **![Imagem 4: OBSERVAÇÃO: ao alterar este parâmetro, limpe o cache do servidor para que o sistema reconheça a nova alteração.](https://ajuda.sankhya.com.br/hc/article_attachments/16343570775447) OBSERVAÇÃO:** ao alterar este parâmetro, limpe o cache do servidor para que o sistema reconheça a nova alteração.
+
+(1)** Un. alternativas p/ fracionamento na separação - WMSUNIDFRACSEP":** informe as siglas das unidades alternativas que podem ser separadas em quantidade fracionada, separadas por vírgula (ex.: CX,FD,KG). Quando a unidade do endereço de picking estiver na lista, o sistema separa a quantidade fracionada (ex.: 1,5 caixa) em vez de arredondar para baixo. Informe a sigla exatamente como está cadastrada (maiúsculas e minúsculas são diferenciadas). Com o parâmetro vazio (padrão), nada muda.
+
+**OBSERVAÇÃO:** ao alterar este parâmetro, limpe o cache do servidor para que o sistema reconheça a nova alteração.
 
 **(1)** **"Valida Estoque no WMS antes do envio? - VALIDAESTWMS":** desativado a partir da versão 4.0
 
